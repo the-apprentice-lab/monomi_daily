@@ -1,0 +1,6 @@
+<?xml version="1.0"?>
+<rss version="2.0" xmlns:content="http://purl.org/rss/1.0/modules/content/"><channel><title>T</title>
+<item><title>Un &amp; deux</title><link>https://ex.com/a</link><pubDate>Mon, 07 Dec 2026 08:00:00 GMT</pubDate>
+<description><![CDATA[<p>Salut <b>toi</b>&nbsp;ici</p>]]></description></item>
+<item><title>Sans lien valide</title><link>pas-une-url</link></item>
+</channel></rss>
