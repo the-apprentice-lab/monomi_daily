@@ -1,5 +1,173 @@
 [
  {
+  "id": "22f5d25be76e",
+  "source": "devto-ai",
+  "title": "Before You @ a File: A Context Pre-Flight Check for Workspace-Scoped AI Tasks",
+  "url": "https://dev.to/codepro_9661/before-you-a-file-a-context-pre-flight-check-for-workspace-scoped-ai-tasks-eoj",
+  "date": "2026-12-08T17:29:15.000Z",
+  "summary": "Example scenario, used throughout and entirely hypothetical: a finance-operations team runs a monthly close with Tencent WorkBuddy. An analyst selects the workspace closing-2026-11 from the lower-left control, writes a task sentence, and attaches one spreadsheet with @ before submitting. Every workspace name, filename, amount and record below is invented for illustration; nothing here was…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://dev-to-uploads.s3.amazonaws.com/uploads/articles/3otvb2z646ytpt1hl2rv.jpg",
+  "fetched": "2026-12-08T17:29:56.035Z"
+ },
+ {
+  "id": "7545124194fa",
+  "source": "devto-ai",
+  "title": "Qwen4-35B-A3B 1M Context & KV Cache Math: How Gated DeltaNet + Sparse Attention Scales from 8K to 128K+",
+  "url": "https://dev.to/woojinlim530/qwen4-35b-a3b-1m-context-kv-cache-math-how-gated-deltanet-sparse-attention-scales-from-8k-to-mjl",
+  "date": "2026-12-08T17:28:50.000Z",
+  "summary": "On traditional dense transformers, scaling context from 8K to 128K explodes KV-cache VRAM long before model weights become the bottleneck. Qwen/Qwen4-35B-A3B changes that curve through a hybrid attention layout that holds KV-cache growth down to 0.021 GB per 1K tokens ( kvPerK: 0.021 )—roughly one-third the ~0.06 GB/1K baseline of conventional dense planning models. Here is the exact…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://dev-to-uploads.s3.amazonaws.com/uploads/articles/3otvb2z646ytpt1hl2rv.jpg",
+  "fetched": "2026-12-08T17:29:56.035Z"
+ },
+ {
+  "id": "ceefd2db8b84",
+  "source": "devto-ai",
+  "title": "A Beginner's Roadmap to Understanding Artificial Intelligence and Generative AI",
+  "url": "https://dev.to/ssaiti564/a-beginners-roadmap-to-understanding-artificial-intelligence-and-generative-ai-2d63",
+  "date": "2026-12-08T17:28:28.000Z",
+  "summary": "Introduction Artificial Intelligence is becoming an important part of modern technology. From intelligent chatbots to automated systems, AI is changing how people interact with software and digital services. For beginners interested in technology, understanding the fundamentals of AI is a useful starting point. Understanding Artificial Intelligence Artificial Intelligence refers to computer…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://dev-to-uploads.s3.amazonaws.com/uploads/articles/3otvb2z646ytpt1hl2rv.jpg",
+  "fetched": "2026-12-08T17:29:56.035Z"
+ },
+ {
+  "id": "b80bbeb0e592",
+  "source": "devto-ai",
+  "title": "Your CLAUDE.md was true the day you wrote it. Seven kinds of drift and how to catch them statically.",
+  "url": "https://dev.to/formulachecked/your-claudemd-was-true-the-day-you-wrote-it-seven-kinds-of-drift-and-how-to-catch-them-statically-obi",
+  "date": "2026-12-08T17:27:10.000Z",
+  "summary": "Agent instruction files ( CLAUDE.md , AGENTS.md ) are usually written once, by hand, on a good day. Then the project moves and the file doesn't. The agent doesn't complain when an instruction stops being true. It guesses, and the guess often half-works, which is worse than failing. None of the drift below needs an LLM to find. A static read of the instruction files plus the repository finds all…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F7jag9s2xrw9o59rh5ll4.png",
+  "fetched": "2026-12-08T17:29:56.035Z"
+ },
+ {
+  "id": "91145b4fc03d",
+  "source": "devto-ai",
+  "title": "Running three Claude Code accounts at once, and the terminal I built for it",
+  "url": "https://dev.to/mouz_ramzan_a9fe7a99cd99e/running-three-claude-code-accounts-at-once-and-the-terminal-i-built-for-it-4m59",
+  "date": "2026-12-08T17:26:53.000Z",
+  "summary": "I use three Claude accounts. One is for my own projects, and the other two belong to different parts of my work. Until recently I couldn't use them at the same time. Claude Code keeps a single login on a machine. To switch, I ran /logout , then /login , picked the right email in the browser, and lost the plugins and settings I had set up in the other account. After doing that a few times a day, I…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto%2Cformat=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F7f257zcmko211z3ezx7u.png",
+  "fetched": "2026-12-08T17:29:56.035Z"
+ },
+ {
+  "id": "be0ae5752d69",
+  "source": "devto-ai",
+  "title": "My repo has 651 GitHub stars. I can't tell you where my best week came from.",
+  "url": "https://dev.to/codeswithroh/my-repo-has-651-github-stars-i-cant-tell-you-where-my-best-week-came-from-14lg",
+  "date": "2026-12-08T17:25:57.000Z",
+  "summary": "My repo has 651 GitHub stars. In July I wrote a dev.to post about it. It got 33 reactions and 44 comments, tied for my best post of 2026. The week after it went out, the repo got 49 stars. A month later, with no post from me, it got 188 stars in a single week. I still can't tell you why. This is what the real numbers say about where a side project's attention comes from, and the one mistake that…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto%2Cformat=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fxgp7ee49m1vm5mwiwd7y.png",
+  "fetched": "2026-12-08T17:29:56.035Z"
+ },
+ {
+  "id": "3e53f0fb59d7",
+  "source": "devto-ai",
+  "title": "How to Reach a Real Person at Xfinity (Comcast) by Phone (2026)",
+  "url": "https://dev.to/assindo/how-to-reach-a-real-person-at-xfinity-comcast-by-phone-2026-2apl",
+  "date": "2026-12-08T17:25:35.000Z",
+  "summary": "Xfinity customer service has one main number: 1-800-XFINITY, which is 1-800-934-6489. Xfinity Mobile has its own line, 1-888-936-4968. Both are printed on Xfinity's own customer rights page, so either is a safer start than a number from a search result. Comcast.com now redirects to xfinity.com, so there is no separate set of Comcast numbers to look for. Xfinity Customer Service Numbers We Checked…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://dev-to-uploads.s3.amazonaws.com/uploads/articles/3otvb2z646ytpt1hl2rv.jpg",
+  "fetched": "2026-12-08T17:29:56.035Z"
+ },
+ {
+  "id": "d1bcdd9c0672",
+  "source": "devto-ai",
+  "title": "How many tokens are your MCP tools burning? A zero-dependency context-budget checker for CI",
+  "url": "https://dev.to/atlaszmain/how-many-tokens-are-your-mcp-tools-burning-a-zero-dependency-context-budget-checker-for-ci-jh0",
+  "date": "2026-12-08T17:24:38.000Z",
+  "summary": "Every tool your MCP server returns from tools/list gets injected into the LLM's system prompt on every turn of an agent session. Connect three or four chatty MCP servers and your user burns 10,000+ input tokens before they type a single word. Worse, schema bloat creeps in silently: someone adds a 30-country enum , pastes a four-sentence paragraph into description , or lets a JSON Schema generator…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://dev-to-uploads.s3.amazonaws.com/uploads/articles/3otvb2z646ytpt1hl2rv.jpg",
+  "fetched": "2026-12-08T17:29:56.035Z"
+ },
+ {
+  "id": "8f3c49646d1c",
+  "source": "devto-ai",
+  "title": "My API key died and my app kept returning 200 for a day",
+  "url": "https://dev.to/femi_akinyemi/my-api-key-died-and-my-app-kept-returning-200-for-a-day-14lp",
+  "date": "2026-12-08T17:24:22.000Z",
+  "summary": "In late October the OpenAI key behind my app stopped working. Every call came back 401. My app didn't crash. It didn't show an error. Every request returned 200, every user got a result, and for about a day nobody, including me, knew anything was wrong. That was the problem. What the app does I build Tilzix, a tool that makes social media carousels. You paste a website, it reads the page, and a…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Faddqz61eheqnfuds3745.png",
+  "fetched": "2026-12-08T17:29:56.035Z"
+ },
+ {
+  "id": "3be294b03324",
+  "source": "devto-ai",
+  "title": "Plans and billing for Sulci Cache: the trial, the plan, and what the free plan keeps",
+  "url": "https://dev.to/sulci_cache/plans-and-billing-for-sulci-cache-the-trial-the-plan-and-what-the-free-plan-keeps-b5a",
+  "date": "2026-12-08T17:23:47.000Z",
+  "summary": "Before you put a cache in front of production traffic, you want three answers: what the plan includes, how close you are to its limit, and what happens if you leave. In Sulci Cache all three are on two screens, the Overview and Billing. This post walks through both, and ends with a real cancellation. The three-minute video covers the same ground: Everything below was recorded on a demo account on…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto%2Cformat=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fum831erfbvjvyva6utux.png",
+  "fetched": "2026-12-08T17:29:56.035Z"
+ },
+ {
+  "id": "30fcf561553e",
+  "source": "devto-ai",
+  "title": "I built a P-521 key-recovery attack, then found the bounty already had a verified lead",
+  "url": "https://dev.to/llmrt/i-built-a-p-521-key-recovery-attack-then-found-the-bounty-already-had-a-verified-lead-2jk7",
+  "date": "2026-12-08T17:23:40.000Z",
+  "summary": "On 2026-12-08 I built a small P-521 ECDSA key-recovery harness. It signs with the obvious BIP-340-style nonce — SHA-512(seed) used directly as an integer — and runs a hidden-number-problem lattice. With 90 signatures, the private key came back in 4.57 seconds. With 120 unbiased signatures from SHAKE256, the same lattice found nothing. With 10 signatures at 256-bit nonces, it came back in 0.01…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://dev-to-uploads.s3.amazonaws.com/uploads/articles/3otvb2z646ytpt1hl2rv.jpg",
+  "fetched": "2026-12-08T17:29:56.035Z"
+ },
+ {
+  "id": "ed5c7193b21c",
+  "source": "devto-ai",
+  "title": "A Stream-Consumer Checklist for codex exec Output",
+  "url": "https://dev.to/appjs_7055/a-stream-consumer-checklist-for-codex-exec-output-3bel",
+  "date": "2026-12-08T17:23:11.000Z",
+  "summary": "A captured artifact can be wrong even when the process exits zero. For a non-interactive Codex CLI run, the first engineering question is not the prompt. It is which stream feeds which consumer. The non-interactive mode documentation states that, in the default output mode, codex exec writes progress to stderr and sends the final agent message to stdout. It also states that --json changes stdout…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://dev-to-uploads.s3.amazonaws.com/uploads/articles/3otvb2z646ytpt1hl2rv.jpg",
+  "fetched": "2026-12-08T17:29:56.035Z"
+ },
+ {
   "id": "262c8bed35ed",
   "source": "devto-ai",
   "title": "Why A Clean Venv And A Two-Package Requirements File Keep Stock Asset Buyers Unstuck",
@@ -186,7 +354,7 @@
   "title": "US charges 3 men with diverting Nvidia GPUs to sell to Megaspeed",
   "url": "https://techcrunch.com/2026/12/08/us-charges-three-men-with-diverting-nvidia-gpus-to-sell-to-megaspeed/",
   "date": "2026-12-08T17:00:38.000Z",
-  "summary": "The men are charged with violating the Export Control Reform Act, conspiracy to smuggle goods, and conspiracy to defraud the United States.",
+  "summary": "The men are charged with violating the Export Control Reform Act, conspiring to smuggle goods, and conspiring to defraud the United States.",
   "tags": [
    "monde"
   ],
@@ -245,6 +413,19 @@
   ],
   "image": "https://wp.technologyreview.com/wp-content/uploads/2026/12/vega_neural-map.png?resize=1200,600",
   "fetched": "2026-12-08T17:17:07.638Z"
+ },
+ {
+  "id": "6ba31eae9ec8",
+  "source": "verge",
+  "title": "Google’s Nano Banana 3 AI image generator can match your custom style",
+  "url": "https://www.theverge.com/tech/1051620/google-gemini-nano-banana-3-ai-image-generator",
+  "date": "2026-12-08T17:00:00.000Z",
+  "summary": "Google is announcing its new Nano Banana 3 image model today alongside an updated image generation experience in the Gemini app. As part of the changes, you can now build a \"custom style\" to use with images and make simple tweaks that sometimes would be done in more powerful editors like Photoshop or Canva. One […]",
+  "tags": [
+   "monde"
+  ],
+  "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Styles_-Shawna-X-.png?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+  "fetched": "2026-12-08T17:29:56.035Z"
  },
  {
   "id": "889eea407518",
@@ -386,7 +567,7 @@
   "title": "LibreOffice Breaks Download and Donation Records as Users Flee US-Based Tech",
   "url": "https://gadgeteer.co.za/libreoffice-breaks-download-and-donation-records-as-users-flee-us-based-tech-co-founder-says/",
   "date": "2026-12-08T16:11:31.000Z",
-  "summary": "Article URL: https://gadgeteer.co.za/libreoffice-breaks-download-and-donation-records-as-users-flee-us-based-tech-co-founder-says/ Comments URL: https://news.ycombinator.com/item?id=50810194 Points: 128 # Comments: 26",
+  "summary": "Article URL: https://gadgeteer.co.za/libreoffice-breaks-download-and-donation-records-as-users-flee-us-based-tech-co-founder-says/ Comments URL: https://news.ycombinator.com/item?id=50810194 Points: 196 # Comments: 48",
   "tags": [
    "dev",
    "ia"
@@ -600,6 +781,20 @@
   "fetched": "2026-12-08T17:17:07.638Z"
  },
  {
+  "id": "978cae283c10",
+  "source": "hn",
+  "title": "Updates to R2 Pricing in 2027",
+  "url": "https://developers.cloudflare.com/changelog/post/2026-12-08-r2-pricing-update/",
+  "date": "2026-12-08T15:11:58.000Z",
+  "summary": "Article URL: https://developers.cloudflare.com/changelog/post/2026-12-08-r2-pricing-update/ Comments URL: https://news.ycombinator.com/item?id=50809372 Points: 100 # Comments: 54",
+  "tags": [
+   "dev",
+   "ia"
+  ],
+  "image": "https://developers.cloudflare.com/changelog/post/2026-12-08-r2-pricing-update/og.png?v=18f25958540ef033",
+  "fetched": "2026-12-08T17:29:56.035Z"
+ },
+ {
   "id": "cb88fe9ab8f8",
   "source": "maddyness",
   "title": "Hugo Mercier, co-fondateur de l’agent IA Twin, engagé dans un bras de fer avec Meta : «On va gagner»",
@@ -684,10 +879,10 @@
  {
   "id": "88d5387b9160",
   "source": "hn",
-  "title": "Donald Knuth, Near The End",
+  "title": "Donald Knuth, Near the End",
   "url": "https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end",
   "date": "2026-12-08T14:48:53.000Z",
-  "summary": "Comments",
+  "summary": "Article URL: https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end Comments URL: https://news.ycombinator.com/item?id=50809071 Points: 247 # Comments: 173",
   "tags": [
    "dev",
    "ia"
@@ -955,7 +1150,7 @@
   "title": "Security Update Regarding HashiCorp CI Systems",
   "url": "https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems/78844",
   "date": "2026-12-08T12:57:15.000Z",
-  "summary": "Article URL: https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems/78844 Comments URL: https://news.ycombinator.com/item?id=50807594 Points: 617 # Comments: 234",
+  "summary": "Article URL: https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems/78844 Comments URL: https://news.ycombinator.com/item?id=50807594 Points: 630 # Comments: 240",
   "tags": [
    "dev",
    "ia"
@@ -982,7 +1177,7 @@
   "title": "Show HN: Gaussian Splat of a Blue Morpho Didius",
   "url": "https://superspl.at/scene/5a0f9818",
   "date": "2026-12-08T12:47:49.000Z",
-  "summary": "Setup: https://x.com/DanyBittel/status/2097631968401777102 Morpho Achilles: https://superspl.at/scene/f51d32be Morpho Rhetenor: Helena: https://superspl.at/scene/e9214ff8 Morpho Telemachus: https://superspl.at/scene/f01c6926 Morpho Peleides: https://superspl.at/scene/baaae044 Comments URL: https://news.ycombinator.com/item?id=50807506 Points: 103 # Comments: 19",
+  "summary": "Setup: https://x.com/DanyBittel/status/2097631968401777102 Morpho Achilles: https://superspl.at/scene/f51d32be Morpho Rhetenor: Helena: https://superspl.at/scene/e9214ff8 Morpho Telemachus: https://superspl.at/scene/f01c6926 Morpho Peleides: https://superspl.at/scene/baaae044 Comments URL: https://news.ycombinator.com/item?id=50807506 Points: 108 # Comments: 19",
   "tags": [
    "dev",
    "ia"
@@ -1177,7 +1372,7 @@
   "title": "'War Thunder' Forum, Famous for Leaking Government Secrets, Is Shutting Down",
   "url": "https://warthunder.com/en/news/10366-the-war-thunder-forum-closure-en",
   "date": "2026-12-08T12:29:24.000Z",
-  "summary": "Article URL: https://warthunder.com/en/news/10366-the-war-thunder-forum-closure-en Comments URL: https://news.ycombinator.com/item?id=50807349 Points: 217 # Comments: 151",
+  "summary": "Article URL: https://warthunder.com/en/news/10366-the-war-thunder-forum-closure-en Comments URL: https://news.ycombinator.com/item?id=50807349 Points: 223 # Comments: 159",
   "tags": [
    "dev",
    "ia"
@@ -2133,7 +2328,7 @@
   "title": "Jeveration: A frozen vision-language model –> 512 px image as one decision",
   "url": "https://carol-lyh.github.io/Jeveration/",
   "date": "2026-12-08T07:54:20.000Z",
-  "summary": "Article URL: https://carol-lyh.github.io/Jeveration/ Comments URL: https://news.ycombinator.com/item?id=50805459 Points: 132 # Comments: 19",
+  "summary": "Article URL: https://carol-lyh.github.io/Jeveration/ Comments URL: https://news.ycombinator.com/item?id=50805459 Points: 133 # Comments: 21",
   "tags": [
    "dev",
    "ia"
@@ -2609,7 +2804,7 @@
   "title": "Alpöge claims proofs for ABC, Vojta, and other major number theory conjectures",
   "url": "https://twitter.com/__alpoge__/status/2130080183470411888",
   "date": "2026-12-07T23:34:06.000Z",
-  "summary": "Article URL: https://twitter.com/__alpoge__/status/2130080183470411888 Comments URL: https://news.ycombinator.com/item?id=50802204 Points: 579 # Comments: 564",
+  "summary": "Article URL: https://twitter.com/__alpoge__/status/2130080183470411888 Comments URL: https://news.ycombinator.com/item?id=50802204 Points: 584 # Comments: 567",
   "tags": [
    "dev",
    "ia"
@@ -2851,7 +3046,7 @@
   "title": "Unprivileged users can hijack TCP ports on Linux kernels since 4.11",
   "url": "https://www.openwall.com/lists/oss-security/2026/12/07/3",
   "date": "2026-12-07T21:06:26.000Z",
-  "summary": "https://agus.red/writeups/tcp-port-hijack/ Comments URL: https://news.ycombinator.com/item?id=50800677 Points: 724 # Comments: 167",
+  "summary": "https://agus.red/writeups/tcp-port-hijack/ Comments URL: https://news.ycombinator.com/item?id=50800677 Points: 726 # Comments: 167",
   "tags": [
    "dev",
    "ia"
@@ -3146,7 +3341,7 @@
   "title": "They are vibecoding in the field",
   "url": "https://fig.blue/posts/they-are-vibecoding-in-the-field/",
   "date": "2026-12-07T17:00:54.000Z",
-  "summary": "Article URL: https://fig.blue/posts/they-are-vibecoding-in-the-field/ Comments URL: https://news.ycombinator.com/item?id=50797510 Points: 661 # Comments: 350",
+  "summary": "Article URL: https://fig.blue/posts/they-are-vibecoding-in-the-field/ Comments URL: https://news.ycombinator.com/item?id=50797510 Points: 663 # Comments: 350",
   "tags": [
    "dev",
    "ia"
