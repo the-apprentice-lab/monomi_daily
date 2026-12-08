@@ -1,4 +1,5 @@
 import { notFound } from "next/navigation";
+import Diagram from "@/components/Diagram";
 import Player from "@/components/Player";
 import Thumb from "@/components/Thumb";
 import { articles, digestDates, readDigest } from "@/lib/data";
@@ -18,14 +19,12 @@ export default async function DigestPage({ params }: { params: Promise<{ date: s
   return (
     <main>
       <h1>{new Date(d.date + "T12:00:00").toLocaleDateString("fr-FR", { weekday: "long", day: "numeric", month: "long" })}</h1>
+      <ul className="badges">{d.themes?.map((t) => <li key={t}>{t}</li>)}</ul>
       <p className="sub">{d.intro}</p>
       <Player paragraphs={paragraphs} />
-      {d.schemas?.map((s) => (
-        <figure className="schema" key={s.title}>
-          <figcaption>{s.title}</figcaption>
-          <ol>{s.steps.map((step) => <li key={step}>{step}</li>)}</ol>
-        </figure>
-      ))}
+      <div className="diagrams">
+        {d.schemas?.map((s) => <Diagram key={s.title} title={s.title} code={s.mermaid} />)}
+      </div>
       <section className="script card" aria-label="Texte du digest">
         {paragraphs.map((p, i) => <p key={i}>{p}</p>)}
       </section>

@@ -11,6 +11,7 @@ for (const f of files) {
   if (!d.script || d.script.length < 200) err("script trop court");
   if (!d.items?.length) err("aucun item");
   for (const it of d.items ?? []) if (!/^https?:\/\//.test(it.url)) err(`URL invalide : ${it.title}`);
+  for (const s of d.schemas ?? []) if (!/^(flowchart|sequenceDiagram|timeline|mindmap)\b/.test(s.mermaid ?? "")) err(`schéma Mermaid invalide : ${s.title}`);
   if (/—/.test(JSON.stringify(d))) err("tiret cadratin");
 }
 if (bad) process.exit(1);

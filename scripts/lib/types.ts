@@ -9,9 +9,10 @@ export type Article = {
 };
 export type Health = Record<string, { ok: boolean; at: string; count: number; error?: string }>;
 export type DigestItem = { title: string; url: string; why: string };
-export type DigestSchema = { title: string; steps: string[] };
+export type DigestSchema = { title: string; mermaid: string };
 export type Digest = {
   schemas?: DigestSchema[];
+  themes?: string[];
   date: string; // YYYY-MM-DD
   intro: string;
   items: DigestItem[];

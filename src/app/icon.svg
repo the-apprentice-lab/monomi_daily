@@ -1,10 +1,10 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512"><defs><linearGradient id="sun" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ff6ba0"/><stop offset="1" stop-color="#ff4258"/></linearGradient><clipPath id="c"><rect width="512" height="512" rx="112"/></clipPath></defs><g clip-path="url(#c)"><rect width="512" height="512" fill="#090b10"/><g transform="translate(256 256) scale(1.0) translate(-256 -256)"><circle cx="256" cy="232" r="172" fill="url(#sun)"/>
-<g stroke="#090b10" stroke-width="12" stroke-linejoin="round" paint-order="stroke" fill="#eef2fa">
-<path d="M190 330L218 330L180 448L146 448Z"/><path d="M294 330L322 330L366 448L332 448Z"/>
-<path d="M176 224H336V316H176Z"/>
-<path d="M144 308H368V338H144Z"/>
-<path d="M112 228Q202 200 256 112Q310 200 400 228Q330 220 256 222Q182 220 112 228Z"/>
-</g>
-<path d="M188 350L330 436M324 350L182 436" stroke="#eef2fa" stroke-width="13" stroke-linecap="round"/>
-<path d="M206 270Q256 228 306 270Q256 312 206 270Z" fill="#090b10"/>
-<circle cx="256" cy="270" r="19" fill="#5b9bff"/></g></g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512"><defs><linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#151b2b"/><stop offset="1" stop-color="#090b10"/></linearGradient><linearGradient id="a" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ff6ba0"/><stop offset="1" stop-color="#ff4258"/></linearGradient><linearGradient id="b" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#8fc0ff"/><stop offset="1" stop-color="#3a72e0"/></linearGradient><clipPath id="c"><rect width="512" height="512" rx="112"/></clipPath></defs><g clip-path="url(#c)"><rect width="512" height="512" fill="url(#bg)"/>
+<circle cx="318" cy="196" r="112" fill="#ff4258" opacity=".18"/>
+<path d="M246 300L428 108L366 318Z" fill="#c92d52"/>
+<path d="M334 306L466 236L360 350Z" fill="#3a72e0"/>
+<path d="M204 312L112 164L150 158L250 292Z" fill="url(#b)"/>
+<path d="M112 164L150 158L66 214Z" fill="#eef2fa"/>
+<path d="M186 296L196 70L360 312Z" fill="url(#a)"/>
+<path d="M186 296L360 312L264 420Z" fill="#eef2fa"/>
+<path d="M186 296L264 420L250 304Z" fill="#c3d2f0"/>
+</g></svg>

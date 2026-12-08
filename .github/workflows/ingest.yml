@@ -2,7 +2,7 @@ name: Ingest
 # Lit les flux toutes les heures et commit data/*.json. Vercel redéploie à chaque commit.
 # Aucun secret, aucun appel d'API payante.
 on:
-  schedule: [{ cron: "7 * * * *" }]
+  schedule: [{ cron: "23 * * * *" }]
   workflow_dispatch:
 permissions:
   contents: write
