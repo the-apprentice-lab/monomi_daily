@@ -16,4 +16,4 @@ Veille tech personnelle : agrège des flux RSS/Atom, affiche tous les articles d
 - Le parseur est testé sur `scripts/fixtures/`. Toute modification du parseur se teste là d'abord.
 - Les flux marqués "communautaire" ou "peut échouer" dans `sources.json` ne sont pas garantis : ne pas les présenter comme officiels.
 - Digests en français, sans tiret cadratin, sans formules creuses. Chaque affirmation vient d'un article listé. Ne jamais inventer un détail absent du titre ou du résumé.
-- Ne pas ajouter de dépendance serveur ni de base de données sans raison : le but est un site statique gratuit.
+- Ne pas ajouter de dépendance serveur ni de base de données sans raison : le but est un site statique gratuit. Seule route serveur : `/api/youtube`, qui lit le flux d'une chaîne ; elle ne doit jamais accepter une URL libre.
