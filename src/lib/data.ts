@@ -8,6 +8,7 @@ import path from "node:path";
 export const articles = articlesJson as Article[];
 export const sources = sourcesJson as Source[];
 export const health = healthJson as Health;
+export const isMedia = (tags: string[]) => tags.includes("video") || tags.includes("podcast");
 
 const dir = path.join(process.cwd(), "data", "digests");
 
