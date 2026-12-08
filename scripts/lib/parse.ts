@@ -1,6 +1,6 @@
 import { XMLParser } from "fast-xml-parser";
 
-export type RawItem = { title: string; url: string; date: string; summary: string };
+export type RawItem = { title: string; url: string; date: string; summary: string; image: string };
 
 const parser = new XMLParser({
   ignoreAttributes: false,
@@ -49,6 +49,19 @@ function toIso(s: string): string {
   return Number.isNaN(d.getTime()) ? "" : d.toISOString();
 }
 
+export function imageOf(it: Record<string, unknown>): string {
+  const group = (it["media:group"] ?? {}) as Record<string, unknown>;
+  const nodes = [it["media:thumbnail"], group["media:thumbnail"], it["media:content"], it.enclosure, it["itunes:image"]]
+    .flatMap((n) => arr(n as Record<string, string> | Record<string, string>[]));
+  for (const n of nodes) {
+    const url = n["@_url"] ?? n["@_href"] ?? "";
+    const type = n["@_type"] ?? n["@_medium"] ?? "";
+    if (/^https:\/\//.test(url) && (!type || type.startsWith("image"))) return url;
+  }
+  const html = text(it["content:encoded"]) || text(it.content) || text(it.description) || text(it.summary);
+  return html.match(/<img[^>]+src=["'](https:\/\/[^"']+\.(?:jpe?g|png|webp)[^"']*)["']/i)?.[1]?.replace(/&amp;/g, "&") ?? "";
+}
+
 function atomLink(links: unknown): string {
   const list = arr(links as Record<string, string> | Record<string, string>[]);
   const alt = list.find((l) => !l["@_rel"] || l["@_rel"] === "alternate") ?? list[0];
@@ -67,6 +80,7 @@ export function parseFeed(xml: string): RawItem[] {
         url: url.trim(),
         date: toIso(text(it.pubDate) || text(it["dc:date"])),
         summary: clip(stripHtml(body), 400),
+        image: imageOf(it),
       });
     }
   } else if (doc.feed) {
@@ -77,6 +91,7 @@ export function parseFeed(xml: string): RawItem[] {
         url: atomLink(it.link).trim(),
         date: toIso(text(it.published) || text(it.updated)),
         summary: clip(stripHtml(body), 400),
+        image: imageOf(it),
       });
     }
   } else if (doc["rdf:RDF"]) {
@@ -86,6 +101,7 @@ export function parseFeed(xml: string): RawItem[] {
         url: text(it.link).trim(),
         date: toIso(text(it["dc:date"])),
         summary: clip(stripHtml(text(it.description)), 400),
+        image: imageOf(it),
       });
     }
   }

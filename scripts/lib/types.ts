@@ -5,7 +5,7 @@ export type Source = {
 export type Article = {
   id: string; source: string; title: string; url: string;
   date: string; // ISO
-  summary: string; tags: string[]; fetched: string;
+  summary: string; tags: string[]; fetched: string; image?: string;
 };
 export type Health = Record<string, { ok: boolean; at: string; count: number; error?: string }>;
 export type DigestItem = { title: string; url: string; why: string };

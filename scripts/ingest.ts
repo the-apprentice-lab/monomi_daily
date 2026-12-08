@@ -23,6 +23,17 @@ async function fetchText(url: string): Promise<string> {
   }
 }
 
+async function pageImage(url: string): Promise<string> {
+  try {
+    const html = await fetchText(url);
+    const tag = html.match(/<meta[^>]+(?:property|name)=["'](?:og:image|twitter:image)["'][^>]*>/i)?.[0] ?? "";
+    const found = tag.match(/content=["'](https:\/\/[^"']+)["']/i)?.[1] ?? "";
+    return found.replace(/&amp;/g, "&");
+  } catch {
+    return "";
+  }
+}
+
 const idOf = (url: string) => createHash("sha1").update(url).digest("hex").slice(0, 12);
 
 async function main() {
@@ -46,10 +57,15 @@ async function main() {
     }
     let added = 0;
     for (const it of r.value.items.slice(0, 40)) {
-      if (byUrl.has(it.url)) continue;
+      const known = byUrl.get(it.url);
+      if (known) {
+        if (it.image) known.image = it.image;
+        continue;
+      }
       byUrl.set(it.url, {
         id: idOf(it.url), source: s.id, title: it.title, url: it.url,
         date: it.date || now.toISOString(), summary: it.summary, tags: s.tags,
+        image: it.image || undefined,
         fetched: now.toISOString(),
       });
       added++;
@@ -62,6 +78,11 @@ async function main() {
   const all = [...byUrl.values()]
     .filter((a) => new Date(a.date).getTime() >= limit)
     .sort((a, b) => b.date.localeCompare(a.date));
+
+  const missing = all.filter((a) => a.image === undefined).slice(0, 150);
+  for (let i = 0; i < missing.length; i += 10) {
+    await Promise.all(missing.slice(i, i + 10).map(async (a) => { a.image = await pageImage(a.url); }));
+  }
 
   writeFileSync("data/articles.json", JSON.stringify(all, null, 1) + "\n");
   writeFileSync("data/health.json", JSON.stringify(health, null, 1) + "\n");

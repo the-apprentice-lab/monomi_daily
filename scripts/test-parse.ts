@@ -1,6 +1,6 @@
 import { readFileSync } from "node:fs";
 import assert from "node:assert/strict";
-import { parseFeed, clip } from "./lib/parse";
+import { parseFeed, clip, imageOf } from "./lib/parse";
 
 const rss = parseFeed(readFileSync("scripts/fixtures/rss.xml", "utf8"));
 assert.equal(rss.length, 1, "l'item sans URL valide est écarté");
@@ -16,4 +16,7 @@ assert.equal(atom[1].date, "2026-12-05T10:00:00.000Z");
 
 assert.equal(clip("abc", 10), "abc");
 assert.ok(clip("mot ".repeat(50), 40).endsWith("…"));
+assert.equal(imageOf({ "media:group": { "media:thumbnail": { "@_url": "https://ex.com/v.jpg" } } }), "https://ex.com/v.jpg");
+assert.equal(imageOf({ enclosure: { "@_url": "https://ex.com/a.mp3", "@_type": "audio/mpeg" } }), "", "un fichier audio n'est pas une image");
+assert.equal(imageOf({ description: '<img src="https://ex.com/i.png">' }), "https://ex.com/i.png");
 console.log("parse : ok");

@@ -1,50 +1,31 @@
-import { articles, sources } from "@/lib/data";
-import type { Source } from "../../../scripts/lib/types";
-
-const TOPICS = [
-  ["ia", "Intelligence artificielle"],
-  ["dev", "Développement"],
-  ["ux", "UX"],
-  ["devops", "DevOps"],
-  ["infra", "Infrastructure"],
-  ["data", "Bases de données"],
-  ["monde", "La tech et le monde"],
-];
-
-const englishFirst = (a: Source, b: Source) => a.lang.localeCompare(b.lang);
-
-function Show({ source }: { source: Source }) {
-  const video = source.tags.includes("video");
-  const latest = articles.filter((a) => a.source === source.id).slice(0, 3);
-  return (
-    <div className="card">
-      <h3>{source.name}</h3>
-      <div className="meta">
-        <span className="chip pink">{video ? "vidéo" : "podcast"}</span>
-        <span className="chip">{source.lang}</span>
-        <a href={source.site} target="_blank" rel="noopener noreferrer">{video ? "Voir sur YouTube" : "Chercher sur Spotify"}</a>
-      </div>
-      {latest.map((a) => (
-        <p key={a.id} style={{ margin: "6px 0 0" }}>
-          <a href={a.url} target="_blank" rel="noopener noreferrer">{a.title}</a>
-        </p>
-      ))}
-    </div>
-  );
-}
+import Rail from "@/components/Rail";
+import Story from "@/components/Story";
+import { articles, isMedia, sources } from "@/lib/data";
+import { TOPICS } from "@/lib/topics";
 
 export default function Ecouter() {
-  const media = sources.filter((s) => s.tags.includes("video") || s.tags.includes("podcast")).sort(englishFirst);
+  const media = sources.filter((s) => isMedia(s.tags)).sort((a, b) => a.lang.localeCompare(b.lang));
   return (
     <main>
       <h1>À écouter et à regarder</h1>
-      <p className="sub">Chaînes YouTube et podcasts, avec leurs dernières sorties.</p>
-      {TOPICS.map(([tag, label]) => (
-        <section key={tag}>
-          <h2 className="day">{label}</h2>
-          {media.filter((s) => s.tags[0] === tag).map((s) => <Show key={s.id} source={s} />)}
-        </section>
-      ))}
+      {TOPICS.map(([tag, label]) => {
+        const shows = media.filter((s) => s.tags[0] === tag);
+        const latest = shows.flatMap((s) => articles.filter((a) => a.source === s.id).slice(0, 3));
+        return shows.length === 0 ? null : (
+          <div key={tag}>
+            <Rail title={label}>
+              {latest.map((a) => <Story key={a.id} article={a} source={shows.find((s) => s.id === a.source)!.name} />)}
+            </Rail>
+            <p className="shows">
+              {shows.map((s) => (
+                <a key={s.id} className="chip" href={s.site} target="_blank" rel="noopener noreferrer">
+                  {s.name} · {s.tags.includes("video") ? "YouTube" : "Spotify"}
+                </a>
+              ))}
+            </p>
+          </div>
+        );
+      })}
     </main>
   );
 }
