@@ -1,4 +1,4 @@
-import type { Metadata } from "next";
+import type { Metadata, Viewport } from "next";
 import Link from "next/link";
 import "@fontsource-variable/newsreader";
 import "@fontsource-variable/newsreader/wght-italic.css";
@@ -6,6 +6,8 @@ import "@fontsource-variable/instrument-sans";
 import "./globals.css";
 
 export const metadata: Metadata = { title: "Monomi Daily 物見", description: "Veille tech du jour et digest du matin" };
+
+export const viewport: Viewport = { themeColor: "#090b10" };
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
