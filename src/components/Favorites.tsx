@@ -1,7 +1,8 @@
 "use client";
 import { useState } from "react";
 import Link from "next/link";
-import Story from "@/components/Story";
+import Tab from "@/components/Tab";
+import River from "@/components/River";
 import { usePrefs } from "@/lib/prefs";
 import type { Article, Source } from "../../scripts/lib/types";
 
@@ -15,10 +16,10 @@ export default function Favorites({ articles, sources }: { articles: Article[]; 
     <>
       <p className="sub">{Object.keys(names).length} sources favorites. <Link href="/sources">Modifier</Link></p>
       <div className="themes">
-        <button aria-pressed={!unread} onClick={() => setUnread(false)}>Tout</button>
-        <button aria-pressed={unread} onClick={() => setUnread(true)}>Non lus</button>
+        <Tab on={!unread} group="fav" onClick={() => setUnread(false)}>Tout</Tab>
+        <Tab on={unread} group="fav" onClick={() => setUnread(true)}>Non lus</Tab>
       </div>
-      <div className="river">{list.slice(0, count).map((a) => <Story key={a.id} article={a} source={names[a.source]} />)}</div>
+      <River articles={list.slice(0, count)} names={names} />
       {list.length === 0 && <div className="card empty">Rien à afficher.</div>}
       {list.length > count && <button className="btn more" onClick={() => setCount(count + 24)}>Afficher plus</button>}
     </>

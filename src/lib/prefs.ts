@@ -13,7 +13,7 @@ function load(): Prefs {
   if (cache) return cache;
   try {
     const saved = JSON.parse(localStorage.getItem(PREFS) ?? "{}");
-    cache = { fav: saved.fav ?? {}, hidden: saved.hidden ?? [], read: JSON.parse(localStorage.getItem(READ) ?? "[]") };
+    cache = { fav: saved.fav2 ?? {}, hidden: saved.hidden ?? [], read: JSON.parse(localStorage.getItem(READ) ?? "[]") };
   } catch {
     cache = empty;
   }
@@ -24,7 +24,7 @@ function save(next: Prefs) {
   cache = next;
   try {
     localStorage.setItem(READ, JSON.stringify(next.read));
-    localStorage.setItem(PREFS, JSON.stringify({ fav: next.fav, hidden: next.hidden }));
+    localStorage.setItem(PREFS, JSON.stringify({ fav2: next.fav, hidden: next.hidden }));
   } catch {}
   listeners.forEach((l) => l());
 }

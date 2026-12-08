@@ -1,7 +1,8 @@
 import type { Metadata, Viewport } from "next";
 import Link from "next/link";
-import "@fontsource-variable/newsreader";
-import "@fontsource-variable/newsreader/wght-italic.css";
+import Motion from "@/components/Motion";
+import Nav from "@/components/Nav";
+import "@fontsource-variable/bricolage-grotesque";
 import "@fontsource-variable/instrument-sans";
 import "./globals.css";
 
@@ -13,19 +14,15 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
   return (
     <html lang="fr">
       <body>
+        <Motion>
         <div className="wrap">
           <header className="top">
             <Link href="/" className="brand">物見 <b>Monomi Daily</b></Link>
-            <nav aria-label="Navigation">
-              <Link href="/">Articles</Link>
-              <Link href="/favoris">Favoris</Link>
-              <Link href="/digest">Digest</Link>
-              <Link href="/ecouter">À écouter</Link>
-              <Link href="/sources">Sources</Link>
-            </nav>
+            <Nav />
           </header>
           {children}
         </div>
+        </Motion>
       </body>
     </html>
   );

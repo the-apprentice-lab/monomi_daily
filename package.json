@@ -16,9 +16,10 @@
     "lint": "tsc --noEmit && tsx scripts/test-parse.ts && tsx scripts/check-digests.ts"
   },
   "dependencies": {
+    "@fontsource-variable/bricolage-grotesque": "^5.3.1",
     "@fontsource-variable/instrument-sans": "^5.3.1",
-    "@fontsource-variable/newsreader": "^5.3.1",
     "fast-xml-parser": "^5.12.1",
+    "motion": "^15.0.2",
     "next": "^15.5.29",
     "react": "^19.3.1",
     "react-dom": "^19.3.1"

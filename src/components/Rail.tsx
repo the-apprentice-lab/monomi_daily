@@ -1,5 +1,6 @@
 "use client";
 import { useRef } from "react";
+import { motion } from "motion/react";
 
 export default function Rail({ title, children }: { title: string; children: React.ReactNode }) {
   const track = useRef<HTMLDivElement>(null);
@@ -11,7 +12,7 @@ export default function Rail({ title, children }: { title: string; children: Rea
         <button aria-label={`${title} : précédent`} onClick={() => move(-1)}>←</button>
         <button aria-label={`${title} : suivant`} onClick={() => move(1)}>→</button>
       </header>
-      <div className="track" ref={track}>{children}</div>
+      <motion.div className="track" ref={track} initial={{ x: 120 }} whileInView={{ x: 0 }} viewport={{ once: true, amount: 0.2 }} transition={{ duration: 0.6, ease: [0.2, 0.8, 0.2, 1] }}>{children}</motion.div>
     </section>
   );
 }

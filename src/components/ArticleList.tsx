@@ -1,6 +1,6 @@
 "use client";
 import { useMemo, useState } from "react";
-import Story from "@/components/Story";
+import River from "@/components/River";
 import { usePrefs } from "@/lib/prefs";
 import type { Article, Source } from "../../scripts/lib/types";
 
@@ -45,11 +45,7 @@ export default function ArticleList({ articles, sources }: { articles: Article[]
             : "Rien ne correspond à ces filtres."}
         </div>
       )}
-      <div className="river">
-        {shown.slice(0, count).map((a) => (
-          <Story key={a.id} article={a} source={names[a.source] ?? a.source} />
-        ))}
-      </div>
+      <River articles={shown.slice(0, count)} names={names} />
       {shown.length > count && <button className="btn more" onClick={() => setCount(count + 24)}>Afficher plus</button>}
     </>
   );
