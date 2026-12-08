@@ -1,5 +1,212 @@
 [
  {
+  "id": "52563472b61d",
+  "source": "devto-ai",
+  "title": "Step-by-Step Product Launch Framework for SaaS Startups: A Practical Execution Guide",
+  "url": "https://dev.to/vandney_dubey_81a4a6d5f14/step-by-step-product-launch-framework-for-saas-startups-a-practical-execution-guide-3g79",
+  "date": "2026-12-08T12:20:59.000Z",
+  "summary": "Step-by-Step Product Launch Framework for SaaS Startups: A Practical Execution Guide Launching a SaaS product involves much more than developing software and announcing its availability. A successful product launch requires market research, customer validation, product testing, pricing decisions, onboarding, marketing, and continuous improvement. For early-stage founders, the biggest challenge is…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fqzr4rw45e3hqo62kzzgc.png",
+  "fetched": "2026-12-08T12:29:34.491Z"
+ },
+ {
+  "id": "81f6cbebf826",
+  "source": "devto-ai",
+  "title": "Your AI Roleplay Bot Forgot Who You Are After 30 Messages. Here's Why.",
+  "url": "https://dev.to/blua_hyacinth_09c43a609c9/your-ai-roleplay-bot-forgot-who-you-are-after-30-messages-heres-why-17of",
+  "date": "2026-12-08T12:20:29.000Z",
+  "summary": "You spend forty minutes building a character. Name, scars, the weird rule that they never say the other person's real name. The first replies feel sharp. Then somewhere around message thirty, the bot calls you by the wrong name, drops the plot, and starts sounding like a polite help desk again. If that has happened to you, it is not because you \"prompted wrong.\" It is usually the context window…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fyd3wqokbac234u7ajfh0.png",
+  "fetched": "2026-12-08T12:29:34.491Z"
+ },
+ {
+  "id": "597ab62dc992",
+  "source": "devto-ai",
+  "title": "Gen AI Cost Optimization on AWS: A Technical Guide to Building Cost-Efficient AI Applications",
+  "url": "https://dev.to/infimatrix/gen-ai-cost-optimization-on-aws-a-technical-guide-to-building-cost-efficient-ai-applications-34cg",
+  "date": "2026-12-08T12:19:36.000Z",
+  "summary": "Generative AI (Gen AI) has shifted from experimental pilots to core production workloads. However, as applications scale to support thousands or millions of queries, infrastructure costs primarily driven by Large Language Model (LLM) inference, fine-tuning and vector retrieval can rapidly escalate out of control. On Amazon Web Services (AWS), optimizing Gen AI costs requires more than just…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fdz6pdmxlg68mvic0fcj3.png",
+  "fetched": "2026-12-08T12:29:34.491Z"
+ },
+ {
+  "id": "bf955b8f8364",
+  "source": "devto-ai",
+  "title": "Discover Innovative Education and Creative Learning with Nature Nurture",
+  "url": "https://dev.to/nature_nurture_72fe20734b/discover-innovative-education-and-creative-learning-with-nature-nurture-2j78",
+  "date": "2026-12-08T12:19:15.000Z",
+  "summary": "Transforming Education Through Meaningful Learning Experiences Education is one of the most important foundations for building a successful future. Every child deserves an environment where learning becomes enjoyable, meaningful, interactive, and inspiring. Modern education is no longer limited to textbooks, memorization, and traditional classroom lectures. Today, schools, teachers, and parents…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fos0fu4iatiw60mh32jjg.png",
+  "fetched": "2026-12-08T12:29:34.491Z"
+ },
+ {
+  "id": "69ebcfd9f1fe",
+  "source": "devto-ai",
+  "title": "AgentDoG2: Fast Trajectory Checks and Pre-Execution Guardrails for Long-Running Agents",
+  "url": "https://dev.to/aimodels-fyi/agentdog2-fast-trajectory-checks-and-pre-execution-guardrails-for-long-running-agents-1co1",
+  "date": "2026-12-08T12:18:09.000Z",
+  "summary": "This is a Plain English Papers summary of a research paper called AgentDoG2: Fast Trajectory Checks and Pre-Execution Guardrails for Long-Running Agents . If you like these kinds of analyses, you can find more AI and machine-learning research on AIModels.fyi or follow us on Twitter . A three-part guardrail stack targets risks that emerge across long agent runs AgentDoG2 builds a long-horizon…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Farxiv.org%2Fhtml%2F2611.41434v1%2Fabstract.png",
+  "fetched": "2026-12-08T12:29:34.491Z"
+ },
+ {
+  "id": "1747e77ef3e9",
+  "source": "devto-ai",
+  "title": "Millie 2 Streams a 177B Language Model on Phones with Lookahead Expert and Attention Fetching",
+  "url": "https://dev.to/aimodels-fyi/millie-2-streams-a-177b-language-model-on-phones-with-lookahead-expert-and-attention-fetching-5bi4",
+  "date": "2026-12-08T12:17:34.000Z",
+  "summary": "This is a Plain English Papers summary of a research paper called Millie 2 Streams a 177B Language Model on Phones with Lookahead Expert and Attention Fetching . If you like these kinds of analyses, you can find more AI and machine-learning research on AIModels.fyi or follow us on Twitter . A 177-billion-parameter model runs on a 12 GB phone at million-token context Millie 2 streams a…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Farxiv.org%2Fhtml%2F2611.41874v1%2Ffigures%2Fmoe-background.png",
+  "fetched": "2026-12-08T12:29:34.491Z"
+ },
+ {
+  "id": "2f1e22e7a4ce",
+  "source": "devto-ai",
+  "title": "Your AI Agent Can Be Correct at Every Step and Still Make the Wrong Decision",
+  "url": "https://dev.to/katul1512/your-ai-agent-can-be-correct-at-every-step-and-still-make-the-wrong-decision-d1",
+  "date": "2026-12-08T12:17:24.000Z",
+  "summary": "An individual AI agent can verify its inputs, follow its instructions and call an authorised tool correctly. But when multiple agents act on the same workflow, locally correct decisions can combine into a very expensive mistake. Introduction: The payment that looked successful twice Imagine an ordinary afternoon in an online business. A customer has placed an order worth ₹8,499. The payment…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Ff724j1as6zbaa9a5zj5s.jpg",
+  "fetched": "2026-12-08T12:29:34.491Z"
+ },
+ {
+  "id": "8ed72579abc8",
+  "source": "devto-ai",
+  "title": "ScreenSpot-Efficiency Benchmarks GUI Agents Against Human Speed and Accuracy",
+  "url": "https://dev.to/aimodels-fyi/screenspot-efficiency-benchmarks-gui-agents-against-human-speed-and-accuracy-3ld",
+  "date": "2026-12-08T12:16:58.000Z",
+  "summary": "This is a Plain English Papers summary of a research paper called ScreenSpot-Efficiency Benchmarks GUI Agents Against Human Speed and Accuracy . If you like these kinds of analyses, you can find more AI and machine-learning research on AIModels.fyi or follow us on Twitter . A 9,160-task benchmark exposes a large human–agent efficiency gap This paper builds ScreenSpot-Efficiency (SS-E), a…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto%2Cformat=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F6qc4jb9mu9b3uibpxwmg.png",
+  "fetched": "2026-12-08T12:29:34.491Z"
+ },
+ {
+  "id": "d73132728756",
+  "source": "devto-ai",
+  "title": "Shepherd Branch Swarms Beat Public-Test Overfitting: 100% vs. 93.3% (N=3)",
+  "url": "https://dev.to/tappers_/shepherd-branch-swarms-beat-public-test-overfitting-100-vs-933-n3-65p",
+  "date": "2026-12-08T12:15:06.000Z",
+  "summary": "💡 AI Labo Benchmark Series — Experiment E56 (SwarmResearch Shepherd Search Swarm) Part of our controlled benchmark series testing AI coding agent harnesses inside network-isolated Proxmox VMs ( N=3 counterbalanced AB / BA / AB trials, temperature=0.7 , 3-UID grading, 90% prefix-cache cost accounting). 🚀 Master Benchmark Hub & All Pattern Rankings 🛡️ Anti-Cheating Proxmox & systemd Sandbox…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fsbmc6hbnygmk647di6jr.png",
+  "fetched": "2026-12-08T12:29:34.491Z"
+ },
+ {
+  "id": "af7a702dc773",
+  "source": "devto-ai",
+  "title": "Migrating COBOL to Rust with behavioral proofs",
+  "url": "https://dev.to/timonv/migrating-cobol-to-rust-with-behavioral-proofs-50bj",
+  "date": "2026-12-08T12:14:47.000Z",
+  "summary": "COBOL is notorious in legacy software. Guzzling errors, line placement affecting execution, accidental periods ending an IF. Add to that what it runs and depends on (mainframes, CICS, tightly coupled jobs/other programs), decades of customization, and you end up with something very hard to replace. I wanted to try out Bosun and Parity (our agent first proof-by-observation differential testing…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F23esc97hp37syp8655ut.png",
+  "fetched": "2026-12-08T12:29:34.491Z"
+ },
+ {
+  "id": "85a919509a81",
+  "source": "devto-ai",
+  "title": "Agentic AI vs AI Agents: What's the Difference? (Simple Free Guide)",
+  "url": "https://dev.to/usamaqadri/agentic-ai-vs-ai-agents-whats-the-difference-simple-free-guide-4006",
+  "date": "2026-12-08T12:14:00.000Z",
+  "summary": "Agentic AI vs AI agents — you have probably seen both terms everywhere lately, and they sound like the same thing. They are not. This short guide, adapted from AI Agents Hub , explains the difference in plain English, with a simple example and a free way to try it yourself. For the full version, see Agentic AI vs AI Agents . What is an AI agent? An AI agent is one smart worker built on a large…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fz0cqryjzknzxjj79mevn.png",
+  "fetched": "2026-12-08T12:29:34.491Z"
+ },
+ {
+  "id": "bb980ba8105c",
+  "source": "devto-ai",
+  "title": "I built chess.com for arguments — beta is out, need people who love to argue",
+  "url": "https://dev.to/debatora/i-built-chesscom-for-arguments-beta-is-out-need-people-who-love-to-argue-1kl1",
+  "date": "2026-12-08T12:13:34.000Z",
+  "summary": "I kept noticing the same thing in every comment section: two people argue for an hour, nobody judges anything, and both leave certain they won. There's no feedback loop. You can't actually get better at arguing because you never find out whether you were any good in the first place. Chess solved this centuries ago — rating, structure, post-game analysis. So I built the debate version: How it…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F8ri3odygz9mwbz31ghri.png",
+  "fetched": "2026-12-08T12:29:34.491Z"
+ },
+ {
+  "id": "73607f75dad4",
+  "source": "uxcollective",
+  "title": "Why your design conversations with leadership need to be brilliant and short",
+  "url": "https://uxdesign.cc/why-your-design-conversations-with-leadership-need-to-be-brilliant-and-short-ecd0bb8f7cde?source=rss----138adf9c44c---4",
+  "date": "2026-12-08T12:13:28.000Z",
+  "summary": "The most important communication skill for designers: when to stop talking Continue reading on UX Collective »",
+  "tags": [
+   "ux"
+  ],
+  "image": "https://cdn-images-1.medium.com/max/2600/1*Kq2vQy1N43M89l1ltj2ufA.jpeg",
+  "fetched": "2026-12-08T12:29:34.491Z"
+ },
+ {
+  "id": "6f0c233de9f8",
+  "source": "uxcollective",
+  "title": "Is the way organisations think the next frontier of design?",
+  "url": "https://uxdesign.cc/is-the-way-organisations-think-the-next-frontier-of-design-2da1d84be6d7?source=rss----138adf9c44c---4",
+  "date": "2026-12-08T12:13:18.000Z",
+  "summary": "As AI becomes a participant in how we think, perhaps some of the most exciting design opportunities lie beyond the products, services and&#x2026; Continue reading on UX Collective »",
+  "tags": [
+   "ux"
+  ],
+  "image": "https://cdn-images-1.medium.com/max/1619/1*XYw0xVbNgVzfz2vmEPnw8Q.png",
+  "fetched": "2026-12-08T12:29:34.491Z"
+ },
+ {
+  "id": "43fba0b8305e",
+  "source": "uxcollective",
+  "title": "Why people ignore emergency alerts: writing for the exhausted",
+  "url": "https://uxdesign.cc/why-people-ignore-emergency-alerts-writing-for-the-exhausted-870264a09017?source=rss----138adf9c44c---4",
+  "date": "2026-12-08T12:12:54.000Z",
+  "summary": "Writing for fear, uncertainty, and the end of the world. Continue reading on UX Collective »",
+  "tags": [
+   "ux"
+  ],
+  "image": "https://cdn-images-1.medium.com/max/2126/1*rtf6OniX_oO1az14Q-ly4Q.jpeg",
+  "fetched": "2026-12-08T12:29:34.491Z"
+ },
+ {
   "id": "db9885bd3e70",
   "source": "devto-ai",
   "title": "Getting Started with Microsoft.Extensions.AI: Build an AI-Powered App in .NET",
@@ -10,7 +217,8 @@
    "ia",
    "dev"
   ],
-  "fetched": "2026-12-08T12:05:35.392Z"
+  "fetched": "2026-12-08T12:05:35.392Z",
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fqg0uy26s0xn65vqgpbec.png"
  },
  {
   "id": "4fd48e15eeb4",
@@ -23,7 +231,8 @@
    "ia",
    "dev"
   ],
-  "fetched": "2026-12-08T12:05:35.392Z"
+  "fetched": "2026-12-08T12:05:35.392Z",
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F604x3mveoi2gv7x0nlcg.png"
  },
  {
   "id": "feb73abf362d",
@@ -36,7 +245,8 @@
    "ia",
    "dev"
   ],
-  "fetched": "2026-12-08T12:05:35.392Z"
+  "fetched": "2026-12-08T12:05:35.392Z",
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fraw.githubusercontent.com%2Ftiagovilasboas%2Fdevto-assets%2Fmain%2Fai%2Fantigravity-orchestrator-swarm%2Fcover-orbita.jpg"
  },
  {
   "id": "d28f3ea7b075",
@@ -49,7 +259,8 @@
    "ia",
    "dev"
   ],
-  "fetched": "2026-12-08T12:05:35.392Z"
+  "fetched": "2026-12-08T12:05:35.392Z",
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fdeh20ei9lbjr6mm41hmq.png"
  },
  {
   "id": "4b2c50f401e2",
@@ -62,7 +273,8 @@
    "ia",
    "dev"
   ],
-  "fetched": "2026-12-08T12:05:35.392Z"
+  "fetched": "2026-12-08T12:05:35.392Z",
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fi7blolkmkxx8icw6qdne.webp"
  },
  {
   "id": "8273074be5c6",
@@ -75,7 +287,8 @@
    "ia",
    "dev"
   ],
-  "fetched": "2026-12-08T12:05:35.392Z"
+  "fetched": "2026-12-08T12:05:35.392Z",
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fi.ytimg.com%2Fvi%2FQMzyPcaOs34%2Fmaxresdefault.jpg"
  },
  {
   "id": "f1e6adff7c1e",
@@ -88,7 +301,8 @@
    "ia",
    "dev"
   ],
-  "fetched": "2026-12-08T12:05:35.392Z"
+  "fetched": "2026-12-08T12:05:35.392Z",
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F6mevblr0cjlzm1awnvra.png"
  },
  {
   "id": "99866641c3e3",
@@ -101,7 +315,8 @@
    "ia",
    "dev"
   ],
-  "fetched": "2026-12-08T12:05:35.392Z"
+  "fetched": "2026-12-08T12:05:35.392Z",
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Flcoblr4i1oqhb5g5e66i.png"
  },
  {
   "id": "361549773797",
@@ -114,7 +329,8 @@
    "ia",
    "dev"
   ],
-  "fetched": "2026-12-08T12:05:35.392Z"
+  "fetched": "2026-12-08T12:05:35.392Z",
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Flry83rx9blsda45scirv.png"
  },
  {
   "id": "86355c9d01d7",
@@ -127,7 +343,8 @@
    "ia",
    "dev"
   ],
-  "fetched": "2026-12-08T12:05:35.392Z"
+  "fetched": "2026-12-08T12:05:35.392Z",
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21L7Rd%21%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252Ffb906040-7d21-4d79-b375-21c24f4e7b06_1536x1024.png"
  },
  {
   "id": "1013fcccb494",
@@ -140,7 +357,8 @@
    "ia",
    "dev"
   ],
-  "fetched": "2026-12-08T12:05:35.392Z"
+  "fetched": "2026-12-08T12:05:35.392Z",
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F6jim6mgaewoo946nt18u.png"
  },
  {
   "id": "001e781725f0",
@@ -152,7 +370,8 @@
   "tags": [
    "monde"
   ],
-  "fetched": "2026-12-08T12:05:35.392Z"
+  "fetched": "2026-12-08T12:05:35.392Z",
+  "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/LAPTOPS.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
  },
  {
   "id": "f77ea3979305",
@@ -164,7 +383,8 @@
   "tags": [
    "monde"
   ],
-  "fetched": "2026-12-08T12:05:35.392Z"
+  "fetched": "2026-12-08T12:05:35.392Z",
+  "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/instagram-chat-warning-2-parent-explainer.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
  },
  {
   "id": "74a3c9736b36",
@@ -178,7 +398,8 @@
    "infra",
    "podcast"
   ],
-  "fetched": "2026-12-08T12:05:35.392Z"
+  "fetched": "2026-12-08T12:05:35.392Z",
+  "image": "https://media.rss.com/ship-it-weekly/ep_cover_20261208_005133_d25100dd5352a80edce7b13d31308861.jpg"
  },
  {
   "id": "8edbd74c8551",
@@ -191,7 +412,8 @@
    "ia",
    "dev"
   ],
-  "fetched": "2026-12-08T12:05:35.392Z"
+  "fetched": "2026-12-08T12:05:35.392Z",
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fk78fcc0hnbxplwzippfb.png"
  },
  {
   "id": "f5057674b758",
@@ -203,7 +425,8 @@
   "tags": [
    "monde"
   ],
-  "fetched": "2026-12-08T12:05:35.392Z"
+  "fetched": "2026-12-08T12:05:35.392Z",
+  "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2297254919.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
  },
  {
   "id": "0bfcb7bfa507",
@@ -216,7 +439,8 @@
    "ia",
    "dev"
   ],
-  "fetched": "2026-12-08T11:36:38.489Z"
+  "fetched": "2026-12-08T11:36:38.489Z",
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fcitu7rbq236mxeq5iqvl.png"
  },
  {
   "id": "da05f061f442",
@@ -229,7 +453,8 @@
    "ia",
    "dev"
   ],
-  "fetched": "2026-12-08T11:36:38.489Z"
+  "fetched": "2026-12-08T11:36:38.489Z",
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fgho2wtd3oszs09098rlj.png"
  },
  {
   "id": "04bcf96d4c46",
@@ -242,7 +467,8 @@
    "ia",
    "dev"
   ],
-  "fetched": "2026-12-08T11:36:38.489Z"
+  "fetched": "2026-12-08T11:36:38.489Z",
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fod5p8gchq3doew38w6r9.png"
  },
  {
   "id": "99319e359930",
@@ -255,7 +481,8 @@
    "ia",
    "dev"
   ],
-  "fetched": "2026-12-08T11:36:38.489Z"
+  "fetched": "2026-12-08T11:36:38.489Z",
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Ftmtt1vmnd6ybd29dflzo.png"
  },
  {
   "id": "7ed10de98875",
@@ -268,7 +495,8 @@
    "ia",
    "dev"
   ],
-  "fetched": "2026-12-08T11:36:38.489Z"
+  "fetched": "2026-12-08T11:36:38.489Z",
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F20nlrkcim6dc4r8hdfcz.png"
  },
  {
   "id": "1f5b312e3fba",
@@ -281,7 +509,8 @@
    "ia",
    "dev"
   ],
-  "fetched": "2026-12-08T11:36:38.489Z"
+  "fetched": "2026-12-08T11:36:38.489Z",
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fbrrfgxl348sg0l14g9yj.png"
  },
  {
   "id": "6abc353f4404",
@@ -294,7 +523,8 @@
    "ia",
    "dev"
   ],
-  "fetched": "2026-12-08T11:36:38.489Z"
+  "fetched": "2026-12-08T11:36:38.489Z",
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fejgx4jbcdsbsijrdjule.png"
  },
  {
   "id": "f7142d549d31",
@@ -307,7 +537,8 @@
    "ia",
    "dev"
   ],
-  "fetched": "2026-12-08T11:36:38.489Z"
+  "fetched": "2026-12-08T11:36:38.489Z",
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fkb6zyc3p4wxg7bai0pgy.png"
  },
  {
   "id": "150a060dbef0",
@@ -320,7 +551,8 @@
    "ia",
    "dev"
   ],
-  "fetched": "2026-12-08T11:36:38.489Z"
+  "fetched": "2026-12-08T11:36:38.489Z",
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fer31xczl1gyuobn6op2i.png"
  },
  {
   "id": "7128a83fc7d8",
@@ -333,7 +565,8 @@
    "ia",
    "dev"
   ],
-  "fetched": "2026-12-08T11:36:38.489Z"
+  "fetched": "2026-12-08T11:36:38.489Z",
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F8stq6hrgo7jrwhayg750.webp"
  },
  {
   "id": "be76fe9a85e2",
@@ -346,7 +579,8 @@
    "ia",
    "dev"
   ],
-  "fetched": "2026-12-08T11:36:38.489Z"
+  "fetched": "2026-12-08T11:36:38.489Z",
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fpz0tqnh1ns0hokn6pgj2.png"
  },
  {
   "id": "977741b42d14",
@@ -359,7 +593,8 @@
    "ia",
    "dev"
   ],
-  "fetched": "2026-12-08T11:36:38.489Z"
+  "fetched": "2026-12-08T11:36:38.489Z",
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F670nyzaqx0wnzmot4bq2.png"
  },
  {
   "id": "14225e04e85c",
@@ -371,7 +606,8 @@
   "tags": [
    "monde"
   ],
-  "fetched": "2026-12-08T12:05:35.392Z"
+  "fetched": "2026-12-08T12:05:35.392Z",
+  "image": ""
  },
  {
   "id": "d225005933e1",
@@ -383,7 +619,8 @@
   "tags": [
    "monde"
   ],
-  "fetched": "2026-12-08T12:05:35.392Z"
+  "fetched": "2026-12-08T12:05:35.392Z",
+  "image": "https://techcrunch.com/wp-content/uploads/2026/12/inco-ai.jpg?resize=1200,800"
  },
  {
   "id": "b5e461a5cd84",
@@ -395,7 +632,8 @@
   "tags": [
    "monde"
   ],
-  "fetched": "2026-12-08T12:05:35.392Z"
+  "fetched": "2026-12-08T12:05:35.392Z",
+  "image": "https://techcrunch.com/wp-content/uploads/2026/12/earthen-thermal-battery.jpg?resize=1200,800"
  },
  {
   "id": "f62f80423a8a",
@@ -407,7 +645,8 @@
   "tags": [
    "monde"
   ],
-  "fetched": "2026-12-08T12:05:35.392Z"
+  "fetched": "2026-12-08T12:05:35.392Z",
+  "image": "https://c76c7bbc41.mjedge.net/wp-content/uploads/tc/2026/12/image-41-572x1024.webp"
  },
  {
   "id": "d4fe701b6574",
@@ -419,7 +658,8 @@
   "tags": [
    "monde"
   ],
-  "fetched": "2026-12-08T12:05:35.392Z"
+  "fetched": "2026-12-08T12:05:35.392Z",
+  "image": "https://c76c7bbc41.mjedge.net/wp-content/uploads/tc/2026/12/cashless-1024x726.webp"
  },
  {
   "id": "64275d689661",
@@ -432,7 +672,8 @@
    "dev",
    "podcast"
   ],
-  "fetched": "2026-12-08T12:05:35.392Z"
+  "fetched": "2026-12-08T12:05:35.392Z",
+  "image": "https://softwareengineeringdaily.com/wp-content/uploads/2026/11/2026-12-08-Iroh-and-Rethinking-the-Networking-Stack-1.png"
  },
  {
   "id": "fdeace86b777",
@@ -445,7 +686,8 @@
    "monde",
    "ia"
   ],
-  "fetched": "2026-12-08T12:05:35.392Z"
+  "fetched": "2026-12-08T12:05:35.392Z",
+  "image": "https://wp.technologyreview.com/wp-content/uploads/2026/12/tamagochi.png?w=840"
  },
  {
   "id": "1c2631b64c5d",
@@ -458,7 +700,8 @@
    "dev",
    "fr"
   ],
-  "fetched": "2026-12-08T11:36:38.489Z"
+  "fetched": "2026-12-08T11:36:38.489Z",
+  "image": "https://korben.info/2fauth/2fauth-1.png"
  },
  {
   "id": "5d862c73e2d1",
@@ -470,7 +713,8 @@
   "tags": [
    "dev"
   ],
-  "fetched": "2026-12-08T11:36:38.489Z"
+  "fetched": "2026-12-08T11:36:38.489Z",
+  "image": "https://blog.costgraph.ai/share-cards/how-is-arm-so-cheap.jpg?v=c0edc4aef565b032"
  },
  {
   "id": "f562cdbc1273",
@@ -483,7 +727,8 @@
    "dev",
    "fr"
   ],
-  "fetched": "2026-12-08T11:36:38.489Z"
+  "fetched": "2026-12-08T11:36:38.489Z",
+  "image": "https://korben.info/openeurollm-prelude-9b/openeurollm-prelude-9b-1.jpg"
  },
  {
   "id": "3535579c41a5",
@@ -496,7 +741,8 @@
    "dev",
    "fr"
   ],
-  "fetched": "2026-12-08T11:36:38.489Z"
+  "fetched": "2026-12-08T11:36:38.489Z",
+  "image": "https://korben.info/raspberry-pi-5-suspend-to-ram/raspberry-pi-5-suspend-to-ram-1.png"
  },
  {
   "id": "b78ae789713b",
@@ -509,7 +755,8 @@
    "dev",
    "fr"
   ],
-  "fetched": "2026-12-08T11:36:38.489Z"
+  "fetched": "2026-12-08T11:36:38.489Z",
+  "image": "https://korben.info/zero-breach-toolkit/zero-breach-toolkit-1.png"
  },
  {
   "id": "fe0f0e23c00a",
@@ -522,7 +769,8 @@
    "dev",
    "ia"
   ],
-  "fetched": "2026-12-08T11:36:38.489Z"
+  "fetched": "2026-12-08T11:36:38.489Z",
+  "image": ""
  },
  {
   "id": "01db42dcf124",
@@ -534,7 +782,8 @@
   "tags": [
    "dev"
   ],
-  "fetched": "2026-12-08T11:36:38.489Z"
+  "fetched": "2026-12-08T11:36:38.489Z",
+  "image": "https://sigma-star.at/assets/images/opengraph/og-image-blog-embedded.png"
  },
  {
   "id": "8d6bc18aa260",
@@ -547,7 +796,8 @@
    "dev",
    "fr"
   ],
-  "fetched": "2026-12-08T11:36:38.489Z"
+  "fetched": "2026-12-08T11:36:38.489Z",
+  "image": "https://korben.info/macursor-curseurs-mac/macursor-curseurs-mac-1.png"
  },
  {
   "id": "bc55473cb8aa",
@@ -559,7 +809,8 @@
   "tags": [
    "monde"
   ],
-  "fetched": "2026-12-08T12:05:35.392Z"
+  "fetched": "2026-12-08T12:05:35.392Z",
+  "image": ""
  },
  {
   "id": "0653b1f9d238",
@@ -572,7 +823,8 @@
    "dev",
    "fr"
   ],
-  "fetched": "2026-12-08T11:36:38.489Z"
+  "fetched": "2026-12-08T11:36:38.489Z",
+  "image": "https://korben.info/teamviewer-faille-critique-cvss-10/teamviewer-faille-critique-cvss-10-1.png"
  },
  {
   "id": "714e93d2df90",
@@ -584,7 +836,8 @@
   "tags": [
    "ux"
   ],
-  "fetched": "2026-12-08T12:05:35.392Z"
+  "fetched": "2026-12-08T12:05:35.392Z",
+  "image": "https://media.nngroup.com/media/events/opengraph_images/March_2027_LOT_Social_Card.png"
  },
  {
   "id": "188da2fdeac6",
@@ -596,7 +849,8 @@
   "tags": [
    "dev"
   ],
-  "fetched": "2026-12-08T11:36:38.489Z"
+  "fetched": "2026-12-08T11:36:38.489Z",
+  "image": ""
  },
  {
   "id": "389952f47d35",
@@ -608,7 +862,8 @@
   "tags": [
    "monde"
   ],
-  "fetched": "2026-12-08T12:05:35.392Z"
+  "fetched": "2026-12-08T12:05:35.392Z",
+  "image": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80,width=1920,height=3840/uploads/asset/file/b471a49c-23f7-4a9a-b4c9-ae17ffcfe2f6/TC_Daily_Hero_%2B__Updated__sponsor_asset.png?t=1795553969"
  },
  {
   "id": "eaec70b06c65",
@@ -620,7 +875,8 @@
   "tags": [
    "ux"
   ],
-  "fetched": "2026-12-08T12:05:35.392Z"
+  "fetched": "2026-12-08T12:05:35.392Z",
+  "image": "https://cdn-images-1.medium.com/max/1024/0*PHgNDANV0Bp3ODyG.png"
  },
  {
   "id": "d2968d4e8029",
@@ -632,7 +888,8 @@
   "tags": [
    "ux"
   ],
-  "fetched": "2026-12-08T12:05:35.392Z"
+  "fetched": "2026-12-08T12:05:35.392Z",
+  "image": "https://cdn-images-1.medium.com/max/1024/1*Hn_-B54k_9BdM_iVxCUrqA.png"
  },
  {
   "id": "c7baece024ab",
@@ -644,7 +901,8 @@
   "tags": [
    "dev"
   ],
-  "fetched": "2026-12-08T11:36:38.489Z"
+  "fetched": "2026-12-08T11:36:38.489Z",
+  "image": ""
  },
  {
   "id": "59148550c22d",
@@ -656,7 +914,8 @@
   "tags": [
    "ia"
   ],
-  "fetched": "2026-12-08T11:36:38.489Z"
+  "fetched": "2026-12-08T11:36:38.489Z",
+  "image": "https://latent.space/og/card/post/ainews-top-100-papers-of-2026-and-neurips-2026-field-report/4863ea70f4c73ab6402176db2780fdef6e4adf1c4b8a593e0c989a465ba41d40.png"
  },
  {
   "id": "5da88a210d9b",
@@ -668,7 +927,8 @@
   "tags": [
    "data"
   ],
-  "fetched": "2026-12-08T12:05:35.392Z"
+  "fetched": "2026-12-08T12:05:35.392Z",
+  "image": "https://www.cybertec-postgresql.com/wp-content/uploads/2026/11/n_distinct.png"
  },
  {
   "id": "8fd5693d5e9a",
@@ -680,7 +940,8 @@
   "tags": [
    "dev"
   ],
-  "fetched": "2026-12-08T11:36:38.489Z"
+  "fetched": "2026-12-08T11:36:38.489Z",
+  "image": ""
  },
  {
   "id": "6949dee53883",
@@ -692,7 +953,8 @@
   "tags": [
    "data"
   ],
-  "fetched": "2026-12-08T12:05:35.392Z"
+  "fetched": "2026-12-08T12:05:35.392Z",
+  "image": "https://s0.wp.com/wp-content/mu-plugins/wpcom-smileys/twemoji/2/72x72/2705.png"
  },
  {
   "id": "dfa41f005002",
@@ -705,7 +967,8 @@
    "dev",
    "ia"
   ],
-  "fetched": "2026-12-08T11:36:38.489Z"
+  "fetched": "2026-12-08T11:36:38.489Z",
+  "image": "https://zhoujingyu.com/_astro/teaser.Crl0aK6m_Z2npFLh.jpeg"
  },
  {
   "id": "23ac9fb2d16c",
@@ -717,7 +980,8 @@
   "tags": [
    "data"
   ],
-  "fetched": "2026-12-08T12:05:35.392Z"
+  "fetched": "2026-12-08T12:05:35.392Z",
+  "image": "https://thebuild.com/media/media/1020a67e6c3645fe80a4f4cb35bbea73.png"
  },
  {
   "id": "b8f4e731b21d",
@@ -730,7 +994,8 @@
    "dev",
    "ia"
   ],
-  "fetched": "2026-12-08T11:36:38.489Z"
+  "fetched": "2026-12-08T11:36:38.489Z",
+  "image": "https://techcrunch.com/wp-content/uploads/2026/11/allstate-GettyImages-2291452807-Medium-1.jpeg?w=640"
  },
  {
   "id": "bde8a5471908",
@@ -743,7 +1008,8 @@
    "dev",
    "ia"
   ],
-  "fetched": "2026-12-08T11:36:38.489Z"
+  "fetched": "2026-12-08T11:36:38.489Z",
+  "image": ""
  },
  {
   "id": "02e6ff28be65",
@@ -756,7 +1022,8 @@
    "front",
    "infra"
   ],
-  "fetched": "2026-12-08T11:36:38.489Z"
+  "fetched": "2026-12-08T11:36:38.489Z",
+  "image": "https://assets.vercel.com/image/upload/contentful/image/e5382hct74si/1CMopU7C5JQ7qIo3kkoYYl/79ca6d20bb9cd5693e290200a4d695d7/2-light-large.png"
  },
  {
   "id": "2051be29fdeb",
@@ -768,7 +1035,8 @@
   "tags": [
    "monde"
   ],
-  "fetched": "2026-12-08T12:05:35.392Z"
+  "fetched": "2026-12-08T12:05:35.392Z",
+  "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/blt54cb90d1b34c7f80-11391_WEB_SEC05_NOBG_35c3c3.webp?quality=90&#038;strip=all&#038;crop=0,0,100,100"
  },
  {
   "id": "c23e5b105743",
@@ -780,7 +1048,8 @@
   "tags": [
    "dev"
   ],
-  "fetched": "2026-12-08T11:36:38.489Z"
+  "fetched": "2026-12-08T11:36:38.489Z",
+  "image": ""
  },
  {
   "id": "58b934a41ffd",
@@ -792,7 +1061,8 @@
   "tags": [
    "ia"
   ],
-  "fetched": "2026-12-08T11:36:38.489Z"
+  "fetched": "2026-12-08T11:36:38.489Z",
+  "image": "https://huggingface.co/blog/assets/ssh-post-quantum/thumbnail.png"
  },
  {
   "id": "a941d232ddf2",
@@ -805,7 +1075,8 @@
    "ia",
    "dev"
   ],
-  "fetched": "2026-12-08T11:36:38.489Z"
+  "fetched": "2026-12-08T11:36:38.489Z",
+  "image": "https://img.youtube.com/vi/Sseapp4W3yk/maxresdefault.jpg"
  },
  {
   "id": "7d75e0d7e69a",
@@ -817,7 +1088,8 @@
   "tags": [
    "monde"
   ],
-  "fetched": "2026-12-08T12:05:35.392Z"
+  "fetched": "2026-12-08T12:05:35.392Z",
+  "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/10/Acer-Predator-Atlas-8-hero.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
  },
  {
   "id": "615c88c041f5",
@@ -829,7 +1101,8 @@
   "tags": [
    "monde"
   ],
-  "fetched": "2026-12-08T12:05:35.392Z"
+  "fetched": "2026-12-08T12:05:35.392Z",
+  "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/nasa-roman-first-images-carina-featured.png?quality=90&#038;strip=all&#038;crop=0,0,100,100"
  },
  {
   "id": "c30163424069",
@@ -842,7 +1115,8 @@
    "dev",
    "ia"
   ],
-  "fetched": "2026-12-08T11:36:38.489Z"
+  "fetched": "2026-12-08T11:36:38.489Z",
+  "image": "https://pbs.twimg.com/profile_images/1824948681877155840/VqVHY3gF_400x400.jpg"
  },
  {
   "id": "b9c85b8a1882",
@@ -854,7 +1128,8 @@
   "tags": [
    "monde"
   ],
-  "fetched": "2026-12-08T12:05:35.392Z"
+  "fetched": "2026-12-08T12:05:35.392Z",
+  "image": "https://techcrunch.com/wp-content/uploads/2022/08/GettyImages-1232015093.jpg?resize=1200,800"
  },
  {
   "id": "e5a1e7a86b04",
@@ -867,7 +1142,8 @@
    "ia",
    "video"
   ],
-  "fetched": "2026-12-08T12:05:35.392Z"
+  "fetched": "2026-12-08T12:05:35.392Z",
+  "image": "https://i3.ytimg.com/vi/Ra9R_egIXLQ/hqdefault.jpg"
  },
  {
   "id": "1dc8d0f32fce",
@@ -879,7 +1155,8 @@
   "tags": [
    "ia"
   ],
-  "fetched": "2026-12-08T11:36:38.489Z"
+  "fetched": "2026-12-08T11:36:38.489Z",
+  "image": "https://i.ytimg.com/vi/Ra9R_egIXLQ/maxresdefault.jpg"
  },
  {
   "id": "4292ab1b15c5",
@@ -892,7 +1169,8 @@
    "ia",
    "podcast"
   ],
-  "fetched": "2026-12-08T12:05:35.392Z"
+  "fetched": "2026-12-08T12:05:35.392Z",
+  "image": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/asset/file/d4933544-aa8c-47f8-a092-ec3775a7abd9/podcast_artwork_20261021-241-xyrobd.jpg?t=1792609818"
  },
  {
   "id": "e6cd010e3f58",
@@ -904,7 +1182,8 @@
   "tags": [
    "dev"
   ],
-  "fetched": "2026-12-08T11:36:38.489Z"
+  "fetched": "2026-12-08T11:36:38.489Z",
+  "image": ""
  },
  {
   "id": "2882dcf775b5",
@@ -916,7 +1195,8 @@
   "tags": [
    "monde"
   ],
-  "fetched": "2026-12-08T12:05:35.392Z"
+  "fetched": "2026-12-08T12:05:35.392Z",
+  "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/268757_2026_gift_guides_UNDER_25_CVirginia_FITNESS.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
  },
  {
   "id": "8dffda7f5fba",
@@ -928,7 +1208,8 @@
   "tags": [
    "dev"
   ],
-  "fetched": "2026-12-08T11:36:38.489Z"
+  "fetched": "2026-12-08T11:36:38.489Z",
+  "image": ""
  },
  {
   "id": "a472c2a4d613",
@@ -940,7 +1221,8 @@
   "tags": [
    "ia"
   ],
-  "fetched": "2026-12-08T11:36:38.489Z"
+  "fetched": "2026-12-08T11:36:38.489Z",
+  "image": "https://substack-post-media.s3.amazonaws.com/public/images/886d0791-66b0-4cd0-90e9-c9ebefa24843_3182x1790.png"
  },
  {
   "id": "a465ea7fa9e6",
@@ -953,7 +1235,8 @@
    "ia",
    "dev"
   ],
-  "fetched": "2026-12-08T11:36:38.489Z"
+  "fetched": "2026-12-08T11:36:38.489Z",
+  "image": "https://static.simonwillison.net/static/2026/cohere-transcribe-basic.webp"
  },
  {
   "id": "2431274af3c4",
@@ -965,7 +1248,8 @@
   "tags": [
    "dev"
   ],
-  "fetched": "2026-12-08T11:36:38.489Z"
+  "fetched": "2026-12-08T11:36:38.489Z",
+  "image": ""
  },
  {
   "id": "d7fe8a2b95f0",
@@ -978,7 +1262,8 @@
    "devops",
    "infra"
   ],
-  "fetched": "2026-12-08T12:05:35.392Z"
+  "fetched": "2026-12-08T12:05:35.392Z",
+  "image": "https://cdn.thenewstack.io/media/2026/12/c4964e39-getty-images-ltpb_winc3y-unsplash-1024x660.jpg"
  },
  {
   "id": "7f0a590f4bbd",
@@ -990,7 +1275,8 @@
   "tags": [
    "monde"
   ],
-  "fetched": "2026-12-08T12:05:35.392Z"
+  "fetched": "2026-12-08T12:05:35.392Z",
+  "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/268757_2026_gift_guides_UNDER_25_CVirginia_UNDER-50.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
  },
  {
   "id": "fa04f5328e5d",
@@ -1003,7 +1289,8 @@
    "ia",
    "release"
   ],
-  "fetched": "2026-12-08T11:36:38.489Z"
+  "fetched": "2026-12-08T11:36:38.489Z",
+  "image": "https://avatars.githubusercontent.com/u/76263028?s=60&v=4"
  },
  {
   "id": "9b4ea3bd6d90",
@@ -1015,7 +1302,8 @@
   "tags": [
    "monde"
   ],
-  "fetched": "2026-12-08T12:05:35.392Z"
+  "fetched": "2026-12-08T12:05:35.392Z",
+  "image": "https://techcrunch.com/wp-content/uploads/2025/01/GettyImages-2192215566.jpg?resize=1200,800"
  },
  {
   "id": "70c7d90a09f1",
@@ -1028,7 +1316,8 @@
    "dev",
    "ia"
   ],
-  "fetched": "2026-12-08T11:36:38.489Z"
+  "fetched": "2026-12-08T11:36:38.489Z",
+  "image": "https://orca.security/wp-content/uploads/2026/05/orca-blog-rapid-response-linux-kernel-etc-shadow.jpg?resize=808,480"
  },
  {
   "id": "e0b2e82b4c16",
@@ -1041,7 +1330,8 @@
    "ia",
    "video"
   ],
-  "fetched": "2026-12-08T12:05:35.392Z"
+  "fetched": "2026-12-08T12:05:35.392Z",
+  "image": "https://i1.ytimg.com/vi/phJuX__-a5Q/hqdefault.jpg"
  },
  {
   "id": "e21c327b9668",
@@ -1053,7 +1343,8 @@
   "tags": [
    "monde"
   ],
-  "fetched": "2026-12-08T12:05:35.392Z"
+  "fetched": "2026-12-08T12:05:35.392Z",
+  "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/10/268783_Fitbit_edge_AKrales_0052.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
  },
  {
   "id": "80c9984d9231",
@@ -1066,7 +1357,8 @@
    "dev",
    "ia"
   ],
-  "fetched": "2026-12-08T11:36:38.489Z"
+  "fetched": "2026-12-08T11:36:38.489Z",
+  "image": ""
  },
  {
   "id": "a6739d9e5058",
@@ -1078,7 +1370,8 @@
   "tags": [
    "dev"
   ],
-  "fetched": "2026-12-08T11:36:38.489Z"
+  "fetched": "2026-12-08T11:36:38.489Z",
+  "image": ""
  },
  {
   "id": "44a46df966f5",
@@ -1090,7 +1383,8 @@
   "tags": [
    "dev"
   ],
-  "fetched": "2026-12-08T11:36:38.489Z"
+  "fetched": "2026-12-08T11:36:38.489Z",
+  "image": "https://kerkour.com/icon-256.png"
  },
  {
   "id": "0cfcabea1c64",
@@ -1102,7 +1396,8 @@
   "tags": [
    "monde"
   ],
-  "fetched": "2026-12-08T12:05:35.392Z"
+  "fetched": "2026-12-08T12:05:35.392Z",
+  "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/10/268832_Amazon_Echo_Time_JTuohy_0016.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
  },
  {
   "id": "b9c24688bfde",
@@ -1115,7 +1410,8 @@
    "dev",
    "video"
   ],
-  "fetched": "2026-12-08T12:05:35.392Z"
+  "fetched": "2026-12-08T12:05:35.392Z",
+  "image": "https://i2.ytimg.com/vi/ICptdNWO4S0/hqdefault.jpg"
  },
  {
   "id": "9fd2d6268ee2",
@@ -1127,7 +1423,8 @@
   "tags": [
    "ux"
   ],
-  "fetched": "2026-12-08T12:05:35.392Z"
+  "fetched": "2026-12-08T12:05:35.392Z",
+  "image": "https://cdn-images-1.medium.com/max/1024/1*TizvtYEvDB1ZZWcyRRkyPw.png"
  },
  {
   "id": "9c635c989ec3",
@@ -1139,7 +1436,8 @@
   "tags": [
    "monde"
   ],
-  "fetched": "2026-12-08T12:05:35.392Z"
+  "fetched": "2026-12-08T12:05:35.392Z",
+  "image": "https://techcrunch.com/wp-content/uploads/2026/09/Suno_Logo1.jpeg?resize=1200,600"
  },
  {
   "id": "971cbdcc3211",
@@ -1151,7 +1449,8 @@
   "tags": [
    "data"
   ],
-  "fetched": "2026-12-08T12:05:35.392Z"
+  "fetched": "2026-12-08T12:05:35.392Z",
+  "image": "https://www.paradedb.com/blog/faster-reads-under-concurrent-writes/images/opengraph-image.png"
  },
  {
   "id": "f23d278f39f8",
@@ -1163,7 +1462,8 @@
   "tags": [
    "monde"
   ],
-  "fetched": "2026-12-08T12:05:35.392Z"
+  "fetched": "2026-12-08T12:05:35.392Z",
+  "image": "https://techcrunch.com/wp-content/uploads/2024/08/brain-brain.jpg?resize=1200,675"
  },
  {
   "id": "d02827b4a4cb",
@@ -1176,7 +1476,8 @@
    "devops",
    "infra"
   ],
-  "fetched": "2026-12-08T12:05:35.392Z"
+  "fetched": "2026-12-08T12:05:35.392Z",
+  "image": "https://cdn.thenewstack.io/media/2025/10/017d1d22-search-isnt-dead-1024x576.jpg"
  },
  {
   "id": "a309e17eedca",
@@ -1189,7 +1490,8 @@
    "dev",
    "ia"
   ],
-  "fetched": "2026-12-08T11:36:38.489Z"
+  "fetched": "2026-12-08T11:36:38.489Z",
+  "image": "https://cdn.sanity.io/images/rjtqmwfu/web3-prod/37b39b4dbc602a7cf4db2d5034439fec63629787-3840x2160.png?rect=0,72,3840,2016&w=1200&h=630&q=80&fit=crop&auto=format"
  },
  {
   "id": "fc0bbad9bc8e",
@@ -1202,7 +1504,8 @@
    "dev",
    "ia"
   ],
-  "fetched": "2026-12-08T11:36:38.489Z"
+  "fetched": "2026-12-08T11:36:38.489Z",
+  "image": "https://defyallchallenges.com/og.jpg"
  },
  {
   "id": "fead13ddac31",
@@ -1215,7 +1518,8 @@
    "devops",
    "infra"
   ],
-  "fetched": "2026-12-08T12:05:35.392Z"
+  "fetched": "2026-12-08T12:05:35.392Z",
+  "image": "https://cdn.thenewstack.io/media/2026/04/4ee2d757-img_0972-1024x768.jpg"
  },
  {
   "id": "067366d28532",
@@ -1228,7 +1532,8 @@
    "dev",
    "ia"
   ],
-  "fetched": "2026-12-08T11:36:38.489Z"
+  "fetched": "2026-12-08T11:36:38.489Z",
+  "image": ""
  },
  {
   "id": "cf477f63232b",
@@ -1240,7 +1545,8 @@
   "tags": [
    "dev"
   ],
-  "fetched": "2026-12-08T11:36:38.489Z"
+  "fetched": "2026-12-08T11:36:38.489Z",
+  "image": "https://patternsinfp.wordpress.com/wp-content/uploads/2026/11/cover-cup-small.jpg"
  },
  {
   "id": "590c6f86615c",
@@ -1252,7 +1558,8 @@
   "tags": [
    "monde"
   ],
-  "fetched": "2026-12-08T12:05:35.392Z"
+  "fetched": "2026-12-08T12:05:35.392Z",
+  "image": "https://techcrunch.com/wp-content/uploads/2026/12/Wing-DoorDash-02.jpg?resize=1200,801"
  },
  {
   "id": "f3c40c48fa2d",
@@ -1264,7 +1571,8 @@
   "tags": [
    "monde"
   ],
-  "fetched": "2026-12-08T12:05:35.392Z"
+  "fetched": "2026-12-08T12:05:35.392Z",
+  "image": "https://techcrunch.com/wp-content/uploads/2026/01/blue-origin-new-glenn.jpg?resize=1200,941"
  },
  {
   "id": "7c6e87c8ffeb",
@@ -1277,7 +1585,8 @@
    "monde",
    "ia"
   ],
-  "fetched": "2026-12-08T12:05:35.392Z"
+  "fetched": "2026-12-08T12:05:35.392Z",
+  "image": "https://wp.technologyreview.com/wp-content/uploads/2026/12/communicators3.jpg?resize=1200,600"
  },
  {
   "id": "be4a6b22ba43",
@@ -1289,7 +1598,8 @@
   "tags": [
    "ia"
   ],
-  "fetched": "2026-12-08T11:36:38.489Z"
+  "fetched": "2026-12-08T11:36:38.489Z",
+  "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Kaggle_Technical-Overlay_Benchm.max-600x600.format-webp.webp"
  },
  {
   "id": "86eb71a1d8c1",
@@ -1302,7 +1612,8 @@
    "dev",
    "ia"
   ],
-  "fetched": "2026-12-08T11:36:38.489Z"
+  "fetched": "2026-12-08T11:36:38.489Z",
+  "image": ""
  },
  {
   "id": "a145a27b7a1d",
@@ -1314,7 +1625,8 @@
   "tags": [
    "dev"
   ],
-  "fetched": "2026-12-08T11:36:38.489Z"
+  "fetched": "2026-12-08T11:36:38.489Z",
+  "image": "https://blog.yossarian.net/assets/me.jpg"
  },
  {
   "id": "32368343ba03",
@@ -1326,7 +1638,8 @@
   "tags": [
    "monde"
   ],
-  "fetched": "2026-12-08T12:05:35.392Z"
+  "fetched": "2026-12-08T12:05:35.392Z",
+  "image": "https://c76c7bbc41.mjedge.net/wp-content/uploads/tc/2026/12/422315-711x1024.webp"
  },
  {
   "id": "31c1d11634b6",
@@ -1339,7 +1652,8 @@
    "dev",
    "ia"
   ],
-  "fetched": "2026-12-08T11:36:38.489Z"
+  "fetched": "2026-12-08T11:36:38.489Z",
+  "image": ""
  },
  {
   "id": "670452329a75",
@@ -1351,7 +1665,8 @@
   "tags": [
    "monde"
   ],
-  "fetched": "2026-12-08T12:05:35.392Z"
+  "fetched": "2026-12-08T12:05:35.392Z",
+  "image": "https://techcrunch.com/wp-content/uploads/2023/10/ransomware-red-Samuil_Levich-getty.jpeg?resize=1200,798"
  },
  {
   "id": "246f56c11be0",
@@ -1363,7 +1678,8 @@
   "tags": [
    "monde"
   ],
-  "fetched": "2026-12-08T12:05:35.392Z"
+  "fetched": "2026-12-08T12:05:35.392Z",
+  "image": "https://techcrunch.com/wp-content/uploads/2023/03/reddit-e1708636699632.jpg?resize=1200,800"
  },
  {
   "id": "0d5f0719e6b2",
@@ -1375,7 +1691,8 @@
   "tags": [
    "dev"
   ],
-  "fetched": "2026-12-08T11:36:38.489Z"
+  "fetched": "2026-12-08T11:36:38.489Z",
+  "image": "https://blog.github.com/media/blog/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/diagram.png"
  },
  {
   "id": "601addd4e425",
@@ -1387,7 +1704,8 @@
   "tags": [
    "monde"
   ],
-  "fetched": "2026-12-08T12:05:35.392Z"
+  "fetched": "2026-12-08T12:05:35.392Z",
+  "image": "https://techcrunch.com/wp-content/uploads/2026/12/kindle-author-notes-jp-amazon-news-261130.jpg?resize=1200,675"
  },
  {
   "id": "54e6ee77c4ab",
@@ -1400,7 +1718,8 @@
    "dev",
    "ia"
   ],
-  "fetched": "2026-12-08T11:36:38.489Z"
+  "fetched": "2026-12-08T11:36:38.489Z",
+  "image": "https://platform.vox.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/24561118/GettyImages_1363616490.jpg?quality=90&strip=all&crop=0%2C47.643979057592%2C100%2C52.356020942408&w=1200"
  },
  {
   "id": "d07eeac94883",
@@ -1412,7 +1731,8 @@
   "tags": [
    "dev"
   ],
-  "fetched": "2026-12-08T11:36:38.489Z"
+  "fetched": "2026-12-08T11:36:38.489Z",
+  "image": "https://hex.pm/images/favicon-160-3770bc59f1f8ba7656b4db5a1eacd8e3.png?vsn=d"
  },
  {
   "id": "a942e86022c0",
@@ -1424,7 +1744,8 @@
   "tags": [
    "dev"
   ],
-  "fetched": "2026-12-08T11:36:38.489Z"
+  "fetched": "2026-12-08T11:36:38.489Z",
+  "image": "https://refactoringenglish.com/blog/tech-stack-first-book/book-publishing-pipeline-social.png"
  },
  {
   "id": "01fef3f40621",
@@ -1436,7 +1757,8 @@
   "tags": [
    "monde"
   ],
-  "fetched": "2026-12-08T12:05:35.392Z"
+  "fetched": "2026-12-08T12:05:35.392Z",
+  "image": "https://techcrunch.com/wp-content/uploads/2026/11/openai-chatgpt.jpg?resize=1200,800"
  },
  {
   "id": "d4327896f5ce",
@@ -1449,7 +1771,8 @@
    "dev",
    "ia"
   ],
-  "fetched": "2026-12-08T11:36:38.489Z"
+  "fetched": "2026-12-08T11:36:38.489Z",
+  "image": ""
  },
  {
   "id": "1f2c444c021d",
@@ -1461,7 +1784,8 @@
   "tags": [
    "data"
   ],
-  "fetched": "2026-12-08T12:05:35.392Z"
+  "fetched": "2026-12-08T12:05:35.392Z",
+  "image": "https://postgres.ai/assets/blog/20261207-pg-ash-2-og.png"
  },
  {
   "id": "8b5ae2375708",
@@ -1473,7 +1797,8 @@
   "tags": [
    "monde"
   ],
-  "fetched": "2026-12-08T12:05:35.392Z"
+  "fetched": "2026-12-08T12:05:35.392Z",
+  "image": "https://techcrunch.com/wp-content/uploads/2025/02/GettyImages-2198481572_7937f4.jpg?resize=1200,800"
  },
  {
   "id": "2f20601620fd",
@@ -1485,7 +1810,8 @@
   "tags": [
    "monde"
   ],
-  "fetched": "2026-12-08T12:05:35.392Z"
+  "fetched": "2026-12-08T12:05:35.392Z",
+  "image": "https://techcrunch.com/wp-content/uploads/2026/12/doordash-2297313981.jpg?resize=1200,912"
  },
  {
   "id": "a8cad609b240",
@@ -1497,7 +1823,8 @@
   "tags": [
    "monde"
   ],
-  "fetched": "2026-12-08T12:05:35.392Z"
+  "fetched": "2026-12-08T12:05:35.392Z",
+  "image": "https://techcrunch.com/wp-content/uploads/2026/07/JVFacilityOverhead2_29.jpg?resize=1200,668"
  },
  {
   "id": "a1e3e434b582",
@@ -1509,7 +1836,8 @@
   "tags": [
    "monde"
   ],
-  "fetched": "2026-12-08T12:05:35.392Z"
+  "fetched": "2026-12-08T12:05:35.392Z",
+  "image": "https://c76c7bbc41.mjedge.net/wp-content/uploads/tc/2026/12/image-35-1024x872.webp"
  },
  {
   "id": "f2ab25699fe3",
@@ -1521,7 +1849,8 @@
   "tags": [
    "monde"
   ],
-  "fetched": "2026-12-08T12:05:35.392Z"
+  "fetched": "2026-12-08T12:05:35.392Z",
+  "image": "https://techcrunch.com/wp-content/uploads/2026/06/gwynne-shotwell-spacex.jpg?resize=1200,801"
  },
  {
   "id": "961f7b3f7110",
@@ -1533,7 +1862,8 @@
   "tags": [
    "dev"
   ],
-  "fetched": "2026-12-08T11:36:38.489Z"
+  "fetched": "2026-12-08T11:36:38.489Z",
+  "image": "https://zoep.github.io/assets/img/certirocq-pipeline-card-v2.png"
  },
  {
   "id": "3c5785ea46f7",
@@ -1545,7 +1875,8 @@
   "tags": [
    "monde"
   ],
-  "fetched": "2026-12-08T12:05:35.392Z"
+  "fetched": "2026-12-08T12:05:35.392Z",
+  "image": ""
  },
  {
   "id": "db6646c43b59",
@@ -1557,7 +1888,8 @@
   "tags": [
    "monde"
   ],
-  "fetched": "2026-12-08T12:05:35.392Z"
+  "fetched": "2026-12-08T12:05:35.392Z",
+  "image": "https://techcrunch.com/wp-content/uploads/2026/12/GettyImages-2305437480.jpg?resize=1200,800"
  },
  {
   "id": "6dd0ae818dd9",
@@ -1569,7 +1901,8 @@
   "tags": [
    "data"
   ],
-  "fetched": "2026-12-08T12:05:35.392Z"
+  "fetched": "2026-12-08T12:05:35.392Z",
+  "image": "https://media.alekseialeinikov.com/ai/ai-agent-memory/cover-1200.094d5f0e1b1ed851.webp"
  },
  {
   "id": "c338a436f8b5",
@@ -1581,7 +1914,8 @@
   "tags": [
    "dev"
   ],
-  "fetched": "2026-12-08T11:36:38.489Z"
+  "fetched": "2026-12-08T11:36:38.489Z",
+  "image": ""
  },
  {
   "id": "136e7aecb037",
@@ -1593,7 +1927,8 @@
   "tags": [
    "dev"
   ],
-  "fetched": "2026-12-08T11:36:38.489Z"
+  "fetched": "2026-12-08T11:36:38.489Z",
+  "image": "https://xogium.me/img/avatars/t.png"
  },
  {
   "id": "fc8c5baeb914",
@@ -1606,7 +1941,8 @@
    "dev",
    "fr"
   ],
-  "fetched": "2026-12-08T11:36:38.489Z"
+  "fetched": "2026-12-08T11:36:38.489Z",
+  "image": "https://korben.info/pentium-pro-fpga-z86/pentium-pro-fpga-z86-1.png"
  },
  {
   "id": "c9bec826510e",
@@ -1619,7 +1955,8 @@
    "monde",
    "ia"
   ],
-  "fetched": "2026-12-08T12:05:35.392Z"
+  "fetched": "2026-12-08T12:05:35.392Z",
+  "image": "https://wp.technologyreview.com/wp-content/uploads/2024/06/MIT_Gamification_Badges-thumb.png?w=840"
  },
  {
   "id": "bedfe1cd7c55",
@@ -1632,7 +1969,8 @@
    "dev",
    "fr"
   ],
-  "fetched": "2026-12-08T11:36:38.489Z"
+  "fetched": "2026-12-08T11:36:38.489Z",
+  "image": "https://korben.info/exchange-zero-day-owa-mitigation/exchange-zero-day-owa-mitigation-1.png"
  },
  {
   "id": "1fc3469299c8",
@@ -1644,7 +1982,8 @@
   "tags": [
    "monde"
   ],
-  "fetched": "2026-12-08T12:05:35.392Z"
+  "fetched": "2026-12-08T12:05:35.392Z",
+  "image": "https://c76c7bbc41.mjedge.net/wp-content/uploads/tc/2026/12/Shekel-Mobility-1-1024x592.webp"
  },
  {
   "id": "713b61aeaf80",
@@ -1656,7 +1995,8 @@
   "tags": [
    "monde"
   ],
-  "fetched": "2026-12-08T12:05:35.392Z"
+  "fetched": "2026-12-08T12:05:35.392Z",
+  "image": "https://techcrunch.com/wp-content/uploads/2026/12/QIZ-Founders-Image.jpeg?resize=1200,639"
  },
  {
   "id": "2a607b570be1",
@@ -1669,7 +2009,8 @@
    "dev",
    "fr"
   ],
-  "fetched": "2026-12-08T11:36:38.489Z"
+  "fetched": "2026-12-08T11:36:38.489Z",
+  "image": "https://korben.info/vino-pilote-displaylink-rust-synaptics-brevets/vino-pilote-displaylink-rust-synaptics-brevets-1.png"
  },
  {
   "id": "480e89ab39c1",
@@ -1681,7 +2022,8 @@
   "tags": [
    "dev"
   ],
-  "fetched": "2026-12-08T11:36:38.489Z"
+  "fetched": "2026-12-08T11:36:38.489Z",
+  "image": "https://lobste.rs/touch-icon-144.png"
  },
  {
   "id": "bfdc9b0daf50",
@@ -1693,7 +2035,8 @@
   "tags": [
    "monde"
   ],
-  "fetched": "2026-12-08T12:05:35.392Z"
+  "fetched": "2026-12-08T12:05:35.392Z",
+  "image": ""
  },
  {
   "id": "aeba406b47f2",
@@ -1706,7 +2049,8 @@
    "dev",
    "ia"
   ],
-  "fetched": "2026-12-08T11:36:38.489Z"
+  "fetched": "2026-12-08T11:36:38.489Z",
+  "image": ""
  },
  {
   "id": "b425ce4552cd",
@@ -1718,7 +2062,8 @@
   "tags": [
    "monde"
   ],
-  "fetched": "2026-12-08T12:05:35.392Z"
+  "fetched": "2026-12-08T12:05:35.392Z",
+  "image": "https://19thnews.org/wp-content/uploads/2026/12/1207_LatinasCongress.jpg"
  },
  {
   "id": "32a03cb7a8a5",
@@ -1732,7 +2077,22 @@
    "infra",
    "podcast"
   ],
-  "fetched": "2026-12-08T12:05:35.392Z"
+  "fetched": "2026-12-08T12:05:35.392Z",
+  "image": "https://media.rss.com/ship-it-weekly/ep_cover_20261207_004348_bc4118baa8b6eb60cf10d10e291506ba.jpg"
+ },
+ {
+  "id": "80ff25f5cc94",
+  "source": "pod-syntax",
+  "title": "1061: Did AI break ALL Crypto?",
+  "url": "https://syntax.fm/1061",
+  "date": "2026-12-07T12:00:00.000Z",
+  "summary": "Scott and CJ dig into whether AI just broke all crypto, from a vague-posted cryptography incident group to RSA, P vs NP, and Anthropic's VP ≠ VNP proof. Plus Unkernel, Google Antigravity bans, Foldkit becoming Effect UI, Svelte custom renderers, and a DMCA'd GTA 6 PC port. Show Notes 00:00 Welcome to Syntax 01:20 Unkernel Is Popping Off Pooya Parsa launching Unkernel Unkernel docs Unkernel 0.2 is…",
+  "tags": [
+   "dev",
+   "podcast"
+  ],
+  "image": "https://megaphone-images.spotifycdn.com/podcasts/6d3d384e-ef23-11f1-be75-e30f7bde75e1/image/23a2d6ea4130c3edad1de5c3e0c0677a.png?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress",
+  "fetched": "2026-12-08T12:29:34.491Z"
  },
  {
   "id": "7a396b5d96fe",
@@ -1744,7 +2104,8 @@
   "tags": [
    "dev"
   ],
-  "fetched": "2026-12-08T11:36:38.489Z"
+  "fetched": "2026-12-08T11:36:38.489Z",
+  "image": "https://simonkoeck.com/og/google-formbox-django-template-rce.png"
  },
  {
   "id": "57e4cb8561d1",
@@ -1757,7 +2118,8 @@
    "ia",
    "video"
   ],
-  "fetched": "2026-12-08T12:05:35.392Z"
+  "fetched": "2026-12-08T12:05:35.392Z",
+  "image": "https://i4.ytimg.com/vi/SmqupF28MIk/hqdefault.jpg"
  },
  {
   "id": "97e21cfd9562",
@@ -1770,7 +2132,8 @@
    "dev",
    "ia"
   ],
-  "fetched": "2026-12-08T11:36:38.489Z"
+  "fetched": "2026-12-08T11:36:38.489Z",
+  "image": "https://www.teamviewer.com/poster.png"
  },
  {
   "id": "c3e2f9fc7676",
@@ -1783,7 +2146,8 @@
    "monde",
    "ia"
   ],
-  "fetched": "2026-12-08T12:05:35.392Z"
+  "fetched": "2026-12-08T12:05:35.392Z",
+  "image": "https://wp.technologyreview.com/wp-content/uploads/2026/12/241107_OAI_ExecPortraits_JakubPachocki_2422.jpg?w=840"
  },
  {
   "id": "3ead03119f76",
@@ -1795,7 +2159,8 @@
   "tags": [
    "dev"
   ],
-  "fetched": "2026-12-08T11:36:38.489Z"
+  "fetched": "2026-12-08T11:36:38.489Z",
+  "image": "https://bearblog.dev/static/og-image.png"
  },
  {
   "id": "d97ce1c8b3f1",
@@ -1807,7 +2172,8 @@
   "tags": [
    "monde"
   ],
-  "fetched": "2026-12-08T12:05:35.392Z"
+  "fetched": "2026-12-08T12:05:35.392Z",
+  "image": "https://fastly.restofworld.org/uploads/2026/10/AI-Arabic-Lnaguage.jpg?width=160&dpr=2&crop=1:1"
  },
  {
   "id": "5c1eb4c95579",
@@ -1820,7 +2186,8 @@
    "dev",
    "ia"
   ],
-  "fetched": "2026-12-08T11:36:38.489Z"
+  "fetched": "2026-12-08T11:36:38.489Z",
+  "image": "https://www.jakobmaier.at/blob/media/esp32-lora/IMG_5834.webp"
  },
  {
   "id": "4bb3a2a4e09f",
@@ -1833,7 +2200,8 @@
    "ia",
    "video"
   ],
-  "fetched": "2026-12-08T12:05:35.392Z"
+  "fetched": "2026-12-08T12:05:35.392Z",
+  "image": "https://i4.ytimg.com/vi/k22vOVX8fBE/hqdefault.jpg"
  },
  {
   "id": "82592450e9ba",
@@ -1845,7 +2213,8 @@
   "tags": [
    "dev"
   ],
-  "fetched": "2026-12-08T11:36:38.489Z"
+  "fetched": "2026-12-08T11:36:38.489Z",
+  "image": "https://www.int08h.com/images/prince_tweet.png"
  },
  {
   "id": "43a694c3ea89",
@@ -1858,7 +2227,8 @@
    "ia",
    "video"
   ],
-  "fetched": "2026-12-08T12:05:35.392Z"
+  "fetched": "2026-12-08T12:05:35.392Z",
+  "image": "https://i4.ytimg.com/vi/wn4Sy7CUe7s/hqdefault.jpg"
  },
  {
   "id": "49148054702a",
@@ -1870,7 +2240,8 @@
   "tags": [
    "dev"
   ],
-  "fetched": "2026-12-08T11:36:38.489Z"
+  "fetched": "2026-12-08T11:36:38.489Z",
+  "image": ""
  },
  {
   "id": "1431546ca00e",
@@ -1883,7 +2254,8 @@
    "dev",
    "ia"
   ],
-  "fetched": "2026-12-08T11:36:38.489Z"
+  "fetched": "2026-12-08T11:36:38.489Z",
+  "image": ""
  },
  {
   "id": "8258dfb11252",
@@ -1896,7 +2268,8 @@
    "dev",
    "fr"
   ],
-  "fetched": "2026-12-08T11:36:38.489Z"
+  "fetched": "2026-12-08T11:36:38.489Z",
+  "image": "https://korben.info/hisense-vidaa-acr-nexxen/hisense-vidaa-acr-nexxen-1.png"
  },
  {
   "id": "6ee571b71f6c",
@@ -1909,7 +2282,8 @@
    "dev",
    "fr"
   ],
-  "fetched": "2026-12-08T11:36:38.489Z"
+  "fetched": "2026-12-08T11:36:38.489Z",
+  "image": "https://korben.info/zimbra-failles-boites-mail/zimbra-failles-boites-mail-1.png"
  },
  {
   "id": "370e6ca039d1",
@@ -1922,7 +2296,8 @@
    "ia",
    "dev"
   ],
-  "fetched": "2026-12-08T11:36:38.489Z"
+  "fetched": "2026-12-08T11:36:38.489Z",
+  "image": "https://static.simonwillison.net/static/2026/datasette-llm-ui.webp"
  },
  {
   "id": "a5d73ee3be62",
@@ -1934,7 +2309,8 @@
   "tags": [
    "data"
   ],
-  "fetched": "2026-12-08T12:05:35.392Z"
+  "fetched": "2026-12-08T12:05:35.392Z",
+  "image": "https://dozent.net/og/141/og-auto.png?v=b5d8965c"
  },
  {
   "id": "d71bb27c9081",
@@ -1946,7 +2322,8 @@
   "tags": [
    "data"
   ],
-  "fetched": "2026-12-08T12:05:35.392Z"
+  "fetched": "2026-12-08T12:05:35.392Z",
+  "image": "https://raw.githubusercontent.com/richyen/richyen.github.io/refs/heads/gh-pages/img/rip-vacuum-full-banner-final.png"
  },
  {
   "id": "21811669dfc5",
@@ -1959,7 +2336,8 @@
    "ia",
    "dev"
   ],
-  "fetched": "2026-12-08T11:36:38.489Z"
+  "fetched": "2026-12-08T11:36:38.489Z",
+  "image": ""
  },
  {
   "id": "e052de424308",
@@ -1971,7 +2349,8 @@
   "tags": [
    "data"
   ],
-  "fetched": "2026-12-08T12:05:35.392Z"
+  "fetched": "2026-12-08T12:05:35.392Z",
+  "image": "https://postgres.ai/assets/blog/20261207-repack-og.png"
  },
  {
   "id": "124006eff25d",
@@ -1984,7 +2363,8 @@
    "front",
    "infra"
   ],
-  "fetched": "2026-12-08T11:36:38.489Z"
+  "fetched": "2026-12-08T11:36:38.489Z",
+  "image": "https://assets.vercel.com/image/upload/contentful/image/e5382hct74si/ca9faa861120fafe9dbbcf34/110ee5b5535ccf0bbfd9b5a87b2c5590/og-card.jpg"
  },
  {
   "id": "e5779d83f55f",
@@ -1996,7 +2376,8 @@
   "tags": [
    "data"
   ],
-  "fetched": "2026-12-08T12:05:35.392Z"
+  "fetched": "2026-12-08T12:05:35.392Z",
+  "image": "https://i0.wp.com/databaserookies.wordpress.com/wp-content/uploads/2026/12/blue-modern-simple-animated-tutorial-online-course-youtube-thumbnail18.png?fit=1200%2C675&#038;ssl=1"
  },
  {
   "id": "40bcf391c440",
@@ -2008,7 +2389,8 @@
   "tags": [
    "ia"
   ],
-  "fetched": "2026-12-08T11:36:38.489Z"
+  "fetched": "2026-12-08T11:36:38.489Z",
+  "image": "https://huggingface.co/blog/assets/harness-adapters-for-all/thumbnail.png"
  },
  {
   "id": "cb7881c90aa6",
@@ -2020,7 +2402,8 @@
   "tags": [
    "data"
   ],
-  "fetched": "2026-12-08T12:05:35.392Z"
+  "fetched": "2026-12-08T12:05:35.392Z",
+  "image": "https://now-next.nl/og/en-insights.jpg"
  },
  {
   "id": "91035c03164f",
@@ -2032,7 +2415,8 @@
   "tags": [
    "ia"
   ],
-  "fetched": "2026-12-08T11:36:38.489Z"
+  "fetched": "2026-12-08T11:36:38.489Z",
+  "image": "https://beehiiv-images-production.s3.amazonaws.com/uploads/asset/file/d371f672-a7d9-45f1-995c-b893322d8e52/image.png?t=1796589219"
  },
  {
   "id": "f336363ab7e2",
@@ -2044,7 +2428,8 @@
   "tags": [
    "monde"
   ],
-  "fetched": "2026-12-08T12:05:35.392Z"
+  "fetched": "2026-12-08T12:05:35.392Z",
+  "image": "https://techcrunch.com/wp-content/uploads/2026/12/anything-ai.jpg?resize=1200,866"
  },
  {
   "id": "e9a5d0e989d3",
@@ -2057,7 +2442,8 @@
    "ia",
    "dev"
   ],
-  "fetched": "2026-12-08T11:36:38.489Z"
+  "fetched": "2026-12-08T11:36:38.489Z",
+  "image": "https://img.youtube.com/vi/nOL3aDkAjZg/maxresdefault.jpg"
  },
  {
   "id": "387bd8d09c60",
@@ -2069,7 +2455,8 @@
   "tags": [
    "data"
   ],
-  "fetched": "2026-12-08T12:05:35.392Z"
+  "fetched": "2026-12-08T12:05:35.392Z",
+  "image": ""
  },
  {
   "id": "a8d21bb4ebf0",
@@ -2081,7 +2468,8 @@
   "tags": [
    "dev"
   ],
-  "fetched": "2026-12-08T11:36:38.489Z"
+  "fetched": "2026-12-08T11:36:38.489Z",
+  "image": ""
  },
  {
   "id": "c3f0a4c97fa5",
@@ -2093,7 +2481,8 @@
   "tags": [
    "data"
   ],
-  "fetched": "2026-12-08T12:05:35.392Z"
+  "fetched": "2026-12-08T12:05:35.392Z",
+  "image": ""
  },
  {
   "id": "488e9756f615",
@@ -2106,7 +2495,8 @@
    "ia",
    "video"
   ],
-  "fetched": "2026-12-08T12:05:35.392Z"
+  "fetched": "2026-12-08T12:05:35.392Z",
+  "image": "https://i4.ytimg.com/vi/w-qJVSKI0zk/hqdefault.jpg"
  },
  {
   "id": "f1187a01fff5",
@@ -2119,7 +2509,8 @@
    "devops",
    "infra"
   ],
-  "fetched": "2026-12-08T12:05:35.392Z"
+  "fetched": "2026-12-08T12:05:35.392Z",
+  "image": "https://cdn.thenewstack.io/media/2026/12/f1785c15-a-c-acjcd7euha0-unsplash-1024x479.jpg"
  },
  {
   "id": "322c1f245d86",
@@ -2131,7 +2522,8 @@
   "tags": [
    "ux"
   ],
-  "fetched": "2026-12-08T12:05:35.392Z"
+  "fetched": "2026-12-08T12:05:35.392Z",
+  "image": "https://cdn-images-1.medium.com/max/1024/1*fICWiBW_PkaLdlASXF2vxQ.png"
  },
  {
   "id": "e385f0042745",
@@ -2144,7 +2536,8 @@
    "devops",
    "infra"
   ],
-  "fetched": "2026-12-08T12:05:35.392Z"
+  "fetched": "2026-12-08T12:05:35.392Z",
+  "image": "https://cdn.thenewstack.io/media/2026/12/9f1f6bac-prakasit-khuansuwan-1024x768.jpg"
  },
  {
   "id": "b26bff406899",
@@ -2157,7 +2550,8 @@
    "devops",
    "infra"
   ],
-  "fetched": "2026-12-08T12:05:35.392Z"
+  "fetched": "2026-12-08T12:05:35.392Z",
+  "image": "https://cdn.thenewstack.io/media/2026/12/3d86490b-mohamed-nohassi-1yoik-upyhm-unsplash-1024x576.jpg"
  },
  {
   "id": "f44edfbd0ae1",
@@ -2170,7 +2564,8 @@
    "dev",
    "fr"
   ],
-  "fetched": "2026-12-08T11:36:38.489Z"
+  "fetched": "2026-12-08T11:36:38.489Z",
+  "image": "https://korben.info/opend2k-dune-2000/opend2k-dune-2000-1.png"
  },
  {
   "id": "1ff8ee364145",
@@ -2182,7 +2577,8 @@
   "tags": [
    "data"
   ],
-  "fetched": "2026-12-08T12:05:35.392Z"
+  "fetched": "2026-12-08T12:05:35.392Z",
+  "image": "https://boringsql.com/og-images/how-postgresql-branching-og.jpg"
  },
  {
   "id": "c8ee674afd6d",
@@ -2195,7 +2591,8 @@
    "dev",
    "fr"
   ],
-  "fetched": "2026-12-08T11:36:38.489Z"
+  "fetched": "2026-12-08T11:36:38.489Z",
+  "image": "https://korben.info/routeur-5g-occasion-porte-derobee-tailscale/routeur-5g-occasion-porte-derobee-tailscale-1.png"
  },
  {
   "id": "81761d84f033",
@@ -2208,7 +2605,8 @@
    "dev",
    "fr"
   ],
-  "fetched": "2026-12-08T11:36:38.489Z"
+  "fetched": "2026-12-08T11:36:38.489Z",
+  "image": "https://korben.info/left-4-dead-2-code-source-fuite/left-4-dead-2-code-source-fuite-1.png"
  },
  {
   "id": "64b544bf5d22",
@@ -2220,7 +2618,8 @@
   "tags": [
    "data"
   ],
-  "fetched": "2026-12-08T12:05:35.392Z"
+  "fetched": "2026-12-08T12:05:35.392Z",
+  "image": ""
  },
  {
   "id": "8a4c2c3e6052",
@@ -2232,7 +2631,8 @@
   "tags": [
    "ia"
   ],
-  "fetched": "2026-12-08T11:36:38.489Z"
+  "fetched": "2026-12-08T11:36:38.489Z",
+  "image": "https://i.ytimg.com/vi/w-qJVSKI0zk/maxresdefault.jpg"
  },
  {
   "id": "8f5bd16c3165",
@@ -2245,7 +2645,8 @@
    "ia",
    "podcast"
   ],
-  "fetched": "2026-12-08T12:05:35.392Z"
+  "fetched": "2026-12-08T12:05:35.392Z",
+  "image": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/asset/file/a0f14566-21a5-4cb4-9c1e-7103f775e802/cover.jpg?t=1796535913"
  },
  {
   "id": "016fbac9dadc",
@@ -2258,7 +2659,8 @@
    "dev",
    "ia"
   ],
-  "fetched": "2026-12-08T12:05:35.392Z"
+  "fetched": "2026-12-08T12:05:35.392Z",
+  "image": ""
  },
  {
   "id": "901bf176c8e0",
@@ -2270,7 +2672,8 @@
   "tags": [
    "data"
   ],
-  "fetched": "2026-12-08T12:05:35.392Z"
+  "fetched": "2026-12-08T12:05:35.392Z",
+  "image": "https://sajish85.github.io/assets/planet-post-failover-chart.png"
  },
  {
   "id": "3472e9852ecd",
@@ -2283,7 +2686,8 @@
    "ia",
    "dev"
   ],
-  "fetched": "2026-12-08T11:36:38.489Z"
+  "fetched": "2026-12-08T11:36:38.489Z",
+  "image": "https://static.simonwillison.net/static/2026/datasette-advent.webp"
  },
  {
   "id": "78c9d60c21dd",
@@ -2296,7 +2700,8 @@
    "ia",
    "dev"
   ],
-  "fetched": "2026-12-08T11:36:38.489Z"
+  "fetched": "2026-12-08T11:36:38.489Z",
+  "image": ""
  },
  {
   "id": "eae8be890443",
@@ -2309,7 +2714,8 @@
    "ia",
    "dev"
   ],
-  "fetched": "2026-12-08T11:36:38.489Z"
+  "fetched": "2026-12-08T11:36:38.489Z",
+  "image": ""
  },
  {
   "id": "253e9fd6aee7",
@@ -2322,7 +2728,8 @@
    "devops",
    "infra"
   ],
-  "fetched": "2026-12-08T12:05:35.392Z"
+  "fetched": "2026-12-08T12:05:35.392Z",
+  "image": "https://cdn.thenewstack.io/media/2026/12/0eb729fd-steve-a-johnson-wj_lplw2rns-unsplash-1024x576.jpg"
  },
  {
   "id": "54be8dd8838c",
@@ -2335,7 +2742,8 @@
    "devops",
    "infra"
   ],
-  "fetched": "2026-12-08T12:05:35.392Z"
+  "fetched": "2026-12-08T12:05:35.392Z",
+  "image": "https://cdn.thenewstack.io/media/2026/12/4f99e311-a-c-ktfjpi2k4cm-unsplash-1024x587.jpg"
  },
  {
   "id": "4250c7eb17cf",
@@ -2348,7 +2756,8 @@
    "devops",
    "infra"
   ],
-  "fetched": "2026-12-08T12:05:35.392Z"
+  "fetched": "2026-12-08T12:05:35.392Z",
+  "image": "https://cdn.thenewstack.io/media/2026/12/ee9cf8d0-patrycja-jadach-avyepwvp5c8-unsplash-1024x683.jpg"
  },
  {
   "id": "82e14f535743",
@@ -2361,7 +2770,8 @@
    "devops",
    "infra"
   ],
-  "fetched": "2026-12-08T12:05:35.392Z"
+  "fetched": "2026-12-08T12:05:35.392Z",
+  "image": "https://cdn.thenewstack.io/media/2026/12/88b86a62-paul-campbell-43yip_d_woa-unsplash-1024x576.jpg"
  },
  {
   "id": "2417b83738e4",
@@ -2374,7 +2784,8 @@
    "devops",
    "infra"
   ],
-  "fetched": "2026-12-08T12:05:35.392Z"
+  "fetched": "2026-12-08T12:05:35.392Z",
+  "image": "https://cdn.thenewstack.io/media/2026/12/bb6610ae-gustopo-dak95kknony-unsplash-1-1024x576.jpg"
  },
  {
   "id": "f436750f5c2c",
@@ -2387,7 +2798,8 @@
    "monde",
    "podcast"
   ],
-  "fetched": "2026-12-08T12:05:35.392Z"
+  "fetched": "2026-12-08T12:05:35.392Z",
+  "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/45217661/45217661-1772222138765-e61fdb631bd51.jpg"
  },
  {
   "id": "66cb265e9815",
@@ -2400,7 +2812,8 @@
    "dev",
    "fr"
   ],
-  "fetched": "2026-12-08T11:36:38.489Z"
+  "fetched": "2026-12-08T11:36:38.489Z",
+  "image": "https://korben.info/chrome-certificats-p256/chrome-certificats-p256-1.jpg"
  },
  {
   "id": "d9e1a93cbd7e",
@@ -2413,7 +2826,8 @@
    "ia",
    "video"
   ],
-  "fetched": "2026-12-08T12:05:35.392Z"
+  "fetched": "2026-12-08T12:05:35.392Z",
+  "image": "https://i3.ytimg.com/vi/NImDGmfDSJQ/hqdefault.jpg"
  },
  {
   "id": "93c980c756d9",
@@ -2426,7 +2840,8 @@
    "ia",
    "video"
   ],
-  "fetched": "2026-12-08T12:05:35.392Z"
+  "fetched": "2026-12-08T12:05:35.392Z",
+  "image": "https://i4.ytimg.com/vi/_UAuT0lICmg/hqdefault.jpg"
  },
  {
   "id": "563921cb912b",
@@ -2439,7 +2854,8 @@
    "ia",
    "video"
   ],
-  "fetched": "2026-12-08T12:05:35.392Z"
+  "fetched": "2026-12-08T12:05:35.392Z",
+  "image": "https://i3.ytimg.com/vi/RDgVafTlQAk/hqdefault.jpg"
  },
  {
   "id": "819f28e69b8a",
@@ -2451,7 +2867,8 @@
   "tags": [
    "ia"
   ],
-  "fetched": "2026-12-08T11:36:38.489Z"
+  "fetched": "2026-12-08T11:36:38.489Z",
+  "image": "https://images.ctfassets.net/kftzwdyauwt9/2MJtI9kaVZZBILsFWfrO3Y/820e9939bd9ffdd70ee79e74cca8b6de/joint-statement-openai-anthropic-cryptography-social.png?w=1600&h=900&fit=fill"
  },
  {
   "id": "ab7a9b639669",
@@ -2463,7 +2880,8 @@
   "tags": [
    "data"
   ],
-  "fetched": "2026-12-08T12:05:35.392Z"
+  "fetched": "2026-12-08T12:05:35.392Z",
+  "image": "https://dozent.net/og/138/postgres-hugepages-og.png?v=807b084b"
  },
  {
   "id": "026f8c1c6c3c",
@@ -2477,7 +2895,8 @@
    "ia",
    "podcast"
   ],
-  "fetched": "2026-12-08T12:05:35.392Z"
+  "fetched": "2026-12-08T12:05:35.392Z",
+  "image": "https://static.audiomeans.fr/img/episode/9003a4f5-7602-4a4a-b9ac-cb47e4d2bd42.jpg"
  },
  {
   "id": "eb725a415862",
@@ -2490,7 +2909,8 @@
    "ia",
    "dev"
   ],
-  "fetched": "2026-12-08T11:36:38.489Z"
+  "fetched": "2026-12-08T11:36:38.489Z",
+  "image": ""
  },
  {
   "id": "9b3b06ec4729",
@@ -2502,7 +2922,8 @@
   "tags": [
    "ia"
   ],
-  "fetched": "2026-12-08T11:36:38.489Z"
+  "fetched": "2026-12-08T11:36:38.489Z",
+  "image": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,width=1024,quality=80,onerror=redirect/uploads/asset/file/684f6e85-b5bf-444f-983b-05c7bbc70748/HYt8flGa8AAaHvI.jpeg?t=1796424776"
  },
  {
   "id": "fef3de1303ee",
@@ -2514,7 +2935,8 @@
   "tags": [
    "data"
   ],
-  "fetched": "2026-12-08T12:05:35.392Z"
+  "fetched": "2026-12-08T12:05:35.392Z",
+  "image": ""
  },
  {
   "id": "e60e38ec0b08",
@@ -2526,7 +2948,8 @@
   "tags": [
    "ia"
   ],
-  "fetched": "2026-12-08T11:36:38.489Z"
+  "fetched": "2026-12-08T11:36:38.489Z",
+  "image": "https://assets.claude.com/6d4a0d28992ade92d6fa63646fd9c9d318245c6c.jpg"
  },
  {
   "id": "94ed6855d64a",
@@ -2539,7 +2962,8 @@
    "ia",
    "dev"
   ],
-  "fetched": "2026-12-08T11:36:38.489Z"
+  "fetched": "2026-12-08T11:36:38.489Z",
+  "image": ""
  },
  {
   "id": "3d3fa7c7b04e",
@@ -2552,7 +2976,8 @@
    "ia",
    "dev"
   ],
-  "fetched": "2026-12-08T11:36:38.489Z"
+  "fetched": "2026-12-08T11:36:38.489Z",
+  "image": "https://img.youtube.com/vi/NbAp4H3FQms/maxresdefault.jpg"
  },
  {
   "id": "1b854b1c8ae4",
@@ -2564,7 +2989,8 @@
   "tags": [
    "ux"
   ],
-  "fetched": "2026-12-08T12:05:35.392Z"
+  "fetched": "2026-12-08T12:05:35.392Z",
+  "image": "https://cdn-images-1.medium.com/max/2600/0*pXDzrsTbuCXdquX_.jpg"
  },
  {
   "id": "80c5c4915932",
@@ -2577,7 +3003,8 @@
    "devops",
    "infra"
   ],
-  "fetched": "2026-12-08T12:05:35.392Z"
+  "fetched": "2026-12-08T12:05:35.392Z",
+  "image": "https://cdn.thenewstack.io/media/2026/12/f8d8338f-thumbnail-31-1024x576.png"
  },
  {
   "id": "4b0195b74507",
@@ -2590,7 +3017,8 @@
    "front",
    "infra"
   ],
-  "fetched": "2026-12-08T11:36:38.489Z"
+  "fetched": "2026-12-08T11:36:38.489Z",
+  "image": "https://assets.vercel.com/image/upload/contentful/image/e5382hct74si/3ntxQS41vNdXAGMmSCK96V/d03a6fd7668799950781d9d1d82c380c/image.png"
  },
  {
   "id": "52250df20146",
@@ -2603,7 +3031,8 @@
    "devops",
    "infra"
   ],
-  "fetched": "2026-12-08T12:05:35.392Z"
+  "fetched": "2026-12-08T12:05:35.392Z",
+  "image": "https://cdn.thenewstack.io/media/2018/03/8fa2e419-laptop.jpg"
  },
  {
   "id": "7fc8d8b1e6d6",
@@ -2616,7 +3045,8 @@
    "front",
    "infra"
   ],
-  "fetched": "2026-12-08T11:36:38.489Z"
+  "fetched": "2026-12-08T11:36:38.489Z",
+  "image": "https://assets.vercel.com/image/upload/contentful/image/e5382hct74si/4yCs79JWHzZqjiZ2njzxI/162c26a083ba9e823778bf57e3d22c64/image__86_.png"
  },
  {
   "id": "dd93532d58c7",
@@ -2628,7 +3058,8 @@
   "tags": [
    "ia"
   ],
-  "fetched": "2026-12-08T11:36:38.489Z"
+  "fetched": "2026-12-08T11:36:38.489Z",
+  "image": "https://i.ytimg.com/vi/KpqDOP3YoTo/maxresdefault.jpg"
  },
  {
   "id": "02ec769a0463",
@@ -2641,7 +3072,8 @@
    "ia",
    "podcast"
   ],
-  "fetched": "2026-12-08T12:05:35.392Z"
+  "fetched": "2026-12-08T12:05:35.392Z",
+  "image": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/asset/file/240764ab-1f82-49a8-9b6b-8e75ae3582f3/image__22_.png?t=1796413096"
  },
  {
   "id": "0efb5d25a0de",
@@ -2654,7 +3086,8 @@
    "ia",
    "release"
   ],
-  "fetched": "2026-12-08T11:36:38.489Z"
+  "fetched": "2026-12-08T11:36:38.489Z",
+  "image": "https://avatars.githubusercontent.com/u/76263028?s=60&v=4"
  },
  {
   "id": "7c8ba50c495f",
@@ -2667,7 +3100,8 @@
    "ia",
    "video"
   ],
-  "fetched": "2026-12-08T12:05:35.392Z"
+  "fetched": "2026-12-08T12:05:35.392Z",
+  "image": "https://i3.ytimg.com/vi/fJ9ikum0zaA/hqdefault.jpg"
  },
  {
   "id": "169cf17ff110",
@@ -2680,7 +3114,8 @@
    "devops",
    "infra"
   ],
-  "fetched": "2026-12-08T12:05:35.392Z"
+  "fetched": "2026-12-08T12:05:35.392Z",
+  "image": "https://cdn.thenewstack.io/media/2026/12/d473de6c-rick-rothenberg-kwzg630orec-unsplash-1024x576.jpg"
  },
  {
   "id": "14801dcea69b",
@@ -2693,7 +3128,8 @@
    "ia",
    "dev"
   ],
-  "fetched": "2026-12-08T11:36:38.489Z"
+  "fetched": "2026-12-08T11:36:38.489Z",
+  "image": ""
  },
  {
   "id": "54a098889bfe",
@@ -2705,7 +3141,8 @@
   "tags": [
    "ia"
   ],
-  "fetched": "2026-12-08T11:36:38.489Z"
+  "fetched": "2026-12-08T11:36:38.489Z",
+  "image": "https://i.ytimg.com/vi/fJ9ikum0zaA/maxresdefault.jpg"
  },
  {
   "id": "1ee6e3648fb2",
@@ -2718,7 +3155,8 @@
    "ia",
    "podcast"
   ],
-  "fetched": "2026-12-08T12:05:35.392Z"
+  "fetched": "2026-12-08T12:05:35.392Z",
+  "image": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/asset/file/cd0e5808-fe3b-40a2-bc32-5fb1e5ff0a75/A-Beehiiv-cover.jpg?t=1796408656"
  },
  {
   "id": "abc37e751766",
@@ -2731,7 +3169,8 @@
    "front",
    "infra"
   ],
-  "fetched": "2026-12-08T11:36:38.489Z"
+  "fetched": "2026-12-08T11:36:38.489Z",
+  "image": "https://assets.vercel.com/image/upload/contentful/image/e5382hct74si/1Oq6gsJHPYRDYbUP3eJmwk/5bec679412a119876c2c964d1a4da038/image__85_.png"
  },
  {
   "id": "7098c5d524ba",
@@ -2743,7 +3182,8 @@
   "tags": [
    "ux"
   ],
-  "fetched": "2026-12-08T12:05:35.392Z"
+  "fetched": "2026-12-08T12:05:35.392Z",
+  "image": "https://media.nngroup.com/media/articles/opengraph_images/UX_Methods_Across_the_Product__Development_Cycle.png"
  },
  {
   "id": "f282af2fe62d",
@@ -2755,7 +3195,8 @@
   "tags": [
    "ux"
   ],
-  "fetched": "2026-12-08T12:05:35.392Z"
+  "fetched": "2026-12-08T12:05:35.392Z",
+  "image": "https://media.nngroup.com/media/articles/opengraph_images/Design_Systems_101.png"
  },
  {
   "id": "7666a5015920",
@@ -2768,7 +3209,8 @@
    "ia",
    "video"
   ],
-  "fetched": "2026-12-08T12:05:35.392Z"
+  "fetched": "2026-12-08T12:05:35.392Z",
+  "image": "https://i4.ytimg.com/vi/KpqDOP3YoTo/hqdefault.jpg"
  },
  {
   "id": "ae6da43ccfc2",
@@ -2781,7 +3223,8 @@
    "dev",
    "video"
   ],
-  "fetched": "2026-12-08T12:05:35.392Z"
+  "fetched": "2026-12-08T12:05:35.392Z",
+  "image": "https://i3.ytimg.com/vi/jB7dhzsucMs/hqdefault.jpg"
  },
  {
   "id": "9d2088865661",
@@ -2793,7 +3236,8 @@
   "tags": [
    "ia"
   ],
-  "fetched": "2026-12-08T11:36:38.489Z"
+  "fetched": "2026-12-08T11:36:38.489Z",
+  "image": "https://images.ctfassets.net/kftzwdyauwt9/6wcHLEkeEtCghCAbtZsWQS/f4328839de693e50df949dce0aeb57d9/expanding-ai-access-california-public-servants-social.png?w=1600&h=900&fit=fill"
  },
  {
   "id": "294380d1fa5d",
@@ -2805,7 +3249,8 @@
   "tags": [
    "ia"
   ],
-  "fetched": "2026-12-08T11:36:38.489Z"
+  "fetched": "2026-12-08T11:36:38.489Z",
+  "image": "https://cdn-uploads.huggingface.co/production/uploads/68aea9113e6515ab6246bc1a/qlHcLMa3T031GlcmUkMbY.png"
  },
  {
   "id": "1afbe853dcaf",
@@ -2818,7 +3263,8 @@
    "front",
    "infra"
   ],
-  "fetched": "2026-12-08T11:36:38.489Z"
+  "fetched": "2026-12-08T11:36:38.489Z",
+  "image": "https://assets.vercel.com/image/upload/contentful/image/e5382hct74si/2jm9WkLKY3nxBVl3DeLh3Q/5d09c982785e61a57564ed6db207536c/vercel-cli-supports-oidc-token-exchange.png"
  },
  {
   "id": "00376cc6c4d3",
@@ -2831,7 +3277,8 @@
    "devops",
    "infra"
   ],
-  "fetched": "2026-12-08T12:05:35.392Z"
+  "fetched": "2026-12-08T12:05:35.392Z",
+  "image": "https://cdn.thenewstack.io/media/2026/07/43ff9957-getty-images-n4uygggomes-unsplash-1024x576.jpg"
  },
  {
   "id": "e77161fa7d9a",
@@ -2844,7 +3291,8 @@
    "devops",
    "infra"
   ],
-  "fetched": "2026-12-08T12:05:35.392Z"
+  "fetched": "2026-12-08T12:05:35.392Z",
+  "image": "https://cdn.thenewstack.io/media/2026/12/93baf8e0-screenshot-tool-20261204201039-1024x576.png"
  },
  {
   "id": "83b5b89c4aeb",
@@ -2857,7 +3305,8 @@
    "devops",
    "infra"
   ],
-  "fetched": "2026-12-08T12:05:35.392Z"
+  "fetched": "2026-12-08T12:05:35.392Z",
+  "image": "https://cdn.thenewstack.io/media/2026/12/f326198c-tri-wiranto-xswcikrtzre-unsplash-1024x768.png"
  },
  {
   "id": "3efd9493f857",
@@ -2870,7 +3319,8 @@
    "dev",
    "video"
   ],
-  "fetched": "2026-12-08T12:05:35.392Z"
+  "fetched": "2026-12-08T12:05:35.392Z",
+  "image": "https://i1.ytimg.com/vi/LB9xMieVSkQ/hqdefault.jpg"
  },
  {
   "id": "2388804d43d1",
@@ -2883,7 +3333,8 @@
    "devops",
    "infra"
   ],
-  "fetched": "2026-12-08T12:05:35.392Z"
+  "fetched": "2026-12-08T12:05:35.392Z",
+  "image": "https://cdn.thenewstack.io/media/2026/12/6e0ef66c-yugudesign-dej7i4xyi3y-unsplash-1024x683.jpg"
  },
  {
   "id": "991c0bb33808",
@@ -2896,7 +3347,8 @@
    "monde",
    "ia"
   ],
-  "fetched": "2026-12-08T12:05:35.392Z"
+  "fetched": "2026-12-08T12:05:35.392Z",
+  "image": "https://wp.technologyreview.com/wp-content/uploads/2026/04/FD3C0ADB-581A-4E96-8A81-E339F9F312B5.jpg?w=840"
  },
  {
   "id": "686979ccb932",
@@ -2908,7 +3360,8 @@
   "tags": [
    "data"
   ],
-  "fetched": "2026-12-08T12:05:35.392Z"
+  "fetched": "2026-12-08T12:05:35.392Z",
+  "image": "https://s0.wp.com/wp-content/mu-plugins/wpcom-smileys/twemoji/2/72x72/2705.png"
  },
  {
   "id": "5a515ca1518b",
@@ -2920,7 +3373,8 @@
   "tags": [
    "ux"
   ],
-  "fetched": "2026-12-08T12:05:35.392Z"
+  "fetched": "2026-12-08T12:05:35.392Z",
+  "image": "https://cdn-images-1.medium.com/max/2388/1*SeAvaber9Z-kXd6ZAmwWnA.png"
  },
  {
   "id": "385817fca0f3",
@@ -2932,7 +3386,8 @@
   "tags": [
    "data"
   ],
-  "fetched": "2026-12-08T12:05:35.392Z"
+  "fetched": "2026-12-08T12:05:35.392Z",
+  "image": ""
  },
  {
   "id": "21d451e9434c",
@@ -2946,7 +3401,8 @@
    "infra",
    "podcast"
   ],
-  "fetched": "2026-12-08T12:05:35.392Z"
+  "fetched": "2026-12-08T12:05:35.392Z",
+  "image": "https://media.rss.com/ship-it-weekly/ep_cover_20261204_052908_64476a4ce891e0225a2aec1a50476bfb.jpg"
  },
  {
   "id": "4802e16531ea",
@@ -2959,7 +3415,8 @@
    "monde",
    "podcast"
   ],
-  "fetched": "2026-12-08T12:05:35.392Z"
+  "fetched": "2026-12-08T12:05:35.392Z",
+  "image": ""
  },
  {
   "id": "97d3a14d1b08",
@@ -2971,7 +3428,8 @@
   "tags": [
    "monde"
   ],
-  "fetched": "2026-12-08T12:05:35.392Z"
+  "fetched": "2026-12-08T12:05:35.392Z",
+  "image": "https://fastly.restofworld.org/uploads/2026/12/iStock-899221772-ai-modified-0254ea59-5038-49fb-be78-152c8b8e73ed-2-scaled.jpg?width=160&dpr=2&crop=1:1"
  },
  {
   "id": "104a14d804a0",
@@ -2984,7 +3442,8 @@
    "devops",
    "infra"
   ],
-  "fetched": "2026-12-08T12:05:35.392Z"
+  "fetched": "2026-12-08T12:05:35.392Z",
+  "image": "https://cdn.thenewstack.io/media/2026/12/cd75125c-bekeen-co-gbthzioybp8-unsplash-1024x768.png"
  },
  {
   "id": "81df4b47cf7a",
@@ -2997,7 +3456,8 @@
    "monde",
    "ia"
   ],
-  "fetched": "2026-12-08T12:05:35.392Z"
+  "fetched": "2026-12-08T12:05:35.392Z",
+  "image": "https://wp.technologyreview.com/wp-content/uploads/2026/12/ai-pills4a.jpg?resize=1200,600"
  },
  {
   "id": "1d0781313883",
@@ -3010,7 +3470,8 @@
    "monde",
    "ia"
   ],
-  "fetched": "2026-12-08T12:05:35.392Z"
+  "fetched": "2026-12-08T12:05:35.392Z",
+  "image": "https://wp.technologyreview.com/wp-content/uploads/2026/12/Redwires-SabreSat.jpg?resize=1200,600"
  },
  {
   "id": "ae0158dbda6e",
@@ -3023,7 +3484,8 @@
    "dev",
    "fr"
   ],
-  "fetched": "2026-12-08T11:36:38.489Z"
+  "fetched": "2026-12-08T11:36:38.489Z",
+  "image": "https://korben.info/chiffrement-post-quantique-nsa-ia-ml-kem/chiffrement-post-quantique-nsa-ia-ml-kem-1.png"
  },
  {
   "id": "ef38c688012f",
@@ -3036,7 +3498,8 @@
    "dev",
    "fr"
   ],
-  "fetched": "2026-12-08T11:36:38.489Z"
+  "fetched": "2026-12-08T11:36:38.489Z",
+  "image": "https://korben.info/wireshark-5-capture-processus/wireshark-5-capture-processus-1.png"
  },
  {
   "id": "97f4f216a0b0",
@@ -3048,7 +3511,8 @@
   "tags": [
    "data"
   ],
-  "fetched": "2026-12-08T12:05:35.392Z"
+  "fetched": "2026-12-08T12:05:35.392Z",
+  "image": "https://postgres-contrib.org/static/pgcontrib.png"
  },
  {
   "id": "06a27c97fa61",
@@ -3060,7 +3524,8 @@
   "tags": [
    "ia"
   ],
-  "fetched": "2026-12-08T11:36:38.489Z"
+  "fetched": "2026-12-08T11:36:38.489Z",
+  "image": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/asset/file/1981b450-83a5-402c-b39c-b1d957f3aec9/cognition-baseten-funding.png?t=1796360025"
  },
  {
   "id": "30360af5a778",
@@ -3073,7 +3538,8 @@
    "ia",
    "video"
   ],
-  "fetched": "2026-12-08T12:05:35.392Z"
+  "fetched": "2026-12-08T12:05:35.392Z",
+  "image": "https://i4.ytimg.com/vi/wyM8cSv85hk/hqdefault.jpg"
  },
  {
   "id": "df6f05af3d3a",
@@ -3085,7 +3551,8 @@
   "tags": [
    "ia"
   ],
-  "fetched": "2026-12-08T11:36:38.489Z"
+  "fetched": "2026-12-08T11:36:38.489Z",
+  "image": "https://i.ytimg.com/vi/wyM8cSv85hk/maxresdefault.jpg"
  },
  {
   "id": "d1c6a698a478",
@@ -3098,7 +3565,8 @@
    "ia",
    "podcast"
   ],
-  "fetched": "2026-12-08T12:05:35.392Z"
+  "fetched": "2026-12-08T12:05:35.392Z",
+  "image": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/asset/file/55150236-586b-4beb-805b-6294b6b1cde6/grok-bot-1-0-beehiiv-cover.jpg?t=1796358755"
  },
  {
   "id": "15d9ea2c62ef",
@@ -3111,7 +3579,8 @@
    "dev",
    "podcast"
   ],
-  "fetched": "2026-12-08T12:05:35.392Z"
+  "fetched": "2026-12-08T12:05:35.392Z",
+  "image": "https://static.audiomeans.fr/img/podcast/b0f6c0ee-41d3-4406-9d0c-7ef45174c4b8.jpg"
  },
  {
   "id": "8183ea7fff43",
@@ -3123,7 +3592,8 @@
   "tags": [
    "data"
   ],
-  "fetched": "2026-12-08T12:05:35.392Z"
+  "fetched": "2026-12-08T12:05:35.392Z",
+  "image": ""
  },
  {
   "id": "820bf7cea468",
@@ -3135,7 +3605,8 @@
   "tags": [
    "monde"
   ],
-  "fetched": "2026-12-08T12:05:35.392Z"
+  "fetched": "2026-12-08T12:05:35.392Z",
+  "image": "https://19thnews.org/wp-content/uploads/2026/12/washington_state_transgender_sports.jpg"
  },
  {
   "id": "dbb2285f26a4",
@@ -3147,7 +3618,8 @@
   "tags": [
    "ia"
   ],
-  "fetched": "2026-12-08T11:36:38.489Z"
+  "fetched": "2026-12-08T11:36:38.489Z",
+  "image": "https://huggingface.co/blog/assets/qwen4/thumbnail.png"
  },
  {
   "id": "6c7d117aaa8b",
@@ -3235,7 +3707,8 @@
   "tags": [
    "data"
   ],
-  "fetched": "2026-12-08T12:05:35.392Z"
+  "fetched": "2026-12-08T12:05:35.392Z",
+  "image": "https://www.data-bene.io/assets/images/cdl26-stand-cat-650w-m0G3ebGe.jpeg"
  },
  {
   "id": "f15f71e32aec",
@@ -3261,7 +3734,8 @@
    "ux",
    "video"
   ],
-  "fetched": "2026-12-08T12:05:35.392Z"
+  "fetched": "2026-12-08T12:05:35.392Z",
+  "image": "https://i2.ytimg.com/vi/qQ_wDmaFvOY/hqdefault.jpg"
  },
  {
   "id": "68374a5634e7",
@@ -3274,7 +3748,8 @@
    "data",
    "video"
   ],
-  "fetched": "2026-12-08T12:05:35.392Z"
+  "fetched": "2026-12-08T12:05:35.392Z",
+  "image": "https://i3.ytimg.com/vi/6Em2IoI8v6w/hqdefault.jpg"
  },
  {
   "id": "02d690b76231",
@@ -3287,7 +3762,8 @@
    "devops",
    "infra"
   ],
-  "fetched": "2026-12-08T12:05:35.392Z"
+  "fetched": "2026-12-08T12:05:35.392Z",
+  "image": "https://cdn.thenewstack.io/media/2026/12/37ca4f58-alina-mikhalchenko-kny77b7mawu-unsplash-1024x589.jpg"
  },
  {
   "id": "7d4fff8aad87",
@@ -3299,7 +3775,8 @@
   "tags": [
    "ux"
   ],
-  "fetched": "2026-12-08T12:05:35.392Z"
+  "fetched": "2026-12-08T12:05:35.392Z",
+  "image": "https://cdn-images-1.medium.com/max/1024/1*jlrdCvTgqlaD9IIzUs9Irw.png"
  },
  {
   "id": "fc09dbeac5e5",
@@ -3312,7 +3789,8 @@
    "devops",
    "infra"
   ],
-  "fetched": "2026-12-08T12:05:35.392Z"
+  "fetched": "2026-12-08T12:05:35.392Z",
+  "image": "https://cdn.thenewstack.io/media/2026/12/8145750a-ghariza-mahavira-jtzen_b5r2u-unsplash-1-1024x576.jpg"
  },
  {
   "id": "507ce3c342b9",
@@ -3325,7 +3803,8 @@
    "ia",
    "release"
   ],
-  "fetched": "2026-12-08T11:36:38.489Z"
+  "fetched": "2026-12-08T11:36:38.489Z",
+  "image": "https://avatars.githubusercontent.com/u/76263028?s=60&v=4"
  },
  {
   "id": "63a15405048f",
@@ -3363,7 +3842,8 @@
   "tags": [
    "ia"
   ],
-  "fetched": "2026-12-08T11:36:38.489Z"
+  "fetched": "2026-12-08T11:36:38.489Z",
+  "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/hero_light_1a_horizon_2784x1566.max-600x600.format-webp.webp"
  },
  {
   "id": "5e4d9aa6edb3",
@@ -3376,7 +3856,8 @@
    "devops",
    "infra"
   ],
-  "fetched": "2026-12-08T12:05:35.392Z"
+  "fetched": "2026-12-08T12:05:35.392Z",
+  "image": "https://cdn.thenewstack.io/media/2026/12/1a2fc7c8-thumbnail-29-1024x576.png"
  },
  {
   "id": "bad3309676b7",
@@ -3389,7 +3870,8 @@
    "devops",
    "infra"
   ],
-  "fetched": "2026-12-08T12:05:35.392Z"
+  "fetched": "2026-12-08T12:05:35.392Z",
+  "image": "https://cdn.thenewstack.io/media/2026/03/96089bb1-nvidia-nemotron-coalition-image-nvidia-gtc26-1024x576.png"
  },
  {
   "id": "8a663291f2a4",
@@ -3401,7 +3883,8 @@
   "tags": [
    "dev"
   ],
-  "fetched": "2026-12-08T11:36:38.489Z"
+  "fetched": "2026-12-08T11:36:38.489Z",
+  "image": "https://substackcdn.com/image/fetch/$s_!LTaV!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F54ffc450-435d-46ab-b037-491aa96b2864_1084x394.png"
  },
  {
   "id": "c7518fd02e02",
@@ -3414,7 +3897,8 @@
    "ux",
    "video"
   ],
-  "fetched": "2026-12-08T12:05:35.392Z"
+  "fetched": "2026-12-08T12:05:35.392Z",
+  "image": "https://i2.ytimg.com/vi/qm0_Rdf_UrU/hqdefault.jpg"
  },
  {
   "id": "37e2b0d2c2bf",
@@ -3426,7 +3910,8 @@
   "tags": [
    "ia"
   ],
-  "fetched": "2026-12-08T11:36:38.489Z"
+  "fetched": "2026-12-08T11:36:38.489Z",
+  "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/AI_Recap_November_hero.max-600x600.format-webp.webp"
  },
  {
   "id": "59a052aeb41c",
@@ -3439,7 +3924,8 @@
    "devops",
    "infra"
   ],
-  "fetched": "2026-12-08T12:05:35.392Z"
+  "fetched": "2026-12-08T12:05:35.392Z",
+  "image": "https://cdn.thenewstack.io/media/2026/12/888c9996-steve-a-johnson-nonkmcsq1ce-unsplash-1024x576.jpg"
  },
  {
   "id": "e8956e45bde1",
@@ -3451,7 +3937,8 @@
   "tags": [
    "data"
   ],
-  "fetched": "2026-12-08T12:05:35.392Z"
+  "fetched": "2026-12-08T12:05:35.392Z",
+  "image": "https://vyruss.org/blog/images/london2026_coldfront_hero.jpg"
  },
  {
   "id": "ed75e8a6399f",
@@ -3464,7 +3951,8 @@
    "devops",
    "infra"
   ],
-  "fetched": "2026-12-08T12:05:35.392Z"
+  "fetched": "2026-12-08T12:05:35.392Z",
+  "image": "https://cdn.thenewstack.io/media/2026/12/a9c7ea28-milad-fakurian-rpdxh2xl2-e-unsplash-1024x778.jpg"
  },
  {
   "id": "c794660dc50f",
@@ -3489,7 +3977,8 @@
    "devops",
    "infra"
   ],
-  "fetched": "2026-12-08T12:05:35.392Z"
+  "fetched": "2026-12-08T12:05:35.392Z",
+  "image": "https://cdn.thenewstack.io/media/2026/12/289e4b88-martin-martz-7elyu7jeewo-unsplash-1024x683.jpg"
  },
  {
   "id": "cf4c73d79350",
@@ -3513,7 +4002,8 @@
   "tags": [
    "ia"
   ],
-  "fetched": "2026-12-08T11:36:38.489Z"
+  "fetched": "2026-12-08T11:36:38.489Z",
+  "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Gemini_Holiday_Trends.max-600x600.format-webp.webp"
  },
  {
   "id": "67e1399c1f67",
@@ -3526,7 +4016,8 @@
    "monde",
    "ia"
   ],
-  "fetched": "2026-12-08T12:05:35.392Z"
+  "fetched": "2026-12-08T12:05:35.392Z",
+  "image": "https://wp.technologyreview.com/wp-content/uploads/2026/11/Mastercard-e-Brief-cover.png"
  },
  {
   "id": "9f8537e6809c",
@@ -3539,7 +4030,8 @@
    "monde",
    "ia"
   ],
-  "fetched": "2026-12-08T12:05:35.392Z"
+  "fetched": "2026-12-08T12:05:35.392Z",
+  "image": "https://wp.technologyreview.com/wp-content/uploads/2026/11/iStock-2242086687_c42369.jpg"
  },
  {
   "id": "515942f9a2e5",
@@ -3552,7 +4044,8 @@
    "dev",
    "fr"
   ],
-  "fetched": "2026-12-08T11:36:38.489Z"
+  "fetched": "2026-12-08T11:36:38.489Z",
+  "image": "https://korben.info/invisispeech-puce-dentaire-ia/invisispeech-puce-dentaire-ia-1.png"
  },
  {
   "id": "c0c167c7ebdd",
@@ -3565,7 +4058,8 @@
    "dev",
    "fr"
   ],
-  "fetched": "2026-12-08T11:36:38.489Z"
+  "fetched": "2026-12-08T11:36:38.489Z",
+  "image": "https://korben.info/peertube-v9/peertube-v9-1.png"
  },
  {
   "id": "7cb32a7224c7",
@@ -3578,7 +4072,8 @@
    "dev",
    "fr"
   ],
-  "fetched": "2026-12-08T11:36:38.489Z"
+  "fetched": "2026-12-08T11:36:38.489Z",
+  "image": "https://korben.info/operateur-phishing-infecte-son-propre-pc/operateur-phishing-infecte-son-propre-pc-1.png"
  },
  {
   "id": "68c196859e8f",
@@ -3591,7 +4086,8 @@
    "monde",
    "ia"
   ],
-  "fetched": "2026-12-08T12:05:35.392Z"
+  "fetched": "2026-12-08T12:05:35.392Z",
+  "image": "https://wp.technologyreview.com/wp-content/uploads/2026/05/Hatch_2.jpg?w=840"
  },
  {
   "id": "b09f2fc7cdc3",
@@ -3604,7 +4100,8 @@
    "dev",
    "fr"
   ],
-  "fetched": "2026-12-08T11:36:38.489Z"
+  "fetched": "2026-12-08T11:36:38.489Z",
+  "image": "https://korben.info/hakios-ios-android-poco/hakios-ios-android-poco-1.png"
  },
  {
   "id": "15c1a38c6984",
@@ -3629,7 +4126,8 @@
    "infra",
    "secu"
   ],
-  "fetched": "2026-12-08T11:36:38.489Z"
+  "fetched": "2026-12-08T11:36:38.489Z",
+  "image": "https://blog.cloudflare.com/_emdash/api/media/file/01M8XW5ACYZGC7G61ZND6QJ3T2.01M8XW5AWP5A00KPWV22ZYWQX8.png"
  },
  {
   "id": "0d0febdc19ae",
@@ -3642,7 +4140,8 @@
    "dev",
    "fr"
   ],
-  "fetched": "2026-12-08T11:36:38.489Z"
+  "fetched": "2026-12-08T11:36:38.489Z",
+  "image": "https://korben.info/guides-style-interface-wichary/guides-style-interface-wichary-1.png"
  },
  {
   "id": "ec02305e0a9f",
@@ -3667,7 +4166,8 @@
    "dev",
    "fr"
   ],
-  "fetched": "2026-12-08T11:36:38.489Z"
+  "fetched": "2026-12-08T11:36:38.489Z",
+  "image": "https://korben.info/brickstation-playstation-lego/brickstation-playstation-lego-1.jpg"
  },
  {
   "id": "bffaeb1110e1",
@@ -3716,7 +4216,8 @@
   "tags": [
    "monde"
   ],
-  "fetched": "2026-12-08T12:05:35.392Z"
+  "fetched": "2026-12-08T12:05:35.392Z",
+  "image": "https://fastly.restofworld.org/uploads/2026/01/illo_starlink2.jpg?width=160&dpr=2&crop=1:1"
  },
  {
   "id": "5772ed416fb2",
@@ -3741,7 +4242,8 @@
    "ia",
    "podcast"
   ],
-  "fetched": "2026-12-08T12:05:35.392Z"
+  "fetched": "2026-12-08T12:05:35.392Z",
+  "image": "https://img.transistorcdn.com/jVxNWCqorJM2e8v4NFu-w8VHfufsVTfxjfVUFsP0T2s/rs:fill:0:0:1/w:1400/h:1400/q:60/mb:500000/aHR0cHM6Ly9pbWct/dXBsb2FkLXByb2R1/Y3Rpb24udHJhbnNp/c3Rvci5mbS8yODZl/ODlhMTIyODQ1ZGVk/ZjdhY2Q5ZTk5ZjA1/NzMzYi5wbmc.jpg"
  },
  {
   "id": "ba30b91470c2",
@@ -3767,7 +4269,8 @@
    "dev",
    "fr"
   ],
-  "fetched": "2026-12-08T11:36:38.489Z"
+  "fetched": "2026-12-08T11:36:38.489Z",
+  "image": "https://korben.info/vous-venez-de-cliquer-sur-un-lien-de-phishing/vous-venez-de-cliquer-sur-un-lien-de-phishing-1.webp"
  },
  {
   "id": "be0c19c779e4",
@@ -3780,7 +4283,8 @@
    "ia",
    "video"
   ],
-  "fetched": "2026-12-08T12:05:35.392Z"
+  "fetched": "2026-12-08T12:05:35.392Z",
+  "image": "https://i3.ytimg.com/vi/rQktQuQajV0/hqdefault.jpg"
  },
  {
   "id": "b0abf3ba4ce7",
@@ -3792,7 +4296,8 @@
   "tags": [
    "data"
   ],
-  "fetched": "2026-12-08T12:05:35.392Z"
+  "fetched": "2026-12-08T12:05:35.392Z",
+  "image": "https://www.percona.com/wp-content/uploads/2026/12/wal_page_boundary.png"
  },
  {
   "id": "b7d9b82a0189",
@@ -3817,7 +4322,8 @@
    "dev",
    "fr"
   ],
-  "fetched": "2026-12-08T11:36:38.489Z"
+  "fetched": "2026-12-08T11:36:38.489Z",
+  "image": "https://korben.info/need-for-speed-se-natif/need-for-speed-se-natif-1.jpg"
  },
  {
   "id": "66a22631f353",
@@ -3841,7 +4347,8 @@
   "tags": [
    "ia"
   ],
-  "fetched": "2026-12-08T11:36:38.489Z"
+  "fetched": "2026-12-08T11:36:38.489Z",
+  "image": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/asset/file/d0b6b3b8-5315-420a-8a9d-2e7ca5dc0e21/image.png?t=1796277360"
  },
  {
   "id": "7cd0de0ebad3",
@@ -3853,7 +4360,8 @@
   "tags": [
    "data"
   ],
-  "fetched": "2026-12-08T12:05:35.392Z"
+  "fetched": "2026-12-08T12:05:35.392Z",
+  "image": "https://databaserookies.wordpress.com/wp-content/uploads/2026/12/image.png?w=1024"
  },
  {
   "id": "f1e3b90038dc",
@@ -3903,7 +4411,8 @@
   "tags": [
    "ia"
   ],
-  "fetched": "2026-12-08T11:36:38.489Z"
+  "fetched": "2026-12-08T11:36:38.489Z",
+  "image": "https://i.ytimg.com/vi/lOqm7UGEbwo/maxresdefault.jpg"
  },
  {
   "id": "253d5729746d",
@@ -3916,7 +4425,8 @@
    "ia",
    "podcast"
   ],
-  "fetched": "2026-12-08T12:05:35.392Z"
+  "fetched": "2026-12-08T12:05:35.392Z",
+  "image": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/asset/file/d4933544-aa8c-47f8-a092-ec3775a7abd9/podcast_artwork_20261021-241-xyrobd.jpg?t=1792609818"
  },
  {
   "id": "c7ec078bbe7c",
@@ -3929,7 +4439,8 @@
    "ia",
    "video"
   ],
-  "fetched": "2026-12-08T12:05:35.392Z"
+  "fetched": "2026-12-08T12:05:35.392Z",
+  "image": "https://i1.ytimg.com/vi/lOqm7UGEbwo/hqdefault.jpg"
  },
  {
   "id": "708d098abfcc",
@@ -3942,7 +4453,8 @@
    "ia",
    "release"
   ],
-  "fetched": "2026-12-08T11:36:38.489Z"
+  "fetched": "2026-12-08T11:36:38.489Z",
+  "image": "https://avatars.githubusercontent.com/u/76263028?s=60&v=4"
  },
  {
   "id": "87f55716a176",
@@ -4044,7 +4556,8 @@
    "dev",
    "video"
   ],
-  "fetched": "2026-12-08T12:05:35.392Z"
+  "fetched": "2026-12-08T12:05:35.392Z",
+  "image": "https://i1.ytimg.com/vi/XcwT_MiSE8w/hqdefault.jpg"
  },
  {
   "id": "0f0397f30093",
@@ -4106,7 +4619,8 @@
    "dev",
    "video"
   ],
-  "fetched": "2026-12-08T12:05:35.392Z"
+  "fetched": "2026-12-08T12:05:35.392Z",
+  "image": "https://i4.ytimg.com/vi/_uakNjlJ718/hqdefault.jpg"
  },
  {
   "id": "ed47d5ee052b",
@@ -4118,7 +4632,8 @@
   "tags": [
    "dev"
   ],
-  "fetched": "2026-12-08T11:36:38.489Z"
+  "fetched": "2026-12-08T11:36:38.489Z",
+  "image": "https://blog.github.com/media/blog/how-do-you-build-securely-when-ai-is-writing-more-of-the-code/image-1.png"
  },
  {
   "id": "3a585d075c6b",
@@ -4143,7 +4658,8 @@
   "tags": [
    "dev"
   ],
-  "fetched": "2026-12-08T11:36:38.489Z"
+  "fetched": "2026-12-08T11:36:38.489Z",
+  "image": "https://substackcdn.com/image/fetch/$s_!PDDS!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fa3e14da4-b493-4b54-b18d-0b618a4a59f4_1600x140.png"
  },
  {
   "id": "e9c364adfac0",
@@ -4156,7 +4672,8 @@
    "dev",
    "video"
   ],
-  "fetched": "2026-12-08T12:05:35.392Z"
+  "fetched": "2026-12-08T12:05:35.392Z",
+  "image": "https://i4.ytimg.com/vi/kNIPpllmFm4/hqdefault.jpg"
  },
  {
   "id": "1892b127ca8e",
@@ -4181,7 +4698,8 @@
    "ux",
    "video"
   ],
-  "fetched": "2026-12-08T12:05:35.392Z"
+  "fetched": "2026-12-08T12:05:35.392Z",
+  "image": "https://i3.ytimg.com/vi/RpEpbtfyyyk/hqdefault.jpg"
  },
  {
   "id": "acfdb7576219",
@@ -4218,7 +4736,8 @@
    "infra",
    "secu"
   ],
-  "fetched": "2026-12-08T11:36:38.489Z"
+  "fetched": "2026-12-08T11:36:38.489Z",
+  "image": "https://blog.cloudflare.com/_emdash/api/media/file/01M8T07BZPAN1QPARWKWTG1TWB.png"
  },
  {
   "id": "3295ccc79cfd",
@@ -4244,7 +4763,8 @@
    "dev",
    "fr"
   ],
-  "fetched": "2026-12-08T11:36:38.489Z"
+  "fetched": "2026-12-08T11:36:38.489Z",
+  "image": "https://korben.info/test-de-linsta360-toast-mini-cadre-photo-e-ink-et-cadeau-de-noel-impeccable/test-de-linsta360-toast-mini-cadre-photo-e-ink-et-cadeau-de-noel-impeccable-1.jpg"
  },
  {
   "id": "ee08c7fa08e9",
@@ -4258,7 +4778,22 @@
    "infra",
    "podcast"
   ],
-  "fetched": "2026-12-08T12:05:35.392Z"
+  "fetched": "2026-12-08T12:05:35.392Z",
+  "image": "https://media.rss.com/ship-it-weekly/ep_cover_20261202_034035_294b8f509e772f7d0127657c9de6fe32.jpg"
+ },
+ {
+  "id": "b80ebaee2cc1",
+  "source": "pod-syntax",
+  "title": "1060: You Can Build Literally Anything (Alchemy)",
+  "url": "https://syntax.fm/1060",
+  "date": "2026-12-02T12:00:00.000Z",
+  "summary": "Wes sits down with Sam Goodwin to dig into Alchemy, the Effect-powered, vertically integrated take on infrastructure as code (and a lot more). They discuss Durable Objects, keeping secrets away from agents, drowning in AI pull requests, CI bottlenecks, and expressing an entire company in code. Show Notes 00:00 Welcome to Syntax! 01:11 What Is Alchemy and Why Did You Create It? 03:20 Vertically…",
+  "tags": [
+   "dev",
+   "podcast"
+  ],
+  "image": "https://megaphone-images.spotifycdn.com/podcasts/eaff227c-e80e-11f1-b0b8-4bbfb18809c6/image/2f22bbb8a0819a63f6d57c96cf3e3f41.png?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress",
+  "fetched": "2026-12-08T12:29:34.491Z"
  },
  {
   "id": "9dacec0c9142",
@@ -4270,7 +4805,8 @@
   "tags": [
    "monde"
   ],
-  "fetched": "2026-12-08T12:05:35.392Z"
+  "fetched": "2026-12-08T12:05:35.392Z",
+  "image": "https://19thnews.org/wp-content/uploads/2026/12/texas-sb12_02.jpeg?w=745"
  },
  {
   "id": "60d1d8d594d9",
@@ -4283,7 +4819,8 @@
    "ia",
    "video"
   ],
-  "fetched": "2026-12-08T12:05:35.392Z"
+  "fetched": "2026-12-08T12:05:35.392Z",
+  "image": "https://i2.ytimg.com/vi/qDpU-JsDfz4/hqdefault.jpg"
  },
  {
   "id": "69dd3bd08770",
@@ -4296,7 +4833,8 @@
    "dev",
    "fr"
   ],
-  "fetched": "2026-12-08T11:36:38.489Z"
+  "fetched": "2026-12-08T11:36:38.489Z",
+  "image": "https://korben.info/webtoon-comix-cloudflare-dmca/webtoon-comix-cloudflare-dmca-1.png"
  },
  {
   "id": "97eeb16efc6f",
@@ -4321,7 +4859,8 @@
    "dev",
    "fr"
   ],
-  "fetched": "2026-12-08T11:36:38.489Z"
+  "fetched": "2026-12-08T11:36:38.489Z",
+  "image": "https://korben.info/metrolist-client-libre-youtube-music/metrolist-client-libre-youtube-music-1.png"
  },
  {
   "id": "2e27879e9fa0",
@@ -4335,7 +4874,8 @@
    "ia",
    "podcast"
   ],
-  "fetched": "2026-12-08T12:05:35.392Z"
+  "fetched": "2026-12-08T12:05:35.392Z",
+  "image": "https://static.audiomeans.fr/img/episode/1b699c01-ff2f-40f2-8deb-3d3596c57ff5.jpg"
  },
  {
   "id": "83215f95e817",
@@ -4348,7 +4888,8 @@
    "dev",
    "fr"
   ],
-  "fetched": "2026-12-08T11:36:38.489Z"
+  "fetched": "2026-12-08T11:36:38.489Z",
+  "image": "https://korben.info/advent-of-cve/advent-of-cve-1.png"
  },
  {
   "id": "cad6303c1344",
@@ -4361,7 +4902,8 @@
    "dev",
    "podcast"
   ],
-  "fetched": "2026-12-08T12:05:35.392Z"
+  "fetched": "2026-12-08T12:05:35.392Z",
+  "image": "https://static.audiomeans.fr/img/episode/63719b11-5d59-4a7f-9afa-4794a0fdb127.jpg"
  },
  {
   "id": "a7ba952ed867",
@@ -4385,7 +4927,8 @@
   "tags": [
    "ia"
   ],
-  "fetched": "2026-12-08T11:36:38.489Z"
+  "fetched": "2026-12-08T11:36:38.489Z",
+  "image": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/asset/file/dd73d675-6a10-4c04-a1b1-e7c6fe6dcfda/image.png?t=1796169532"
  },
  {
   "id": "d477ee79a8a9",
@@ -4510,7 +5053,8 @@
    "ia",
    "dev"
   ],
-  "fetched": "2026-12-08T11:36:38.489Z"
+  "fetched": "2026-12-08T11:36:38.489Z",
+  "image": "https://static.simonwillison.net/static/2026-12-01/CleanShot%202026-12-01%20at%204.48.18%20PM.png"
  },
  {
   "id": "0bfbc749e5de",
@@ -4535,7 +5079,8 @@
    "ia",
    "release"
   ],
-  "fetched": "2026-12-08T11:36:38.489Z"
+  "fetched": "2026-12-08T11:36:38.489Z",
+  "image": "https://avatars.githubusercontent.com/u/76263028?s=60&v=4"
  },
  {
   "id": "65d50cc0e29f",
@@ -4561,7 +5106,8 @@
    "ia",
    "podcast"
   ],
-  "fetched": "2026-12-08T12:05:35.392Z"
+  "fetched": "2026-12-08T12:05:35.392Z",
+  "image": "https://megaphone-images.spotifycdn.com/podcasts/18da3b2c-edc9-11f1-8704-cfd8714186f0/image/0c353cfe95642a2873e715bf12375578.png?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress"
  },
  {
   "id": "a72faa6ecb7a",
@@ -4586,7 +5132,8 @@
   "tags": [
    "ia"
   ],
-  "fetched": "2026-12-08T11:36:38.489Z"
+  "fetched": "2026-12-08T11:36:38.489Z",
+  "image": "https://i.ytimg.com/vi/RxhG9QCs7bI/maxresdefault.jpg"
  },
  {
   "id": "18d78ebd7362",
@@ -4599,7 +5146,8 @@
    "ia",
    "podcast"
   ],
-  "fetched": "2026-12-08T12:05:35.392Z"
+  "fetched": "2026-12-08T12:05:35.392Z",
+  "image": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/asset/file/d4933544-aa8c-47f8-a092-ec3775a7abd9/podcast_artwork_20261021-241-xyrobd.jpg?t=1792609818"
  },
  {
   "id": "3c17984f5ad8",
@@ -4612,7 +5160,8 @@
    "ia",
    "video"
   ],
-  "fetched": "2026-12-08T12:05:35.392Z"
+  "fetched": "2026-12-08T12:05:35.392Z",
+  "image": "https://i3.ytimg.com/vi/RxhG9QCs7bI/hqdefault.jpg"
  },
  {
   "id": "9facc2ff019b",
@@ -4651,7 +5200,8 @@
    "monde",
    "podcast"
   ],
-  "fetched": "2026-12-08T12:05:35.392Z"
+  "fetched": "2026-12-08T12:05:35.392Z",
+  "image": "https://www.omnycontent.com/d/programs/e73c998e-6e60-432f-8610-ae210140c5b1/065ccba0-56d8-4c76-8151-ae33005f6298/image.jpg?t=1772050851&size=Large"
  },
  {
   "id": "5568840391b0",
@@ -4675,7 +5225,8 @@
   "tags": [
    "ia"
   ],
-  "fetched": "2026-12-08T11:36:38.489Z"
+  "fetched": "2026-12-08T11:36:38.489Z",
+  "image": "https://lh3.googleusercontent.com/ekkQ6Btl85pQ3igeIjWSa4QxXw_zZDmP_UCzT1wPNQvevAb7eyrgl2BEeUK31HvN0ElX1H8kiDADcz26CslS_kvoa3t30JLB9fGhxL3eOk5wQ7pV3g=w528-h297-n-nu-rw-lo"
  },
  {
   "id": "574d73863e27",
@@ -4699,7 +5250,8 @@
   "tags": [
    "dev"
   ],
-  "fetched": "2026-12-08T11:36:38.489Z"
+  "fetched": "2026-12-08T11:36:38.489Z",
+  "image": "https://substackcdn.com/image/fetch/$s_!pkPA!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fc58eda10-fcf6-4831-b962-024934a09a03_1908x1004.png"
  },
  {
   "id": "84c55c0383d4",
@@ -4737,7 +5289,8 @@
    "dev",
    "fr"
   ],
-  "fetched": "2026-12-08T11:36:38.489Z"
+  "fetched": "2026-12-08T11:36:38.489Z",
+  "image": "https://korben.info/test-de-limprobable-coussin-chauffant-mellow-de-chez-duux/test-de-limprobable-coussin-chauffant-mellow-de-chez-duux-1.jpg"
  },
  {
   "id": "3ff6e53386f3",
@@ -4774,7 +5327,8 @@
   "tags": [
    "monde"
   ],
-  "fetched": "2026-12-08T12:05:35.392Z"
+  "fetched": "2026-12-08T12:05:35.392Z",
+  "image": "https://19thnews.org/wp-content/uploads/2026/11/he-save_03.jpg?w=1024"
  },
  {
   "id": "ef75d96edeaf",
@@ -4813,7 +5367,8 @@
    "dev",
    "fr"
   ],
-  "fetched": "2026-12-08T11:36:38.489Z"
+  "fetched": "2026-12-08T11:36:38.489Z",
+  "image": "https://korben.info/chine-export-robotique-actionneurs/chine-export-robotique-actionneurs-1.png"
  },
  {
   "id": "1d22f7bd4aef",
@@ -4826,7 +5381,8 @@
    "dev",
    "fr"
   ],
-  "fetched": "2026-12-08T11:36:38.489Z"
+  "fetched": "2026-12-08T11:36:38.489Z",
+  "image": "https://korben.info/application-korben-ios-android/application-korben-ios-android-1.png"
  },
  {
   "id": "73b76a95c20d",
@@ -4839,7 +5395,8 @@
    "dev",
    "fr"
   ],
-  "fetched": "2026-12-08T11:36:38.489Z"
+  "fetched": "2026-12-08T11:36:38.489Z",
+  "image": "https://korben.info/portal-2-code-source-fuite/portal-2-code-source-fuite-1.avif"
  },
  {
   "id": "cf1fa0741625",
@@ -4852,7 +5409,8 @@
    "dev",
    "fr"
   ],
-  "fetched": "2026-12-08T11:36:38.489Z"
+  "fetched": "2026-12-08T11:36:38.489Z",
+  "image": "https://korben.info/weight2shell-backdoor-poids-ia/weight2shell-backdoor-poids-ia-1.png"
  },
  {
   "id": "3c42095205e3",
@@ -4878,7 +5436,8 @@
    "dev",
    "fr"
   ],
-  "fetched": "2026-12-08T11:36:38.489Z"
+  "fetched": "2026-12-08T11:36:38.489Z",
+  "image": "https://korben.info/wsa-next-android-15-windows-11/wsa-next-android-15-windows-11-1.png"
  },
  {
   "id": "7bf28fedb3c0",
@@ -4891,7 +5450,8 @@
    "infra",
    "secu"
   ],
-  "fetched": "2026-12-08T11:36:38.489Z"
+  "fetched": "2026-12-08T11:36:38.489Z",
+  "image": "https://blog.cloudflare.com/_emdash/api/media/file/01M8QJ2BNEMDMP808PM28XP20T.01M8QJ2BY9QBVTW97FQN9CP9NG.webp"
  },
  {
   "id": "266dca0f2c56",
@@ -4904,7 +5464,8 @@
    "ia",
    "video"
   ],
-  "fetched": "2026-12-08T12:05:35.392Z"
+  "fetched": "2026-12-08T12:05:35.392Z",
+  "image": "https://i3.ytimg.com/vi/2fslBcnoSJc/hqdefault.jpg"
  },
  {
   "id": "6c1c45ac166e",
@@ -4917,7 +5478,8 @@
    "ia",
    "dev"
   ],
-  "fetched": "2026-12-08T11:36:38.489Z"
+  "fetched": "2026-12-08T11:36:38.489Z",
+  "image": "https://docs.datasette.io/en/latest/_images/many-to-many-table.webp"
  },
  {
   "id": "ee2403b86864",
@@ -4982,7 +5544,8 @@
    "ia",
    "release"
   ],
-  "fetched": "2026-12-08T11:36:38.489Z"
+  "fetched": "2026-12-08T11:36:38.489Z",
+  "image": "https://avatars.githubusercontent.com/u/76263028?s=60&v=4"
  },
  {
   "id": "e093bb0035b6",
@@ -5019,7 +5582,8 @@
    "ia",
    "video"
   ],
-  "fetched": "2026-12-08T12:05:35.392Z"
+  "fetched": "2026-12-08T12:05:35.392Z",
+  "image": "https://i3.ytimg.com/vi/jDa0PE8k-5o/hqdefault.jpg"
  },
  {
   "id": "188223b23386",
@@ -5045,7 +5609,8 @@
    "ia",
    "video"
   ],
-  "fetched": "2026-12-08T12:05:35.392Z"
+  "fetched": "2026-12-08T12:05:35.392Z",
+  "image": "https://i4.ytimg.com/vi/wxGF8K5Yk-0/hqdefault.jpg"
  },
  {
   "id": "edc3461d56c0",
@@ -5058,7 +5623,8 @@
    "dev",
    "video"
   ],
-  "fetched": "2026-12-08T12:05:35.392Z"
+  "fetched": "2026-12-08T12:05:35.392Z",
+  "image": "https://i2.ytimg.com/vi/Me_NU5PI8Vk/hqdefault.jpg"
  },
  {
   "id": "1896c9221e1d",
@@ -5071,7 +5637,8 @@
    "ia",
    "dev"
   ],
-  "fetched": "2026-12-08T11:36:38.489Z"
+  "fetched": "2026-12-08T11:36:38.489Z",
+  "image": "https://static.simonwillison.net/static/2026-11-30/image_crop_1896x888_w1896_q1.0.webp"
  },
  {
   "id": "72f9b3259b05",
@@ -5083,7 +5650,8 @@
   "tags": [
    "ia"
   ],
-  "fetched": "2026-12-08T11:36:38.489Z"
+  "fetched": "2026-12-08T11:36:38.489Z",
+  "image": "https://i.ytimg.com/vi/wxGF8K5Yk-0/maxresdefault.jpg"
  },
  {
   "id": "308aa07d79f2",
@@ -5096,7 +5664,8 @@
    "ia",
    "podcast"
   ],
-  "fetched": "2026-12-08T12:05:35.392Z"
+  "fetched": "2026-12-08T12:05:35.392Z",
+  "image": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/asset/file/d4933544-aa8c-47f8-a092-ec3775a7abd9/podcast_artwork_20261021-241-xyrobd.jpg?t=1792609818"
  },
  {
   "id": "626298eceea6",
@@ -5108,7 +5677,8 @@
   "tags": [
    "dev"
   ],
-  "fetched": "2026-12-08T11:36:38.489Z"
+  "fetched": "2026-12-08T11:36:38.489Z",
+  "image": "https://blog.github.com/wp-content/uploads/2026/11/mixing-benefit-critical-budget.png"
  },
  {
   "id": "8aca65860ea3",
@@ -5120,7 +5690,8 @@
   "tags": [
    "ia"
   ],
-  "fetched": "2026-12-08T11:36:38.489Z"
+  "fetched": "2026-12-08T11:36:38.489Z",
+  "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Varun_Antigravity_Hero_2784x156.max-600x600.format-webp.webp"
  },
  {
   "id": "94b76044eac0",
@@ -5133,7 +5704,8 @@
    "dev",
    "fr"
   ],
-  "fetched": "2026-12-08T11:36:38.489Z"
+  "fetched": "2026-12-08T11:36:38.489Z",
+  "image": "https://korben.info/debian-skin-windows-xp/debian-skin-windows-xp-1.webp"
  },
  {
   "id": "0b582cbbbc1e",
@@ -5146,7 +5718,8 @@
    "devops",
    "video"
   ],
-  "fetched": "2026-12-08T12:05:35.392Z"
+  "fetched": "2026-12-08T12:05:35.392Z",
+  "image": "https://i1.ytimg.com/vi/L6ZfR6PgeGk/hqdefault.jpg"
  },
  {
   "id": "93cf93685318",
@@ -5158,7 +5731,8 @@
   "tags": [
    "dev"
   ],
-  "fetched": "2026-12-08T11:36:38.489Z"
+  "fetched": "2026-12-08T11:36:38.489Z",
+  "image": "https://blog.github.com/wp-content/uploads/2026/11/pvr-adoption-over-time.png"
  },
  {
   "id": "e3218ac8708b",
@@ -5171,7 +5745,8 @@
    "dev",
    "video"
   ],
-  "fetched": "2026-12-08T12:05:35.392Z"
+  "fetched": "2026-12-08T12:05:35.392Z",
+  "image": "https://i4.ytimg.com/vi/wP6heQGrJOQ/hqdefault.jpg"
  },
  {
   "id": "7d9b2122caf5",
@@ -5195,7 +5770,8 @@
   "tags": [
    "ia"
   ],
-  "fetched": "2026-12-08T11:36:38.489Z"
+  "fetched": "2026-12-08T11:36:38.489Z",
+  "image": "https://beehiiv-images-production.s3.amazonaws.com/uploads/asset/file/1d37cc93-b320-4777-830d-3180560ed9a4/canva-feature3.png?t=1795800442"
  },
  {
   "id": "35b69391322d",
@@ -5207,7 +5783,8 @@
   "tags": [
    "ia"
   ],
-  "fetched": "2026-12-08T11:36:38.489Z"
+  "fetched": "2026-12-08T11:36:38.489Z",
+  "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Search_Control_social.max-600x600.format-webp.webp"
  },
  {
   "id": "fc5f805c35b9",
@@ -5219,7 +5796,8 @@
   "tags": [
    "ia"
   ],
-  "fetched": "2026-12-08T11:36:38.489Z"
+  "fetched": "2026-12-08T11:36:38.489Z",
+  "image": "https://substackcdn.com/image/youtube/w_728,c_limit/Ud4sQz-5TOk"
  },
  {
   "id": "39c5aa0c0843",
@@ -5244,7 +5822,8 @@
    "dev",
    "fr"
   ],
-  "fetched": "2026-12-08T11:36:38.489Z"
+  "fetched": "2026-12-08T11:36:38.489Z",
+  "image": "https://korben.info/jeux-dos-gog-mac-dosbox/jeux-dos-gog-mac-dosbox-1.jpg"
  },
  {
   "id": "c5092d402162",
@@ -5258,7 +5837,22 @@
    "infra",
    "podcast"
   ],
-  "fetched": "2026-12-08T12:05:35.392Z"
+  "fetched": "2026-12-08T12:05:35.392Z",
+  "image": "https://media.rss.com/ship-it-weekly/ep_cover_20261129_042553_6f4600181d42688f31314881355e50ba.jpg"
+ },
+ {
+  "id": "86b49b3e1b72",
+  "source": "pod-syntax",
+  "title": "1059: Google Cooked with Neon",
+  "url": "https://syntax.fm/1059",
+  "date": "2026-11-30T12:00:00.000Z",
+  "summary": "Scott, Wes, and CJ dig into Gemini 4 Neon and whether Google finally shipped an Opus-level model (the naming is still a mess). Plus Docker’s rebrand, Apple’s Depth Pro 2, Ladybird hitting alpha, Solid 2.0, OpenRouter’s provider prompt leaks, Inkling 2 Mini, GLM 5.4, and MAI Code 2. Show Notes 00:00 Welcome to Syntax! 00:36 Voxl and Screen Relay: Fast Remote Desktop in the Browser Darren…",
+  "tags": [
+   "dev",
+   "podcast"
+  ],
+  "image": "https://megaphone-images.spotifycdn.com/podcasts/876b5e5a-ea9e-11f1-8962-73605cfe108f/image/4353840f3deb8505d9e8e139cccbfd97.png?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress",
+  "fetched": "2026-12-08T12:29:34.491Z"
  },
  {
   "id": "3032eb2f1af8",
@@ -5282,7 +5876,8 @@
   "tags": [
    "monde"
   ],
-  "fetched": "2026-12-08T12:05:35.392Z"
+  "fetched": "2026-12-08T12:05:35.392Z",
+  "image": "https://fastly.restofworld.org/uploads/2026/11/sized_26102101_RestOfWorld_Mahjong_168.jpg?width=160&dpr=2&crop=1:1"
  },
  {
   "id": "9e58abd3e315",
@@ -5294,7 +5889,8 @@
   "tags": [
    "monde"
   ],
-  "fetched": "2026-12-08T12:05:35.392Z"
+  "fetched": "2026-12-08T12:05:35.392Z",
+  "image": "https://19thnews.org/wp-content/uploads/2026/11/ai-domestic_1.jpg?w=1024"
  },
  {
   "id": "195b686c3748",
@@ -5307,7 +5903,8 @@
    "front",
    "dev"
   ],
-  "fetched": "2026-12-08T11:36:38.489Z"
+  "fetched": "2026-12-08T11:36:38.489Z",
+  "image": "https://files.smashing.media/articles/desktop-wallpaper-calendars-december-2026/dec-26-home-sweet-gingerbread-home-preview.png"
  },
  {
   "id": "4b77dfcdd646",
@@ -5320,7 +5917,8 @@
    "dev",
    "fr"
   ],
-  "fetched": "2026-12-08T11:36:38.489Z"
+  "fetched": "2026-12-08T11:36:38.489Z",
+  "image": "https://korben.info/thermal-master-p3-lite-la-camera-thermique-pour-smartphone-qui-va-a-lessentiel/thermal-master-p3-lite-la-camera-thermique-pour-smartphone-qui-va-a-lessentiel-1.jpg"
  },
  {
   "id": "56ed04547c65",
@@ -5345,7 +5943,8 @@
    "dev",
    "fr"
   ],
-  "fetched": "2026-12-08T11:36:38.489Z"
+  "fetched": "2026-12-08T11:36:38.489Z",
+  "image": "https://korben.info/kapitsa-inference-llm-apple-silicon/kapitsa-inference-llm-apple-silicon-1.png"
  },
  {
   "id": "1ac87cf279ef",
@@ -5358,7 +5957,8 @@
    "dev",
    "fr"
   ],
-  "fetched": "2026-12-08T11:36:38.489Z"
+  "fetched": "2026-12-08T11:36:38.489Z",
+  "image": "https://korben.info/monsieur-cuisine-connect-bae-cuisine/monsieur-cuisine-connect-bae-cuisine-1.webp"
  },
  {
   "id": "61b579f136d3",
@@ -5486,7 +6086,8 @@
    "ia",
    "video"
   ],
-  "fetched": "2026-12-08T12:05:35.392Z"
+  "fetched": "2026-12-08T12:05:35.392Z",
+  "image": "https://i3.ytimg.com/vi/FE8To1gW1Jw/hqdefault.jpg"
  },
  {
   "id": "8b6b82f76dc9",
@@ -5499,7 +6100,8 @@
    "ia",
    "dev"
   ],
-  "fetched": "2026-12-08T11:36:38.489Z"
+  "fetched": "2026-12-08T11:36:38.489Z",
+  "image": "https://static.simonwillison.net/static/2026/kakapo-poster-neon.webp"
  },
  {
   "id": "3b2ce55403ab",
@@ -5512,7 +6114,8 @@
    "monde",
    "podcast"
   ],
-  "fetched": "2026-12-08T12:05:35.392Z"
+  "fetched": "2026-12-08T12:05:35.392Z",
+  "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/45217661/45217661-1772222138765-e61fdb631bd51.jpg"
  },
  {
   "id": "37421241e749",
@@ -5526,7 +6129,8 @@
    "infra",
    "podcast"
   ],
-  "fetched": "2026-12-08T12:05:35.392Z"
+  "fetched": "2026-12-08T12:05:35.392Z",
+  "image": "https://media.rss.com/ship-it-weekly/ep_cover_20261128_164124_d4b192734776f06546d3b96b14b0e003.jpg"
  },
  {
   "id": "03ae51522c06",
@@ -5539,7 +6143,8 @@
    "ia",
    "dev"
   ],
-  "fetched": "2026-12-08T11:36:38.489Z"
+  "fetched": "2026-12-08T11:36:38.489Z",
+  "image": "https://raw.githubusercontent.com/datasette/datasette-charts-pie/refs/heads/main/screenshots/pie.png"
  },
  {
   "id": "cbdbaeb245c2",
@@ -5553,7 +6158,8 @@
    "ia",
    "podcast"
   ],
-  "fetched": "2026-12-08T12:05:35.392Z"
+  "fetched": "2026-12-08T12:05:35.392Z",
+  "image": "https://static.audiomeans.fr/img/episode/2c3139fb-5a36-4089-bb09-12014c7010e1.jpg"
  },
  {
   "id": "b3f7b7858897",
@@ -5567,7 +6173,8 @@
    "infra",
    "podcast"
   ],
-  "fetched": "2026-12-08T12:05:35.392Z"
+  "fetched": "2026-12-08T12:05:35.392Z",
+  "image": "https://media.rss.com/ship-it-weekly/ep_cover_20261128_033854_6a36c547c76e5c5f85e93bdc6444d1d6.jpg"
  },
  {
   "id": "81d5f7e4acaf",
@@ -5592,7 +6199,8 @@
    "ia",
    "video"
   ],
-  "fetched": "2026-12-08T12:05:35.392Z"
+  "fetched": "2026-12-08T12:05:35.392Z",
+  "image": "https://i1.ytimg.com/vi/lCtMq8jegvo/hqdefault.jpg"
  },
  {
   "id": "60df473c175f",
@@ -5605,7 +6213,8 @@
    "ia",
    "dev"
   ],
-  "fetched": "2026-12-08T11:36:38.489Z"
+  "fetched": "2026-12-08T11:36:38.489Z",
+  "image": "https://static.simonwillison.net/static/cors-allow/2026/calendar-heatmap-demo.webp"
  },
  {
   "id": "8e49ed977203",
@@ -5630,7 +6239,8 @@
    "ia",
    "dev"
   ],
-  "fetched": "2026-12-08T11:36:38.489Z"
+  "fetched": "2026-12-08T11:36:38.489Z",
+  "image": "https://static.simonwillison.net/static/2026/datasette-charts-gallery.webp"
  },
  {
   "id": "dfb4c570b498",
@@ -5642,7 +6252,8 @@
   "tags": [
    "ia"
   ],
-  "fetched": "2026-12-08T11:36:38.489Z"
+  "fetched": "2026-12-08T11:36:38.489Z",
+  "image": "https://i.ytimg.com/vi/lCtMq8jegvo/maxresdefault.jpg"
  },
  {
   "id": "06aa5b081465",
@@ -5655,7 +6266,8 @@
    "ia",
    "podcast"
   ],
-  "fetched": "2026-12-08T12:05:35.392Z"
+  "fetched": "2026-12-08T12:05:35.392Z",
+  "image": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/asset/file/0215d0ff-181b-4f75-aef5-94cd873ea1b0/g2i-how-labs-buy-ai-data-podcast.jpg?t=1795817915"
  },
  {
   "id": "a73c11449620",
@@ -5680,7 +6292,8 @@
    "dev",
    "video"
   ],
-  "fetched": "2026-12-08T12:05:35.392Z"
+  "fetched": "2026-12-08T12:05:35.392Z",
+  "image": "https://i4.ytimg.com/vi/sPGzM3ktJVE/hqdefault.jpg"
  },
  {
   "id": "0007f1e7e55e",
@@ -5693,7 +6306,8 @@
    "dev",
    "video"
   ],
-  "fetched": "2026-12-08T12:05:35.392Z"
+  "fetched": "2026-12-08T12:05:35.392Z",
+  "image": "https://i2.ytimg.com/vi/a08FsiUbXqI/hqdefault.jpg"
  },
  {
   "id": "80dd7e084f06",
@@ -5706,7 +6320,8 @@
    "ia",
    "video"
   ],
-  "fetched": "2026-12-08T12:05:35.392Z"
+  "fetched": "2026-12-08T12:05:35.392Z",
+  "image": "https://i2.ytimg.com/vi/u6UYsl-KEoc/hqdefault.jpg"
  },
  {
   "id": "2d7f8b4f8454",
@@ -5730,7 +6345,8 @@
   "tags": [
    "ia"
   ],
-  "fetched": "2026-12-08T11:36:38.489Z"
+  "fetched": "2026-12-08T11:36:38.489Z",
+  "image": "https://i.ytimg.com/vi/qjPcaZf_plo/maxresdefault.jpg"
  },
  {
   "id": "9acdb04257b7",
@@ -5743,7 +6359,8 @@
    "ia",
    "podcast"
   ],
-  "fetched": "2026-12-08T12:05:35.392Z"
+  "fetched": "2026-12-08T12:05:35.392Z",
+  "image": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/asset/file/a8df01b2-299a-40ee-b051-ae5c45440978/image__19_.png?t=1795732954"
  },
  {
   "id": "48b2063c04e7",
@@ -5756,7 +6373,8 @@
    "ia",
    "video"
   ],
-  "fetched": "2026-12-08T12:05:35.392Z"
+  "fetched": "2026-12-08T12:05:35.392Z",
+  "image": "https://i2.ytimg.com/vi/qjPcaZf_plo/hqdefault.jpg"
  },
  {
   "id": "6880316c2bb2",
@@ -5769,7 +6387,8 @@
    "ux",
    "video"
   ],
-  "fetched": "2026-12-08T12:05:35.392Z"
+  "fetched": "2026-12-08T12:05:35.392Z",
+  "image": "https://i4.ytimg.com/vi/C7FYFL5tAK4/hqdefault.jpg"
  },
  {
   "id": "02a088434703",
@@ -5794,7 +6413,8 @@
    "ia",
    "podcast"
   ],
-  "fetched": "2026-12-08T12:05:35.392Z"
+  "fetched": "2026-12-08T12:05:35.392Z",
+  "image": "https://img.transistorcdn.com/Mefc_SaFfVSSZQCRS1_qN4WT1sgjGp-FvlDgwld98ZY/rs:fill:0:0:1/w:1400/h:1400/q:60/mb:500000/aHR0cHM6Ly9pbWct/dXBsb2FkLXByb2R1/Y3Rpb24udHJhbnNp/c3Rvci5mbS83YjQy/MGEzZjczMmRjYjli/NGUyYTdmODMzNzQ4/YjhmNS5wbmc.jpg"
  },
  {
   "id": "a3b23ed540e0",
@@ -5820,7 +6440,8 @@
    "ia",
    "video"
   ],
-  "fetched": "2026-12-08T12:05:35.392Z"
+  "fetched": "2026-12-08T12:05:35.392Z",
+  "image": "https://i3.ytimg.com/vi/vDDRbEOyEVc/hqdefault.jpg"
  },
  {
   "id": "8c83c7cba56c",
@@ -5833,7 +6454,8 @@
    "ia",
    "video"
   ],
-  "fetched": "2026-12-08T12:05:35.392Z"
+  "fetched": "2026-12-08T12:05:35.392Z",
+  "image": "https://i1.ytimg.com/vi/4HGQvNT8guw/hqdefault.jpg"
  },
  {
   "id": "52a6ed99a868",
@@ -5846,7 +6468,8 @@
    "ia",
    "video"
   ],
-  "fetched": "2026-12-08T12:05:35.392Z"
+  "fetched": "2026-12-08T12:05:35.392Z",
+  "image": "https://i3.ytimg.com/vi/nD1X9iYsHT4/hqdefault.jpg"
  },
  {
   "id": "366fc589a2f8",
@@ -5859,7 +6482,8 @@
    "ia",
    "video"
   ],
-  "fetched": "2026-12-08T12:05:35.392Z"
+  "fetched": "2026-12-08T12:05:35.392Z",
+  "image": "https://i4.ytimg.com/vi/cgveN7Hc8bE/hqdefault.jpg"
  },
  {
   "id": "c01600d41603",
@@ -5883,7 +6507,8 @@
   "tags": [
    "ia"
   ],
-  "fetched": "2026-12-08T11:36:38.489Z"
+  "fetched": "2026-12-08T11:36:38.489Z",
+  "image": "https://i.ytimg.com/vi/Qe9d9dWyED0/maxresdefault.jpg"
  },
  {
   "id": "6d65322fae13",
@@ -5896,7 +6521,8 @@
    "ia",
    "podcast"
   ],
-  "fetched": "2026-12-08T12:05:35.392Z"
+  "fetched": "2026-12-08T12:05:35.392Z",
+  "image": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/asset/file/70f849d6-78e8-4a4a-b114-e461f1542ea9/V06-podcast-cover.jpg?t=1795644047"
  },
  {
   "id": "0adede8d0779",
@@ -5909,7 +6535,8 @@
    "ia",
    "video"
   ],
-  "fetched": "2026-12-08T12:05:35.392Z"
+  "fetched": "2026-12-08T12:05:35.392Z",
+  "image": "https://i2.ytimg.com/vi/Qe9d9dWyED0/hqdefault.jpg"
  },
  {
   "id": "ff968f57161d",
@@ -5923,7 +6550,8 @@
    "infra",
    "podcast"
   ],
-  "fetched": "2026-12-08T12:05:35.392Z"
+  "fetched": "2026-12-08T12:05:35.392Z",
+  "image": "https://media.rss.com/ship-it-weekly/ep_cover_20261125_063307_3de0ec0f6c1d16e5cd7eec5b049f264a.jpg"
  },
  {
   "id": "8bc07deb0c8a",
@@ -5935,7 +6563,8 @@
   "tags": [
    "dev"
   ],
-  "fetched": "2026-12-08T11:36:38.489Z"
+  "fetched": "2026-12-08T11:36:38.489Z",
+  "image": "https://substackcdn.com/image/fetch/$s_!AlJu!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F8e3d3c6f-6a37-411e-aa1a-dfcefc979af3_1600x140.png"
  },
  {
   "id": "b3c86799eb4b",
@@ -5948,7 +6577,8 @@
    "dev",
    "video"
   ],
-  "fetched": "2026-12-08T12:05:35.392Z"
+  "fetched": "2026-12-08T12:05:35.392Z",
+  "image": "https://i3.ytimg.com/vi/Jatwf_XOncE/hqdefault.jpg"
  },
  {
   "id": "aebda1f4858d",
@@ -5960,7 +6590,8 @@
   "tags": [
    "dev"
   ],
-  "fetched": "2026-12-08T11:36:38.489Z"
+  "fetched": "2026-12-08T11:36:38.489Z",
+  "image": "https://i.ytimg.com/vi/FAjvVlHRfy8/hqdefault.jpg"
  },
  {
   "id": "722144225fec",
@@ -5985,7 +6616,8 @@
    "data",
    "video"
   ],
-  "fetched": "2026-12-08T12:05:35.392Z"
+  "fetched": "2026-12-08T12:05:35.392Z",
+  "image": "https://i4.ytimg.com/vi/GrcEH4lDE9I/hqdefault.jpg"
  },
  {
   "id": "04a02898d890",
@@ -5998,7 +6630,8 @@
    "infra",
    "secu"
   ],
-  "fetched": "2026-12-08T11:36:38.489Z"
+  "fetched": "2026-12-08T11:36:38.489Z",
+  "image": "https://blog.cloudflare.com/_emdash/api/media/file/01M87EH6J3AHBJGMX9NR8JGR2V.png"
  },
  {
   "id": "94091f25d4f4",
@@ -6011,7 +6644,8 @@
    "ia",
    "video"
   ],
-  "fetched": "2026-12-08T12:05:35.392Z"
+  "fetched": "2026-12-08T12:05:35.392Z",
+  "image": "https://i4.ytimg.com/vi/KaraiGjLJAQ/hqdefault.jpg"
  },
  {
   "id": "04faff4baea0",
@@ -6023,7 +6657,8 @@
   "tags": [
    "monde"
   ],
-  "fetched": "2026-12-08T12:05:35.392Z"
+  "fetched": "2026-12-08T12:05:35.392Z",
+  "image": "https://fastly.restofworld.org/uploads/2026/11/Africa-AI-Companions-2.jpg?width=160&dpr=2&crop=1:1"
  },
  {
   "id": "4516c1e54e67",
@@ -6036,7 +6671,8 @@
    "ia",
    "video"
   ],
-  "fetched": "2026-12-08T12:05:35.392Z"
+  "fetched": "2026-12-08T12:05:35.392Z",
+  "image": "https://i1.ytimg.com/vi/hwWlEuI359w/hqdefault.jpg"
  },
  {
   "id": "fe1c4d089bec",
@@ -6063,7 +6699,8 @@
    "ia",
    "podcast"
   ],
-  "fetched": "2026-12-08T12:05:35.392Z"
+  "fetched": "2026-12-08T12:05:35.392Z",
+  "image": "https://static.audiomeans.fr/img/episode/6d6aee40-c498-44d4-b3a2-01fcb23267df.jpg"
  },
  {
   "id": "6c3de62459f7",
@@ -6076,7 +6713,8 @@
    "ia",
    "video"
   ],
-  "fetched": "2026-12-08T12:05:35.392Z"
+  "fetched": "2026-12-08T12:05:35.392Z",
+  "image": "https://i1.ytimg.com/vi/DvQ08TWOCtM/hqdefault.jpg"
  },
  {
   "id": "09c5623a3d74",
@@ -6102,7 +6740,8 @@
    "dev",
    "podcast"
   ],
-  "fetched": "2026-12-08T12:05:35.392Z"
+  "fetched": "2026-12-08T12:05:35.392Z",
+  "image": "https://static.audiomeans.fr/img/episode/b72675b3-068b-4dd7-8f09-68b936c6be61.jpg"
  },
  {
   "id": "15aa96a95483",
@@ -6115,7 +6754,8 @@
    "ia",
    "release"
   ],
-  "fetched": "2026-12-08T11:36:38.489Z"
+  "fetched": "2026-12-08T11:36:38.489Z",
+  "image": "https://avatars.githubusercontent.com/u/76263028?s=60&v=4"
  },
  {
   "id": "d8d6777ecf09",
@@ -6166,7 +6806,8 @@
    "ia",
    "podcast"
   ],
-  "fetched": "2026-12-08T12:05:35.392Z"
+  "fetched": "2026-12-08T12:05:35.392Z",
+  "image": "https://megaphone-images.spotifycdn.com/podcasts/9294c3be-e83e-11f1-84c1-ffe7c3ba21de/image/db8b7aa9dda231a955de3558049f652b.png?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress"
  },
  {
   "id": "e1da16352396",
@@ -6178,7 +6819,8 @@
   "tags": [
    "dev"
   ],
-  "fetched": "2026-12-08T11:36:38.489Z"
+  "fetched": "2026-12-08T11:36:38.489Z",
+  "image": "https://substackcdn.com/image/fetch/$s_!nbv5!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F710bc15b-efad-4643-bb7d-fd4748f219ff_1672x941.png"
  },
  {
   "id": "61fe60924885",
@@ -6191,7 +6833,8 @@
    "dev",
    "video"
   ],
-  "fetched": "2026-12-08T12:05:35.392Z"
+  "fetched": "2026-12-08T12:05:35.392Z",
+  "image": "https://i2.ytimg.com/vi/i1IbHVstmH4/hqdefault.jpg"
  },
  {
   "id": "064cde63a438",
@@ -6216,7 +6859,8 @@
   "tags": [
    "ia"
   ],
-  "fetched": "2026-12-08T11:36:38.489Z"
+  "fetched": "2026-12-08T11:36:38.489Z",
+  "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Google_Gemini_1.max-600x600.format-webp.webp"
  },
  {
   "id": "e0139e1f7423",
@@ -6228,7 +6872,8 @@
   "tags": [
    "dev"
   ],
-  "fetched": "2026-12-08T11:36:38.489Z"
+  "fetched": "2026-12-08T11:36:38.489Z",
+  "image": "https://blog.github.com/wp-content/uploads/2026/11/Universe-4-4.jpg"
  },
  {
   "id": "21caf5978b45",
@@ -6241,7 +6886,8 @@
    "devops",
    "video"
   ],
-  "fetched": "2026-12-08T12:05:35.392Z"
+  "fetched": "2026-12-08T12:05:35.392Z",
+  "image": "https://i1.ytimg.com/vi/LSgHpOc_Yao/hqdefault.jpg"
  },
  {
   "id": "dd94f7af62fb",
@@ -6253,7 +6899,8 @@
   "tags": [
    "ia"
   ],
-  "fetched": "2026-12-08T11:36:38.489Z"
+  "fetched": "2026-12-08T11:36:38.489Z",
+  "image": "https://lh3.googleusercontent.com/CtAfS_JWygw2R9cuDNty3xd0S4WFRzVew1vtNDiPaN1ZOGa88hCwTiCLxtgCtpSFER2t3jFO-moRkPnQYPjXziNgMvKHVc0wkOkzBTdGRoOYL3Ld=w528-h297-n-nu-rw-lo"
  },
  {
   "id": "3c6728c1bfd1",
@@ -6289,7 +6936,8 @@
   "tags": [
    "monde"
   ],
-  "fetched": "2026-12-08T12:05:35.392Z"
+  "fetched": "2026-12-08T12:05:35.392Z",
+  "image": "https://19thnews.org/wp-content/uploads/2026/11/buffalo-youth-nation-project.jpg"
  },
  {
   "id": "1eeceaf4a374",
@@ -6363,7 +7011,8 @@
    "ia",
    "release"
   ],
-  "fetched": "2026-12-08T11:36:38.489Z"
+  "fetched": "2026-12-08T11:36:38.489Z",
+  "image": "https://avatars.githubusercontent.com/u/76263028?s=60&v=4"
  },
  {
   "id": "1d0c151fefed",
@@ -6388,7 +7037,8 @@
    "dev",
    "video"
   ],
-  "fetched": "2026-12-08T12:05:35.392Z"
+  "fetched": "2026-12-08T12:05:35.392Z",
+  "image": "https://i3.ytimg.com/vi/jP9yjEDlc4k/hqdefault.jpg"
  },
  {
   "id": "9a676d6f6582",
@@ -6401,7 +7051,8 @@
    "ux",
    "video"
   ],
-  "fetched": "2026-12-08T12:05:35.392Z"
+  "fetched": "2026-12-08T12:05:35.392Z",
+  "image": "https://i3.ytimg.com/vi/VeTx7Sn7sbw/hqdefault.jpg"
  },
  {
   "id": "c5903c8754bb",
@@ -6413,7 +7064,8 @@
   "tags": [
    "ia"
   ],
-  "fetched": "2026-12-08T11:36:38.489Z"
+  "fetched": "2026-12-08T11:36:38.489Z",
+  "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Blog_pContext_Drive_1118.max-600x600.format-webp.webp"
  },
  {
   "id": "2a0e689615f7",
@@ -6437,7 +7089,8 @@
   "tags": [
    "ia"
   ],
-  "fetched": "2026-12-08T11:36:38.489Z"
+  "fetched": "2026-12-08T11:36:38.489Z",
+  "image": "https://lh3.googleusercontent.com/jIoM2lo98EDqLMQjIaXBlXPmXgPbUPpM2GgtXcDsGekZBOPUY41IjBsnuZIhLac7MSOuRkklNBsp20a5M25oDz-xTIY0BIqoBxUqmmXvEHwlM3MJJw=w528-h297-n-nu-rw-lo"
  },
  {
   "id": "452141429dfc",
@@ -6450,7 +7103,8 @@
    "infra",
    "secu"
   ],
-  "fetched": "2026-12-08T11:36:38.489Z"
+  "fetched": "2026-12-08T11:36:38.489Z",
+  "image": "https://blog.cloudflare.com/_emdash/api/media/file/01M7XNSAD6F3PP947NHEMWKBFV.png"
  },
  {
   "id": "bad57c36bca8",
@@ -6462,7 +7116,8 @@
   "tags": [
    "monde"
   ],
-  "fetched": "2026-12-08T12:05:35.392Z"
+  "fetched": "2026-12-08T12:05:35.392Z",
+  "image": "https://19thnews.org/wp-content/uploads/2026/11/LGBTQ_2028_3.jpg?w=1024"
  },
  {
   "id": "6fbf55dab649",
@@ -6476,7 +7131,22 @@
    "infra",
    "podcast"
   ],
-  "fetched": "2026-12-08T12:05:35.392Z"
+  "fetched": "2026-12-08T12:05:35.392Z",
+  "image": "https://media.rss.com/ship-it-weekly/ep_cover_20261123_055813_31a9fc67b7e64cb552fac0c6de554d18.jpg"
+ },
+ {
+  "id": "bdeb13c628d9",
+  "source": "pod-syntax",
+  "title": "1057: Write Once, Deploy Everywhere",
+  "url": "https://syntax.fm/1057",
+  "date": "2026-11-23T12:00:00.000Z",
+  "summary": "Scott and CJ dig into Exact, Expo’s new Rust-based runtime that takes one codebase to web, iOS, macOS and Linux with no React Native involved, plus Bombadil’s property-based testing for web UIs. They also get into Claude Fable 5.2’s appetite for tokens, the hidden list of phrases your iPhone keyboard refuses to suggest, Safari’s Adaptive Dark Mode, an official AWS emulator, and more. Show Notes…",
+  "tags": [
+   "dev",
+   "podcast"
+  ],
+  "image": "https://megaphone-images.spotifycdn.com/podcasts/7fb0ab6e-e294-11f1-82ce-973d980e3931/image/1548fdd8629ce39d4a4e8677e7f485e4.png?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress",
+  "fetched": "2026-12-08T12:29:34.491Z"
  },
  {
   "id": "b1d0b321e18b",
@@ -6488,7 +7158,8 @@
   "tags": [
    "monde"
   ],
-  "fetched": "2026-12-08T12:05:35.392Z"
+  "fetched": "2026-12-08T12:05:35.392Z",
+  "image": "https://fastly.restofworld.org/uploads/2026/11/IBM-Green-card-3-scaled.jpg?width=160&dpr=2&crop=1:1"
  },
  {
   "id": "c39f36c56417",
@@ -6500,7 +7171,8 @@
   "tags": [
    "monde"
   ],
-  "fetched": "2026-12-08T12:05:35.392Z"
+  "fetched": "2026-12-08T12:05:35.392Z",
+  "image": "https://19thnews.org/wp-content/uploads/2026/11/abortion_2028.jpg?w=1024"
  },
  {
   "id": "412987389ea0",
@@ -6513,7 +7185,8 @@
    "ia",
    "video"
   ],
-  "fetched": "2026-12-08T12:05:35.392Z"
+  "fetched": "2026-12-08T12:05:35.392Z",
+  "image": "https://i2.ytimg.com/vi/IUcrxIM0K-Y/hqdefault.jpg"
  },
  {
   "id": "f8a4e02f4212",
@@ -6550,7 +7223,8 @@
    "ia",
    "video"
   ],
-  "fetched": "2026-12-08T12:05:35.392Z"
+  "fetched": "2026-12-08T12:05:35.392Z",
+  "image": "https://i2.ytimg.com/vi/1jPdehG3Hms/hqdefault.jpg"
  },
  {
   "id": "6fd4c32fe34a",
@@ -6575,7 +7249,8 @@
    "dev",
    "video"
   ],
-  "fetched": "2026-12-08T12:05:35.392Z"
+  "fetched": "2026-12-08T12:05:35.392Z",
+  "image": "https://i1.ytimg.com/vi/PpwLu8RfPvM/hqdefault.jpg"
  },
  {
   "id": "21a2ff09d7e7",
@@ -6588,7 +7263,8 @@
    "ia",
    "video"
   ],
-  "fetched": "2026-12-08T12:05:35.392Z"
+  "fetched": "2026-12-08T12:05:35.392Z",
+  "image": "https://i3.ytimg.com/vi/zqzk43bSdDI/hqdefault.jpg"
  },
  {
   "id": "de5cd1a6d51d",
@@ -6613,7 +7289,8 @@
    "monde",
    "podcast"
   ],
-  "fetched": "2026-12-08T12:05:35.392Z"
+  "fetched": "2026-12-08T12:05:35.392Z",
+  "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/45217661/45217661-1772222138765-e61fdb631bd51.jpg"
  },
  {
   "id": "218c9fa4ce1b",
@@ -6627,7 +7304,8 @@
    "ia",
    "podcast"
   ],
-  "fetched": "2026-12-08T12:05:35.392Z"
+  "fetched": "2026-12-08T12:05:35.392Z",
+  "image": "https://static.audiomeans.fr/img/episode/b21ef8df-f15a-4539-9186-0b37db172edc.jpg"
  },
  {
   "id": "7ce40af71312",
@@ -6640,7 +7318,8 @@
    "ia",
    "release"
   ],
-  "fetched": "2026-12-08T11:36:38.489Z"
+  "fetched": "2026-12-08T11:36:38.489Z",
+  "image": "https://avatars.githubusercontent.com/u/76263028?s=60&v=4"
  },
  {
   "id": "53a222836069",
@@ -6653,7 +7332,8 @@
    "infra",
    "secu"
   ],
-  "fetched": "2026-12-08T11:36:38.489Z"
+  "fetched": "2026-12-08T11:36:38.489Z",
+  "image": "https://blog.cloudflare.com/_emdash/api/media/file/01M7X91CB1DQF7DRZ96WG5VETW.png"
  },
  {
   "id": "9cc860f8d2c5",
@@ -6666,7 +7346,8 @@
    "infra",
    "secu"
   ],
-  "fetched": "2026-12-08T11:36:38.489Z"
+  "fetched": "2026-12-08T11:36:38.489Z",
+  "image": "https://blog.cloudflare.com/_emdash/api/media/file/01M7X76DTFTZ4PHVTH5XWJ37KT.png"
  },
  {
   "id": "1a4bdd1f6733",
@@ -6679,7 +7360,8 @@
    "dev",
    "video"
   ],
-  "fetched": "2026-12-08T12:05:35.392Z"
+  "fetched": "2026-12-08T12:05:35.392Z",
+  "image": "https://i3.ytimg.com/vi/rMaMe32qQkA/hqdefault.jpg"
  },
  {
   "id": "e2ef4ccd4600",
@@ -6692,7 +7374,8 @@
    "dev",
    "video"
   ],
-  "fetched": "2026-12-08T12:05:35.392Z"
+  "fetched": "2026-12-08T12:05:35.392Z",
+  "image": "https://i1.ytimg.com/vi/pAGwvAWV4bk/hqdefault.jpg"
  },
  {
   "id": "54efde07cb56",
@@ -6730,7 +7413,8 @@
    "dev",
    "video"
   ],
-  "fetched": "2026-12-08T12:05:35.392Z"
+  "fetched": "2026-12-08T12:05:35.392Z",
+  "image": "https://i4.ytimg.com/vi/7Jk8FFFqLW0/hqdefault.jpg"
  },
  {
   "id": "190c5812569b",
@@ -6742,7 +7426,8 @@
   "tags": [
    "monde"
   ],
-  "fetched": "2026-12-08T12:05:35.392Z"
+  "fetched": "2026-12-08T12:05:35.392Z",
+  "image": "https://19thnews.org/wp-content/uploads/2026/11/Lucia_Caminos_08.jpg?w=1024"
  },
  {
   "id": "8499b8206cda",
@@ -6756,7 +7441,8 @@
    "infra",
    "podcast"
   ],
-  "fetched": "2026-12-08T12:05:35.392Z"
+  "fetched": "2026-12-08T12:05:35.392Z",
+  "image": "https://media.rss.com/ship-it-weekly/ep_cover_20261120_193658_4fb075039416a9406fda91e2d19fdd65.jpg"
  },
  {
   "id": "3ea993db7e3c",
@@ -6805,7 +7491,8 @@
    "infra",
    "secu"
   ],
-  "fetched": "2026-12-08T11:36:38.489Z"
+  "fetched": "2026-12-08T11:36:38.489Z",
+  "image": "https://blog.cloudflare.com/_emdash/api/media/file/01M7V6N9XSHCT1GMC5KHVYE692.01M7V6NAA3FDH1YV1552W4P5P7.png"
  },
  {
   "id": "80d31a6dee29",
@@ -6878,7 +7565,8 @@
    "ia",
    "podcast"
   ],
-  "fetched": "2026-12-08T12:05:35.392Z"
+  "fetched": "2026-12-08T12:05:35.392Z",
+  "image": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/asset/file/fe10862d-756e-4b75-82e9-875d58b17db2/v2-thumbnail-cristina-1400x1400.png?t=1795131348"
  },
  {
   "id": "87271b7edf45",
@@ -6903,7 +7591,8 @@
    "ia",
    "release"
   ],
-  "fetched": "2026-12-08T11:36:38.489Z"
+  "fetched": "2026-12-08T11:36:38.489Z",
+  "image": "https://avatars.githubusercontent.com/u/76263028?s=60&v=4"
  },
  {
   "id": "61227606dad5",
@@ -6916,7 +7605,8 @@
    "ia",
    "video"
   ],
-  "fetched": "2026-12-08T12:05:35.392Z"
+  "fetched": "2026-12-08T12:05:35.392Z",
+  "image": "https://i4.ytimg.com/vi/sof3vW4mHTs/hqdefault.jpg"
  },
  {
   "id": "a6e0f58502c7",
@@ -6929,7 +7619,8 @@
    "ia",
    "video"
   ],
-  "fetched": "2026-12-08T12:05:35.392Z"
+  "fetched": "2026-12-08T12:05:35.392Z",
+  "image": "https://i1.ytimg.com/vi/x0VSm6IjcDQ/hqdefault.jpg"
  },
  {
   "id": "be21735e8b07",
@@ -6941,7 +7632,8 @@
   "tags": [
    "monde"
   ],
-  "fetched": "2026-12-08T12:05:35.392Z"
+  "fetched": "2026-12-08T12:05:35.392Z",
+  "image": "https://19thnews.org/wp-content/uploads/2026/11/southern_women_voters_02.jpg?w=740"
  },
  {
   "id": "bab16608d448",
@@ -6954,7 +7646,8 @@
    "ux",
    "video"
   ],
-  "fetched": "2026-12-08T12:05:35.392Z"
+  "fetched": "2026-12-08T12:05:35.392Z",
+  "image": "https://i2.ytimg.com/vi/M4j1DvT-wA8/hqdefault.jpg"
  },
  {
   "id": "57728669e048",
@@ -6966,7 +7659,8 @@
   "tags": [
    "ia"
   ],
-  "fetched": "2026-12-08T11:36:38.489Z"
+  "fetched": "2026-12-08T11:36:38.489Z",
+  "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Tool_retrieval_hero.max-600x600.format-webp.webp"
  },
  {
   "id": "a39c32c77234",
@@ -6979,7 +7673,8 @@
    "dev",
    "video"
   ],
-  "fetched": "2026-12-08T12:05:35.392Z"
+  "fetched": "2026-12-08T12:05:35.392Z",
+  "image": "https://i2.ytimg.com/vi/Qxor6jpfSiU/hqdefault.jpg"
  },
  {
   "id": "04da227b0cee",
@@ -6991,7 +7686,8 @@
   "tags": [
    "dev"
   ],
-  "fetched": "2026-12-08T11:36:38.489Z"
+  "fetched": "2026-12-08T11:36:38.489Z",
+  "image": "https://substackcdn.com/image/fetch/$s_!dsZM!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Ff9817f36-232c-412a-89cc-57b2691171ec_819x900.png"
  },
  {
   "id": "c3e7758a2373",
@@ -7003,7 +7699,8 @@
   "tags": [
    "ia"
   ],
-  "fetched": "2026-12-08T11:36:38.489Z"
+  "fetched": "2026-12-08T11:36:38.489Z",
+  "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Dialogues.max-600x600.format-webp.webp"
  },
  {
   "id": "6379438ab178",
@@ -7015,7 +7712,8 @@
   "tags": [
    "monde"
   ],
-  "fetched": "2026-12-08T12:05:35.392Z"
+  "fetched": "2026-12-08T12:05:35.392Z",
+  "image": "https://19thnews.org/wp-content/uploads/2026/11/electibility_2.jpg?w=1024"
  },
  {
   "id": "c7dfc2eda088",
@@ -7027,7 +7725,8 @@
   "tags": [
    "dev"
   ],
-  "fetched": "2026-12-08T11:36:38.489Z"
+  "fetched": "2026-12-08T11:36:38.489Z",
+  "image": "https://i.ytimg.com/vi/dcLy_Tq8LO4/hqdefault.jpg"
  },
  {
   "id": "f9730375d00b",
@@ -7040,7 +7739,8 @@
    "ia",
    "video"
   ],
-  "fetched": "2026-12-08T12:05:35.392Z"
+  "fetched": "2026-12-08T12:05:35.392Z",
+  "image": "https://i3.ytimg.com/vi/JDsFHmq9hlA/hqdefault.jpg"
  },
  {
   "id": "948bd5f16aa8",
@@ -7053,7 +7753,8 @@
    "infra",
    "secu"
   ],
-  "fetched": "2026-12-08T11:36:38.489Z"
+  "fetched": "2026-12-08T11:36:38.489Z",
+  "image": "https://blog.cloudflare.com/_emdash/api/media/file/01M7R61QF048WWQ6F9XZ3TXEG9.01M7R61R40AS8MPD7CDPFJVBQG.png"
  },
  {
   "id": "b2365444ebf0",
@@ -7065,7 +7766,8 @@
   "tags": [
    "monde"
   ],
-  "fetched": "2026-12-08T12:05:35.392Z"
+  "fetched": "2026-12-08T12:05:35.392Z",
+  "image": "https://fastly.restofworld.org/uploads/2026/11/GettyImages-2279457745.jpg?width=160&dpr=2&crop=1:1"
  },
  {
   "id": "103349f98498",
@@ -7078,7 +7780,8 @@
    "ia",
    "podcast"
   ],
-  "fetched": "2026-12-08T12:05:35.392Z"
+  "fetched": "2026-12-08T12:05:35.392Z",
+  "image": "https://img.transistorcdn.com/jIBLnMKZpEyROouteO2NIG4N8vj8lRFFsW_hQpwnmGk/rs:fill:0:0:1/w:1400/h:1400/q:60/mb:500000/aHR0cHM6Ly9pbWct/dXBsb2FkLXByb2R1/Y3Rpb24udHJhbnNp/c3Rvci5mbS8wZDg5/ZmYxZTIzNGM3MWNl/YWQ4MmE2ZDRkMTQ1/YjA5Ny5wbmc.jpg"
  },
  {
   "id": "c3ee2bc27e0c",
@@ -7104,7 +7807,8 @@
    "ia",
    "video"
   ],
-  "fetched": "2026-12-08T12:05:35.392Z"
+  "fetched": "2026-12-08T12:05:35.392Z",
+  "image": "https://i4.ytimg.com/vi/Cy7Wz6Z4TWU/hqdefault.jpg"
  },
  {
   "id": "6687f7be62c3",
@@ -7177,7 +7881,8 @@
    "infra",
    "secu"
   ],
-  "fetched": "2026-12-08T11:36:38.489Z"
+  "fetched": "2026-12-08T11:36:38.489Z",
+  "image": "https://blog.cloudflare.com/_emdash/api/media/file/01M7R8CJQT5KFR9NBMZB2FTDQ3.01M7R8CK3P86K910EXDKQFBE6N.png"
  },
  {
   "id": "0c3c8b23c6ca",
@@ -7214,7 +7919,8 @@
    "ia",
    "video"
   ],
-  "fetched": "2026-12-08T12:05:35.392Z"
+  "fetched": "2026-12-08T12:05:35.392Z",
+  "image": "https://i4.ytimg.com/vi/wX8nDtGIfYA/hqdefault.jpg"
  },
  {
   "id": "f689168723dc",
@@ -7262,7 +7968,8 @@
   "tags": [
    "dev"
   ],
-  "fetched": "2026-12-08T11:36:38.489Z"
+  "fetched": "2026-12-08T11:36:38.489Z",
+  "image": "https://substackcdn.com/image/fetch/$s_!jCup!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Ff3b0c36f-48f4-4d26-a750-244e2f6e2e66_1600x140.png"
  },
  {
   "id": "03ca256a4adf",
@@ -7274,7 +7981,8 @@
   "tags": [
    "ia"
   ],
-  "fetched": "2026-12-08T11:36:38.489Z"
+  "fetched": "2026-12-08T11:36:38.489Z",
+  "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Gemini_app_Android_social_share.max-600x600.format-webp.webp"
  },
  {
   "id": "76309eec4ed9",
@@ -7287,7 +7995,8 @@
    "devops",
    "video"
   ],
-  "fetched": "2026-12-08T12:05:35.392Z"
+  "fetched": "2026-12-08T12:05:35.392Z",
+  "image": "https://i1.ytimg.com/vi/dS4AFQkC2I4/hqdefault.jpg"
  },
  {
   "id": "07fd21f6853c",
@@ -7300,7 +8009,8 @@
    "infra",
    "secu"
   ],
-  "fetched": "2026-12-08T11:36:38.489Z"
+  "fetched": "2026-12-08T11:36:38.489Z",
+  "image": "https://blog.cloudflare.com/_emdash/api/media/file/01M7QEX0WPTPFDDEE77HAVYYGB.01M7QEX1A784VKSE3C9SPC0P30.png"
  },
  {
   "id": "9527ed40224f",
@@ -7312,7 +8022,8 @@
   "tags": [
    "monde"
   ],
-  "fetched": "2026-12-08T12:05:35.392Z"
+  "fetched": "2026-12-08T12:05:35.392Z",
+  "image": "https://19thnews.org/wp-content/uploads/2026/11/warhorse-marines_1.jpeg?w=1024"
  },
  {
   "id": "0f712fc927fb",
@@ -7326,7 +8037,22 @@
    "infra",
    "podcast"
   ],
-  "fetched": "2026-12-08T12:05:35.392Z"
+  "fetched": "2026-12-08T12:05:35.392Z",
+  "image": "https://media.rss.com/ship-it-weekly/ep_cover_20261118_035633_22ca5a9bfaad8369b19f58a1ba6809c0.jpg"
+ },
+ {
+  "id": "7fc05897a9c0",
+  "source": "pod-syntax",
+  "title": "1056: Convince us that Effect.ts is good",
+  "url": "https://syntax.fm/1056",
+  "date": "2026-11-18T12:00:00.000Z",
+  "summary": "Scott and Wes sit down with Michael Arnaldi to dig into Effect v4 and why guardrails matter now that AI agents are writing so much of our code. They discuss going zero dependencies, a 5x smaller bundle, FoldKit, Alchemy, Effect Cluster and workflows, and observability by default. Show Notes 00:00 Welcome to Syntax! Effect 01:00 What Does Effect Do That Makes It Different? 02:01 Discipline Doesn’t…",
+  "tags": [
+   "dev",
+   "podcast"
+  ],
+  "image": "https://megaphone-images.spotifycdn.com/podcasts/ca646ee2-d958-11f1-953f-177239b88607/image/2a0481cb58e8e779795d1ab7f2a495fe.png?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress",
+  "fetched": "2026-12-08T12:29:34.491Z"
  },
  {
   "id": "635f331628a9",
@@ -7338,7 +8064,8 @@
   "tags": [
    "monde"
   ],
-  "fetched": "2026-12-08T12:05:35.392Z"
+  "fetched": "2026-12-08T12:05:35.392Z",
+  "image": "https://19thnews.org/wp-content/uploads/2026/11/SNL_sister_2.jpeg?w=1024"
  },
  {
   "id": "e683d40fba10",
@@ -7400,7 +8127,8 @@
    "ia",
    "podcast"
   ],
-  "fetched": "2026-12-08T12:05:35.392Z"
+  "fetched": "2026-12-08T12:05:35.392Z",
+  "image": "https://static.audiomeans.fr/img/episode/85077b07-d66d-44bf-95e5-b5a84ef3be63.jpg"
  },
  {
   "id": "8b6ac2940fdc",
@@ -7425,7 +8153,8 @@
    "dev",
    "podcast"
   ],
-  "fetched": "2026-12-08T12:05:35.392Z"
+  "fetched": "2026-12-08T12:05:35.392Z",
+  "image": "https://static.audiomeans.fr/img/episode/e0dd617e-745a-45fe-a8bc-03a966619904.jpg"
  },
  {
   "id": "3bf45e379b81",
@@ -7498,7 +8227,8 @@
    "ia",
    "podcast"
   ],
-  "fetched": "2026-12-08T12:05:35.392Z"
+  "fetched": "2026-12-08T12:05:35.392Z",
+  "image": "https://megaphone-images.spotifycdn.com/podcasts/1e36a2ce-e2d2-11f1-967e-33d753412617/image/9c92d2e482e664947a84830a316838d7.jpg?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress"
  },
  {
   "id": "797d638b0571",
@@ -7511,7 +8241,8 @@
    "infra",
    "secu"
   ],
-  "fetched": "2026-12-08T11:36:38.489Z"
+  "fetched": "2026-12-08T11:36:38.489Z",
+  "image": "https://blog.cloudflare.com/_emdash/api/media/file/01M7NJ9YQG0JNP2HSE7YEGCHJB.png"
  },
  {
   "id": "f73f4dd962a9",
@@ -7523,7 +8254,8 @@
   "tags": [
    "dev"
   ],
-  "fetched": "2026-12-08T11:36:38.489Z"
+  "fetched": "2026-12-08T11:36:38.489Z",
+  "image": "https://blog.github.com/wp-content/uploads/2026/11/01-participating-projects.png"
  },
  {
   "id": "9e8f450509eb",
@@ -7535,7 +8267,8 @@
   "tags": [
    "dev"
   ],
-  "fetched": "2026-12-08T11:36:38.489Z"
+  "fetched": "2026-12-08T11:36:38.489Z",
+  "image": "https://blog.github.com/wp-content/uploads/2026/11/ahp-protocol-state.png"
  },
  {
   "id": "357d085ae06f",
@@ -7547,7 +8280,8 @@
   "tags": [
    "ia"
   ],
-  "fetched": "2026-12-08T11:36:38.489Z"
+  "fetched": "2026-12-08T11:36:38.489Z",
+  "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Hero_2784_x_1566.max-600x600.format-webp.webp"
  },
  {
   "id": "5bfa4c0336cd",
@@ -7560,7 +8294,8 @@
    "ia",
    "video"
   ],
-  "fetched": "2026-12-08T12:05:35.392Z"
+  "fetched": "2026-12-08T12:05:35.392Z",
+  "image": "https://i2.ytimg.com/vi/qbsb9DpdZ6s/hqdefault.jpg"
  },
  {
   "id": "32bc7f466c7e",
@@ -7573,7 +8308,8 @@
    "ia",
    "video"
   ],
-  "fetched": "2026-12-08T12:05:35.392Z"
+  "fetched": "2026-12-08T12:05:35.392Z",
+  "image": "https://i1.ytimg.com/vi/0IZcjWtWmDA/hqdefault.jpg"
  },
  {
   "id": "679c49958b4b",
@@ -7586,7 +8322,8 @@
    "data",
    "video"
   ],
-  "fetched": "2026-12-08T12:05:35.392Z"
+  "fetched": "2026-12-08T12:05:35.392Z",
+  "image": "https://i2.ytimg.com/vi/-RFqqK1QJZc/hqdefault.jpg"
  },
  {
   "id": "b21e4087a628",
@@ -7600,7 +8337,8 @@
    "dev",
    "video"
   ],
-  "fetched": "2026-12-08T12:05:35.392Z"
+  "fetched": "2026-12-08T12:05:35.392Z",
+  "image": "https://i1.ytimg.com/vi/D-NRC_wnJbc/hqdefault.jpg"
  },
  {
   "id": "6c265f6b8d49",
@@ -7612,7 +8350,8 @@
   "tags": [
    "dev"
   ],
-  "fetched": "2026-12-08T11:36:38.489Z"
+  "fetched": "2026-12-08T11:36:38.489Z",
+  "image": "https://substackcdn.com/image/fetch/$s_!k1yV!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F8fecea03-44c9-44ef-8f85-fc46e4e4f69a_910x1062.png"
  },
  {
   "id": "5499c3870b71",
@@ -7625,7 +8364,8 @@
    "dev",
    "video"
   ],
-  "fetched": "2026-12-08T12:05:35.392Z"
+  "fetched": "2026-12-08T12:05:35.392Z",
+  "image": "https://i4.ytimg.com/vi/c7k3ehM3oWI/hqdefault.jpg"
  },
  {
   "id": "66042cf0118a",
@@ -7638,7 +8378,8 @@
    "ia",
    "video"
   ],
-  "fetched": "2026-12-08T12:05:35.392Z"
+  "fetched": "2026-12-08T12:05:35.392Z",
+  "image": "https://i4.ytimg.com/vi/gl2U4fGTr6g/hqdefault.jpg"
  },
  {
   "id": "f5c061361b17",
@@ -7651,7 +8392,8 @@
    "front",
    "dev"
   ],
-  "fetched": "2026-12-08T11:36:38.489Z"
+  "fetched": "2026-12-08T11:36:38.489Z",
+  "image": "https://files.smashing.media/articles/ai-conf/ai-conf-powered-by.png"
  },
  {
   "id": "1672c8d6fa53",
@@ -7690,7 +8432,8 @@
    "ia",
    "podcast"
   ],
-  "fetched": "2026-12-08T12:05:35.392Z"
+  "fetched": "2026-12-08T12:05:35.392Z",
+  "image": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/asset/file/2b1be9b9-5d10-4409-a779-2d21b1a5620d/bfl-podcast-cover.jpg?t=1794863913"
  },
  {
   "id": "81339b16b8e8",
@@ -7703,7 +8446,8 @@
    "ia",
    "video"
   ],
-  "fetched": "2026-12-08T12:05:35.392Z"
+  "fetched": "2026-12-08T12:05:35.392Z",
+  "image": "https://i1.ytimg.com/vi/8cGfJOU3AlQ/hqdefault.jpg"
  },
  {
   "id": "2892f0a4e1dc",
@@ -7716,7 +8460,8 @@
    "dev",
    "video"
   ],
-  "fetched": "2026-12-08T12:05:35.392Z"
+  "fetched": "2026-12-08T12:05:35.392Z",
+  "image": "https://i2.ytimg.com/vi/ytmawkPTP24/hqdefault.jpg"
  },
  {
   "id": "717626b76ea0",
@@ -7728,7 +8473,8 @@
   "tags": [
    "ia"
   ],
-  "fetched": "2026-12-08T11:36:38.489Z"
+  "fetched": "2026-12-08T11:36:38.489Z",
+  "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Ask_Maps_November_herosocial.max-600x600.format-webp.webp"
  },
  {
   "id": "bb1032f7c486",
@@ -7740,7 +8486,8 @@
   "tags": [
    "dev"
   ],
-  "fetched": "2026-12-08T11:36:38.489Z"
+  "fetched": "2026-12-08T11:36:38.489Z",
+  "image": "https://substackcdn.com/image/fetch/$s_!PDDS!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fa3e14da4-b493-4b54-b18d-0b618a4a59f4_1600x140.png"
  },
  {
   "id": "c024020c408d",
@@ -7754,7 +8501,8 @@
    "infra",
    "podcast"
   ],
-  "fetched": "2026-12-08T12:05:35.392Z"
+  "fetched": "2026-12-08T12:05:35.392Z",
+  "image": "https://media.rss.com/ship-it-weekly/ep_cover_20261115_002647_02448191d8fdd52893c7429baa57816e.jpg"
  },
  {
   "id": "20e8852a9626",
@@ -7766,7 +8514,8 @@
   "tags": [
    "monde"
   ],
-  "fetched": "2026-12-08T12:05:35.392Z"
+  "fetched": "2026-12-08T12:05:35.392Z",
+  "image": "https://fastly.restofworld.org/uploads/2026/11/20261105_Mino-AI-Lab-29-scaled.jpg?width=160&dpr=2&crop=1:1"
  },
  {
   "id": "853b24ff0d6e",
@@ -7790,7 +8539,8 @@
   "tags": [
    "ia"
   ],
-  "fetched": "2026-12-08T11:36:38.489Z"
+  "fetched": "2026-12-08T11:36:38.489Z",
+  "image": "https://substack-post-media.s3.amazonaws.com/public/images/2a036907-4c1e-473b-8d82-20f2c777df5f_2912x1632.png"
  },
  {
   "id": "8479f47633fa",
@@ -7802,7 +8552,8 @@
   "tags": [
    "ia"
   ],
-  "fetched": "2026-12-08T11:36:38.489Z"
+  "fetched": "2026-12-08T11:36:38.489Z",
+  "image": "https://substack-post-media.s3.amazonaws.com/public/images/ecd978b1-9b6a-4a7d-9324-356397d10839_3182x1790.png"
  },
  {
   "id": "5bda020719c8",
@@ -7815,7 +8566,8 @@
    "monde",
    "podcast"
   ],
-  "fetched": "2026-12-08T12:05:35.392Z"
+  "fetched": "2026-12-08T12:05:35.392Z",
+  "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/45217661/45217661-1772222138765-e61fdb631bd51.jpg"
  },
  {
   "id": "3d1ff3383c40",
@@ -7828,7 +8580,8 @@
    "ia",
    "video"
   ],
-  "fetched": "2026-12-08T12:05:35.392Z"
+  "fetched": "2026-12-08T12:05:35.392Z",
+  "image": "https://i1.ytimg.com/vi/x7iwI6WfWS0/hqdefault.jpg"
  },
  {
   "id": "76962f5e09a0",
@@ -7841,7 +8594,8 @@
    "infra",
    "secu"
   ],
-  "fetched": "2026-12-08T11:36:38.489Z"
+  "fetched": "2026-12-08T11:36:38.489Z",
+  "image": "https://blog.cloudflare.com/_emdash/api/media/file/01M7B8M53647Q1KNRABY8VM2G7.png"
  },
  {
   "id": "de58dd928045",
@@ -7854,7 +8608,8 @@
    "infra",
    "secu"
   ],
-  "fetched": "2026-12-08T11:36:38.489Z"
+  "fetched": "2026-12-08T11:36:38.489Z",
+  "image": "https://blog.cloudflare.com/_emdash/api/media/file/01M7B3YN6VXD98D313GQ0MHPM2.png"
  },
  {
   "id": "66ac7640324a",
@@ -7891,7 +8646,8 @@
    "ia",
    "podcast"
   ],
-  "fetched": "2026-12-08T12:05:35.392Z"
+  "fetched": "2026-12-08T12:05:35.392Z",
+  "image": "https://img.transistorcdn.com/Z_yiD5zbawT4ibSILHrGMx5UfIVs1jh9nMexNizXXJI/rs:fill:0:0:1/w:1400/h:1400/q:60/mb:500000/aHR0cHM6Ly9pbWct/dXBsb2FkLXByb2R1/Y3Rpb24udHJhbnNp/c3Rvci5mbS9lZjFl/YWQ4ODZjMjcyNDc1/ZDExZjg2NjdlZGQy/MDBhMS5wbmc.jpg"
  },
  {
   "id": "958bef4751bf",
@@ -7903,7 +8659,8 @@
   "tags": [
    "monde"
   ],
-  "fetched": "2026-12-08T12:05:35.392Z"
+  "fetched": "2026-12-08T12:05:35.392Z",
+  "image": "https://fastly.restofworld.org/uploads/2026/11/GettyImages-2299248530.jpg?width=160&dpr=2&crop=1:1"
  },
  {
   "id": "1c51c03338d0",
@@ -7916,7 +8673,8 @@
    "infra",
    "secu"
   ],
-  "fetched": "2026-12-08T11:36:38.489Z"
+  "fetched": "2026-12-08T11:36:38.489Z",
+  "image": "https://blog.cloudflare.com/_emdash/api/media/file/01M79507GNA08VSCSPAXM0NCC3.png"
  },
  {
   "id": "91deec2161d8",
@@ -7929,7 +8687,8 @@
    "monde",
    "podcast"
   ],
-  "fetched": "2026-12-08T12:05:35.392Z"
+  "fetched": "2026-12-08T12:05:35.392Z",
+  "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/45217661/45217661-1772222138765-e61fdb631bd51.jpg"
  },
  {
   "id": "651501b04ae6",
@@ -7943,7 +8702,8 @@
    "infra",
    "podcast"
   ],
-  "fetched": "2026-12-08T12:05:35.392Z"
+  "fetched": "2026-12-08T12:05:35.392Z",
+  "image": "https://media.rss.com/ship-it-weekly/ep_cover_20261112_055957_047ab8b4f0be43d3aa3b39f9a439d15d.jpg"
  },
  {
   "id": "26498fde0610",
@@ -7969,7 +8729,8 @@
    "dev",
    "video"
   ],
-  "fetched": "2026-12-08T12:05:35.392Z"
+  "fetched": "2026-12-08T12:05:35.392Z",
+  "image": "https://i4.ytimg.com/vi/SOwUWPtXQ9I/hqdefault.jpg"
  },
  {
   "id": "dc013d0355c2",
@@ -7982,7 +8743,8 @@
    "monde",
    "video"
   ],
-  "fetched": "2026-12-08T12:05:35.392Z"
+  "fetched": "2026-12-08T12:05:35.392Z",
+  "image": "https://i1.ytimg.com/vi/x8csw1oU7nk/hqdefault.jpg"
  },
  {
   "id": "a88bddb17214",
@@ -8006,7 +8768,8 @@
   "tags": [
    "dev"
   ],
-  "fetched": "2026-12-08T11:36:38.489Z"
+  "fetched": "2026-12-08T11:36:38.489Z",
+  "image": "https://substackcdn.com/image/fetch/$s_!qBog!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F7cde86f6-c46b-4000-9c17-7754eab47daa_1330x1418.png"
  },
  {
   "id": "4bad5afe01a1",
@@ -8030,7 +8793,8 @@
   "tags": [
    "ia"
   ],
-  "fetched": "2026-12-08T11:36:38.489Z"
+  "fetched": "2026-12-08T11:36:38.489Z",
+  "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/HydrogenUI_socialshare.max-600x600.format-webp.webp"
  },
  {
   "id": "03ed5c424956",
@@ -8043,7 +8807,8 @@
    "dev",
    "video"
   ],
-  "fetched": "2026-12-08T12:05:35.392Z"
+  "fetched": "2026-12-08T12:05:35.392Z",
+  "image": "https://i4.ytimg.com/vi/kUBTjJehO34/hqdefault.jpg"
  },
  {
   "id": "88050485a8f0",
@@ -8056,7 +8821,8 @@
    "ia",
    "video"
   ],
-  "fetched": "2026-12-08T12:05:35.392Z"
+  "fetched": "2026-12-08T12:05:35.392Z",
+  "image": "https://i4.ytimg.com/vi/gPNiuyYirfw/hqdefault.jpg"
  },
  {
   "id": "37c5b562dc74",
@@ -8068,7 +8834,8 @@
   "tags": [
    "monde"
   ],
-  "fetched": "2026-12-08T12:05:35.392Z"
+  "fetched": "2026-12-08T12:05:35.392Z",
+  "image": "https://fastly.restofworld.org/uploads/2026/11/illo_ai_democracy_sketch.jpg?width=160&dpr=2&crop=1:1"
  },
  {
   "id": "8e5b57bdba2a",
@@ -8081,7 +8848,8 @@
    "front",
    "dev"
   ],
-  "fetched": "2026-12-08T11:36:38.489Z"
+  "fetched": "2026-12-08T11:36:38.489Z",
+  "image": "https://files.smashing.media/articles/should-you-add-au-audit-product-teams/ai-adoption-adjustment-effort.jpg"
  },
  {
   "id": "b8dcc0534df5",
@@ -8130,7 +8898,8 @@
   "tags": [
    "ia"
   ],
-  "fetched": "2026-12-08T11:36:38.489Z"
+  "fetched": "2026-12-08T11:36:38.489Z",
+  "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/labs_tabletop_blog_image_2784x1.max-600x600.format-webp.webp"
  },
  {
   "id": "5b916f1bea87",
@@ -8142,7 +8911,8 @@
   "tags": [
    "ia"
   ],
-  "fetched": "2026-12-08T11:36:38.489Z"
+  "fetched": "2026-12-08T11:36:38.489Z",
+  "image": "https://lh3.googleusercontent.com/VPOhADdGu1T7kK_gWBiGzyVawQbKCjpL3-B0L0wxpYCyr8cHxviYmo9Hghy4f1laeIo2YKwuz8E07TR9HWWk2b0EONi0uvju-8TDLHX6YWHG4dXe3w=w528-h297-n-nu-rw-lo"
  },
  {
   "id": "d8029d8e4141",
@@ -8155,7 +8925,8 @@
    "infra",
    "secu"
   ],
-  "fetched": "2026-12-08T11:36:38.489Z"
+  "fetched": "2026-12-08T11:36:38.489Z",
+  "image": "https://blog.cloudflare.com/_emdash/api/media/file/01M73MMXB6M86NA1F97GH7Q8TG.png"
  },
  {
   "id": "ac3e91afff0b",
@@ -8168,7 +8939,8 @@
    "ux",
    "video"
   ],
-  "fetched": "2026-12-08T12:05:35.392Z"
+  "fetched": "2026-12-08T12:05:35.392Z",
+  "image": "https://i1.ytimg.com/vi/4-u02pND4X8/hqdefault.jpg"
  },
  {
   "id": "4ee12b8e54d9",
@@ -8182,7 +8954,22 @@
    "infra",
    "podcast"
   ],
-  "fetched": "2026-12-08T12:05:35.392Z"
+  "fetched": "2026-12-08T12:05:35.392Z",
+  "image": "https://media.rss.com/ship-it-weekly/ep_cover_20261111_045411_a9f82997a67a710a27b0e54e4539bb43.jpg"
+ },
+ {
+  "id": "6c2b9e888886",
+  "source": "pod-syntax",
+  "title": "1055: What the hell is going on with GitHub?",
+  "url": "https://syntax.fm/1055",
+  "date": "2026-11-11T12:00:00.000Z",
+  "summary": "Scott and Wes sit down with GitHub’s Kyle Daigle to ask what the hell is going on with GitHub: the downtime, the agent traffic spike, and the infrastructure overhaul decoupling storage from compute. Plus Copilot Fusion’s cascade and critique modes, npm supply chain security, and whether pull requests are dead. Show Notes 00:00 Welcome to Syntax! 00:07 What the Hell Is Going On with GitHub? 01:42…",
+  "tags": [
+   "dev",
+   "podcast"
+  ],
+  "image": "https://megaphone-images.spotifycdn.com/podcasts/14678690-dd33-11f1-b943-2b9148b63cb2/image/11cd7d80e07c141ef03a708ee9c9e7cf.png?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress",
+  "fetched": "2026-12-08T12:29:34.491Z"
  },
  {
   "id": "7e65614cc89a",
@@ -8194,7 +8981,8 @@
   "tags": [
    "ia"
   ],
-  "fetched": "2026-12-08T11:36:38.489Z"
+  "fetched": "2026-12-08T11:36:38.489Z",
+  "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/esther_video_still.max-600x600.format-webp.webp"
  },
  {
   "id": "8e9cdfa3fbda",
@@ -8208,7 +8996,8 @@
    "ia",
    "podcast"
   ],
-  "fetched": "2026-12-08T12:05:35.392Z"
+  "fetched": "2026-12-08T12:05:35.392Z",
+  "image": "https://static.audiomeans.fr/img/episode/2a823d30-4f71-4fb8-85f5-2e2e32ae3d6a.jpg"
  },
  {
   "id": "b22522d14a17",
@@ -8233,7 +9022,8 @@
    "dev",
    "podcast"
   ],
-  "fetched": "2026-12-08T12:05:35.392Z"
+  "fetched": "2026-12-08T12:05:35.392Z",
+  "image": "https://static.audiomeans.fr/img/episode/70f6652d-6c46-4eb6-a40d-70666b7b38e8.jpg"
  },
  {
   "id": "d2296a64c0dc",
@@ -8258,7 +9048,8 @@
    "ux",
    "video"
   ],
-  "fetched": "2026-12-08T12:05:35.392Z"
+  "fetched": "2026-12-08T12:05:35.392Z",
+  "image": "https://i1.ytimg.com/vi/hPxrudx1iXg/hqdefault.jpg"
  },
  {
   "id": "d2378f701b6f",
@@ -8271,7 +9062,8 @@
    "ia",
    "podcast"
   ],
-  "fetched": "2026-12-08T12:05:35.392Z"
+  "fetched": "2026-12-08T12:05:35.392Z",
+  "image": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/asset/file/72f74036-6a64-4f53-bc2f-078d39681ed1/AEO-for-Founders-podcast.jpg?t=1794343351"
  },
  {
   "id": "ac5a661efbfd",
@@ -8283,7 +9075,8 @@
   "tags": [
    "ia"
   ],
-  "fetched": "2026-12-08T11:36:38.489Z"
+  "fetched": "2026-12-08T11:36:38.489Z",
+  "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Gemini_Intelligence_Signature27.max-600x600.format-webp.webp"
  },
  {
   "id": "9c1dd2df1be1",
@@ -8296,7 +9089,8 @@
    "dev",
    "video"
   ],
-  "fetched": "2026-12-08T12:05:35.392Z"
+  "fetched": "2026-12-08T12:05:35.392Z",
+  "image": "https://i2.ytimg.com/vi/1FurWDiK9A4/hqdefault.jpg"
  },
  {
   "id": "fd46662d8a36",
@@ -8309,7 +9103,8 @@
    "ia",
    "podcast"
   ],
-  "fetched": "2026-12-08T12:05:35.392Z"
+  "fetched": "2026-12-08T12:05:35.392Z",
+  "image": "https://megaphone-images.spotifycdn.com/podcasts/40e82f5e-dd1e-11f1-a32e-b33c3d6e1b8c/image/12adf07a98ee2433bc130d3b643c7745.jpg?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress"
  },
  {
   "id": "0b2e1c02de47",
@@ -8333,7 +9128,8 @@
   "tags": [
    "dev"
   ],
-  "fetched": "2026-12-08T11:36:38.489Z"
+  "fetched": "2026-12-08T11:36:38.489Z",
+  "image": "https://substackcdn.com/image/youtube/w_728,c_limit/OrXKvOjR-vI"
  },
  {
   "id": "17ca879d2db5",
@@ -8346,7 +9142,8 @@
    "data",
    "video"
   ],
-  "fetched": "2026-12-08T12:05:35.392Z"
+  "fetched": "2026-12-08T12:05:35.392Z",
+  "image": "https://i4.ytimg.com/vi/S6_HFMpz_Yk/hqdefault.jpg"
  },
  {
   "id": "c5fffc8a0cbd",
@@ -8358,7 +9155,8 @@
   "tags": [
    "ia"
   ],
-  "fetched": "2026-12-08T11:36:38.489Z"
+  "fetched": "2026-12-08T11:36:38.489Z",
+  "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Adobe_snippet_hero.max-600x600.format-webp.webp"
  },
  {
   "id": "155d33cae726",
@@ -8370,7 +9168,8 @@
   "tags": [
    "ia"
   ],
-  "fetched": "2026-12-08T11:36:38.489Z"
+  "fetched": "2026-12-08T11:36:38.489Z",
+  "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/social_share_NWQpgus.max-600x600.format-webp.webp"
  },
  {
   "id": "428ac4b42c0b",
@@ -8382,7 +9181,8 @@
   "tags": [
    "ia"
   ],
-  "fetched": "2026-12-08T11:36:38.489Z"
+  "fetched": "2026-12-08T11:36:38.489Z",
+  "image": "https://lh3.googleusercontent.com/hn6AiI6lYFo6chi1mL6uJ9nOW9UXfsAKnSyOApiie2urHNU2tmSPUmGn0hNfWyYLRcsWCGjCIrBZSCt1ihZmvW-LDJPfyolsr5w-yvzlknZVzmaH=w528-h297-n-nu-rw-lo"
  },
  {
   "id": "51d2fad24045",
@@ -8394,7 +9194,8 @@
   "tags": [
    "ia"
   ],
-  "fetched": "2026-12-08T11:36:38.489Z"
+  "fetched": "2026-12-08T11:36:38.489Z",
+  "image": "https://lh3.googleusercontent.com/ggsqfaBnOayx-i7z9Kj8AeZruz8BSo0N7tsnqwH8Z3REnHcDKBt-QSA3DR4UUM8lcwklWihSARoEN2AyQFhoRFGFlk2-0-xGuKt_rtGoFwpJg8LHVQ=w528-h297-n-nu-rw-lo"
  },
  {
   "id": "ad2999a10b7d",
@@ -8407,7 +9208,8 @@
    "ia",
    "video"
   ],
-  "fetched": "2026-12-08T12:05:35.392Z"
+  "fetched": "2026-12-08T12:05:35.392Z",
+  "image": "https://i3.ytimg.com/vi/vug73goPJaM/hqdefault.jpg"
  },
  {
   "id": "e49b1ec295f4",
@@ -8469,7 +9271,8 @@
    "dev",
    "video"
   ],
-  "fetched": "2026-12-08T12:05:35.392Z"
+  "fetched": "2026-12-08T12:05:35.392Z",
+  "image": "https://i1.ytimg.com/vi/pf5tXJZM1Rw/hqdefault.jpg"
  },
  {
   "id": "a98763b80c84",
@@ -8481,7 +9284,8 @@
   "tags": [
    "ia"
   ],
-  "fetched": "2026-12-08T11:36:38.489Z"
+  "fetched": "2026-12-08T11:36:38.489Z",
+  "image": "https://lh3.googleusercontent.com/F1CrVEYRb8lJOyyxGgcyow-Td1de-nkp7K8MZrhjrKPANJUc0EYB754Ninn-Yrppjdb54nolOWo6Rk8iDaRNuixWwLaEKc0K9ImGooxen9fj9IOh=w528-h297-n-nu-rw-lo"
  },
  {
   "id": "66dd7bfa4dc6",
@@ -8494,7 +9298,8 @@
    "ux",
    "video"
   ],
-  "fetched": "2026-12-08T12:05:35.392Z"
+  "fetched": "2026-12-08T12:05:35.392Z",
+  "image": "https://i3.ytimg.com/vi/fICQhx2K0oQ/hqdefault.jpg"
  },
  {
   "id": "5f6cc0396012",
@@ -8507,7 +9312,8 @@
    "ia",
    "podcast"
   ],
-  "fetched": "2026-12-08T12:05:35.392Z"
+  "fetched": "2026-12-08T12:05:35.392Z",
+  "image": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/asset/file/70687855-60ac-4c8e-b42b-2827dfb6b930/podcast-team-run-rate.jpg?t=1794242419"
  },
  {
   "id": "16486feec3f8",
@@ -8520,7 +9326,8 @@
    "devops",
    "video"
   ],
-  "fetched": "2026-12-08T12:05:35.392Z"
+  "fetched": "2026-12-08T12:05:35.392Z",
+  "image": "https://i1.ytimg.com/vi/8944biinHgE/hqdefault.jpg"
  },
  {
   "id": "50fa9e038664",
@@ -8533,7 +9340,8 @@
    "dev",
    "video"
   ],
-  "fetched": "2026-12-08T12:05:35.392Z"
+  "fetched": "2026-12-08T12:05:35.392Z",
+  "image": "https://i4.ytimg.com/vi/KMOyP_ArDMo/hqdefault.jpg"
  },
  {
   "id": "d079a8b6909b",
@@ -8546,7 +9354,8 @@
    "infra",
    "secu"
   ],
-  "fetched": "2026-12-08T11:36:38.489Z"
+  "fetched": "2026-12-08T11:36:38.489Z",
+  "image": "https://blog.cloudflare.com/_emdash/api/media/file/01M6SMAP95G344HRNFK6NRMGZN.png"
  },
  {
   "id": "7b1451fc786c",
@@ -8572,7 +9381,22 @@
    "infra",
    "podcast"
   ],
-  "fetched": "2026-12-08T12:05:35.392Z"
+  "fetched": "2026-12-08T12:05:35.392Z",
+  "image": "https://media.rss.com/ship-it-weekly/ep_cover_20261109_231732_fbd2a78a2f389a9f24885e4e6f4e8c38.jpg"
+ },
+ {
+  "id": "0a4a0fbd16fc",
+  "source": "pod-syntax",
+  "title": "1054: Reddit Closing it’s Doors",
+  "url": "https://syntax.fm/1054",
+  "date": "2026-11-09T12:00:00.000Z",
+  "summary": "Wes, Scott, and CJ are back with two weeks of news: Reddit is forcing everyone to log in, r/opensource bans anything AI, and CSS-Tricks is independent again. Plus Anomaly's Hex dictation app, Mitchell Hashimoto's Rex terminal, TanStack Redact, Cloudflare's TypeScript port to Rust, Vercel's Agent Desktop, the new touchscreen MacBook Pros, a flood of CVEs, and a certificate authority whose private…",
+  "tags": [
+   "dev",
+   "podcast"
+  ],
+  "image": "https://megaphone-images.spotifycdn.com/podcasts/7a73deb6-d865-11f1-917c-d3ee0aae3ad6/image/ff411d5078450abce4c1b4a0a4df815b.png?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress",
+  "fetched": "2026-12-08T12:29:34.491Z"
  },
  {
   "id": "25ea5b9e4ab0",
@@ -8584,7 +9408,8 @@
   "tags": [
    "monde"
   ],
-  "fetched": "2026-12-08T12:05:35.392Z"
+  "fetched": "2026-12-08T12:05:35.392Z",
+  "image": "https://fastly.restofworld.org/uploads/2026/10/Chinese-Silicon-Valley.jpg?width=160&dpr=2&crop=1:1"
  },
  {
   "id": "796a7f7ee338",
@@ -8609,7 +9434,8 @@
    "ia",
    "podcast"
   ],
-  "fetched": "2026-12-08T12:05:35.392Z"
+  "fetched": "2026-12-08T12:05:35.392Z",
+  "image": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/asset/file/dc6155e4-d68b-4a4f-a3b0-ffa9748c2676/Mihail_Eric_-_Podcast_Cover.jpg?t=1794171820"
  },
  {
   "id": "5806c3ef7bde",
@@ -8622,6 +9448,7 @@
    "dev",
    "video"
   ],
-  "fetched": "2026-12-08T12:05:35.392Z"
+  "fetched": "2026-12-08T12:05:35.392Z",
+  "image": "https://i3.ytimg.com/vi/Bxv1_Nk1k5o/hqdefault.jpg"
  }
 ]
