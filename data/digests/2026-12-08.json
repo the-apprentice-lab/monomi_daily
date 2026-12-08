@@ -1,20 +1,6 @@
 {
   "date": "2026-12-08",
   "intro": "Anthropic allège le prompt système de Claude Code, Google sort Nano Banana 3, et plusieurs pistes pour évaluer et encadrer les agents.",
-  "schemas": [
-    {
-      "title": "Copilot Fusion, à chaque tour",
-      "mermaid": "flowchart TD\n  A[\"Une étape de la tâche\"] --> B{\"Quel mode ?\"}\n  B --> C[\"Single\"]\n  B --> D[\"Cascade\"]\n  B --> E[\"Critique\"]\n  C --> F[\"Modèles choisis pour chaque rôle\"]\n  D --> F\n  E --> F"
-    },
-    {
-      "title": "Consigne ou contrôle ?",
-      "mermaid": "flowchart TD\n  A[\"Ne touche pas à ce fichier\"] --> B{\"Peut-on bloquer techniquement ?\"}\n  B -- oui --> C[\"Limiter accès, outils et actions\"]\n  C --> D[\"Vrai contrôle\"]\n  B -- non --> E[\"Noté : simple conseil\"]"
-    },
-    {
-      "title": "Limite de débit durable (Vercel Workflow)",
-      "mermaid": "sequenceDiagram\n  participant R as Exécution\n  participant L as Limite partagée\n  participant A as API externe\n  R->>L: Puis-je appeler ?\n  alt sous la limite\n    L-->>R: Oui\n    R->>A: Appel\n  else limite atteinte\n    L-->>R: Attends\n    Note over R: Suspendue, aucun calcul consommé\n  end"
-    }
-  ],
   "items": [
     {
       "title": "Anthropic a retiré plus de 80 % du prompt système de Claude Code sans baisse mesurable aux tests de code",
@@ -77,12 +63,109 @@
       "why": "Un point French Tech sur la livraison en deux heures."
     }
   ],
-  "script": "Bonjour. Nous sommes le mardi 8 décembre. On commence par les outils pour coder.\n\nAnthropic a retiré plus de quatre-vingts pour cent du prompt système de Claude Code, sans baisse mesurable sur les tests de code. L'entreprise invite les développeurs à regarder de près le code qu'ils ont ajouté autour de Claude, et à tester lesquelles de ces rustines servent encore. Je n'ai lu que le résumé de l'article, pas le détail de la méthode.\n\nClaude Code passe en version 2.1.339. Le modèle Haiku 5.5 arrive dans le choix des modèles sur Bedrock, Vertex et Foundry. La fonction Remote Control demande maintenant ton accord avant de s'activer par défaut. Le nouvel affichage dans VSCode devient celui des nouvelles installations. La version apporte aussi de nombreuses corrections, notamment sur la suppression des worktrees et sur les fins de ligne lors des modifications de fichiers. Elle annonce enfin la fin du contrôle de sécurité intégré au mode automatique pour les sessions directes ou passant par une passerelle. Si tu es dans ce cas, lis les notes de version.\n\nDu côté de GitHub, Copilot Fusion est disponible sur tous les plans Copilot. Le principe est simple. À chaque tour, le système choisit comment travailler et quels modèles utiliser. Une tâche d'une heure peut demander des centaines d'appels, et la plupart sont banals, comme lire un fichier ou lancer un test. GitHub affirme que son niveau le plus élevé arrive en tête d'un classement d'agents de code, pour environ un tiers du coût par tâche de Claude Code avec Opus 5.5 au maximum. Ce sont les chiffres de l'éditeur, à prendre comme tels.\n\nChez Google, Nano Banana 3 est le nouveau modèle d'image. D'après TechCrunch, il distingue mieux les objets, peut découper une image en calques et gère des retouches sur plusieurs tours.\n\nCohere publie Transcribe 2, des modèles qui transforment la parole en texte. Il y en a deux, un grand et un petit appelé Nano, tous deux à poids ouverts sous licence Apache 2.0. Ils gèrent quatorze langues, donnent l'horodatage de chaque mot et détectent la langue tout seuls. Tu peux les faire tourner sur ta machine ou passer par l'interface de Cohere.\n\nChez Vercel, le Workflow SDK ajoute des limites de débit durables, encore expérimentales. Tu définis par exemple soixante appels par minute pour une clé donnée. La limite est partagée par toutes les exécutions d'un même projet et d'un même environnement. Quand il faut attendre, l'exécution est suspendue et ne consomme pas de calcul.\n\nPassons aux agents, et à la façon de les vérifier. Google et Kaggle organisent un cours intensif de cinq jours sur l'évaluation, du 25 au 29 janvier. Il est gratuit et les inscriptions sont ouvertes. Il vise les personnes qui ont déjà mis un agent en service et veulent le mesurer de façon répétable. Chaque jour associe un document, un podcast, un exercice de code et une séance en direct.\n\nSur le même thème, une personne qui utilise des agents pour sa boutique explique que les évaluations sont son seul moyen de savoir si un agent s'est vraiment amélioré.\n\nUn autre article rappelle qu'écrire à un agent de ne pas toucher à un fichier reste une demande. Pour en faire un contrôle, l'auteur propose de limiter ce que l'agent peut techniquement faire : ses accès, ses outils, les actions possibles sans validation humaine. Ce qui ne peut pas être bloqué est noté comme un simple conseil. Il recommande aussi de faire écrire un plan à l'agent et de le relire avant la première ligne de code.\n\nPour finir, le consortium européen OpenEuroLLM sort son premier modèle de langage, Prelude 9B, qui compte neuf milliards de paramètres.\n\nCôté French Tech, Maddyness donne la parole à Hugo Mercier, cofondateur de l'agent IA Twin, qui annonce un bras de fer avec Meta. Le même média s'intéresse à Shopopop et à sa livraison en deux heures face aux géants de la logistique. Je n'ai lu que les titres.\n\nSi tu ne dois garder qu'une chose pour la suite, c'est l'inscription au cours sur l'évaluation. Bonne journée.",
   "themes": [
     "Outils pour coder",
+    "Modèles",
+    "Infrastructure",
     "Agents",
-    "Évaluation",
-    "Modèles ouverts",
     "French Tech"
+  ],
+  "sections": [
+    {
+      "title": "Anthropic coupe 80 % du prompt système de Claude Code",
+      "theme": "Outils pour coder",
+      "text": "Anthropic a retiré plus de quatre-vingts pour cent du prompt système de Claude Code, sans baisse mesurable sur les tests de code. L'entreprise invite les développeurs à regarder de près le code qu'ils ont ajouté autour de Claude, et à tester lesquelles de ces rustines servent encore. Je n'ai lu que le résumé de l'article, pas le détail de la méthode.",
+      "url": "https://thenewstack.io/anthropic-claude-harness-audit/",
+      "points": [
+        "Plus de 80 % retirés",
+        "Aucune baisse mesurable aux tests de code",
+        "À tester sur tes propres prompts"
+      ],
+      "say": "Anthropic a retiré plus de quatre-vingts pour cent du prompt système de Claude Code, sans baisse mesurable aux tests de code."
+    },
+    {
+      "title": "Claude Code 2.1.339 : ce qui change pour toi",
+      "theme": "Outils pour coder",
+      "text": "Claude Code passe en version 2.1.339. Le modèle Haiku 5.5 arrive dans le choix des modèles sur Bedrock, Vertex et Foundry. La fonction Remote Control demande maintenant ton accord avant de s'activer par défaut. Le nouvel affichage dans VSCode devient celui des nouvelles installations. La version apporte aussi de nombreuses corrections, notamment sur la suppression des worktrees et sur les fins de ligne lors des modifications de fichiers. Elle annonce enfin la fin du contrôle de sécurité intégré au mode automatique pour les sessions directes ou passant par une passerelle. Si tu es dans ce cas, lis les notes de version.",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.339",
+      "points": [
+        "Haiku 5.5 sur Bedrock, Vertex et Foundry",
+        "Remote Control demande ton accord",
+        "Nouvel affichage VSCode par défaut"
+      ],
+      "say": "Claude Code passe en version 2.1.339. Remote Control demande maintenant ton accord, et le nouvel affichage VSCode devient la norme."
+    },
+    {
+      "title": "Copilot Fusion change de modèle à chaque étape",
+      "theme": "Outils pour coder",
+      "text": "Du côté de GitHub, Copilot Fusion est disponible sur tous les plans Copilot. Le principe est simple. À chaque tour, le système choisit comment travailler et quels modèles utiliser. Une tâche d'une heure peut demander des centaines d'appels, et la plupart sont banals, comme lire un fichier ou lancer un test. GitHub affirme que son niveau le plus élevé arrive en tête d'un classement d'agents de code, pour environ un tiers du coût par tâche de Claude Code avec Opus 5.5 au maximum. Ce sont les chiffres de l'éditeur, à prendre comme tels.",
+      "url": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/",
+      "points": [
+        "Disponible sur tous les plans",
+        "Mode et modèles choisis à chaque tour",
+        "Un tiers du coût, selon GitHub"
+      ],
+      "say": "Chez GitHub, Copilot Fusion choisit à chaque tour sa façon de travailler et ses modèles.",
+      "schema": {
+        "title": "Copilot Fusion, à chaque tour",
+        "mermaid": "flowchart TD\n  A[\"Une étape de la tâche\"] --> B{\"Quel mode ?\"}\n  B --> C[\"Single\"]\n  B --> D[\"Cascade\"]\n  B --> E[\"Critique\"]\n  C --> F[\"Modèles choisis pour chaque rôle\"]\n  D --> F\n  E --> F"
+      }
+    },
+    {
+      "title": "Image et voix : Nano Banana 3 et Transcribe 2",
+      "theme": "Modèles",
+      "text": "Chez Google, Nano Banana 3 est le nouveau modèle d'image. D'après TechCrunch, il distingue mieux les objets, peut découper une image en calques et gère des retouches sur plusieurs tours.\n\nCohere publie Transcribe 2, des modèles qui transforment la parole en texte. Il y en a deux, un grand et un petit appelé Nano, tous deux à poids ouverts sous licence Apache 2.0. Ils gèrent quatorze langues, donnent l'horodatage de chaque mot et détectent la langue tout seuls. Tu peux les faire tourner sur ta machine ou passer par l'interface de Cohere.",
+      "url": "https://cohere.com/blog/transcribe-2",
+      "points": [
+        "Nano Banana 3 : retouches par calques",
+        "Transcribe 2 : 14 langues",
+        "Poids ouverts, licence Apache 2.0"
+      ],
+      "say": "Google sort Nano Banana 3 pour l'image. Cohere publie Transcribe 2, qui transcrit la parole en quatorze langues."
+    },
+    {
+      "title": "Respecter un quota d'API sans payer l'attente",
+      "theme": "Infrastructure",
+      "text": "Chez Vercel, le Workflow SDK ajoute des limites de débit durables, encore expérimentales. Tu définis par exemple soixante appels par minute pour une clé donnée. La limite est partagée par toutes les exécutions d'un même projet et d'un même environnement. Quand il faut attendre, l'exécution est suspendue et ne consomme pas de calcul.",
+      "url": "https://vercel.com/changelog/workflow-sdk-adds-durable-rate-limits",
+      "points": [
+        "Limites partagées par projet",
+        "Exécution suspendue pendant l'attente",
+        "Encore expérimental"
+      ],
+      "say": "Chez Vercel, les limites de débit durables suspendent l'exécution au lieu de consommer du calcul.",
+      "schema": {
+        "title": "Limite de débit durable (Vercel Workflow)",
+        "mermaid": "sequenceDiagram\n  participant R as Exécution\n  participant L as Limite partagée\n  participant A as API externe\n  R->>L: Puis-je appeler ?\n  alt sous la limite\n    L-->>R: Oui\n    R->>A: Appel\n  else limite atteinte\n    L-->>R: Attends\n    Note over R: Suspendue, aucun calcul consommé\n  end"
+      }
+    },
+    {
+      "title": "Agents : évaluer et encadrer pour de vrai",
+      "theme": "Agents",
+      "text": "Passons aux agents, et à la façon de les vérifier. Google et Kaggle organisent un cours intensif de cinq jours sur l'évaluation, du 25 au 29 janvier. Il est gratuit et les inscriptions sont ouvertes. Il vise les personnes qui ont déjà mis un agent en service et veulent le mesurer de façon répétable. Chaque jour associe un document, un podcast, un exercice de code et une séance en direct.\n\nSur le même thème, une personne qui utilise des agents pour sa boutique explique que les évaluations sont son seul moyen de savoir si un agent s'est vraiment amélioré.\n\nUn autre article rappelle qu'écrire à un agent de ne pas toucher à un fichier reste une demande. Pour en faire un contrôle, l'auteur propose de limiter ce que l'agent peut techniquement faire : ses accès, ses outils, les actions possibles sans validation humaine. Ce qui ne peut pas être bloqué est noté comme un simple conseil. Il recommande aussi de faire écrire un plan à l'agent et de le relire avant la première ligne de code.",
+      "url": "https://dev.to/ankush1982/your-agents-dont-touch-this-line-is-not-a-control-here-is-how-to-make-it-one-4n5",
+      "points": [
+        "Cours gratuit du 25 au 29 janvier",
+        "Les évals montrent les vrais progrès",
+        "Une consigne n'est pas un contrôle"
+      ],
+      "say": "Pour tes agents : un cours gratuit sur l'évaluation en janvier. Et rappelle-toi qu'une consigne n'est pas un contrôle.",
+      "schema": {
+        "title": "Consigne ou contrôle ?",
+        "mermaid": "flowchart TD\n  A[\"Ne touche pas à ce fichier\"] --> B{\"Peut-on bloquer techniquement ?\"}\n  B -- oui --> C[\"Limiter accès, outils et actions\"]\n  C --> D[\"Vrai contrôle\"]\n  B -- non --> E[\"Noté : simple conseil\"]"
+      }
+    },
+    {
+      "title": "Europe et French Tech",
+      "theme": "French Tech",
+      "text": "Pour finir, le consortium européen OpenEuroLLM sort son premier modèle de langage, Prelude 9B, qui compte neuf milliards de paramètres.\n\nCôté French Tech, Maddyness donne la parole à Hugo Mercier, cofondateur de l'agent IA Twin, qui annonce un bras de fer avec Meta. Le même média s'intéresse à Shopopop et à sa livraison en deux heures face aux géants de la logistique. Je n'ai lu que les titres.",
+      "url": "https://korben.info/openeurollm-prelude-9b.html",
+      "points": [
+        "Prelude 9B, modèle européen ouvert",
+        "Twin en bras de fer avec Meta",
+        "Shopopop livre en deux heures"
+      ],
+      "say": "Côté Europe, Prelude 9B compte neuf milliards de paramètres. Et en France, Twin engage un bras de fer avec Meta."
+    }
   ]
 }

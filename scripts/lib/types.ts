@@ -10,11 +10,11 @@ export type Article = {
 export type Health = Record<string, { ok: boolean; at: string; count: number; error?: string }>;
 export type DigestItem = { title: string; url: string; why: string };
 export type DigestSchema = { title: string; mermaid: string };
+export type DigestSection = { title: string; theme: string; text: string; url: string; points: string[]; say: string; schema?: DigestSchema };
 export type Digest = {
-  schemas?: DigestSchema[];
+  sections: DigestSection[];
   themes?: string[];
   date: string; // YYYY-MM-DD
   intro: string;
   items: DigestItem[];
-  script: string; // texte lu à voix haute
 };
