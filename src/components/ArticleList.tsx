@@ -39,13 +39,13 @@ export default function ArticleList({ articles, sources }: { articles: Article[]
       </div>
       <p className="sub">{shown.length} article{shown.length > 1 ? "s" : ""}</p>
       {shown.length === 0 && (
-        <div className="card empty">
+        <div className="empty">
           {articles.length === 0
             ? "Aucun article pour l'instant. Lance « npm run ingest » en local, ou attends le prochain passage de la GitHub Action."
             : "Rien ne correspond à ces filtres."}
         </div>
       )}
-      <div className="grid">
+      <div className="river">
         {shown.slice(0, count).map((a) => (
           <Story key={a.id} article={a} source={names[a.source] ?? a.source} />
         ))}

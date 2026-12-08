@@ -18,7 +18,7 @@ export default function Favorites({ articles, sources }: { articles: Article[]; 
         <button aria-pressed={!unread} onClick={() => setUnread(false)}>Tout</button>
         <button aria-pressed={unread} onClick={() => setUnread(true)}>Non lus</button>
       </div>
-      <div className="grid">{list.slice(0, count).map((a) => <Story key={a.id} article={a} source={names[a.source]} />)}</div>
+      <div className="river">{list.slice(0, count).map((a) => <Story key={a.id} article={a} source={names[a.source]} />)}</div>
       {list.length === 0 && <div className="card empty">Rien à afficher.</div>}
       {list.length > count && <button className="btn more" onClick={() => setCount(count + 24)}>Afficher plus</button>}
     </>
