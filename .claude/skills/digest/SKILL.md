@@ -12,5 +12,7 @@ description: Écrire le digest du matin de Monomi Daily à partir des articles d
    - `intro` : une phrase.
    - `items` : `{ title, url, why }` ; `why` dit en une phrase ce que ça change pour elle.
    - `script` : texte parlé de 3 à 5 minutes (500 à 800 mots), paragraphes séparés par une ligne vide. Phrases courtes, pas de liste, pas d'URL lue à voix haute, noms propres simples à prononcer. Commencer par le plus important de la journée, finir par une ligne sur ce qui vaut le détour ce week-end ou demain, seulement si c'est vrai.
+   - `schemas` (facultatif) : 1 à 3 schémas `{ title, steps }`, de 3 à 5 étapes courtes, tirés d'un article lu.
+   - Inclure au moins 2 articles French Tech (tag `french`) quand il y en a dans les dernières 24 h.
 5. Style : français naturel, sans tiret cadratin, sans annonce de plan ("trois choses à retenir"), sans adjectifs d'enthousiasme.
 6. `npm run lint` doit passer. Annoncer le fichier créé en une ligne.

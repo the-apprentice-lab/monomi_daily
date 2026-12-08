@@ -1,50 +1,33 @@
 "use client";
-import { useEffect, useMemo, useState } from "react";
+import { useMemo, useState } from "react";
 import Story from "@/components/Story";
+import { usePrefs } from "@/lib/prefs";
 import type { Article, Source } from "../../scripts/lib/types";
-
-const KEY = "monomi-daily.read.v1";
 
 export default function ArticleList({ articles, sources }: { articles: Article[]; sources: Source[] }) {
   const [q, setQ] = useState("");
-  const [tag, setTag] = useState("");
   const [src, setSrc] = useState("");
   const [days, setDays] = useState(2);
   const [hideRead, setHideRead] = useState(false);
   const [count, setCount] = useState(24);
-  const [read, setRead] = useState<Set<string>>(new Set());
-
-  useEffect(() => {
-    try { setRead(new Set(JSON.parse(localStorage.getItem(KEY) ?? "[]"))); } catch { /* stockage indisponible */ }
-  }, []);
-  const mark = (id: string) =>
-    setRead((prev) => {
-      const next = new Set(prev).add(id);
-      try { localStorage.setItem(KEY, JSON.stringify([...next])); } catch { /* ignoré */ }
-      return next;
-    });
+  const { read } = usePrefs();
 
   const names = useMemo(() => Object.fromEntries(sources.map((s) => [s.id, s.name])), [sources]);
-  const tags = useMemo(() => [...new Set(sources.flatMap((s) => s.tags))].sort(), [sources]);
 
   const shown = useMemo(() => {
     const limit = Date.now() - days * 86400000;
     const needle = q.trim().toLowerCase();
     return articles.filter((a) =>
       new Date(a.date).getTime() >= limit &&
-      (!tag || a.tags.includes(tag)) && (!src || a.source === src) &&
-      (!hideRead || !read.has(a.id)) &&
+      (!src || a.source === src) &&
+      (!hideRead || !read.includes(a.id)) &&
       (!needle || `${a.title} ${a.summary}`.toLowerCase().includes(needle)));
-  }, [articles, q, tag, src, days, hideRead, read]);
+  }, [articles, q, src, days, hideRead, read]);
 
   return (
     <>
       <div className="filters" role="search">
         <input type="search" placeholder="Chercher un mot" aria-label="Chercher" value={q} onChange={(e) => setQ(e.target.value)} />
-        <select aria-label="Thème" value={tag} onChange={(e) => setTag(e.target.value)}>
-          <option value="">Tous les thèmes</option>
-          {tags.map((t) => <option key={t}>{t}</option>)}
-        </select>
         <select aria-label="Source" value={src} onChange={(e) => setSrc(e.target.value)}>
           <option value="">Toutes les sources</option>
           {sources.filter((s) => s.feed).map((s) => <option key={s.id} value={s.id}>{s.name}</option>)}
@@ -64,7 +47,7 @@ export default function ArticleList({ articles, sources }: { articles: Article[]
       )}
       <div className="grid">
         {shown.slice(0, count).map((a) => (
-          <Story key={a.id} article={a} source={names[a.source] ?? a.source} read={read.has(a.id)} onOpen={() => mark(a.id)} />
+          <Story key={a.id} article={a} source={names[a.source] ?? a.source} />
         ))}
       </div>
       {shown.length > count && <button className="btn more" onClick={() => setCount(count + 24)}>Afficher plus</button>}

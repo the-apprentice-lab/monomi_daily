@@ -1,6 +1,6 @@
 export type Source = {
   id: string; name: string; site: string; feed?: string;
-  tags: string[]; lang: "fr" | "en"; note?: string;
+  tags: string[]; lang: "fr" | "en"; note?: string; fav?: boolean;
 };
 export type Article = {
   id: string; source: string; title: string; url: string;
@@ -9,7 +9,9 @@ export type Article = {
 };
 export type Health = Record<string, { ok: boolean; at: string; count: number; error?: string }>;
 export type DigestItem = { title: string; url: string; why: string };
+export type DigestSchema = { title: string; steps: string[] };
 export type Digest = {
+  schemas?: DigestSchema[];
   date: string; // YYYY-MM-DD
   intro: string;
   items: DigestItem[];

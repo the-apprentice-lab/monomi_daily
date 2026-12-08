@@ -1,5 +1,7 @@
 import Link from "next/link";
-import { digestDates } from "@/lib/data";
+import HotTopics from "@/components/HotTopics";
+import { articles, digestDates, isMedia } from "@/lib/data";
+import { hotTopics } from "@/lib/hot";
 
 export default function DigestIndex() {
   const dates = digestDates();
@@ -17,6 +19,7 @@ export default function DigestIndex() {
           <div className="card">{new Date(d + "T12:00:00").toLocaleDateString("fr-FR", { weekday: "long", day: "numeric", month: "long", year: "numeric" })}</div>
         </Link>
       ))}
+      <HotTopics topics={hotTopics(articles.filter((a) => !isMedia(a.tags)))} />
     </main>
   );
 }

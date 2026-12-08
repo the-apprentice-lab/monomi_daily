@@ -18,6 +18,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
             <Link href="/" className="brand">物見 <b>Monomi Daily</b></Link>
             <nav aria-label="Navigation">
               <Link href="/">Articles</Link>
+              <Link href="/favoris">Favoris</Link>
               <Link href="/digest">Digest</Link>
               <Link href="/ecouter">À écouter</Link>
               <Link href="/sources">Sources</Link>

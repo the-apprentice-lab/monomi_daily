@@ -1,6 +1,7 @@
 export const TOPICS = [
   ["ia", "Intelligence artificielle"],
   ["dev", "Développement"],
+  ["french", "French Tech"],
   ["monde", "La tech et le monde"],
   ["ux", "UX"],
   ["devops", "DevOps"],

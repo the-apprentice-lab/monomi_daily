@@ -1,6 +1,10 @@
 {
   "date": "2026-12-08",
   "intro": "Une nouvelle version de Claude Code, des modèles de transcription ouverts et plusieurs pistes pour évaluer et encadrer les agents.",
+  "schemas": [
+    { "title": "Copilot Fusion, à chaque tour", "steps": ["Une étape de la tâche", "Choix du mode : Single, Cascade ou Critique", "Choix des modèles pour chaque rôle"] },
+    { "title": "Passer d'une consigne à un contrôle", "steps": ["Limiter ce que l'agent peut faire", "Justifier chaque risque accepté", "Relire le plan avant le code", "Noter les leçons à chaque correction"] }
+  ],
   "items": [
     { "title": "Claude Code 2.1.339", "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.339", "why": "Remote Control demande désormais avant de s'activer, et le nouvel affichage VSCode devient celui des nouvelles installations." },
     { "title": "Copilot Fusion disponible sur tous les plans Copilot", "url": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/", "why": "Un exemple concret de routage : le modèle change selon la difficulté de chaque étape." },

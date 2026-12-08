@@ -28,6 +28,11 @@ export function stripHtml(s: string): string {
     .replace(/<style[\s\S]*?<\/style>/gi, " ")
     .replace(/<[^>]+>/g, " ")
     .replace(/&nbsp;/g, " ")
+    .replace(/&amp;#/g, "&#")
+    .replace(/&#(x?)([0-9a-f]+);/gi, (m, hex, code) => {
+      const n = parseInt(code, hex ? 16 : 10);
+      return n > 0 && n <= 0x10ffff ? String.fromCodePoint(n) : m;
+    })
     .replace(/&amp;/g, "&")
     .replace(/&lt;/g, "<")
     .replace(/&gt;/g, ">")

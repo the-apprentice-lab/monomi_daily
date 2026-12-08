@@ -59,6 +59,8 @@ async function main() {
     for (const it of r.value.items.slice(0, 40)) {
       const known = byUrl.get(it.url);
       if (known) {
+        known.title = it.title;
+        known.summary = it.summary;
         if (it.image) known.image = it.image;
         continue;
       }
