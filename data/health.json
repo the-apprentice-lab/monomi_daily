@@ -1,1 +1,118 @@
-{}
+{
+ "hn": {
+  "ok": true,
+  "at": "2026-12-08T11:36:38.489Z",
+  "count": 18
+ },
+ "hf-blog": {
+  "ok": true,
+  "at": "2026-12-08T11:36:38.489Z",
+  "count": 930
+ },
+ "smashing": {
+  "ok": true,
+  "at": "2026-12-08T11:36:38.489Z",
+  "count": 40
+ },
+ "simonw": {
+  "ok": true,
+  "at": "2026-12-08T11:36:38.489Z",
+  "count": 30
+ },
+ "latent": {
+  "ok": true,
+  "at": "2026-12-08T11:36:38.489Z",
+  "count": 20
+ },
+ "interconnects": {
+  "ok": true,
+  "at": "2026-12-08T11:36:38.489Z",
+  "count": 20
+ },
+ "raschka": {
+  "ok": true,
+  "at": "2026-12-08T11:36:38.489Z",
+  "count": 20
+ },
+ "openai": {
+  "ok": true,
+  "at": "2026-12-08T11:36:38.489Z",
+  "count": 1447
+ },
+ "deepmind": {
+  "ok": true,
+  "at": "2026-12-08T11:36:38.489Z",
+  "count": 100
+ },
+ "google-ai": {
+  "ok": true,
+  "at": "2026-12-08T11:36:38.489Z",
+  "count": 20
+ },
+ "anthropic-news": {
+  "ok": true,
+  "at": "2026-12-08T11:36:38.489Z",
+  "count": 292
+ },
+ "anthropic-eng": {
+  "ok": true,
+  "at": "2026-12-08T11:36:38.489Z",
+  "count": 30
+ },
+ "claude-code": {
+  "ok": true,
+  "at": "2026-12-08T11:36:38.489Z",
+  "count": 10
+ },
+ "mcp-spec": {
+  "ok": true,
+  "at": "2026-12-08T11:36:38.489Z",
+  "count": 9
+ },
+ "github-blog": {
+  "ok": true,
+  "at": "2026-12-08T11:36:38.489Z",
+  "count": 10
+ },
+ "vercel": {
+  "ok": true,
+  "at": "2026-12-08T11:36:38.489Z",
+  "count": 100
+ },
+ "cloudflare": {
+  "ok": true,
+  "at": "2026-12-08T11:36:38.489Z",
+  "count": 20
+ },
+ "pragmatic": {
+  "ok": true,
+  "at": "2026-12-08T11:36:38.489Z",
+  "count": 20
+ },
+ "lobsters": {
+  "ok": true,
+  "at": "2026-12-08T11:36:38.489Z",
+  "count": 25
+ },
+ "devto-ai": {
+  "ok": true,
+  "at": "2026-12-08T11:36:38.489Z",
+  "count": 12
+ },
+ "jvns": {
+  "ok": true,
+  "at": "2026-12-08T11:36:38.489Z",
+  "count": 20
+ },
+ "korben": {
+  "ok": true,
+  "at": "2026-12-08T11:36:38.489Z",
+  "count": 40
+ },
+ "localllama": {
+  "ok": false,
+  "at": "2026-12-08T11:36:38.489Z",
+  "count": 0,
+  "error": "HTTP 404"
+ }
+}
