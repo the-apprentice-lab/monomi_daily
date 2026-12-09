@@ -1,0 +1,147 @@
+{
+  "date": "2026-12-09",
+  "intro": "Claude Code 2.1.340 renforce l'administration, Anthropic encadre la cryptanalyse, Nano Banana 3 arrive à l'API, et Meta s'attaque à Twin sur WhatsApp.",
+  "themes": [
+    "Outils",
+    "Modèles",
+    "Sécurité",
+    "French Tech",
+    "Web"
+  ],
+  "sections": [
+    {
+      "title": "Claude Code 2.1.340 : verrouiller l'effort et durcir la passerelle",
+      "theme": "Outils",
+      "text": "La version 2.1.340 de Claude Code ajoute lockedEffortLevel aux paramètres gérés. Les administrateurs peuvent ainsi verrouiller le niveau d'effort de toute leur organisation. Elle ajoute aussi une connexion Google dans /login pour les organisations qui utilisent Vertex AI et sont gérées dans la console d'administration Entreprise d'Anthropic. Elle remplace les identifiants gcloud personnels.\n\nCôté passerelle, le réglage managed.require_loaded_settings refuse les requêtes des utilisateurs dont Claude Code n'a pas chargé les paramètres de l'organisation. Les événements d'audit contiennent maintenant les connexions, l'adresse IP et l'user agent de chaque requête.\n\nQuelques changements de comportement à connaître. Le mode d'acceptation des modifications demande confirmation avant chaque mv, et les exécutions planifiées dans ce mode ont besoin d'une règle comme Bash(mv *). Le mode auto bloque aussi les actions de navigateur venant de serveurs MCP lorsque sa vérification de sécurité les signale. Enfin, les compétences, commandes et agents dont l'en-tête dépasse 64 Ko ne se chargent plus.",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.340",
+      "points": [
+        "Effort verrouillable par l'admin",
+        "Connexion Google pour Vertex AI",
+        "mv demande confirmation"
+      ],
+      "say": "Claude Code passe en version 2.1.340. Les administrateurs peuvent verrouiller le niveau d'effort, et le mode d'acceptation demande désormais confirmation avant chaque mv."
+    },
+    {
+      "title": "Anthropic interdit d'utiliser Claude pour casser la cryptographie",
+      "theme": "Sécurité",
+      "text": "Depuis le 8 décembre, la politique d'usage d'Anthropic interdit d'utiliser Claude pour développer des méthodes nouvelles ou améliorées permettant de casser la cryptographie très répandue, ou de résoudre les problèmes mathématiques dont dépend sa sécurité. Les protections cyber sont actives sur Claude Opus 5.5, Fable 5.2 et Mythos 5.2. Anthropic estime qu'elles toucheront moins de 0,006 % des sessions sur Opus.\n\nLe champ couvert comprend les attaques contre les algorithmes standard actuels, contre leurs remplaçants post-quantiques et contre la conception de protocoles de communication sécurisée. Les protections s'appliquent à tous les clients, y compris ceux du Cyber Verification Program.\n\nSont exclus l'ajout de chiffrement à une application, la recherche de bogues dans du code cryptographique et la correction de failles comme une suite de chiffrement obsolète. Anthropic reconnaît des faux positifs possibles, par exemple en théorie des nombres ou en conception de nouvelle cryptographie, et demande de les signaler avec la commande /feedback dans Claude Code.",
+      "url": "https://claude.com/changelog/cyber-safeguards-cryptanalysis",
+      "points": [
+        "Casser la crypto devient interdit",
+        "Moins de 0,006 % des sessions Opus",
+        "Faux positifs : /feedback"
+      ],
+      "say": "Anthropic interdit désormais d'utiliser Claude pour casser la cryptographie répandue. Ajouter du chiffrement à une application ou corriger une faille reste autorisé."
+    },
+    {
+      "title": "Nano Banana 3 sépare une image en calques et sort en SVG",
+      "theme": "Modèles",
+      "text": "Google lance Nano Banana 3, son modèle d'image. Un tap, un trait ou une description suffit pour isoler un objet et le modifier sans toucher au reste de la scène. Une image plate peut être séparée en arrière-plan, objets et texte, et les zones masquées sont reconstituées.\n\nLe modèle gère la recoloration par code hexadécimal, le changement de police en la nommant, et les fonds transparents pour des icônes ou des logos. Des sorties SVG avec texte modifiable sont proposées via l'API ou Google Flow. Les sorties natives sont en 1K et 2K, avec upscaling possible jusqu'en 4K et 8K.\n\nPour un développeur, le point utile est l'accès : l'API Gemini, dans son offre payante, et Google AI Studio. Le déploiement a commencé le jour de l'annonce et varie selon les produits.",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
+      "points": [
+        "Découpe une image en calques",
+        "Sorties SVG avec texte éditable",
+        "Dispo via l'API Gemini payante"
+      ],
+      "say": "Nano Banana 3 sépare une image plate en arrière-plan, objets et texte. Il est accessible via l'API Gemini, dans son offre payante.",
+      "schema": {
+        "title": "Image plate vers calques",
+        "mermaid": "flowchart TD\n  A[Image plate] --> B[Nano Banana 3]\n  B --> C[Arrière-plan]\n  B --> D[Objets]\n  B --> E[Texte]\n  C --> F[Zones masquées reconstituées]\n  D --> F"
+      }
+    },
+    {
+      "title": "Twin et Meta : un bras de fer autour de WhatsApp",
+      "theme": "French Tech",
+      "text": "Le 4 décembre, Meta a écrit à Hugo Mercier, cofondateur de l'agent IA français Twin, pour lui demander de retirer l'assistant de WhatsApp avant le 4 janvier 2027. La demande vise le monde entier, sauf l'Espace économique européen, le Brésil et la Turquie. Twin est en bêta privée depuis environ deux mois et vise un million d'utilisateurs en février.\n\nLe contexte réglementaire pèse. Meta a annoncé en octobre 2025 l'interdiction des assistants IA tiers généralistes sur l'API WhatsApp Business. La Commission européenne a ouvert une enquête pour abus de position dominante, puis a ordonné en juin 2026 le rétablissement d'un accès gratuit dans l'EEE en attendant ses conclusions.\n\nHugo Mercier accuse Meta de vouloir éliminer ses concurrents et invoque le Digital Markets Act. Twin a engagé des procédures au Brésil, en Turquie et en France. L'article ne contient pas de réponse de Meta.",
+      "url": "https://www.maddyness.com/2026/12/08/hugo-mercier-co-fondateur-de-lagent-ia-twin-engage-dans-un-bras-de-fer-avec-meta-on-va-gagner/",
+      "points": [
+        "Meta demande le retrait avant le 4/01",
+        "Hors EEE, Brésil et Turquie",
+        "Twin saisit la justice, Meta muet"
+      ],
+      "say": "Meta demande à la startup française Twin de quitter WhatsApp d'ici le 4 janvier 2027. Hugo Mercier dénonce un abus de position dominante, et l'article ne rapporte aucune réponse de Meta."
+    },
+    {
+      "title": "Dotfile lève 12 millions de dollars pour automatiser la conformité",
+      "theme": "French Tech",
+      "text": "La startup parisienne Dotfile boucle une série A de 12 millions de dollars, menée par Proofpoint Capital et Companyon Ventures. Elle propose une plateforme qui aide les institutions financières à vérifier l'identité de leurs clients, évaluer leurs risques et respecter leurs obligations de lutte contre le blanchiment.\n\nSes agents IA prennent en charge une partie du travail, de la collecte d'informations à la décision, selon les règles de chaque client. Les équipes humaines gardent les dossiers complexes. Dotfile revendique plus de 100 institutions clientes dans 15 pays.\n\nPlus d'un tiers du chiffre d'affaires vient déjà des États-Unis, où un premier bureau doit ouvrir à New York début 2027. Le cofondateur Vasco Alexandre annonce aussi que la vérification des agents IA agissant pour le compte des clients fera partie des opérations des institutions financières.",
+      "url": "https://www.maddyness.com/2026/12/08/dotfile-leve-12-millions-de-dollars-pour-automatiser-la-conformite-grace-a-lia/",
+      "points": [
+        "Série A de 12 millions de dollars",
+        "100 clients dans 15 pays",
+        "Bureau à New York début 2027"
+      ],
+      "say": "Dotfile, startup parisienne de conformité, lève 12 millions de dollars. Elle prévoit d'ouvrir un bureau à New York début 2027."
+    },
+    {
+      "title": "Cloudflare partage des informations de pages avec des services d'IA",
+      "theme": "Web",
+      "text": "À partir du 15 janvier 2027, Cloudflare étend à tous les sites de son réseau le réglage Share site and page insights. Les nouveaux sites sont inclus dès leur inscription, depuis le 8 décembre. Ces informations décrivent les pages : leur existence, leur type, si leur contenu a changé, leur niveau d'intérêt.\n\nLe contenu des pages n'est pas partagé, ni les données des visiteurs. Les règles existantes, comme le WAF, la gestion des bots et AI Crawl Control, restent prioritaires. Le but est que davantage de pages soient découvertes, mais certains sites pourraient d'abord recevoir plus de crawl.\n\nPour se retirer, il faut désactiver le réglage dans Agent Readiness, puis Overview, domaine par domaine. Le faire avant le 15 janvier évite tout partage. Cela ne bloque pas les crawlers : ceux déjà autorisés continuent de passer.",
+      "url": "https://blog.cloudflare.com/ai-discovery/",
+      "points": [
+        "Actif pour tous les sites le 15/01/2027",
+        "Contenu et visiteurs non partagés",
+        "Désactivable par domaine"
+      ],
+      "say": "Cloudflare activera le partage d'informations de pages pour tous les sites le 15 janvier 2027. On peut le désactiver par domaine dans le tableau de bord.",
+      "schema": {
+        "title": "Ce qui est partagé",
+        "mermaid": "flowchart TD\n  A[Site sur Cloudflare] --> B[Insights de pages]\n  B --> C[Service d'IA]\n  A -.-> D[Contenu des pages]\n  A -.-> E[Données visiteurs]\n  D -.- F[Non partagés]\n  E -.- F"
+      }
+    },
+    {
+      "title": "gh secure active les protections de base d'un dépôt public",
+      "theme": "Sécurité",
+      "text": "GitHub Security Lab publie gh secure, une extension gratuite de la GitHub CLI. Elle vérifie les paramètres de sécurité d'un dépôt public et active ceux qui manquent, à condition d'avoir les droits administrateur.\n\nElle couvre la protection de branche avec revue par pull request, le signalement privé de vulnérabilités, la détection de secrets avec blocage à l'envoi, Dependabot et l'analyse de code CodeQL. Les résultats de CodeQL sont des alertes et ne bloquent pas les fusions sauf configuration.\n\nOn l'installe avec gh extension install GitHubSecurityLab/gh-secure, puis on lance gh secure avec l'option yes. L'option dry-run prévisualise sans rien appliquer. L'outil ne modifie que les paramètres du dépôt, jamais le code, et ne crée pas de fichier SECURITY.md.",
+      "url": "https://blog.github.com/security/secure-your-repository-in-two-minutes-gh-secure/",
+      "points": [
+        "Extension gratuite de la GitHub CLI",
+        "Option dry-run pour prévisualiser",
+        "Ne touche pas au code source"
+      ],
+      "say": "GitHub propose gh secure, une extension qui active les protections de base d'un dépôt public. L'option dry-run permet de voir les changements avant de les appliquer."
+    }
+  ],
+  "items": [
+    {
+      "title": "Claude Code 2.1.340 : verrouiller l'effort et durcir la passerelle",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.340",
+      "why": "Les admins gagnent des réglages d'effort et d'audit, et tes tâches planifiées avec mv peuvent demander une règle d'autorisation."
+    },
+    {
+      "title": "Anthropic interdit d'utiliser Claude pour casser la cryptographie",
+      "url": "https://claude.com/changelog/cyber-safeguards-cryptanalysis",
+      "why": "Si tu travailles sur de la crypto avec Claude, certaines demandes peuvent être bloquées par erreur, d'où le /feedback."
+    },
+    {
+      "title": "Nano Banana 3 sépare une image en calques et sort en SVG",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
+      "why": "Il découpe des images en calques et sort du SVG, utile pour des outils de retouche accessibles par l'API Gemini."
+    },
+    {
+      "title": "Twin et Meta : un bras de fer autour de WhatsApp",
+      "url": "https://www.maddyness.com/2026/12/08/hugo-mercier-co-fondateur-de-lagent-ia-twin-engage-dans-un-bras-de-fer-avec-meta-on-va-gagner/",
+      "why": "Un cas concret où une plateforme dominante peut couper l'accès d'un produit construit dessus."
+    },
+    {
+      "title": "Dotfile lève 12 millions de dollars pour automatiser la conformité",
+      "url": "https://www.maddyness.com/2026/12/08/dotfile-leve-12-millions-de-dollars-pour-automatiser-la-conformite-grace-a-lia/",
+      "why": "Un exemple de startup française d'agents IA qui vise le marché américain, et qui parle de vérifier les agents eux-mêmes."
+    },
+    {
+      "title": "Cloudflare partage des informations de pages avec des services d'IA",
+      "url": "https://blog.cloudflare.com/ai-discovery/",
+      "why": "Vérifie le réglage de tes domaines avant le 15 janvier si tu ne veux pas partager ces informations."
+    },
+    {
+      "title": "gh secure active les protections de base d'un dépôt public",
+      "url": "https://blog.github.com/security/secure-your-repository-in-two-minutes-gh-secure/",
+      "why": "Deux commandes pour sécuriser un dépôt public, avec un dry-run pour voir avant d'appliquer."
+    },
+    {
+      "title": "Earshot: speech to text that stays on your device",
+      "url": "https://simonwillison.net/2026/Dec/8/earshot/",
+      "why": "Un modèle de transcription quantifié à environ 290 Mo tourne dans le navigateur, sans envoyer l'audio ailleurs."
+    }
+  ]
+}

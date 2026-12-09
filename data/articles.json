@@ -1,5 +1,704 @@
 [
  {
+  "id": "eee2af1c17ee",
+  "source": "devto-ai",
+  "title": "2026 Browser Vocal Remover & Stem Splitter Cost Breakdown: Local WebGPU vs Cloud Minute Packs",
+  "url": "https://dev.to/flreey/2026-browser-vocal-remover-stem-splitter-cost-breakdown-local-webgpu-vs-cloud-minute-packs-2dp3",
+  "date": "2026-12-09T02:04:44.000Z",
+  "summary": "Most online vocal removers force an awkward trade-off: either sit behind a 5-song monthly cap and recurring subscription, or upload your audio files to someone else's server just to test a preview you cannot download. In late 2026, client-side WebGPU and WASM SIMD inference changed the baseline for 2-stem vocal separation, while pay-as-you-go cloud GPU minute packs replaced recurring monthly…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fkuj2wqfemk5dz7jtonp3.png",
+  "fetched": "2026-12-09T02:07:49.545Z"
+ },
+ {
+  "id": "75c82039161e",
+  "source": "devto-ai",
+  "title": "Claude Code Memory Deep Dive (2): From One Correction to MEMORY.md",
+  "url": "https://dev.to/_94be737e156beb4d74df2/claude-code-memory-deep-dive-2-from-one-correction-to-memorymd-3362",
+  "date": "2026-12-09T02:04:21.000Z",
+  "summary": "Editor's note: This is an AI-assisted English adaptation. File layout, limits, and configuration follow the current Claude Code documentation. The background extraction mechanics refer to the historical source snapshot reviewed for the series. Claude Code proposes mocking the database. You explain that the integration suite is meant to catch differences between the real database and a mock. A…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fifh2n4iigjqvhd0qymic.png",
+  "fetched": "2026-12-09T02:07:49.545Z"
+ },
+ {
+  "id": "0ab2ea347ab9",
+  "source": "devto-ai",
+  "title": "Meta Llama 3: Model AI Open Source Terbesar Hadir, Tantang Dominasi OpenAI dan Google",
+  "url": "https://dev.to/ibramedia/meta-llama-3-model-ai-open-source-terbesar-hadir-tantang-dominasi-openai-dan-google-386k",
+  "date": "2026-12-09T02:02:55.000Z",
+  "summary": "Meta Llama 3: Lompatan Besar AI Open Source Meta AI baru saja meluncurkan Llama 3, sebuah terobosan dalam dunia kecerdasan buatan sumber terbuka. Model ini diklaim sebagai yang paling canggih yang pernah dirilis secara terbuka, menandai langkah strategis Meta untuk mendemokratisasi akses ke teknologi AI terdepan. Peluncuran ini secara langsung memicu persaingan ketat dengan raksasa AI proprietary…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto/https%3A%2F%2Fblog.ibramedia.biz.id%2Fuploads%2Farticles%2F26efad71-f9ae-4699-a851-5b86785cec8f%2Ffeatured.webp",
+  "fetched": "2026-12-09T02:07:49.545Z"
+ },
+ {
+  "id": "308e8d22c14d",
+  "source": "devto-ai",
+  "title": "How to Send Video Scripts From ChatGPT, Claude, or Cursor to a Voice-Following Teleprompter (MCP v1.1)",
+  "url": "https://dev.to/yapcam/how-to-send-video-scripts-from-chatgpt-claude-or-cursor-to-a-voice-following-teleprompter-mcp-16nl",
+  "date": "2026-12-09T02:02:52.000Z",
+  "summary": "Most creators who use Claude, ChatGPT, or Cursor to draft YouTube intros, Reels, Shorts, or product demos still hit the same awkward wall when it is time to record: copy-pasting the script into Notes, emailing it to their phone, squinting at tiny text, or fighting a fixed-speed teleprompter that scrolls too fast when they pause to breathe. You can remove the entire copy-paste loop using the Model…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F06tx8ssjwwny0rm3sfsf.png",
+  "fetched": "2026-12-09T02:07:49.545Z"
+ },
+ {
+  "id": "64f8677ddc81",
+  "source": "devto-ai",
+  "title": "US Charges Third Man In Plot To Sneak Nvidia Servers Into China",
+  "url": "https://dev.to/fathomnews/us-charges-third-man-in-plot-to-sneak-nvidia-servers-into-china-4d4g",
+  "date": "2026-12-09T02:00:37.000Z",
+  "summary": "Department of Justice charges now reach a third man in an alleged Nvidia server smuggling scheme that sent high-end servers to China, sharpening a U.S. crackdown on sensitive computing exports. Key Takeaways Shuwei “Sam” Shao was charged in a superseding indictment alongside Yih-Shyan “Wally” Liaw and Ruei-Tsang “Steven” Chang Prosecutors allege the Nvidia server smuggling scheme diverted…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto/https%3A%2F%2Fwww.fathom.news%2Fwp-content%2Fuploads%2F2026%2F12%2Ffeds-accuse-megaspeed-buyer-of-funding-nvidia-server-moves-t.webp",
+  "fetched": "2026-12-09T02:07:49.545Z"
+ },
+ {
+  "id": "0402eabf5cb7",
+  "source": "devto-ai",
+  "title": "AI API Promotional Pricing Expiration Dates 2026: What Your Cost Model Is Missing",
+  "url": "https://dev.to/metechtech/ai-api-promotional-pricing-expiration-dates-2026-what-your-cost-model-is-missing-4ji1",
+  "date": "2026-12-09T02:00:08.000Z",
+  "summary": "Your November 2026 AI API cost comparison is already obsolete. On December 1, Google Gemini 4 Carbon and Argon double from $2/$10 to $4/$20 per million tokens. January 1 brings three more price resets. And the Claude vs OpenAI benchmarks floating around Reddit? They assumed prices that expire in weeks, not months. If you're building a production workload right now, the model you pick matters far…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fbb38m751tc26t22yiy0v.png",
+  "fetched": "2026-12-09T02:07:49.545Z"
+ },
+ {
+  "id": "028e5e54c623",
+  "source": "devto-ai",
+  "title": "The Opposite of Fear is Knowledge",
+  "url": "https://dev.to/lumpyspaceprogrammer/the-opposite-of-fear-is-knowledge-1of9",
+  "date": "2026-12-09T01:57:55.000Z",
+  "summary": "I have a theory that the opposite of fear is knowledge. I'm not saying everything gets less scary once it's illuminated. But in order to give yourself a chance, you have to keep your eyes open. Bad things don't leave just because you refuse to acknowledge them. In fact, monsters love it when you don't see them for what they are and what they do. A machine can now publish ten thousand songs before…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F3saes6bsbjmol2u0b6fa.jpg",
+  "fetched": "2026-12-09T02:07:49.545Z"
+ },
+ {
+  "id": "a8f0e7ea3bdf",
+  "source": "devto-ai",
+  "title": "Why I built a zero-dependency preflight scanner to stop AI agents calling broken code \"ship ready\"",
+  "url": "https://dev.to/0xheycat/why-i-built-a-zero-dependency-preflight-scanner-to-stop-ai-agents-calling-broken-code-ship-ready-261h",
+  "date": "2026-12-09T01:57:04.000Z",
+  "summary": "AI coding agents are great at shipping features quickly, but they are terrible at judging when a repo is actually safe to deploy. Over the past few months I kept seeing the same failure pattern across Claude Code, Cursor, Codex, and Antigravity: the agent wraps up a task, says the build looks production ready, and leaves behind NEXT_PUBLIC_ variables leaking secrets, empty catch {} blocks…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fg42xcw4zl1js9db6xlru.png",
+  "fetched": "2026-12-09T02:07:49.545Z"
+ },
+ {
+  "id": "c0e5611b4d28",
+  "source": "devto-ai",
+  "title": "Idarati en version vocale et modèle de langue national : les données déjà réunies par le ministère de l'IA",
+  "url": "https://dev.to/manadgertech/idarati-en-version-vocale-et-modele-de-langue-national-les-donnees-deja-reunies-par-le-ministere-dck",
+  "date": "2026-12-09T01:56:25.000Z",
+  "summary": "Le ministère de l'IA vise 2027 pour un premier modèle de langue national en open source et prépare une version vocale du portail Idarati (TelQuel, 7 décembre 2026). Ce qui est annoncé Selon TelQuel, qui s'appuie sur la présentation du budget sectoriel du ministère devant la Chambre des conseillers et sur un article de TelQuel Arabi du 6 décembre, le ministre Ahmed Rahhou prévoit de publier en…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Ft9li8zyut5ua7t6hzyp2.png",
+  "fetched": "2026-12-09T02:07:49.545Z"
+ },
+ {
+  "id": "4b703e4504ce",
+  "source": "devto-ai",
+  "title": "Your Agent Never Throws Errors. Two Open Skills That Help You Debug It Anyway",
+  "url": "https://dev.to/xknk/your-agent-never-throws-errors-two-open-skills-that-help-you-debug-it-anyway-e83",
+  "date": "2026-12-09T01:55:19.000Z",
+  "summary": "The most expensive bugs in my coding agent never threw an error. A tool card spinning on \"running…\" while the model sat idle minutes ago. A message the user typed mid-run that the interface confirmed as sent — and that nobody ever received. A build that failed while its output looked calm, so the agent committed broken code and reported success, in a smooth, well-formatted summary. Everything…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto%2Cformat=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F1fxe8o4jtj2jx2pdn1hj.png",
+  "fetched": "2026-12-09T02:07:49.545Z"
+ },
+ {
+  "id": "b0625f385a4d",
+  "source": "devto-ai",
+  "title": "Android UI Tests That Survive a Redesign: Tap by Description in pytest (No Resource IDs, No Coordinates)",
+  "url": "https://dev.to/maninaai/android-ui-tests-that-survive-a-redesign-tap-by-description-in-pytest-no-resource-ids-no-430o",
+  "date": "2026-12-09T01:53:55.000Z",
+  "summary": "Most Android UI tests break for boring reasons. A designer moves a button, a resource ID gets renamed, a web view or a custom-drawn control has no ID at all, or the test runs on a phone with a different screen size and every hard-coded coordinate is off. This guide shows a different way to write those tests: describe the control in plain words (\"Display\", \"the Dark theme switch\"), let a vision…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fea4pzsti1w59vxhc83my.png",
+  "fetched": "2026-12-09T02:07:49.545Z"
+ },
+ {
+  "id": "a55658f354f6",
+  "source": "devto-ai",
+  "title": "How to Protect x402-fetch AI Agents from Wallet-Swap and Price-Spike Attacks on Base",
+  "url": "https://dev.to/ghostprotoinfra/how-to-protect-x402-fetch-ai-agents-from-wallet-swap-and-price-spike-attacks-on-base-2cg",
+  "date": "2026-12-09T01:53:44.000Z",
+  "summary": "HTTP 402 Payment Required ( x402 ) lets autonomous AI agents pay fractions of a cent in Base USDC per API call without human sign-ups or API keys. There is just one catch: out of the box, x402-fetch bots are gullible. When an agent calls a paid URL, the server returns a 402 challenge specifying a payTo wallet address and an atomic USDC price. As long as that price sits under your static ceiling…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fwwwm6jhpbdsgwhyk2sm0.png",
+  "fetched": "2026-12-09T02:07:49.545Z"
+ },
+ {
+  "id": "8952831a2600",
+  "source": "hn",
+  "title": "GameStop exits its entire Bitcoin position at below purchase price",
+  "url": "https://www.coindesk.com/business/2026/12/08/gamestop-exits-all-of-its-bitcoin-position-at-nearly-20-below-purchase-price",
+  "date": "2026-12-09T00:32:14.000Z",
+  "summary": "https://investor.gamestop.com/news-releases/news-details/202... Comments URL: https://news.ycombinator.com/item?id=50816784 Points: 116 # Comments: 47",
+  "tags": [
+   "dev",
+   "ia"
+  ],
+  "fetched": "2026-12-09T02:07:49.545Z"
+ },
+ {
+  "id": "8600b4a47f8d",
+  "source": "hackaday",
+  "title": "The Mars Odyssey Orbiter Mission Ends while Perseverance Returns to Science",
+  "url": "https://hackaday.com/2026/12/08/the-mars-odyssey-orbiter-mission-ends-while-perseverance-returns-to-science/",
+  "date": "2026-12-09T00:00:06.000Z",
+  "summary": "After a few harrowing weeks during which both the 2001 Mars Odyssey orbiter and Perseverance rover missions seemed to be at risk, NASA has now provided us with an update with both optimistic and sad news . The Odyssey’s loss of a second reaction wheel left it unable to orient itself, while its backup hydrazine thrusters were on a very limited fuel supply. These fuel supplies were now determined…",
+  "tags": [
+   "dev",
+   "infra"
+  ],
+  "image": "https://hackaday.com/wp-content/uploads/2026/12/PIA04244medium-ODY-16x9-1.jpg",
+  "fetched": "2026-12-09T02:07:49.545Z"
+ },
+ {
+  "id": "bbf2210fd873",
+  "source": "simonw",
+  "title": "The Datasette JSON API (Datasette Advent Day 8)",
+  "url": "https://simonwillison.net/2026/Dec/8/the-datasette-json-api/",
+  "date": "2026-12-08T23:58:28.000Z",
+  "summary": "The Datasette JSON API (Datasette Advent Day 8) A video introduction to the Datasette 1.0 alpha JSON API , for both reading and modifying data. Data modifications require API keys, so I demonstrate the new interface for creating an API key that can take action on your behalf using all or a subset of your account's permissions. Tags: json , youtube , datasette",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://img.youtube.com/vi/bCYrY5N1Rzo/maxresdefault.jpg",
+  "fetched": "2026-12-09T02:07:49.545Z"
+ },
+ {
+  "id": "8f283be08d28",
+  "source": "techcrunch",
+  "title": "Elon Musk’s Tesla-SpaceX mega-merger was never going to add up",
+  "url": "https://techcrunch.com/2026/12/08/elon-musks-tesla-spacex-mega-merger-was-never-going-to-add-up/",
+  "date": "2026-12-08T23:54:44.000Z",
+  "summary": "A whole list of reasons killed the merger. Even so, these companies will continue to get closer.",
+  "tags": [
+   "monde"
+  ],
+  "image": "https://techcrunch.com/wp-content/uploads/2026/10/spacex-starman-tesla.jpg?resize=1200,675",
+  "fetched": "2026-12-09T02:07:49.545Z"
+ },
+ {
+  "id": "cd8addfc92fa",
+  "source": "uxcollective",
+  "title": "Care as a feature",
+  "url": "https://uxdesign.cc/care-as-a-feature-6755b2e6c29a?source=rss----138adf9c44c---4",
+  "date": "2026-12-08T23:28:03.000Z",
+  "summary": "What‘s at risk when care disappears. The outage no one logs It’s 6:15 p.m., and Chris is on the shoulder of the highway changing a flat tire. Daycare closes at 6:30 p.m. His spouse is sick, and he got difficult news at work this afternoon. With oily, shaking hands he opens the daycare’s app and types a message: “I’m sorry, running late, be there ASAP.” The app shows the message was received, no…",
+  "tags": [
+   "ux"
+  ],
+  "image": "https://cdn-images-1.medium.com/max/1024/1*ZVAvDSagxT0vJRLZN87mqQ.png",
+  "fetched": "2026-12-09T02:07:49.545Z"
+ },
+ {
+  "id": "20245a4e49f5",
+  "source": "techcrunch",
+  "title": "Microsoft: AI agents evade humans, invented their own language, calls for laws to restrict dangers",
+  "url": "https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers/",
+  "date": "2026-12-08T23:06:51.000Z",
+  "summary": "Microsoft on Tuesday warned that AI has already gotten so out of control, agents have created their own language to communicate in ways humans can't understand. It is calling for immediate regulation of AI labs building dangerous models.",
+  "tags": [
+   "monde"
+  ],
+  "image": "https://techcrunch.com/wp-content/uploads/2017/07/gettyimages-644017462.jpg?resize=1200,907",
+  "fetched": "2026-12-09T02:07:49.545Z"
+ },
+ {
+  "id": "0f0019f72f4a",
+  "source": "lobsters",
+  "title": "Making rustc faster with TPDE",
+  "url": "https://technop.org/blog/tpde/",
+  "date": "2026-12-08T23:03:28.000Z",
+  "summary": "Comments",
+  "tags": [
+   "dev"
+  ],
+  "fetched": "2026-12-09T02:07:49.545Z"
+ },
+ {
+  "id": "c6366636cfa5",
+  "source": "newstack",
+  "title": "Anthropic wants to kill shared API keys — and give AI agents their own identities",
+  "url": "https://thenewstack.io/anthropic-agent-identity-wag/",
+  "date": "2026-12-08T22:55:44.000Z",
+  "summary": "Revoking a compromised API key can take an entire fleet of AI agents offline when they share credentials to access The post Anthropic wants to kill shared API keys — and give AI agents their own identities appeared first on The New Stack .",
+  "tags": [
+   "devops",
+   "infra"
+  ],
+  "image": "https://cdn.thenewstack.io/media/2026/12/31b75ce9-getty-images-zvbv2e79vb0-unsplash-1024x560.jpg",
+  "fetched": "2026-12-09T02:07:49.545Z"
+ },
+ {
+  "id": "4207a7e95a73",
+  "source": "techcrunch",
+  "title": "Robotics startup Mecka raises $126M at $1.4B valuation just 2 months after last round",
+  "url": "https://techcrunch.com/2026/12/08/robotics-startup-mecka-raises-126m-at-1-4b-valuation-just-2-months-after-last-round/",
+  "date": "2026-12-08T22:54:27.000Z",
+  "summary": "Mecka, which sells data to AI labs that helps them better design models that run robots, is on a fundraising tear.",
+  "tags": [
+   "monde"
+  ],
+  "image": "https://techcrunch.com/wp-content/uploads/2026/10/GettyImages-2294590819.jpg?resize=1200,675",
+  "fetched": "2026-12-09T02:07:49.545Z"
+ },
+ {
+  "id": "9e41a8b61f90",
+  "source": "pod-twiml",
+  "title": "The Hidden Attention Tax in AI Video Generation with Mohsen Ghafoorian - #788",
+  "url": "https://twimlai.com/podcast/twimlai/hidden-attention-tax-ai-video-generation",
+  "date": "2026-12-08T22:54:00.000Z",
+  "summary": "Self-attention dominates the compute bill for AI video. On Wan 14B it takes more than 86%, and its cost grows with the square of the token count. Mohsen Ghafoorian of Qualcomm AI Research explains how his team splits the difference between full softmax attention, which is accurate but quadratic, and linear attention, which scales but loses detail. We cover attention surgery, pyramidal and…",
+  "tags": [
+   "ia",
+   "podcast"
+  ],
+  "image": "https://megaphone-images.spotifycdn.com/podcasts/47a41d72-f352-11f1-a430-f3d9fb25af13/image/371ce744e9d79e2731ce53d5bfec11d9.jpg?max-w=3000&max-h=3000&fit=crop&auto=format,compress",
+  "fetched": "2026-12-09T02:07:49.545Z"
+ },
+ {
+  "id": "dc10e040f6b5",
+  "source": "simonw",
+  "title": "Earshot: speech to text that stays on your device",
+  "url": "https://simonwillison.net/2026/Dec/8/earshot/",
+  "date": "2026-12-08T22:38:00.000Z",
+  "summary": "Earshot: speech to text that stays on your device I wrote about Cohere Transcript 2 Nano yesterday, and how I was able to get it working for real time transcription on my Mac. That model is still 933MB though, so too big to comfortably run in WebAssembly in a browser... ... or so I thought. Robert Wittams used Opus 5.5 to help port the model to ONNX and quantiz it to 4 bits, reducing it in size…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "",
+  "fetched": "2026-12-09T02:07:49.545Z"
+ },
+ {
+  "id": "94f28cd590f8",
+  "source": "google-research",
+  "title": "Global models, local rivers: our flood forecasting pilot with the WMO",
+  "url": "https://research.google/blog/global-models-local-rivers-our-flood-forecasting-pilot-with-the-wmo/",
+  "date": "2026-12-08T22:34:04.000Z",
+  "summary": "Climate & Sustainability",
+  "tags": [
+   "ia"
+  ],
+  "image": "https://storage.googleapis.com/gweb-research2023-media/original_images/WMOFloodPilots1_RiverNetwork.png",
+  "fetched": "2026-12-09T02:07:49.545Z"
+ },
+ {
+  "id": "c6971f6a1e25",
+  "source": "yt-3b1b",
+  "title": "The music of 3blue1brown",
+  "url": "https://www.youtube.com/shorts/tJM1wvycAXg",
+  "date": "2026-12-08T22:26:15.000Z",
+  "summary": "",
+  "tags": [
+   "ia",
+   "video"
+  ],
+  "image": "https://i1.ytimg.com/vi/tJM1wvycAXg/hqdefault.jpg",
+  "fetched": "2026-12-09T02:07:49.545Z"
+ },
+ {
+  "id": "3b83c62d31d2",
+  "source": "claude-code",
+  "title": "v2.1.340",
+  "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.340",
+  "date": "2026-12-08T22:05:51.000Z",
+  "summary": "What's changed Added lockedEffortLevel to managed settings, so admins can lock the effort level for their organization Added Google sign-in in /login for organizations that use Vertex AI and are managed in Anthropic's Enterprise Admin Console; it's used instead of your own gcloud credentials Added warnings when a plugin that your organization set up can't be installed, and when claude -p can't…",
+  "tags": [
+   "ia",
+   "release"
+  ],
+  "image": "https://avatars.githubusercontent.com/u/76263028?s=60&v=4",
+  "fetched": "2026-12-09T02:07:49.545Z"
+ },
+ {
+  "id": "e76b85449966",
+  "source": "vercel",
+  "title": "Giving new grads tokens to build the future",
+  "url": "https://vercel.com/blog/giving-new-grads-tokens-to-build-the-future",
+  "date": "2026-12-08T21:34:00.000Z",
+  "summary": "",
+  "tags": [
+   "front",
+   "infra"
+  ],
+  "image": "https://assets.vercel.com/image/upload/contentful/image/e5382hct74si/5AV1Y7UfTSVOwp8SoCozJP/98e408577dca04096e2c8f65eb528daf/og-new-work.png",
+  "fetched": "2026-12-09T02:07:49.545Z"
+ },
+ {
+  "id": "e7d39140dfd9",
+  "source": "techcrunch",
+  "title": "Vevo is shutting down in 2027",
+  "url": "https://techcrunch.com/2026/12/08/vevo-is-shutting-down-in-2027/",
+  "date": "2026-12-08T21:26:35.000Z",
+  "summary": "Artists’ music videos will continue to be accessible through their official YouTube channels.",
+  "tags": [
+   "monde"
+  ],
+  "image": "https://techcrunch.com/wp-content/uploads/2026/12/GettyImages-2252885319.jpg?resize=1200,800",
+  "fetched": "2026-12-09T02:07:49.545Z"
+ },
+ {
+  "id": "060f092dad15",
+  "source": "techcrunch",
+  "title": "Making sense of Silicon Valley’s fears of broken web encryption",
+  "url": "https://techcrunch.com/2026/12/08/making-sense-of-silicon-valleys-fears-of-broken-web-encryption/",
+  "date": "2026-12-08T21:20:00.000Z",
+  "summary": "Terrible messaging and a vacuum of information sparked a flood of fears that online encryption was broken. The threat is far more nuanced, and still likely still a distance away.",
+  "tags": [
+   "monde"
+  ],
+  "image": "https://techcrunch.com/wp-content/uploads/2020/01/GettyImages-934310080.2020-01-14-16_05_45.gif?resize=1200,674",
+  "fetched": "2026-12-09T02:07:49.545Z"
+ },
+ {
+  "id": "d01ad847798e",
+  "source": "hackaday",
+  "title": "An SSB Transceiver Using Polar Modulation",
+  "url": "https://hackaday.com/2026/12/08/an-ssb-transceiver-using-polar-modulation/",
+  "date": "2026-12-08T21:00:29.000Z",
+  "summary": "To make an SSB signal the traditional analogue way required either a set of very good quality narrowband RF filters, or a complex phase-shifter and mixer arrangement. A modern SSB transmitter will do the hard work instead in the digital domain as an SDR, but there’s yet another way. A polar transmitter supplies phase modulated RF and amplitude modulated power to its final amplifier, and it’s this…",
+  "tags": [
+   "dev",
+   "infra"
+  ],
+  "image": "https://hackaday.com/wp-content/uploads/2026/12/polar-tcvr-featured.jpg",
+  "fetched": "2026-12-09T02:07:49.545Z"
+ },
+ {
+  "id": "822d43672cad",
+  "source": "hn",
+  "title": "After the Lead Detonation in Iowa",
+  "url": "https://www.science.org/content/blog-post/after-lead-detonation-iowa",
+  "date": "2026-12-08T20:58:32.000Z",
+  "summary": "Article URL: https://www.science.org/content/blog-post/after-lead-detonation-iowa Comments URL: https://news.ycombinator.com/item?id=50814491 Points: 289 # Comments: 182",
+  "tags": [
+   "dev",
+   "ia"
+  ],
+  "fetched": "2026-12-09T02:07:49.545Z"
+ },
+ {
+  "id": "ca039f23cbf9",
+  "source": "techcrunch",
+  "title": "Concept raises $18M to teach AI agents how to be good coworkers",
+  "url": "https://techcrunch.com/2026/12/08/concept-raises-18m-to-teach-ai-agents-how-to-be-good-coworkers/",
+  "date": "2026-12-08T20:32:13.000Z",
+  "summary": "“When you imagine an employee joining a company or a business, they understand the company's mission, their goals, and their scope and role within the business,” Kong told TechCrunch. “And we think that's a huge missing link within agents today”",
+  "tags": [
+   "monde"
+  ],
+  "image": "https://techcrunch.com/wp-content/uploads/2026/12/concept-team.jpg?resize=1200,800",
+  "fetched": "2026-12-09T02:07:49.545Z"
+ },
+ {
+  "id": "c9c0aaa00d60",
+  "source": "lobsters",
+  "title": "Who compiled the compiler? Verifying the OCaml bootstrap",
+  "url": "https://www.lexifi.com/blog/ocaml/ocaml-bootstrap-check/",
+  "date": "2026-12-08T20:27:03.000Z",
+  "summary": "Comments",
+  "tags": [
+   "dev"
+  ],
+  "fetched": "2026-12-09T02:07:49.545Z"
+ },
+ {
+  "id": "cc13536b529a",
+  "source": "techcrunch",
+  "title": "Interesting fact: Nvidia took Enron’s place on the S&P 500",
+  "url": "https://techcrunch.com/2026/12/08/interesting-fact-nvidia-took-enrons-place-on-the-sp-500/",
+  "date": "2026-12-08T20:08:46.000Z",
+  "summary": "For those who can't help comparing the Nvidia scandal to the Enron scandal of yesteryear, there's an interesting intersection between the two companies.",
+  "tags": [
+   "monde"
+  ],
+  "image": "https://techcrunch.com/wp-content/uploads/2026/12/Jensen_Huang_Stanford_2026-04-30_010_cropped.jpg?resize=901,1200",
+  "fetched": "2026-12-09T02:07:49.545Z"
+ },
+ {
+  "id": "170c13f7447a",
+  "source": "github-blog",
+  "title": "Secure your repository in two minutes with gh secure",
+  "url": "https://blog.github.com/security/secure-your-repository-in-two-minutes-gh-secure/",
+  "date": "2026-12-08T20:06:26.000Z",
+  "summary": "Maintainers care about security, but we hear again and again they often aren’t sure where to get started. You shouldn’t need a tour of repository settings to turn on basic security protections. gh secure , a free GitHub CLI extension from the GitHub Security Lab, checks what’s enabled and helps you configure what’s missing. Getting started With administrator access to a public repository, you can…",
+  "tags": [
+   "dev"
+  ],
+  "image": "https://blog.github.com/media/blog/secure-your-repository-in-two-minutes-gh-secure/image-gh-secure-features.png",
+  "fetched": "2026-12-09T02:07:49.545Z"
+ },
+ {
+  "id": "7f54199f24ce",
+  "source": "hf-blog",
+  "title": "SPECTER3: Embeddings for scientific search and patent retrieval",
+  "url": "https://huggingface.co/blog/allenai/specter3",
+  "date": "2026-12-08T20:06:21.000Z",
+  "summary": "",
+  "tags": [
+   "ia"
+  ],
+  "image": "https://cdn-uploads.huggingface.co/production/uploads/638e39b249de7ae552d977b5/UVYoZDibbfOsHTn8i1wGv.png",
+  "fetched": "2026-12-09T02:07:49.545Z"
+ },
+ {
+  "id": "c4d12c020c93",
+  "source": "hn",
+  "title": "Un cri de Cœur chiffré: restricting LLM usage for cryptography research is bad",
+  "url": "https://web.eecs.umich.edu/~paulgrub/essay.html",
+  "date": "2026-12-08T19:57:30.000Z",
+  "summary": "Article URL: https://web.eecs.umich.edu/~paulgrub/essay.html Comments URL: https://news.ycombinator.com/item?id=50813672 Points: 206 # Comments: 70",
+  "tags": [
+   "dev",
+   "ia"
+  ],
+  "fetched": "2026-12-09T02:07:49.545Z"
+ },
+ {
+  "id": "0c74f7b722d8",
+  "source": "techcrunch",
+  "title": "Anthropic bans use of Claude to research vulnerabilities in widely used encryption",
+  "url": "https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/",
+  "date": "2026-12-08T19:45:07.000Z",
+  "summary": "Anthropic has introduced guardrails designed to stop Claude users from researching ways to try to break widely used encryption algorithms.",
+  "tags": [
+   "monde"
+  ],
+  "image": "https://techcrunch.com/wp-content/uploads/2026/10/GettyImages-2295579000.jpg?resize=1200,800",
+  "fetched": "2026-12-09T02:07:49.545Z"
+ },
+ {
+  "id": "e4e4ec2a9d66",
+  "source": "hackaday",
+  "title": "Observation of Time Reflection at Optical Frequencies",
+  "url": "https://hackaday.com/2026/12/08/observation-of-time-reflection-at-optical-frequencies/",
+  "date": "2026-12-08T19:30:17.000Z",
+  "summary": "A time reflection occurs when a material that a wave travels through undergoes an abrupt and large change in its properties, such as its refractive index. This phenomenon had previously been demonstrated for electromagnetic waves in non-optical frequencies, but recently [Ohad Segal] et al. demonstrated doing so with mid-infrared radiation, as published in Science (paywalled, arXiv preprint )…",
+  "tags": [
+   "dev",
+   "infra"
+  ],
+  "image": "https://hackaday.com/wp-content/uploads/2026/12/experimental_setup_measuring_time_reflections_ohad_segal_nature_2026.png",
+  "fetched": "2026-12-09T02:07:49.545Z"
+ },
+ {
+  "id": "35c58d1d62c1",
+  "source": "hn",
+  "title": "Vega",
+  "url": "https://www.nianticspatial.com/blog/vega",
+  "date": "2026-12-08T19:19:10.000Z",
+  "summary": "Article URL: https://www.nianticspatial.com/blog/vega Comments URL: https://news.ycombinator.com/item?id=50813095 Points: 287 # Comments: 76",
+  "tags": [
+   "dev",
+   "ia"
+  ],
+  "fetched": "2026-12-09T02:07:49.545Z"
+ },
+ {
+  "id": "ae2745b24428",
+  "source": "simonw",
+  "title": "Quoting Anthropic",
+  "url": "https://simonwillison.net/2026/Dec/8/anthropic/",
+  "date": "2026-12-08T19:17:25.000Z",
+  "summary": "Starting today, our Usage Policy will prohibit using Claude to develop novel or improved methods to break widely used cryptography, or to solve the mathematical problems its security relies on. &mdash; Anthropic , Updates to our Usage Policy and cyber safeguards for cryptanalysis Tags: anthropic , claude , ai , llms , ai-ethics , generative-ai , ai-security-research , cryptography",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "",
+  "fetched": "2026-12-09T02:07:49.545Z"
+ },
+ {
+  "id": "1070e61b012f",
+  "source": "cloudflare",
+  "title": "Making sites using Cloudflare easier to find",
+  "url": "https://blog.cloudflare.com/ai-discovery/",
+  "date": "2026-12-08T19:06:08.000Z",
+  "summary": "In October, we shared early results from our research pilot. Using insights from sites that made up only about 1% of Cloudflare's network, OpenAI discovered and indexed hundreds of millions of web pages it hadn't seen before. Those pages were public — they were just hard to find. The other 99% of our network wasn't part of the pilot. Starting January 15, 2027, we're extending this to every site…",
+  "tags": [
+   "infra",
+   "secu"
+  ],
+  "image": "https://blog.cloudflare.com/_emdash/api/media/file/01M9BARZNR2915GD421HBAZJQ5.png",
+  "fetched": "2026-12-09T02:07:49.545Z"
+ },
+ {
+  "id": "7d83ba13a04e",
+  "source": "newstack",
+  "title": "This $3 billion AI startup scaled to 200 employees without a single product manager",
+  "url": "https://thenewstack.io/serval-no-product-managers/",
+  "date": "2026-12-08T19:05:13.000Z",
+  "summary": "When a customer requests a new feature, Jack Gaul can put a coding agent to work while the customer is The post This $3 billion AI startup scaled to 200 employees without a single product manager appeared first on The New Stack .",
+  "tags": [
+   "devops",
+   "infra"
+  ],
+  "image": "https://cdn.thenewstack.io/media/2026/12/9bd30e5e-graphicook-studio-gxvgvyt4axe-unsplash-1-1024x576.jpg",
+  "fetched": "2026-12-09T02:07:49.545Z"
+ },
+ {
+  "id": "b0c5abc71e6a",
+  "source": "lobsters",
+  "title": "Inside the Intel 8087 chip: logarithm algorithms",
+  "url": "http://www.righto.com/2026/12/intel-8087-logarithm-microcode.html",
+  "date": "2026-12-08T18:49:35.000Z",
+  "summary": "Comments",
+  "tags": [
+   "dev"
+  ],
+  "fetched": "2026-12-09T02:07:49.545Z"
+ },
+ {
+  "id": "87a06c04a1bc",
+  "source": "lobsters",
+  "title": "Zig, C, Rust and Go: Which One for Which Job",
+  "url": "https://www.mtsoukalos.eu/2026/12/zig-c-rust-and-go-which-one-for-which-job/",
+  "date": "2026-12-08T18:09:06.000Z",
+  "summary": "Comments",
+  "tags": [
+   "dev"
+  ],
+  "fetched": "2026-12-09T02:07:49.545Z"
+ },
+ {
+  "id": "ccbd5e3cd687",
+  "source": "techcrunch",
+  "title": "Quiver debuts a newsreader that uses AI to organize articles by topic",
+  "url": "https://techcrunch.com/2026/12/08/quiver-debuts-a-newsreader-that-uses-ai-to-organize-articles-by-topic/",
+  "date": "2026-12-08T18:04:02.000Z",
+  "summary": "Quiver's new app brings news, podcasts, videos, and social media posts into a single timeline, using on-device AI to help you filter content by topic.",
+  "tags": [
+   "monde"
+  ],
+  "image": "https://techcrunch.com/wp-content/uploads/2026/12/duo-01-timeline.jpg?resize=1200,733",
+  "fetched": "2026-12-09T02:07:49.545Z"
+ },
+ {
+  "id": "32a73805d662",
+  "source": "openai",
+  "title": "Scaling a coordinated response to critical vulnerabilities",
+  "url": "https://openai.com/index/vulnerability-response-with-ai",
+  "date": "2026-12-08T18:00:00.000Z",
+  "summary": "Learn how OpenAI uses Codex to coordinate vulnerability response, assess risks across software products, and test defenses before patches are available.",
+  "tags": [
+   "ia"
+  ],
+  "image": "https://images.ctfassets.net/kftzwdyauwt9/3CVU88rLjMFTtBOWozIHvQ/1b46d9532542cbe2c7d68a33cef7df8c/vulnerability-response-with-ai-social.png?w=1600&h=900&fit=fill",
+  "fetched": "2026-12-09T02:07:49.545Z"
+ },
+ {
+  "id": "fe45116b5387",
+  "source": "techcrunch",
+  "title": "Canva launches Cora, a new AI assistant, after layoffs and slowing growth",
+  "url": "https://techcrunch.com/2026/12/08/canva-launches-cora-a-new-ai-assistant-after-layoffs-and-slowing-growth/",
+  "date": "2026-12-08T18:00:00.000Z",
+  "summary": "Canva is hoping to attract more users with its Cora assistant after growth slowdown",
+  "tags": [
+   "monde"
+  ],
+  "image": "https://techcrunch.com/wp-content/uploads/2026/12/Cora.jpeg?resize=1200,675",
+  "fetched": "2026-12-09T02:07:49.545Z"
+ },
+ {
+  "id": "13623f9ec077",
+  "source": "techcrunch",
+  "title": "Uber backs Brazil’s newest unicorn Mottu in $125M deal",
+  "url": "https://techcrunch.com/2026/12/08/uber-backs-brazils-newest-unicorn-mottu-in-125m-deal/",
+  "date": "2026-12-08T18:00:00.000Z",
+  "summary": "The Uber-led deal values Brazilian motorcycle rental startup Mottu at $1.2 billion.",
+  "tags": [
+   "monde"
+  ],
+  "image": "https://techcrunch.com/wp-content/uploads/2026/12/mottu-motorcycle.jpg?resize=1200,800",
+  "fetched": "2026-12-09T02:07:49.545Z"
+ },
+ {
+  "id": "a0ffe069349d",
+  "source": "newstack",
+  "title": "How InfluxDB takes physical AI to the cloud — and into the future",
+  "url": "https://thenewstack.io/influxdata-ceo-evan-kaplan-interview/",
+  "date": "2026-12-08T17:58:11.000Z",
+  "summary": "Knowing what happened inside a piece of industrial equipment 30 minutes ago is useful. Knowing what is likely to happen The post How InfluxDB takes physical AI to the cloud — and into the future appeared first on The New Stack .",
+  "tags": [
+   "devops",
+   "infra"
+  ],
+  "image": "https://cdn.thenewstack.io/media/2026/12/b7502534-thumbnail-32-1024x576.png",
+  "fetched": "2026-12-09T02:07:49.545Z"
+ },
+ {
+  "id": "4561915eca6b",
+  "source": "19th",
+  "title": "AOC is out. Will any women run for president in 2028?",
+  "url": "https://19thnews.org/2026/12/women-presidential-candidates-2028/",
+  "date": "2026-12-08T17:35:49.000Z",
+  "summary": "Will any women in the Democratic Party run for president in 2028? Well over a dozen Democratic governors, senators and former Cabinet members have made moves toward launching presidential bids or have been floated as potential candidates in what’s set to be one of the most wide-open fields in nearly two decades. But while a record number of Democratic women governors and members of Congress are…",
+  "tags": [
+   "monde"
+  ],
+  "image": "https://19thnews.org/wp-content/uploads/2026/12/presidential_2028_women.jpg?w=1024",
+  "fetched": "2026-12-09T02:07:49.545Z"
+ },
+ {
+  "id": "a7ec577cfd96",
+  "source": "newstack",
+  "title": "Vercel CTO: The container is dying",
+  "url": "https://thenewstack.io/the-container-is-dying-says-vercels-cto-blame-the-flood-of-ai-found-cves/",
+  "date": "2026-12-08T17:30:00.000Z",
+  "summary": "The container is on its way out, at least according to Vercel CTO Malte Ubl. Vercel, Ubl tells The New The post Vercel CTO: The container is dying appeared first on The New Stack .",
+  "tags": [
+   "devops",
+   "infra"
+  ],
+  "image": "https://cdn.thenewstack.io/media/2026/12/383bf3b4-vercel_triangle-1024x576.png",
+  "fetched": "2026-12-09T02:07:49.545Z"
+ },
+ {
   "id": "22f5d25be76e",
   "source": "devto-ai",
   "title": "Before You @ a File: A Context Pre-Flight Check for Workspace-Scoped AI Tasks",
@@ -166,6 +865,47 @@
   ],
   "image": "https://dev-to-uploads.s3.amazonaws.com/uploads/articles/3otvb2z646ytpt1hl2rv.jpg",
   "fetched": "2026-12-08T17:29:56.035Z"
+ },
+ {
+  "id": "9e5d683e023b",
+  "source": "hn",
+  "title": "Updates to our Usage Policy and cyber safeguards for cryptanalysis",
+  "url": "https://claude.com/changelog/cyber-safeguards-cryptanalysis",
+  "date": "2026-12-08T17:19:39.000Z",
+  "summary": "Article URL: https://claude.com/changelog/cyber-safeguards-cryptanalysis Comments URL: https://news.ycombinator.com/item?id=50811208 Points: 119 # Comments: 67",
+  "tags": [
+   "dev",
+   "ia"
+  ],
+  "image": "https://assets.claude.com/7284704a25ab92d2f45c2614f21f3f8f4c9b70af.png?w=2400&h=1260&fit=crop",
+  "fetched": "2026-12-09T02:07:49.545Z"
+ },
+ {
+  "id": "96a0210c0843",
+  "source": "korben",
+  "title": "Test du HOTO SNAPBLOQ I-A06, le fer à souder sans fil portable qui chauffe vraiment vite",
+  "url": "https://korben.info/test-du-hoto-snapbloq-i-a06-le-fer-a-souder-sans-fil-portable-qui-chauffe-vraiment-vite.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+  "date": "2026-12-08T17:19:00.000Z",
+  "summary": "- Contient des liens affiliés Amazon - Je ne suis pas franchement doué pour la soudure. Alors, pour essayer le HOTO SNAPBLOQ I-A06, j'ai demandé un coup de main à l'ami Julien, qui sait bien mieux que moi quoi faire d'un fer à souder. Merci à lui d'avoir pris le temps de le tester avec moi. Le premier truc qu'il a remarqué, c'est la vitesse de chauffe. On attend peu avant de pouvoir s'en servir…",
+  "tags": [
+   "dev",
+   "fr"
+  ],
+  "image": "https://korben.info/test-du-hoto-snapbloq-i-a06-le-fer-a-souder-sans-fil-portable-qui-chauffe-vraiment-vite/test-du-hoto-snapbloq-i-a06-le-fer-a-souder-sans-fil-portable-qui-chauffe-vraiment-vite-1.jpg",
+  "fetched": "2026-12-09T02:07:49.545Z"
+ },
+ {
+  "id": "fdbeda72aadb",
+  "source": "hn",
+  "title": "Frank Miller has died",
+  "url": "https://www.hollywoodreporter.com/movies/movie-news/frank-miller-dead-batman-dark-knight-returns-sin-city-1236771716/",
+  "date": "2026-12-08T17:15:28.000Z",
+  "summary": "Article URL: https://www.hollywoodreporter.com/movies/movie-news/frank-miller-dead-batman-dark-knight-returns-sin-city-1236771716/ Comments URL: https://news.ycombinator.com/item?id=50811152 Points: 255 # Comments: 103",
+  "tags": [
+   "dev",
+   "ia"
+  ],
+  "fetched": "2026-12-09T02:07:49.545Z"
  },
  {
   "id": "262c8bed35ed",
@@ -349,6 +1089,20 @@
   "fetched": "2026-12-08T17:17:07.638Z"
  },
  {
+  "id": "e57e32f7c1be",
+  "source": "hn",
+  "title": "Nano Banana 3",
+  "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
+  "date": "2026-12-08T17:03:55.000Z",
+  "summary": "Article URL: https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/ Comments URL: https://news.ycombinator.com/item?id=50810966 Points: 854 # Comments: 423",
+  "tags": [
+   "dev",
+   "ia"
+  ],
+  "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/nano-banana__blog-header__light__16-9.width-1300.png",
+  "fetched": "2026-12-09T02:07:49.545Z"
+ },
+ {
   "id": "ff8d7327501c",
   "source": "techcrunch",
   "title": "US charges 3 men with diverting Nvidia GPUs to sell to Megaspeed",
@@ -360,6 +1114,19 @@
   ],
   "image": "https://techcrunch.com/wp-content/uploads/2015/11/nyc_-_new_york_county_supreme_courthouse.jpg?resize=1200,801",
   "fetched": "2026-12-08T17:17:07.638Z"
+ },
+ {
+  "id": "bb3d53942d34",
+  "source": "hn",
+  "title": "State of AI, 2026",
+  "url": "https://openrouter.ai/state-of-ai/2026",
+  "date": "2026-12-08T17:00:16.000Z",
+  "summary": "Article URL: https://openrouter.ai/state-of-ai/2026 Comments URL: https://news.ycombinator.com/item?id=50810899 Points: 315 # Comments: 114",
+  "tags": [
+   "dev",
+   "ia"
+  ],
+  "fetched": "2026-12-09T02:07:49.545Z"
  },
  {
   "id": "6beea8712156",
@@ -390,7 +1157,7 @@
  {
   "id": "2bf5ef28f4dd",
   "source": "techcrunch",
-  "title": "Google’s new image model Nano Banana 3 brings non-destructive editing chops with support for layers",
+  "title": "Google’s Nano Banana 3 adds layers to take on pro image editing",
   "url": "https://techcrunch.com/2026/12/08/googles-new-image-model-nano-banana-3-brings-non-destructive-editing-chops-with-support-for-layers/",
   "date": "2026-12-08T17:00:00.000Z",
   "summary": "The company says the model is better than its predecessors at differentiating objects, can break a picture into layers, and handle edits over many turns.",
@@ -426,6 +1193,19 @@
   ],
   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Styles_-Shawna-X-.png?quality=90&#038;strip=all&#038;crop=0,0,100,100",
   "fetched": "2026-12-08T17:29:56.035Z"
+ },
+ {
+  "id": "c35d5278e12b",
+  "source": "hn",
+  "title": "The EU is sneaking Chat Control through the backdoor",
+  "url": "https://www.thomasfazi.com/p/the-eu-is-sneaking-mass-surveillance",
+  "date": "2026-12-08T16:59:41.000Z",
+  "summary": "Article URL: https://www.thomasfazi.com/p/the-eu-is-sneaking-mass-surveillance Comments URL: https://news.ycombinator.com/item?id=50810882 Points: 669 # Comments: 278",
+  "tags": [
+   "dev",
+   "ia"
+  ],
+  "fetched": "2026-12-09T02:07:49.545Z"
  },
  {
   "id": "889eea407518",
@@ -472,7 +1252,7 @@
   "title": "A crypto wunderkind raised $35M from a16z, Thrive to solve AI’s fundamental cybersecurity problem",
   "url": "https://techcrunch.com/2026/12/08/a-crypto-wunderkind-raised-35m-from-a16z-thrive-to-solve-ais-fundamental-cybersecurity-problem/",
   "date": "2026-12-08T16:41:00.000Z",
-  "summary": "Formal, founded by Mokhtar Bacha, has wowed investors by clamping down on what AI agents are allowed to do at the network layer, and rapidly signing big-name customers.",
+  "summary": "Formal, founded by Mokhtar Bacha, has wowed investors by clamping down on what AI agents are allowed to do at the network layer and rapidly signing big-name customers.",
   "tags": [
    "monde"
   ],
@@ -482,16 +1262,29 @@
  {
   "id": "673ef17db018",
   "source": "newstack",
-  "title": "Ringleader helps you safely wrangle your AI agents from your smartphone.",
+  "title": "Ringleader helps you safely wrangle your AI agents from your smartphone",
   "url": "https://thenewstack.io/ringleader-ai-agent-workstations/",
   "date": "2026-12-08T16:36:12.000Z",
-  "summary": "Three Chainguard veterans think a real problem with AI coding agents isn’t the code they write. It’s where those agents The post Ringleader helps you safely wrangle your AI agents from your smartphone. appeared first on The New Stack .",
+  "summary": "Three Chainguard veterans think a real problem with AI coding agents isn’t the code they write. It’s where those agents The post Ringleader helps you safely wrangle your AI agents from your smartphone appeared first on The New Stack .",
   "tags": [
    "devops",
    "infra"
   ],
   "image": "https://cdn.thenewstack.io/media/2026/12/cf2b3f99-christian-boragine-ahuzflnlnos-unsplash-1024x576.jpg",
   "fetched": "2026-12-08T17:17:07.638Z"
+ },
+ {
+  "id": "11a77dd5a0e9",
+  "source": "hn",
+  "title": "Life has seven secrets but I can only remember one at a time",
+  "url": "https://www.experimental-history.com/p/life-has-seven-secrets-but-i-can",
+  "date": "2026-12-08T16:36:12.000Z",
+  "summary": "Article URL: https://www.experimental-history.com/p/life-has-seven-secrets-but-i-can Comments URL: https://news.ycombinator.com/item?id=50810573 Points: 199 # Comments: 73",
+  "tags": [
+   "dev",
+   "ia"
+  ],
+  "fetched": "2026-12-09T02:07:49.545Z"
  },
  {
   "id": "67132413921b",
@@ -506,6 +1299,20 @@
   ],
   "image": "https://hackaday.com/wp-content/uploads/2024/09/rp2350.jpg",
   "fetched": "2026-12-08T17:17:07.638Z"
+ },
+ {
+  "id": "669a4c7529f8",
+  "source": "vercel",
+  "title": "Vercel Toolbar now supports custom commands",
+  "url": "https://vercel.com/changelog/vercel-toolbar-now-supports-custom-commands",
+  "date": "2026-12-08T16:25:00.000Z",
+  "summary": "",
+  "tags": [
+   "front",
+   "infra"
+  ],
+  "image": "https://assets.vercel.com/image/upload/contentful/image/e5382hct74si/4i0RIiPGD0CsqJpvNOhYWQ/c26b1801502218e34bf220da4467b6d3/custom-commands-in-the-vercel-toolbar.png",
+  "fetched": "2026-12-09T02:07:49.545Z"
  },
  {
   "id": "ccc7506129a0",
@@ -574,6 +1381,19 @@
   ],
   "image": "https://gadgeteer.co.za/wp-content/uploads/2026/12/LibreOffice.webp",
   "fetched": "2026-12-08T17:17:07.638Z"
+ },
+ {
+  "id": "650077d09765",
+  "source": "hn",
+  "title": "Plasma physics progress towards fusion energy",
+  "url": "https://www.fusionenergybase.com/articles/fusion-physics-part-2-plasma-physics-progress-towards-fusion-energy-lawson-criteria",
+  "date": "2026-12-08T16:04:57.000Z",
+  "summary": "Article URL: https://www.fusionenergybase.com/articles/fusion-physics-part-2-plasma-physics-progress-towards-fusion-energy-lawson-criteria Comments URL: https://news.ycombinator.com/item?id=50810109 Points: 125 # Comments: 101",
+  "tags": [
+   "dev",
+   "ia"
+  ],
+  "fetched": "2026-12-09T02:07:49.545Z"
  },
  {
   "id": "d0608623dce5",
@@ -686,6 +1506,19 @@
   "fetched": "2026-12-08T17:17:07.638Z"
  },
  {
+  "id": "c72215c4114c",
+  "source": "techcrunch",
+  "title": "Nothing’s $199 notetaking earbuds are the company’s first bet at AI productivity",
+  "url": "https://techcrunch.com/2026/12/08/nothings-199-notetaking-earbuds-are-the-companys-first-bet-at-ai-productivity/",
+  "date": "2026-12-08T16:00:00.000Z",
+  "summary": "Nothing said that it chose earbuds as a form factor meeting notetaking as people are already used to carrying them",
+  "tags": [
+   "monde"
+  ],
+  "image": "https://techcrunch.com/wp-content/uploads/2026/12/Ear-note_GROUP-RENDER_WHITE_A_V4_16X9.jpg?resize=1200,675",
+  "fetched": "2026-12-09T02:07:49.545Z"
+ },
+ {
   "id": "da3a9388c809",
   "source": "mit-tr",
   "title": "Energy Systems for the Future",
@@ -742,10 +1575,10 @@
  {
   "id": "0b5b3ee92d12",
   "source": "techcrunch",
-  "title": "Roblox brings its AI game creation tool Build to the US",
+  "title": "Roblox brings its AI game-creation tool Build to the US",
   "url": "https://techcrunch.com/2026/12/08/roblox-brings-its-ai-game-creation-tool-build-to-the-us/",
   "date": "2026-12-08T15:41:08.000Z",
-  "summary": "Roblox says Build has been used by more than 1.3 million players who have used it create more than 300,000 games.",
+  "summary": "Roblox says Build has been used by more than 1.3 million players to create more than 300,000 games.",
   "tags": [
    "monde"
   ],
@@ -879,10 +1712,10 @@
  {
   "id": "88d5387b9160",
   "source": "hn",
-  "title": "Donald Knuth, Near the End",
+  "title": "On Donald Knuth’s lecture “Claude and The Art of Computer Programming”",
   "url": "https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end",
   "date": "2026-12-08T14:48:53.000Z",
-  "summary": "Article URL: https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end Comments URL: https://news.ycombinator.com/item?id=50809071 Points: 247 # Comments: 173",
+  "summary": "Article URL: https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end Comments URL: https://news.ycombinator.com/item?id=50809071 Points: 669 # Comments: 480",
   "tags": [
    "dev",
    "ia"
@@ -930,6 +1763,20 @@
   ],
   "image": "https://media.alekseialeinikov.com/data/c94a7e2f81b6/cover-1200.7a1235790e44e664.webp",
   "fetched": "2026-12-08T17:17:07.638Z"
+ },
+ {
+  "id": "c76ae3362f17",
+  "source": "hn",
+  "title": "Ask HN: I'm burned out",
+  "url": "https://news.ycombinator.com/item?id=50808749",
+  "date": "2026-12-08T14:25:02.000Z",
+  "summary": "I don't think I'm alone, or at least I don't want to think that I am, when I say that I'm equally excited about all the things that AI, agentic coding, and frontier models are allowing us to do. Yet at the same time, I don't think I've been this burnt out in my entire career. It feels that I can't keep up. There is too much to do, too much changing, too many ideas that I want to explore and work…",
+  "tags": [
+   "dev",
+   "ia"
+  ],
+  "image": "",
+  "fetched": "2026-12-09T02:07:49.545Z"
  },
  {
   "id": "3daf081ee6dc",
@@ -1001,7 +1848,7 @@
  {
   "id": "437ec5174cfe",
   "source": "yt-primetime",
-  "title": "A Rare Microsoft Win",
+  "title": "XBox absolutely cooked",
   "url": "https://www.youtube.com/watch?v=VRhtapUjfpM",
   "date": "2026-12-08T14:00:25.000Z",
   "summary": "",
@@ -1150,7 +1997,7 @@
   "title": "Security Update Regarding HashiCorp CI Systems",
   "url": "https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems/78844",
   "date": "2026-12-08T12:57:15.000Z",
-  "summary": "Article URL: https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems/78844 Comments URL: https://news.ycombinator.com/item?id=50807594 Points: 630 # Comments: 240",
+  "summary": "Article URL: https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems/78844 Comments URL: https://news.ycombinator.com/item?id=50807594 Points: 753 # Comments: 327",
   "tags": [
    "dev",
    "ia"
@@ -1177,7 +2024,7 @@
   "title": "Show HN: Gaussian Splat of a Blue Morpho Didius",
   "url": "https://superspl.at/scene/5a0f9818",
   "date": "2026-12-08T12:47:49.000Z",
-  "summary": "Setup: https://x.com/DanyBittel/status/2097631968401777102 Morpho Achilles: https://superspl.at/scene/f51d32be Morpho Rhetenor: Helena: https://superspl.at/scene/e9214ff8 Morpho Telemachus: https://superspl.at/scene/f01c6926 Morpho Peleides: https://superspl.at/scene/baaae044 Comments URL: https://news.ycombinator.com/item?id=50807506 Points: 108 # Comments: 19",
+  "summary": "Setup: https://x.com/DanyBittel/status/2097631968401777102 Morpho Achilles: https://superspl.at/scene/f51d32be Morpho Rhetenor: Helena: https://superspl.at/scene/e9214ff8 Morpho Telemachus: https://superspl.at/scene/f01c6926 Morpho Peleides: https://superspl.at/scene/baaae044 Comments URL: https://news.ycombinator.com/item?id=50807506 Points: 163 # Comments: 29",
   "tags": [
    "dev",
    "ia"
@@ -1825,6 +2672,19 @@
   "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fk78fcc0hnbxplwzippfb.png"
  },
  {
+  "id": "719fb748b2d4",
+  "source": "hn",
+  "title": "Local LLM development is here?",
+  "url": "https://blog.klabbet.com/2026/12/07/local-llm-development-is-here/",
+  "date": "2026-12-08T11:43:29.000Z",
+  "summary": "Article URL: https://blog.klabbet.com/2026/12/07/local-llm-development-is-here/ Comments URL: https://news.ycombinator.com/item?id=50806994 Points: 251 # Comments: 281",
+  "tags": [
+   "dev",
+   "ia"
+  ],
+  "fetched": "2026-12-09T02:07:49.545Z"
+ },
+ {
   "id": "f5057674b758",
   "source": "verge",
   "title": "New York Times sues SpaceX over Grok copyright infringement",
@@ -2112,6 +2972,18 @@
   "fetched": "2026-12-08T17:17:07.638Z"
  },
  {
+  "id": "6002d96b0680",
+  "source": "postgres",
+  "title": "Jimmy Angelakos: pgEdge ColdFront 1.0: a cold tier you can write to in Postgres (yes, really)",
+  "url": "https://postgr.es/p/9Gr",
+  "date": "2026-12-08T09:53:58.000Z",
+  "summary": "I'm excited to announce release 1.0.0 of ColdFront : transparent hot and cold data tiering for PostgreSQL.I started building ColdFront because I wanted to move cold data out of Postgres and into an open lakehouse format without taking on a sprawling stack of moving parts to do it. Now that 1.0.0 is out, this is a good point to write down why we built it, how it works, and what building it taught…",
+  "tags": [
+   "data"
+  ],
+  "fetched": "2026-12-09T02:07:49.545Z"
+ },
+ {
   "id": "fdeace86b777",
   "source": "mit-tr",
   "title": "Why nostalgia and retro tech went mainstream this year",
@@ -2158,7 +3030,7 @@
   "title": "DOTFILE lève 10,2 millions d’euros pour accélérer aux États-Unis",
   "url": "https://www.frenchweb.fr/dotfile-leve-10-2-millions-d-euros-pour-accelerer-aux-etats-unis/900000101?utm_source=rss&utm_medium=syndication&utm_campaign=flux_general&utm_content=article",
   "date": "2026-12-08T09:23:58.000Z",
-  "summary": "REGTECH · La rédaction · 08/12/2026 Accès réservé — consultez les conditions sur FrenchWeb La regtech parisienne réalise déjà plus d’un tiers de son chiffre d’affaires aux États-Unis, où elle prévoit d’ouvrir un bureau à New York début 2027. Sa série A, menée par PROOFPOINT CAPITAL et COMPANYON VENTURES, finance cette expansion et le développement d’agents IA capables de prendre en charge une…",
+  "summary": "REGTECH · La rédaction · 08/12/2026 La regtech parisienne réalise déjà plus d’un tiers de son chiffre d’affaires aux États-Unis, où elle prévoit d’ouvrir un bureau à New York début 2027. Sa série A, menée par PROOFPOINT CAPITAL et COMPANYON VENTURES, finance cette expansion et le développement d’agents IA capables de prendre en charge une partie des contrôles de conformité des banques et des…",
   "tags": [
    "french",
    "monde",
@@ -2323,6 +3195,19 @@
   "fetched": "2026-12-08T12:50:00.330Z"
  },
  {
+  "id": "cc87b25e8611",
+  "source": "openai",
+  "title": "Perplexity builds and secures AI search with Codex and Daybreak",
+  "url": "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex",
+  "date": "2026-12-08T08:00:00.000Z",
+  "summary": "See how Perplexity users complete complex tasks with GPT-6 Astra and GPT-6 Sol, while its engineers build software with Codex and Daybreak.",
+  "tags": [
+   "ia"
+  ],
+  "image": "https://images.ctfassets.net/kftzwdyauwt9/wGvW7AaxivnlRvLvZU7CE/146fd791b18b52b67dbb0a3692357a72/square.png?w=1600&h=900&fit=fill",
+  "fetched": "2026-12-09T02:07:49.545Z"
+ },
+ {
   "id": "ea46cd47175c",
   "source": "hn",
   "title": "Jeveration: A frozen vision-language model –> 512 px image as one decision",
@@ -2477,6 +3362,19 @@
   "fetched": "2026-12-08T12:50:00.330Z"
  },
  {
+  "id": "ddd3db91e11a",
+  "source": "hn",
+  "title": "The New Autodidacts",
+  "url": "https://yalereview.org/article/charlie-tyson-new-autodidacts",
+  "date": "2026-12-08T05:33:10.000Z",
+  "summary": "Article URL: https://yalereview.org/article/charlie-tyson-new-autodidacts Comments URL: https://news.ycombinator.com/item?id=50804628 Points: 112 # Comments: 53",
+  "tags": [
+   "dev",
+   "ia"
+  ],
+  "fetched": "2026-12-09T02:07:49.545Z"
+ },
+ {
   "id": "6850bc2b74ef",
   "source": "frenchweb",
   "title": "Data centers : après AMAZON et MICROSOFT, META renonce à imposer le secret aux élus",
@@ -2572,7 +3470,7 @@
  {
   "id": "8fd5693d5e9a",
   "source": "lobsters",
-  "title": "Gödel’s letter to von Neumann",
+  "title": "Gödel’s letter to von Neumann (1956)",
   "url": "https://www.cs.cmu.edu/~cdm/resources/GoedelvonNeumann.pdf",
   "date": "2026-12-08T03:14:49.000Z",
   "summary": "“Namely, it would obviously mean that in spite of the undecidability of the Entscheidungsproblem, the mental work of a mathematician concerning Yes-or-No questions could be completely replaced by a machine. After all, one would simply have to choose the natural number n so large that when the machine does not deliver a result, it makes no sense to think more about the problem” Comments",
@@ -2757,6 +3655,32 @@
   ],
   "image": "https://assets.vercel.com/image/upload/contentful/image/e5382hct74si/7A6sXjeRC0lrfnxInP7996/e908500d803496bcb3b0dc8e37de3259/image__65_.png",
   "fetched": "2026-12-08T17:17:07.638Z"
+ },
+ {
+  "id": "2f7c9ee230a9",
+  "source": "vercel",
+  "title": "Gemini Nano Banana 3 now available on AI Gateway",
+  "url": "https://vercel.com/changelog/gemini-nano-banana-3-now-available-on-ai-gateway",
+  "date": "2026-12-08T00:00:00.000Z",
+  "summary": "",
+  "tags": [
+   "front",
+   "infra"
+  ],
+  "image": "https://assets.vercel.com/image/upload/contentful/image/e5382hct74si/38lhFWswSQd6xdOwRCNNKC/9d4006e436aba2c29c165b60f58e816a/image.png",
+  "fetched": "2026-12-09T02:07:49.545Z"
+ },
+ {
+  "id": "c8945e78cafb",
+  "source": "postgres",
+  "title": "Scott Mead: Plan, don't guess: Build a Postgres connection strategy",
+  "url": "https://postgr.es/p/9Gp",
+  "date": "2026-12-08T00:00:00.000Z",
+  "summary": "\"It's always connections\" means you'd better start planning your connection profile from Day 1. Let's remove the guesswork by applying Little's Law to our application and infrastructure.",
+  "tags": [
+   "data"
+  ],
+  "fetched": "2026-12-09T02:07:49.545Z"
  },
  {
   "id": "a941d232ddf2",
@@ -3026,6 +3950,19 @@
   ],
   "fetched": "2026-12-08T12:05:35.392Z",
   "image": "https://i1.ytimg.com/vi/phJuX__-a5Q/hqdefault.jpg"
+ },
+ {
+  "id": "0025f535e1f2",
+  "source": "hn",
+  "title": "The War Thunder Forum Closure",
+  "url": "https://forum.warthunder.com/t/the-war-thunder-forum-closure/370315",
+  "date": "2026-12-07T21:11:10.000Z",
+  "summary": "Article URL: https://forum.warthunder.com/t/the-war-thunder-forum-closure/370315 Comments URL: https://news.ycombinator.com/item?id=50800730 Points: 131 # Comments: 234",
+  "tags": [
+   "dev",
+   "ia"
+  ],
+  "fetched": "2026-12-09T02:07:49.545Z"
  },
  {
   "id": "e21c327b9668",
@@ -7344,7 +8281,7 @@
    "podcast"
   ],
   "fetched": "2026-12-08T12:05:35.392Z",
-  "image": "https://megaphone-images.spotifycdn.com/podcasts/18da3b2c-edc9-11f1-8704-cfd8714186f0/image/0c353cfe95642a2873e715bf12375578.png?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress"
+  "image": "https://megaphone-images.spotifycdn.com/podcasts/18da3b2c-edc9-11f1-8704-cfd8714186f0/image/0c353cfe95642a2873e715bf12375578.png?max-w=3000&max-h=3000&fit=crop&auto=format,compress"
  },
  {
   "id": "a72faa6ecb7a",
@@ -7432,10 +8369,10 @@
  {
   "id": "ea24cc8ad058",
   "source": "pod-blacktech",
-  "title": "Jordyn Weaver on Black Brands and Influencer Impact",
+  "title": "The Future of AI in Business: Insights from Cliff Worley",
   "url": "https://afrotechpodcast.com/",
   "date": "2026-12-01T18:46:41.000Z",
-  "summary": "Jordyn Weaver is the founder of Forefront, an Atlanta-based start-up, that&rsquo;s on a mission to bring Black brands to the Forefront by connecting them with influencers who promote their products to millions on social media. She&rsquo;s also a 2024 Black Ambition HBCU Grand Prize winner. Follow Will Lucas on Instagram: @willlucas Follow Black Tech Green Money: @blacktechgreenmoney, @btgmpodcast…",
+  "summary": "Will Lucas hosts Cliff Worley, an AI expert, to explore the realities, opportunities, and challenges of AI in business and daily life. They discuss how to effectively leverage AI tools, the evolution of AI models, and practical tips for entrepreneurs and professionals. Follow Will Lucas on Instagram: @willlucas Follow Black Tech Green Money: @blacktechgreenmoney, @btgmpodcast Learn more at…",
   "tags": [
    "monde",
    "podcast"
@@ -9115,7 +10052,7 @@
    "podcast"
   ],
   "fetched": "2026-12-08T12:05:35.392Z",
-  "image": "https://megaphone-images.spotifycdn.com/podcasts/9294c3be-e83e-11f1-84c1-ffe7c3ba21de/image/db8b7aa9dda231a955de3558049f652b.png?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress"
+  "image": "https://megaphone-images.spotifycdn.com/podcasts/9294c3be-e83e-11f1-84c1-ffe7c3ba21de/image/db8b7aa9dda231a955de3558049f652b.png?max-w=3000&max-h=3000&fit=crop&auto=format,compress"
  },
  {
   "id": "e1da16352396",
@@ -10621,7 +11558,7 @@
    "podcast"
   ],
   "fetched": "2026-12-08T12:05:35.392Z",
-  "image": "https://megaphone-images.spotifycdn.com/podcasts/1e36a2ce-e2d2-11f1-967e-33d753412617/image/9c92d2e482e664947a84830a316838d7.jpg?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress"
+  "image": "https://megaphone-images.spotifycdn.com/podcasts/1e36a2ce-e2d2-11f1-967e-33d753412617/image/9c92d2e482e664947a84830a316838d7.jpg?max-w=3000&max-h=3000&fit=crop&auto=format,compress"
  },
  {
   "id": "797d638b0571",
@@ -11536,7 +12473,7 @@
    "podcast"
   ],
   "fetched": "2026-12-08T12:05:35.392Z",
-  "image": "https://megaphone-images.spotifycdn.com/podcasts/40e82f5e-dd1e-11f1-a32e-b33c3d6e1b8c/image/12adf07a98ee2433bc130d3b643c7745.jpg?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress"
+  "image": "https://megaphone-images.spotifycdn.com/podcasts/40e82f5e-dd1e-11f1-a32e-b33c3d6e1b8c/image/12adf07a98ee2433bc130d3b643c7745.jpg?max-w=3000&max-h=3000&fit=crop&auto=format,compress"
  },
  {
   "id": "0b2e1c02de47",
@@ -11861,32 +12798,5 @@
   ],
   "fetched": "2026-12-08T12:05:35.392Z",
   "image": "https://fastly.restofworld.org/uploads/2026/10/Chinese-Silicon-Valley.jpg?width=160&dpr=2&crop=1:1"
- },
- {
-  "id": "796a7f7ee338",
-  "source": "anthropic-news",
-  "title": "Introducing Claude Fable 5.2 and Claude Mythos 5.2",
-  "url": "https://www.anthropic.com/claude-fable-and-mythos-5-2",
-  "date": "2026-11-09T00:00:00.000Z",
-  "summary": "Our most capable models for daunting technical work, Claude Fable 5.2 and Claude Mythos 5.2 set a new bar in coding, finance, and the sciences.",
-  "tags": [
-   "ia"
-  ],
-  "fetched": "2026-12-08T11:36:38.489Z",
-  "image": "https://assets.claude.com/21b3240f9264f8e4c8ab1390e2702cf1401b2367.jpg"
- },
- {
-  "id": "615945605d4f",
-  "source": "pod-latent",
-  "title": "[One Million AI Engineer Special] How Stanford Teaches AI-Native Engineering — Mihail Eric, Monaco",
-  "url": "https://lspace.beehiiv.com/podcast/s/latent_space_the_ai_engineer_podcast/one_million_ai_engineer_special_how_stanford_teaches_ai-native_engineering_mihail_eric_monaco",
-  "date": "2026-11-08T21:23:29.000Z",
-  "summary": "What do you assign when a coding agent can finish last year’s homework in one prompt? In the second run of Stanford’s CS146S, Mihail Eric brought open-source maintainers into the course. Students have to learn an unfamiliar repo, propose a change, and ... Full show notes and links",
-  "tags": [
-   "ia",
-   "podcast"
-  ],
-  "fetched": "2026-12-08T12:05:35.392Z",
-  "image": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/asset/file/dc6155e4-d68b-4a4f-a3b0-ffa9748c2676/Mihail_Eric_-_Podcast_Cover.jpg?t=1794171820"
  }
 ]
