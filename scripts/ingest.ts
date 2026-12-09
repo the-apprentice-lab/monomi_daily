@@ -23,14 +23,14 @@ async function fetchText(url: string): Promise<string> {
   }
 }
 
-async function pageImage(url: string): Promise<string> {
+async function pageImage(url: string): Promise<string | undefined> {
   try {
     const html = await fetchText(url);
     const tag = html.match(/<meta[^>]+(?:property|name)=["'](?:og:image|twitter:image)["'][^>]*>/i)?.[0] ?? "";
     const found = tag.match(/content=["'](https:\/\/[^"']+)["']/i)?.[1] ?? "";
     return found.replace(/&amp;/g, "&");
-  } catch {
-    return "";
+  } catch (e) {
+    return e instanceof Error && e.message.startsWith("HTTP") ? "" : undefined;
   }
 }
 
