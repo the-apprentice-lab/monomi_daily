@@ -13,8 +13,10 @@
     "ingest": "tsx scripts/ingest.ts",
     "video": "node scripts/video.mjs",
     "test": "tsx scripts/test-parse.ts",
+    "bench": "tsx scripts/bench.ts",
+    "check:models": "tsx scripts/check-models.ts",
     "check:digests": "tsx scripts/check-digests.ts",
-    "lint": "tsc --noEmit && tsx scripts/test-parse.ts && tsx scripts/check-digests.ts"
+    "lint": "tsc --noEmit && tsx scripts/test-parse.ts && tsx scripts/check-digests.ts && tsx scripts/check-models.ts"
   },
   "dependencies": {
     "@fontsource-variable/bricolage-grotesque": "^5.3.1",

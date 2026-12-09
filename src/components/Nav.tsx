@@ -3,7 +3,7 @@ import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { motion } from "motion/react";
 
-const LINKS = [["/", "Articles"], ["/favoris", "Favoris"], ["/digest", "Digest"], ["/ecouter", "À écouter"], ["/sources", "Sources"]];
+const LINKS = [["/", "Articles"], ["/favoris", "Favoris"], ["/digest", "Digest"], ["/ecouter", "À écouter"], ["/modeles", "Modèles"], ["/sources", "Sources"]];
 
 export default function Nav() {
   const path = usePathname();

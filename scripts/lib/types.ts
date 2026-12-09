@@ -18,3 +18,36 @@ export type Digest = {
   intro: string;
   items: DigestItem[];
 };
+
+export type Region = "fr" | "us" | "cn" | "af";
+export type Modality = "text" | "image" | "audio" | "video";
+export type Model = {
+  id: string;
+  name: string;
+  maker: string;
+  region: Region;
+  open: boolean;
+  license: string | null;
+  inputs: Modality[] | null;
+  context: number | null;
+  priceIn: number | null;
+  priceOut: number | null;
+  params: string | null;
+  focus: string;
+  note?: string;
+  ollama?: string;
+  source: string;
+  checked: string;
+};
+export type BenchRun = {
+  model: string;
+  tag: string;
+  date: string;
+  machine: string;
+  tokensPerSecond: number;
+  firstTokenMs: number;
+  memoryGb: number | null;
+  score: number;
+  total: number;
+  details: { id: string; ok: boolean }[];
+};

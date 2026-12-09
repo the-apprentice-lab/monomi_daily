@@ -22,3 +22,10 @@ export function digestDates(): string[] {
 export function readDigest(date: string): Digest | null {
   try { return JSON.parse(fs.readFileSync(path.join(dir, `${date}.json`), "utf8")) as Digest; } catch { return null; }
 }
+
+import modelsJson from "../../data/models.json";
+import benchJson from "../../data/bench/runs.json";
+import type { BenchRun, Model } from "../../scripts/lib/types";
+
+export const models = modelsJson as Model[];
+export const benchRuns = benchJson as BenchRun[];
