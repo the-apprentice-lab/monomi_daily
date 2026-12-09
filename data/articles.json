@@ -1,5 +1,200 @@
 [
  {
+  "id": "1ec77b11f545",
+  "source": "devto-ai",
+  "title": "Tavily & Exa to Suprsonic in 1 Line: $3/1k vs $5-$8/1k Live Search Benchmark (Dec 2026)",
+  "url": "https://dev.to/suprsonic/tavily-exa-to-suprsonic-in-1-line-31k-vs-5-81k-live-search-benchmark-dec-2026-25m0",
+  "date": "2026-12-09T03:47:06.000Z",
+  "summary": "Most AI agent stacks pay separately for Tavily ($8/1k PAYG basic), Exa ($5/1k PAYG), a scraper, and an enrichment vendor, with expiring monthly credit buckets on each. Suprsonic exposes wire-compatible drop-in routes for both Tavily ( /v1/tavily/search ) and Exa ( /v1/exa/search ) at $3/1,000 SERP searches from one non-expiring prepaid balance, alongside 25 other agent tools (scraping, SERP…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fmvvv137t0vdn8kmq4p6o.png",
+  "fetched": "2026-12-09T03:50:41.858Z"
+ },
+ {
+  "id": "25486eb824f4",
+  "source": "devto-ai",
+  "title": "Recipes Are Code: How to Write a Cookbook That Actually Works",
+  "url": "https://dev.to/builtwithrubel/recipes-are-code-how-to-write-a-cookbook-that-actually-works-42a9",
+  "date": "2026-12-09T03:46:48.000Z",
+  "summary": "Recipes Are Code: How to Write a Cookbook That Actually Works A good recipe is a program. It takes inputs, follows steps in order, and should produce the same output every time it runs. A cookbook that fails its readers is usually a cookbook with untested code: vague measurements, missing steps, and instructions that only work in the author's kitchen. If you write software, you already have the…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fccx6p482wyon7aufhkts.png",
+  "fetched": "2026-12-09T03:50:41.858Z"
+ },
+ {
+  "id": "5b04135b0415",
+  "source": "devto-ai",
+  "title": "AI-generated game art, music and voice packs: what is in our small store, and the limits",
+  "url": "https://dev.to/mozagames/ai-generated-game-art-music-and-voice-packs-what-is-in-our-small-store-and-the-limits-3eo0",
+  "date": "2026-12-09T03:46:41.000Z",
+  "summary": "We make small HTML5 games with AI, and every game needs backgrounds, music and UI. After 210 games, we packaged the leftovers into a small store. This post is a plain description of what is in it and what the limits are, so you can decide quickly whether it is useful. Everything here is AI-generated, and the store says so on every page. Art packs (backgrounds, pixel, UI) 7 background theme packs…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fcdquhlsw67sjqua8isi7.png",
+  "fetched": "2026-12-09T03:50:41.858Z"
+ },
+ {
+  "id": "c227fd3c4873",
+  "source": "devto-ai",
+  "title": "CRM-Aware Inbound AI: The Best AI Voice Agent Platforms That Integrate With Your CRM and Answer Inbound Calls",
+  "url": "https://dev.to/gokul_krishna_5cb68b2138c/crm-aware-inbound-ai-the-best-ai-voice-agent-platforms-that-integrate-with-your-crm-and-answer-4p10",
+  "date": "2026-12-09T03:46:35.000Z",
+  "summary": "Most AI voice agents treat every caller as a stranger. They greet, ask for a name, ask why you are calling, and answer from a knowledge base. That is fine for a first-time caller. It is frustrating for an existing customer whose details, account owner, open deals and support tickets are sitting in the CRM. A CRM-aware inbound agent behaves differently. It recognises the caller from their number…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fycfq7dal0es7gyuyit73.png",
+  "fetched": "2026-12-09T03:50:41.858Z"
+ },
+ {
+  "id": "5d1b35a380e7",
+  "source": "devto-ai",
+  "title": "Seailife: Find the right AI tool or software, explained in plain English",
+  "url": "https://dev.to/seailife/seailife-find-the-right-ai-tool-or-software-explained-in-plain-english-551k",
+  "date": "2026-12-09T03:43:57.000Z",
+  "summary": "Picking software has become strangely hard. Every week brings dozens of new AI tools, and most landing pages are written in jargon that makes it tough to tell what a product actually does. That's why we built Seailife — a product discovery directory that explains AI tools and software in plain English. What Seailife does Plain-English listings. Each product is described in everyday language so…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F9ymhwyo6tw3c302y421k.png",
+  "fetched": "2026-12-09T03:50:41.858Z"
+ },
+ {
+  "id": "9c50972f46dc",
+  "source": "devto-ai",
+  "title": "Verifiable Browser Tasks and SSE Recovery in Telic AI",
+  "url": "https://dev.to/lk2023060901/verifiable-browser-tasks-and-sse-recovery-in-telic-ai-3cl0",
+  "date": "2026-12-09T03:43:24.000Z",
+  "summary": "I'm Kai Liu (刘凯), the independent developer of Telic AI , a web-based AI workspace. It can run a task in a cloud browser and show the steps, checks, and screenshots afterward. In this case, I used a TodoMVC demo to check what the browser actually did and tested whether the task timeline could recover after a disconnect. Verifying what happened in the browser I opened the Playwright TodoMVC demo…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F5tg28yetrew16600de18.png",
+  "fetched": "2026-12-09T03:50:41.858Z"
+ },
+ {
+  "id": "68cabe23d6c4",
+  "source": "devto-ai",
+  "title": "How to Document API Authentication",
+  "url": "https://dev.to/docstar_io/how-to-document-api-authentication-561l",
+  "date": "2026-12-09T03:40:57.000Z",
+  "summary": "With DocStar, documenting API authentication is a job you hand to your coding agent: it reads your auth code, writes a clear Authentication page, adds the right credentials to every endpoint, and saves it all as drafts for you to review. Good auth docs answer three questions fast: what credential do I need, where do I get it, and where does it go in the request. Get those right and both…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fresources.gtwy.ai%2Fgenerated-images%2F1869a9eb-3409-4b44-8adb-dc8bad19f654.png",
+  "fetched": "2026-12-09T03:50:41.858Z"
+ },
+ {
+  "id": "9ce74eb6811a",
+  "source": "devto-ai",
+  "title": "ElevenLabs Dubbing Costs 2,000–13,500 Credits per Source Minute. Here's the Make Pipeline That Stops Localization From Eating the Budget",
+  "url": "https://dev.to/aiinnovationstudio/elevenlabs-dubbing-costs-2000-13500-credits-per-source-minute-heres-the-make-pipeline-that-322o",
+  "date": "2026-12-09T03:39:00.000Z",
+  "summary": "Disclosure: the Make and ElevenLabs links in this post are affiliate links. Nothing below depends on you using them. Localizing a video course sounds like a loop: for each lesson, for each language, call the dubbing API and save the file. Two nested loops, one API key, done by Friday. That design fails in three places, and all three are documented behavior rather than bugs. ElevenLabs charges the…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F4ojdnyjy5yecwhmymom5.png",
+  "fetched": "2026-12-09T03:50:41.858Z"
+ },
+ {
+  "id": "8eaf962927c6",
+  "source": "devto-ai",
+  "title": "ราคา Nano Banana 3: ค่า API ต่อรูปภาพที่ขนาด 1K, 2K, 4K และ 8K",
+  "url": "https://dev.to/thanawat_wonchai/raakhaa-nano-banana-3-khaa-api-truupphaaphthiikhnaad-1k-2k-4k-aela-8k-12h5",
+  "date": "2026-12-09T03:36:50.000Z",
+  "summary": "ราคา Nano Banana 3 API: ครบทุกขนาดภาพจาก 1K ถึง 8K ราคา Nano Banana 3 บน Gemini API อยู่ที่ $0.0336 ต่อภาพ 1K, $0.0504 ต่อภาพ 2K, $0.113 ต่อภาพ 4K และ $0.3402 ต่อภาพ 8K ในอัตรามาตรฐาน ส่วน Batch API จะลดราคาทุกข้อมูลลงครึ่งหนึ่ง ไม่มี API ระดับฟรี: คุณต้องมี Gemini API key แบบใช้เงินก่อนส่ง request แรก ลองใช้ Apidog วันนี้ สรุปราคา Nano Banana 3 API อย่างรวดเร็ว Nano Banana 3 (…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto%2Cformat=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F9rmeqbt14vs3epo8698k.png",
+  "fetched": "2026-12-09T03:50:41.858Z"
+ },
+ {
+  "id": "f10cfd66de50",
+  "source": "devto-ai",
+  "title": "Why Giving AI More Context Often Makes It Worse (And the 3-File Rule That Fixes It)",
+  "url": "https://dev.to/zubair933/why-giving-ai-more-context-often-makes-it-worse-and-the-3-file-rule-that-fixes-it-b2h",
+  "date": "2026-12-09T03:35:22.000Z",
+  "summary": "When an AI coding assistant or LLM workflow gives a messy answer, the natural instinct is to paste more context into the prompt. You add three extra files, forty lines of terminal output, your project README, and two edge-case caveats—assuming the model will sort out what matters. Instead, the answer gets vaguer. It ignores the one constraint you cared about most, invents a helper you already…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F3add8b8oa0hbpz7ra9i9.png",
+  "fetched": "2026-12-09T03:50:41.858Z"
+ },
+ {
+  "id": "118b57ba144d",
+  "source": "devto-ai",
+  "title": "How I Built a Zero-Signup AI Christmas Card & Kids' Coloring Book Studio (HoliCard)",
+  "url": "https://dev.to/david_huang_01b709ee06969/how-i-built-a-zero-signup-ai-christmas-card-kids-coloring-book-studio-holicard-943",
+  "date": "2026-12-09T03:35:13.000Z",
+  "summary": "Every December, families run into the same chaotic problem: nobody booked a holiday photoshoot in time, and getting kids and a dog to look at the camera simultaneously is nearly impossible. So I built HoliCard — a 100% instant digital AI holiday studio with zero app install, zero sign-up, and zero subscription . What it does in ~30 seconds HD Digital Christmas Cards — Pick from 20 festive…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F0h67xedyyondzkomz01t.png",
+  "fetched": "2026-12-09T03:50:41.858Z"
+ },
+ {
+  "id": "df28f0e5040d",
+  "source": "devto-ai",
+  "title": "If Platforms Cut AI, Will Humans Survive?",
+  "url": "https://dev.to/yao888pi_shen_73b5d1596ee/if-platforms-cut-ai-will-humans-survive-3f2k",
+  "date": "2026-12-09T03:34:33.000Z",
+  "summary": "From Universe 25 to the Dead End of Narrative Homogenization By Wen-Yao Hsu (Shen Yao 888π), creator of the SCBKR responsibility-chain language model Adapted from my published Chinese essay with AI assistance in translation and editing. The argument is mine. The cover illustration was generated with AI. 1. Unplug the machine. The show goes on. YouTube can deny monetization to mass-produced or…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto%2Cformat=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fj751tobz3u38dr2by9zv.png",
+  "fetched": "2026-12-09T03:50:41.858Z"
+ },
+ {
+  "id": "51ae24054dc9",
+  "source": "lobsters",
+  "title": "A homebrew 16K Sord M5 cartridge board",
+  "url": "https://www.leadedsolder.com/2026/12/08/sord-m5-romcart-part-two.html",
+  "date": "2026-12-09T03:30:39.000Z",
+  "summary": "Comments",
+  "tags": [
+   "dev"
+  ],
+  "image": "https://www.leadedsolder.com/assets/sord-m5-digdug.jpg",
+  "fetched": "2026-12-09T03:50:41.858Z"
+ },
+ {
+  "id": "052488001709",
+  "source": "hackaday",
+  "title": "Snooping LED States to Keep a Wayward Robot on Task",
+  "url": "https://hackaday.com/2026/12/08/snooping-led-states-to-keep-a-wayward-robot-on-task/",
+  "date": "2026-12-09T03:00:08.000Z",
+  "summary": "It’s not just a meme — at some point, we’ve all had to power cycle some device to get it working again. Occasionally things just get stuck in a weird state, and restarting it is the most efficient way to give it the necessary kick in the pants. When it’s a router that needs to be unplugged or a computer rebooted, it’s not that big of a deal. But when the device in question is a robotic vacuum…",
+  "tags": [
+   "dev",
+   "infra"
+  ],
+  "image": "https://hackaday.com/wp-content/uploads/2026/12/kabum_feat.jpg",
+  "fetched": "2026-12-09T03:50:41.858Z"
+ },
+ {
   "id": "eee2af1c17ee",
   "source": "devto-ai",
   "title": "2026 Browser Vocal Remover & Stem Splitter Cost Breakdown: Local WebGPU vs Cloud Minute Packs",
@@ -82,6 +277,19 @@
   ],
   "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fbb38m751tc26t22yiy0v.png",
   "fetched": "2026-12-09T02:07:49.545Z"
+ },
+ {
+  "id": "c8e924cc1fe3",
+  "source": "postgres",
+  "title": "Deepak Mahto: Exploring PostgreSQL 19: A Developer’s Guide to New Features – Part 6: Small Functions, Big Wins",
+  "url": "https://postgr.es/p/9Gu",
+  "date": "2026-12-09T02:00:00.000Z",
+  "summary": "Read time: ~5 minutes Every code base has a utils schema full of helpers PostgreSQL never shipped. PostgreSQL 19 retires a few of them. This is Part 6 of my series on what’s new in PostgreSQL 19 for application developers. [ part 1 – insert-on-conflict-do-select/ , part 2 – select-expression-into-plpgsql , part 3 – gnore-nulls-window-functions , part 4 – JSON for App Developers , part 5 – COPY…",
+  "tags": [
+   "data"
+  ],
+  "image": "https://i0.wp.com/databaserookies.wordpress.com/wp-content/uploads/2026/12/blue-modern-simple-animated-tutorial-online-course-youtube-thumbnail21.png?fit=1200%2C675&#038;ssl=1",
+  "fetched": "2026-12-09T03:50:41.858Z"
  },
  {
   "id": "028e5e54c623",
@@ -173,12 +381,13 @@
   "title": "GameStop exits its entire Bitcoin position at below purchase price",
   "url": "https://www.coindesk.com/business/2026/12/08/gamestop-exits-all-of-its-bitcoin-position-at-nearly-20-below-purchase-price",
   "date": "2026-12-09T00:32:14.000Z",
-  "summary": "https://investor.gamestop.com/news-releases/news-details/202... Comments URL: https://news.ycombinator.com/item?id=50816784 Points: 116 # Comments: 47",
+  "summary": "https://investor.gamestop.com/news-releases/news-details/202... Comments URL: https://news.ycombinator.com/item?id=50816784 Points: 161 # Comments: 82",
   "tags": [
    "dev",
    "ia"
   ],
-  "fetched": "2026-12-09T02:07:49.545Z"
+  "fetched": "2026-12-09T02:07:49.545Z",
+  "image": ""
  },
  {
   "id": "8600b4a47f8d",
@@ -257,7 +466,8 @@
   "tags": [
    "dev"
   ],
-  "fetched": "2026-12-09T02:07:49.545Z"
+  "fetched": "2026-12-09T02:07:49.545Z",
+  "image": ""
  },
  {
   "id": "c6366636cfa5",
@@ -315,6 +525,19 @@
   "fetched": "2026-12-09T02:07:49.545Z"
  },
  {
+  "id": "797e3e7eedfd",
+  "source": "verge",
+  "title": "Skydance’s co-CEO thinks it could be as big as YouTube",
+  "url": "https://www.theverge.com/streaming/1052429/skydance-viewership-compete-with-youtube",
+  "date": "2026-12-08T22:37:20.000Z",
+  "summary": "Skydance co-CEO Ynon Kreiz says he believes the newly merged company will be able to keep up with YouTube's viewership. During the UBS Global Media and Communications Conference on Tuesday, Kreiz said, \"We believe we can compete with YouTube in terms of eyeballs,\" as reported earlier by The Hollywood Reporter. Kreiz added that Skydance, which […]",
+  "tags": [
+   "monde"
+  ],
+  "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2278635657.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+  "fetched": "2026-12-09T03:50:41.858Z"
+ },
+ {
   "id": "94f28cd590f8",
   "source": "google-research",
   "title": "Global models, local rivers: our flood forecasting pilot with the WMO",
@@ -370,6 +593,19 @@
   "fetched": "2026-12-09T02:07:49.545Z"
  },
  {
+  "id": "e94cbfe69674",
+  "source": "verge",
+  "title": "Anthropic blocks Claude from cybersecurity research that could crack encryption",
+  "url": "https://www.theverge.com/ai-artificial-intelligence/1052360/anthropic-claude-cryptography-encryption-research",
+  "date": "2026-12-08T21:31:00.000Z",
+  "summary": "Anthropic will now prevent Claude from developing new or improved ways to break cryptography - the backbone of internet security. In its announcement, Anthropic says it's updating its usage policy in light of recent advancements that led its AI models to find weaknesses in cryptography. The safeguards will prevent users from using Claude to research […]",
+  "tags": [
+   "monde"
+  ],
+  "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/01/STK269_ANTHROPIC_2_D.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+  "fetched": "2026-12-09T03:50:41.858Z"
+ },
+ {
   "id": "e7d39140dfd9",
   "source": "techcrunch",
   "title": "Vevo is shutting down in 2027",
@@ -381,6 +617,19 @@
   ],
   "image": "https://techcrunch.com/wp-content/uploads/2026/12/GettyImages-2252885319.jpg?resize=1200,800",
   "fetched": "2026-12-09T02:07:49.545Z"
+ },
+ {
+  "id": "0ddbb4ba87da",
+  "source": "verge",
+  "title": "Apple’s robot HomeView may launch next year",
+  "url": "https://www.theverge.com/tech/1052352/apple-robot-homeview",
+  "date": "2026-12-08T21:25:51.000Z",
+  "summary": "Apple launched its HomeView smart display earlier this year, and it's looking to release a robotic version in 2027, Bloomberg reports. The rumored robot version will share \"design elements\" with the currently-available HomeView, but it has a rectangular 9-inch screen attached to a moveable robot arm and the base of the gadget can rotate. The […]",
+  "tags": [
+   "monde"
+  ],
+  "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/268864_Smart_home_photos_HMCRAE99.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+  "fetched": "2026-12-09T03:50:41.858Z"
  },
  {
   "id": "060f092dad15",
@@ -415,12 +664,26 @@
   "title": "After the Lead Detonation in Iowa",
   "url": "https://www.science.org/content/blog-post/after-lead-detonation-iowa",
   "date": "2026-12-08T20:58:32.000Z",
-  "summary": "Article URL: https://www.science.org/content/blog-post/after-lead-detonation-iowa Comments URL: https://news.ycombinator.com/item?id=50814491 Points: 289 # Comments: 182",
+  "summary": "Article URL: https://www.science.org/content/blog-post/after-lead-detonation-iowa Comments URL: https://news.ycombinator.com/item?id=50814491 Points: 302 # Comments: 202",
   "tags": [
    "dev",
    "ia"
   ],
-  "fetched": "2026-12-09T02:07:49.545Z"
+  "fetched": "2026-12-09T02:07:49.545Z",
+  "image": ""
+ },
+ {
+  "id": "be4c144508ab",
+  "source": "verge",
+  "title": "Brand-new PS5 games can ship on disc in 2028",
+  "url": "https://www.theverge.com/games/1052315/sony-playstation-disc-games-order-deadline",
+  "date": "2026-12-08T20:34:50.000Z",
+  "summary": "Sony announced in July that it would stop producing PlayStation discs for new games starting in January 2028, and it has informed publishers that they have to submit orders for discs for new games by December 1st, 2027, Game File reports. The deadline gives publishers a date to work against for their disc orders, though […]",
+  "tags": [
+   "monde"
+  ],
+  "image": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/25214654/DSCF6066_3.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+  "fetched": "2026-12-09T03:50:41.858Z"
  },
  {
   "id": "ca039f23cbf9",
@@ -436,6 +699,19 @@
   "fetched": "2026-12-09T02:07:49.545Z"
  },
  {
+  "id": "f496d4dac334",
+  "source": "verge",
+  "title": "With battery, MagSafe and kickstand, Mophie’s Juice Pack Extreme is the do-it-all iPhone case",
+  "url": "https://www.theverge.com/gadgets/1052267/with-battery-magsafe-and-kickstand-mophies-juice-pack-extreme-is-the-do-it-all-iphone-case",
+  "date": "2026-12-08T20:31:25.000Z",
+  "summary": "When Mophie's famous Juice Pack returned in 2024, it had barely changed - still a boring black bumper with a big battery bump to extend your iPhone's day. Now, it's finally evolving with the new Juice Pack Extreme, a version with a built-in kickstand, better lens protection, an even larger battery, and a magnetic ring […]",
+  "tags": [
+   "monde"
+  ],
+  "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/juice-pack-extreme-nav-image.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+  "fetched": "2026-12-09T03:50:41.858Z"
+ },
+ {
   "id": "c9c0aaa00d60",
   "source": "lobsters",
   "title": "Who compiled the compiler? Verifying the OCaml bootstrap",
@@ -445,7 +721,8 @@
   "tags": [
    "dev"
   ],
-  "fetched": "2026-12-09T02:07:49.545Z"
+  "fetched": "2026-12-09T02:07:49.545Z",
+  "image": ""
  },
  {
   "id": "cc13536b529a",
@@ -489,15 +766,16 @@
  {
   "id": "c4d12c020c93",
   "source": "hn",
-  "title": "Un cri de Cœur chiffré: restricting LLM usage for cryptography research is bad",
+  "title": "Un cri de cœur chiffré: why restricting LLM usage for cryptography research is bad",
   "url": "https://web.eecs.umich.edu/~paulgrub/essay.html",
   "date": "2026-12-08T19:57:30.000Z",
-  "summary": "Article URL: https://web.eecs.umich.edu/~paulgrub/essay.html Comments URL: https://news.ycombinator.com/item?id=50813672 Points: 206 # Comments: 70",
+  "summary": "Comments",
   "tags": [
    "dev",
    "ia"
   ],
-  "fetched": "2026-12-09T02:07:49.545Z"
+  "fetched": "2026-12-09T02:07:49.545Z",
+  "image": ""
  },
  {
   "id": "0c74f7b722d8",
@@ -511,6 +789,19 @@
   ],
   "image": "https://techcrunch.com/wp-content/uploads/2026/10/GettyImages-2295579000.jpg?resize=1200,800",
   "fetched": "2026-12-09T02:07:49.545Z"
+ },
+ {
+  "id": "a2c35f269a2e",
+  "source": "verge",
+  "title": "DOJ links Megaspeed to alleged Nvidia chip smuggling",
+  "url": "https://www.theverge.com/tech/1052234/megaspeed-chip-diversion-indictment-us-doj",
+  "date": "2026-12-08T19:40:46.000Z",
+  "summary": "The US Department of Justice claims a Chinese tech executive worked on behalf of Megaspeed to divert Nvidia's powerful AI chips to China, as reported earlier by The Associated Press and The New York Times. The updated indictment, unsealed today, builds on a federal case against other individuals, including Super Micro cofounder Yih-Shyan \"Wally\" Liaw, […]",
+  "tags": [
+   "monde"
+  ],
+  "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2303986855.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+  "fetched": "2026-12-09T03:50:41.858Z"
  },
  {
   "id": "e4e4ec2a9d66",
@@ -527,17 +818,31 @@
   "fetched": "2026-12-09T02:07:49.545Z"
  },
  {
+  "id": "6f4cdc2f5053",
+  "source": "verge",
+  "title": "Vampire Survivors is joining Netflix’s TV games lineup",
+  "url": "https://www.theverge.com/games/1052220/netflix-vampire-survivors-tv-cloud-streaming-game",
+  "date": "2026-12-08T19:23:46.000Z",
+  "summary": "Netflix is adding Vampire Survivors to its growing lineup of games that you can stream from the cloud and play on your TV (and other devices) by using your phone as a controller. Vampire Survivors: Netflix Edition includes the Legacy of the Moonspell, Tides of Foscari, and Legacy of the Bloodmoon expansions, according to developer […]",
+  "tags": [
+   "monde"
+  ],
+  "image": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/24617780/ss_054159adc52856d066d48bda02866da524c43439.jpg?quality=90&#038;strip=all&#038;crop=0,10.5,100,89.5",
+  "fetched": "2026-12-09T03:50:41.858Z"
+ },
+ {
   "id": "35c58d1d62c1",
   "source": "hn",
   "title": "Vega",
   "url": "https://www.nianticspatial.com/blog/vega",
   "date": "2026-12-08T19:19:10.000Z",
-  "summary": "Article URL: https://www.nianticspatial.com/blog/vega Comments URL: https://news.ycombinator.com/item?id=50813095 Points: 287 # Comments: 76",
+  "summary": "Article URL: https://www.nianticspatial.com/blog/vega Comments URL: https://news.ycombinator.com/item?id=50813095 Points: 318 # Comments: 82",
   "tags": [
    "dev",
    "ia"
   ],
-  "fetched": "2026-12-09T02:07:49.545Z"
+  "fetched": "2026-12-09T02:07:49.545Z",
+  "image": "https://lh3.googleusercontent.com/OKSxLTgCE3gge7CZ11aoC02hmr-yos8CpWbCoEvhR_aWIrYHaeJT6EYLUmxpQopW0fPcdmG3CNTERdFn6tdDr09fJgV74JAZheuu6Tq91Pgm-sk"
  },
  {
   "id": "ae2745b24428",
@@ -591,7 +896,47 @@
   "tags": [
    "dev"
   ],
-  "fetched": "2026-12-09T02:07:49.545Z"
+  "fetched": "2026-12-09T02:07:49.545Z",
+  "image": "https://lh3.googleusercontent.com/blogger_img_proxy/AEn0k_uq_VQuT4PdgcUoZn9b_SLLX_QGU8wtHsnqVtYpdu8f9bmBK5wQpYgbTNf3xpmLSzdsYu1jRyM50fzKer8lrhI7LXXTI4C2Fi1sgb3JEQ6kGO9rhea7nN_1J76C_517zuhKOQBSZyy1Ud57pg=w1200-h630-p-k-no-nu"
+ },
+ {
+  "id": "21e46bc44c89",
+  "source": "verge",
+  "title": "A data center trade group set new standards for companies",
+  "url": "https://www.theverge.com/news/1052007/data-center-coalition-standards",
+  "date": "2026-12-08T18:46:52.000Z",
+  "summary": "The Data Center Coalition released a set of six standards it will hold members accountable to, yet another move the industry is taking in response to the fury data centers have sparked in communities across the US. The coalition includes Amazon Web Services, Google, Microsoft, Meta, Anthropic, OpenAI, CoreWeave and other companies that have now […]",
+  "tags": [
+   "monde"
+  ],
+  "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/06/STKS528_DATA_CENTERS2_B.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+  "fetched": "2026-12-09T03:50:41.858Z"
+ },
+ {
+  "id": "4904b6c2b0b1",
+  "source": "verge",
+  "title": "Microsoft says ‘humanity has lost control’ of AI, and it’s time to do something about it",
+  "url": "https://www.theverge.com/policy/1052098/microsoft-president-brad-smith-ai-safety",
+  "date": "2026-12-08T18:21:20.000Z",
+  "summary": "Microsoft President Brad Smith delivered a stark warning to a crowd gathered in Washington, DC, on Tuesday: \"Humanity has lost control, collectively, over the AI we have created.\" The response, he said, should be swift legislative action as Congress' balance of power shifts. Smith said that IT teams across universities, utilities, and every other sector […]",
+  "tags": [
+   "monde"
+  ],
+  "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2308307333.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+  "fetched": "2026-12-09T03:50:41.858Z"
+ },
+ {
+  "id": "cb2805b3c93e",
+  "source": "verge",
+  "title": "Xbox brings GTA VI to Samsung’s smart TVs, no console required",
+  "url": "https://www.theverge.com/news/1052113/grand-theft-auto-6-xbox-cloud-gaming-samsung-smart-tvs",
+  "date": "2026-12-08T18:14:38.000Z",
+  "summary": "Microsoft is expanding access to Grand Theft Auto VI on Xbox Cloud Gaming today to Samsung smart TVs. Millions of Samsung smart TVs will now be able to stream GTA VI without needing to own an Xbox One or Xbox Series S / X console. \"Samsung is expanding access to GTA VI on select Samsung […]",
+  "tags": [
+   "monde"
+  ],
+  "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/gta6.png?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+  "fetched": "2026-12-09T03:50:41.858Z"
  },
  {
   "id": "87a06c04a1bc",
@@ -603,7 +948,8 @@
   "tags": [
    "dev"
   ],
-  "fetched": "2026-12-09T02:07:49.545Z"
+  "fetched": "2026-12-09T02:07:49.545Z",
+  "image": ""
  },
  {
   "id": "ccbd5e3cd687",
@@ -872,7 +1218,7 @@
   "title": "Updates to our Usage Policy and cyber safeguards for cryptanalysis",
   "url": "https://claude.com/changelog/cyber-safeguards-cryptanalysis",
   "date": "2026-12-08T17:19:39.000Z",
-  "summary": "Article URL: https://claude.com/changelog/cyber-safeguards-cryptanalysis Comments URL: https://news.ycombinator.com/item?id=50811208 Points: 119 # Comments: 67",
+  "summary": "Article URL: https://claude.com/changelog/cyber-safeguards-cryptanalysis Comments URL: https://news.ycombinator.com/item?id=50811208 Points: 130 # Comments: 80",
   "tags": [
    "dev",
    "ia"
@@ -900,12 +1246,13 @@
   "title": "Frank Miller has died",
   "url": "https://www.hollywoodreporter.com/movies/movie-news/frank-miller-dead-batman-dark-knight-returns-sin-city-1236771716/",
   "date": "2026-12-08T17:15:28.000Z",
-  "summary": "Article URL: https://www.hollywoodreporter.com/movies/movie-news/frank-miller-dead-batman-dark-knight-returns-sin-city-1236771716/ Comments URL: https://news.ycombinator.com/item?id=50811152 Points: 255 # Comments: 103",
+  "summary": "Article URL: https://www.hollywoodreporter.com/movies/movie-news/frank-miller-dead-batman-dark-knight-returns-sin-city-1236771716/ Comments URL: https://news.ycombinator.com/item?id=50811152 Points: 269 # Comments: 115",
   "tags": [
    "dev",
    "ia"
   ],
-  "fetched": "2026-12-09T02:07:49.545Z"
+  "fetched": "2026-12-09T02:07:49.545Z",
+  "image": "https://www.hollywoodreporter.com/wp-content/uploads/2026/12/Frank-Miller-obit-temp-getty-H-2026.png?w=1296&#038;h=730&#038;crop=1"
  },
  {
   "id": "262c8bed35ed",
@@ -1094,7 +1441,7 @@
   "title": "Nano Banana 3",
   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
   "date": "2026-12-08T17:03:55.000Z",
-  "summary": "Article URL: https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/ Comments URL: https://news.ycombinator.com/item?id=50810966 Points: 854 # Comments: 423",
+  "summary": "Article URL: https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/ Comments URL: https://news.ycombinator.com/item?id=50810966 Points: 896 # Comments: 452",
   "tags": [
    "dev",
    "ia"
@@ -1121,12 +1468,13 @@
   "title": "State of AI, 2026",
   "url": "https://openrouter.ai/state-of-ai/2026",
   "date": "2026-12-08T17:00:16.000Z",
-  "summary": "Article URL: https://openrouter.ai/state-of-ai/2026 Comments URL: https://news.ycombinator.com/item?id=50810899 Points: 315 # Comments: 114",
+  "summary": "Article URL: https://openrouter.ai/state-of-ai/2026 Comments URL: https://news.ycombinator.com/item?id=50810899 Points: 348 # Comments: 123",
   "tags": [
    "dev",
    "ia"
   ],
-  "fetched": "2026-12-09T02:07:49.545Z"
+  "fetched": "2026-12-09T02:07:49.545Z",
+  "image": "https://openrouter.ai/images/data/state-of-ai-2026/card-launch.png?v=2"
  },
  {
   "id": "6beea8712156",
@@ -1200,12 +1548,13 @@
   "title": "The EU is sneaking Chat Control through the backdoor",
   "url": "https://www.thomasfazi.com/p/the-eu-is-sneaking-mass-surveillance",
   "date": "2026-12-08T16:59:41.000Z",
-  "summary": "Article URL: https://www.thomasfazi.com/p/the-eu-is-sneaking-mass-surveillance Comments URL: https://news.ycombinator.com/item?id=50810882 Points: 669 # Comments: 278",
+  "summary": "Article URL: https://www.thomasfazi.com/p/the-eu-is-sneaking-mass-surveillance Comments URL: https://news.ycombinator.com/item?id=50810882 Points: 695 # Comments: 286",
   "tags": [
    "dev",
    "ia"
   ],
-  "fetched": "2026-12-09T02:07:49.545Z"
+  "fetched": "2026-12-09T02:07:49.545Z",
+  "image": "https://substackcdn.com/image/fetch/$s_!qnOz!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F26e9b47b-600c-49b2-baef-ce5c8d618484_1920x1280.webp"
  },
  {
   "id": "889eea407518",
@@ -1279,12 +1628,13 @@
   "title": "Life has seven secrets but I can only remember one at a time",
   "url": "https://www.experimental-history.com/p/life-has-seven-secrets-but-i-can",
   "date": "2026-12-08T16:36:12.000Z",
-  "summary": "Article URL: https://www.experimental-history.com/p/life-has-seven-secrets-but-i-can Comments URL: https://news.ycombinator.com/item?id=50810573 Points: 199 # Comments: 73",
+  "summary": "Article URL: https://www.experimental-history.com/p/life-has-seven-secrets-but-i-can Comments URL: https://news.ycombinator.com/item?id=50810573 Points: 216 # Comments: 83",
   "tags": [
    "dev",
    "ia"
   ],
-  "fetched": "2026-12-09T02:07:49.545Z"
+  "fetched": "2026-12-09T02:07:49.545Z",
+  "image": "https://substackcdn.com/image/fetch/$s_!_NKP!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fc899bc4a-6a02-482e-a966-59fc276ba5d4_1795x1205.jpeg"
  },
  {
   "id": "67132413921b",
@@ -1388,12 +1738,13 @@
   "title": "Plasma physics progress towards fusion energy",
   "url": "https://www.fusionenergybase.com/articles/fusion-physics-part-2-plasma-physics-progress-towards-fusion-energy-lawson-criteria",
   "date": "2026-12-08T16:04:57.000Z",
-  "summary": "Article URL: https://www.fusionenergybase.com/articles/fusion-physics-part-2-plasma-physics-progress-towards-fusion-energy-lawson-criteria Comments URL: https://news.ycombinator.com/item?id=50810109 Points: 125 # Comments: 101",
+  "summary": "Article URL: https://www.fusionenergybase.com/articles/fusion-physics-part-2-plasma-physics-progress-towards-fusion-energy-lawson-criteria Comments URL: https://news.ycombinator.com/item?id=50810109 Points: 130 # Comments: 107",
   "tags": [
    "dev",
    "ia"
   ],
-  "fetched": "2026-12-09T02:07:49.545Z"
+  "fetched": "2026-12-09T02:07:49.545Z",
+  "image": "https://www.fusionenergybase.com/articles/fusion-physics-part-2-plasma-physics-progress-towards-fusion-energy-lawson-criteria/cover.jpg"
  },
  {
   "id": "d0608623dce5",
@@ -1715,7 +2066,7 @@
   "title": "On Donald Knuth’s lecture “Claude and The Art of Computer Programming”",
   "url": "https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end",
   "date": "2026-12-08T14:48:53.000Z",
-  "summary": "Article URL: https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end Comments URL: https://news.ycombinator.com/item?id=50809071 Points: 669 # Comments: 480",
+  "summary": "Article URL: https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end Comments URL: https://news.ycombinator.com/item?id=50809071 Points: 721 # Comments: 502",
   "tags": [
    "dev",
    "ia"
@@ -1997,7 +2348,7 @@
   "title": "Security Update Regarding HashiCorp CI Systems",
   "url": "https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems/78844",
   "date": "2026-12-08T12:57:15.000Z",
-  "summary": "Article URL: https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems/78844 Comments URL: https://news.ycombinator.com/item?id=50807594 Points: 753 # Comments: 327",
+  "summary": "Article URL: https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems/78844 Comments URL: https://news.ycombinator.com/item?id=50807594 Points: 761 # Comments: 329",
   "tags": [
    "dev",
    "ia"
@@ -2024,7 +2375,7 @@
   "title": "Show HN: Gaussian Splat of a Blue Morpho Didius",
   "url": "https://superspl.at/scene/5a0f9818",
   "date": "2026-12-08T12:47:49.000Z",
-  "summary": "Setup: https://x.com/DanyBittel/status/2097631968401777102 Morpho Achilles: https://superspl.at/scene/f51d32be Morpho Rhetenor: Helena: https://superspl.at/scene/e9214ff8 Morpho Telemachus: https://superspl.at/scene/f01c6926 Morpho Peleides: https://superspl.at/scene/baaae044 Comments URL: https://news.ycombinator.com/item?id=50807506 Points: 163 # Comments: 29",
+  "summary": "Setup: https://x.com/DanyBittel/status/2097631968401777102 Morpho Achilles: https://superspl.at/scene/f51d32be Morpho Rhetenor: Helena: https://superspl.at/scene/e9214ff8 Morpho Telemachus: https://superspl.at/scene/f01c6926 Morpho Peleides: https://superspl.at/scene/baaae044 Comments URL: https://news.ycombinator.com/item?id=50807506 Points: 164 # Comments: 29",
   "tags": [
    "dev",
    "ia"
@@ -2677,12 +3028,13 @@
   "title": "Local LLM development is here?",
   "url": "https://blog.klabbet.com/2026/12/07/local-llm-development-is-here/",
   "date": "2026-12-08T11:43:29.000Z",
-  "summary": "Article URL: https://blog.klabbet.com/2026/12/07/local-llm-development-is-here/ Comments URL: https://news.ycombinator.com/item?id=50806994 Points: 251 # Comments: 281",
+  "summary": "Article URL: https://blog.klabbet.com/2026/12/07/local-llm-development-is-here/ Comments URL: https://news.ycombinator.com/item?id=50806994 Points: 272 # Comments: 292",
   "tags": [
    "dev",
    "ia"
   ],
-  "fetched": "2026-12-09T02:07:49.545Z"
+  "fetched": "2026-12-09T02:07:49.545Z",
+  "image": "https://blog.klabbet.com/wp-content/uploads/2021/11/logo-grue.png?w=200"
  },
  {
   "id": "f5057674b758",
@@ -2981,7 +3333,8 @@
   "tags": [
    "data"
   ],
-  "fetched": "2026-12-09T02:07:49.545Z"
+  "fetched": "2026-12-09T02:07:49.545Z",
+  "image": "https://a.storyblok.com/f/187930/1200x630/e31b85a4c9/social-image.png"
  },
  {
   "id": "fdeace86b777",
@@ -3367,12 +3720,13 @@
   "title": "The New Autodidacts",
   "url": "https://yalereview.org/article/charlie-tyson-new-autodidacts",
   "date": "2026-12-08T05:33:10.000Z",
-  "summary": "Article URL: https://yalereview.org/article/charlie-tyson-new-autodidacts Comments URL: https://news.ycombinator.com/item?id=50804628 Points: 112 # Comments: 53",
+  "summary": "Article URL: https://yalereview.org/article/charlie-tyson-new-autodidacts Comments URL: https://news.ycombinator.com/item?id=50804628 Points: 127 # Comments: 59",
   "tags": [
    "dev",
    "ia"
   ],
-  "fetched": "2026-12-09T02:07:49.545Z"
+  "fetched": "2026-12-09T02:07:49.545Z",
+  "image": ""
  },
  {
   "id": "6850bc2b74ef",
@@ -3680,7 +4034,8 @@
   "tags": [
    "data"
   ],
-  "fetched": "2026-12-09T02:07:49.545Z"
+  "fetched": "2026-12-09T02:07:49.545Z",
+  "image": ""
  },
  {
   "id": "a941d232ddf2",
@@ -3957,12 +4312,13 @@
   "title": "The War Thunder Forum Closure",
   "url": "https://forum.warthunder.com/t/the-war-thunder-forum-closure/370315",
   "date": "2026-12-07T21:11:10.000Z",
-  "summary": "Article URL: https://forum.warthunder.com/t/the-war-thunder-forum-closure/370315 Comments URL: https://news.ycombinator.com/item?id=50800730 Points: 131 # Comments: 234",
+  "summary": "Article URL: https://forum.warthunder.com/t/the-war-thunder-forum-closure/370315 Comments URL: https://news.ycombinator.com/item?id=50800730 Points: 140 # Comments: 240",
   "tags": [
    "dev",
    "ia"
   ],
-  "fetched": "2026-12-09T02:07:49.545Z"
+  "fetched": "2026-12-09T02:07:49.545Z",
+  "image": "https://forum-en-cdn.warthunder.com/original/3X/9/7/977525253f01992531d87d4a3fcd86c895dc001b.png"
  },
  {
   "id": "e21c327b9668",
@@ -5594,6 +5950,20 @@
   ],
   "fetched": "2026-12-08T12:05:35.392Z",
   "image": "https://i3.ytimg.com/vi/NImDGmfDSJQ/hqdefault.jpg"
+ },
+ {
+  "id": "38d6830eb3f3",
+  "source": "hn",
+  "title": "Why did big pharmaceutical companies abandon antibiotics?",
+  "url": "https://www.construction-physics.com/p/why-did-big-pharmaceutical-companies",
+  "date": "2026-12-05T13:10:58.000Z",
+  "summary": "Article URL: https://www.construction-physics.com/p/why-did-big-pharmaceutical-companies Comments URL: https://news.ycombinator.com/item?id=50773150 Points: 108 # Comments: 84",
+  "tags": [
+   "dev",
+   "ia"
+  ],
+  "image": "https://substackcdn.com/image/fetch/$s_!mL6h!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F4d866905-722d-41d9-a98d-be6b49bab70d_1700x1950.png",
+  "fetched": "2026-12-09T03:50:41.858Z"
  },
  {
   "id": "93c980c756d9",
