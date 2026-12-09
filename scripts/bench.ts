@@ -27,6 +27,7 @@ async function memoryGb(tag: string): Promise<number | null> {
   } catch { return null; }
 }
 
+async function main() {
 const args = process.argv.slice(2);
 if (!args.length) {
   console.error("usage : npm run bench -- <étiquette ollama>=<id du modèle> [...]\nex. : npm run bench -- ministral-3:14b=ministral-3-14b");
@@ -62,3 +63,6 @@ for (const arg of args) {
   writeFileSync(file, JSON.stringify(runs, null, 2) + "\n");
   console.log(`\n${tag} : ${run.score}/${run.total}, ${run.tokensPerSecond} tokens/s, ${run.memoryGb ?? "?"} Go`);
 }
+}
+
+main().catch((e) => { console.error(e instanceof Error ? e.message : e); process.exit(1); });

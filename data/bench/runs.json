@@ -1,1 +1,55 @@
-[]
+[
+  {
+    "model": "ministral-3-14b",
+    "tag": "ministral-3:14b",
+    "date": "2026-12-09",
+    "machine": "Apple M5 Pro, 48 Go",
+    "tokensPerSecond": 17,
+    "firstTokenMs": 410,
+    "memoryGb": 12.6,
+    "score": 10,
+    "total": 10,
+    "details": [
+      {
+        "id": "fr-capitale",
+        "ok": true
+      },
+      {
+        "id": "fr-grammaire",
+        "ok": true
+      },
+      {
+        "id": "fr-traduction",
+        "ok": true
+      },
+      {
+        "id": "calcul",
+        "ok": true
+      },
+      {
+        "id": "logique",
+        "ok": true
+      },
+      {
+        "id": "code-python",
+        "ok": true
+      },
+      {
+        "id": "code-sql",
+        "ok": true
+      },
+      {
+        "id": "extraction",
+        "ok": true
+      },
+      {
+        "id": "format-json",
+        "ok": true
+      },
+      {
+        "id": "consigne",
+        "ok": true
+      }
+    ]
+  }
+]
