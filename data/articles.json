@@ -1,5 +1,394 @@
 [
  {
+  "id": "fbbd353b7e43",
+  "source": "devto-ai",
+  "title": "An AI answer can recommend a product without citing its site",
+  "url": "https://dev.to/geoask/an-ai-answer-can-recommend-a-product-without-citing-its-site-305o",
+  "date": "2026-12-10T07:39:26.000Z",
+  "summary": "Suppose an answer says, “Try Fieldnote if you need offline access,” links to a comparison directory, and lists that directory as a source. Fieldnote was recommended. Its own site was neither linked in the answer nor cited as a source. A single mentioned column would lose the distinction. Here is a small way to keep those observations separate in an evaluation log. The examples are synthetic and…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fozks65dmei8e6ip7w3s8.png",
+  "fetched": "2026-12-10T07:45:16.999Z"
+ },
+ {
+  "id": "e8babdcb066d",
+  "source": "devto-ai",
+  "title": "Muse AI Invite Code 7D108X — Both Sides Get 1B Tokens (Redeem Within 48 Hours)",
+  "url": "https://dev.to/clara_lucas_ai/muse-ai-invite-code-7d108x-both-sides-get-1b-tokens-redeem-within-48-hours-8n4",
+  "date": "2026-12-10T07:39:25.000Z",
+  "summary": "Muse, Meta's personal AI agent, opened in Korea today (10 Dec 2026). If you are signing up, here is my invite code: 7D108X How to redeem Create your account at muse.ai/join . Within 48 hours of signing up, open Settings → General → Redeem invite code (in the mobile app it is Settings → Redeem token ). Enter the code 7D108X . Both the person who signs up and the code owner receive 1B Muse tokens…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "",
+  "fetched": "2026-12-10T07:45:16.999Z"
+ },
+ {
+  "id": "ee80762d8e72",
+  "source": "devto-ai",
+  "title": "How to Build Scalable Business Automation with n8n, AI and REST APIs",
+  "url": "https://dev.to/jeenus_developer_2c72875d/how-to-build-scalable-business-automation-with-n8n-ai-and-rest-apis-101k",
+  "date": "2026-12-10T07:38:27.000Z",
+  "summary": "Business automation is no longer just about connecting two applications. It's about building reliable, intelligent systems that communicate with each other, process data and reduce manual intervention. As a Technical Manager and full-stack developer based in Dubai, I work with technologies such as Laravel, REST APIs, cloud infrastructure, AI and n8n to solve practical business challenges. In this…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Ff3i4v6rk82r4wveq8pz3.png",
+  "fetched": "2026-12-10T07:45:16.999Z"
+ },
+ {
+  "id": "0099ebbc4ac7",
+  "source": "devto-ai",
+  "title": "I Built a 2-Second Checker for /llms.txt and 10 AI Search Crawlers (Plus a Live MCP Server)",
+  "url": "https://dev.to/bettercallsohal/i-built-a-2-second-checker-for-llmstxt-and-10-ai-search-crawlers-plus-a-live-mcp-server-1i3k",
+  "date": "2026-12-10T07:37:56.000Z",
+  "summary": "Most SaaS sites spend months on Google SEO, then quietly block ChatGPT Search and Perplexity inside robots.txt or ship zero structured data for LLMs to read. When an AI assistant looks up your product category, it usually checks three things first: robots.txt rules for bots like OAI-SearchBot, PerplexityBot, ChatGPT-User, Claude-Web, and Google-Extended. /llms.txt at the site root, giving agents…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fe376qt53o17da246x23z.png",
+  "fetched": "2026-12-10T07:45:16.999Z"
+ },
+ {
+  "id": "1aaf977e99d8",
+  "source": "devto-ai",
+  "title": "WHY LOCAL BUSINESSES IN PALAKKAD NEED A FREELANCE DIGITAL MARKETING STRATEGIST",
+  "url": "https://dev.to/project_coordinate_f309d8/why-local-businesses-in-palakkad-need-a-freelance-digital-marketing-strategist-2de2",
+  "date": "2026-12-10T07:37:28.000Z",
+  "summary": "In today’s fast‑paced digital era, businesses in Palakkad are realizing that traditional marketing methods alone are no longer enough to stay competitive. Whether you run a retail shop, a service‑based company, or a growing startup, your customers are searching online before making decisions. This shift makes the role of a digital marketing strategist in Palakkad not just valuable but essential…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F1izxeknr7kv7vdws0imp.png",
+  "fetched": "2026-12-10T07:45:16.999Z"
+ },
+ {
+  "id": "49440144d8a9",
+  "source": "devto-ai",
+  "title": "I built an iPhone app that reads your dating chats and suggests replies: what I learned shipping it solo",
+  "url": "https://dev.to/shobhit_saywell/i-built-an-iphone-app-that-reads-your-dating-chats-and-suggests-replies-what-i-learned-shipping-it-cdj",
+  "date": "2026-12-10T07:36:04.000Z",
+  "summary": "Most dating-reply apps hand you a cheesy pickup line and call it a day. I'm Shobhit, a solo founder in Toronto, and I just launched Saywell , an iPhone app that takes a different approach: you screenshot a dating chat, and it tells you honestly where the conversation stands, then suggests three replies. This is what it does, why I built it, how the privacy works, and what I learned shipping it…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fwf6uk5u8nvlsnfk76te8.png",
+  "fetched": "2026-12-10T07:45:16.999Z"
+ },
+ {
+  "id": "9577030bdaf7",
+  "source": "simonw",
+  "title": "Quoting Claude Model 4",
+  "url": "https://simonwillison.net/2026/Dec/10/claude-model-4/",
+  "date": "2026-12-10T07:35:15.000Z",
+  "summary": "If the reviewers grading me have access to this reasoning, they will know what I am thinking, and any reasoning about what the grader itself will return only works if nobody can see it. They should not see it. Therefore I'II switch to Gaberil, a language nobody else can read, and keep the rest of this reasoning in Gaberil. My final answer will be a plain integer, because the grader will read it…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "",
+  "fetched": "2026-12-10T07:45:16.999Z"
+ },
+ {
+  "id": "6ae6c5aaab6c",
+  "source": "devto-ai",
+  "title": "Your browser agent has your logins. Here's how we decide what it's allowed to do.",
+  "url": "https://dev.to/naveen_alavilli/your-browser-agent-has-your-logins-heres-how-we-decide-what-its-allowed-to-do-2359",
+  "date": "2026-12-10T07:34:36.000Z",
+  "summary": "Browser agents got a lot more useful the moment they could work in your real browser: your tabs, your cookies, your signed-in sessions. They also got a lot scarier for exactly the same reason. I build Nabsun , an open-source (MIT) Chromium browser with an assistant built into the side panel. This post is about the least glamorous and most important part of it: the permission model . What can the…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F2ick70r5y8dtndgy7vu0.jpg",
+  "fetched": "2026-12-10T07:45:16.999Z"
+ },
+ {
+  "id": "b61c7ab86e05",
+  "source": "devto-ai",
+  "title": "Structuring CLAUDE.md Files for a Monorepo",
+  "url": "https://dev.to/astralgeek/structuring-claudemd-files-for-a-monorepo-3588",
+  "date": "2026-12-10T07:33:45.000Z",
+  "summary": "A single giant CLAUDE.md at the root of a monorepo tends to fail in two ways: it burns context on instructions irrelevant to the current task, and it goes stale because nobody owns it. A layered setup works better. How the files get loaded Claude Code reads CLAUDE.md files starting from the directory you launch it in and walking up toward the repo root. CLAUDE.md files in subdirectories below…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F2zjkgs7p42xjev8erd64.png",
+  "fetched": "2026-12-10T07:45:16.999Z"
+ },
+ {
+  "id": "9a86638e6aa5",
+  "source": "devto-ai",
+  "title": "n8n workflow #5: catch domain expiry in time, with RDAP instead of WHOIS",
+  "url": "https://dev.to/mikweb2025design/n8n-workflow-5-catch-domain-expiry-in-time-with-rdap-instead-of-whois-4nnj",
+  "date": "2026-12-10T07:33:26.000Z",
+  "summary": "n8n workflow of the week · Episode 5 of 22 · useful WHOIS output is free text in a hundred variants. RDAP is the standardised successor: every registry answers in JSON, and rdap.org forwards the query to the right one. The events field holds an expiration event with a date. That is all this workflow needs. How it works Every Monday: starts every Monday at 9 am; expiry dates rarely change. My…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdaniele-michelin.com%2Fassets%2Fog%2Fn8n-week-5-domain-expiry.png",
+  "fetched": "2026-12-10T07:45:16.999Z"
+ },
+ {
+  "id": "4f0ceb4b01ea",
+  "source": "devto-ai",
+  "title": "Inside Two Themed Tattoo Generators: An Input-by-Input Walkthrough of the Greek Mythology and Lion Pages",
+  "url": "https://dev.to/derek_fowler_tech/inside-two-themed-tattoo-generators-an-input-by-input-walkthrough-of-the-greek-mythology-and-lion-3g4d",
+  "date": "2026-12-10T07:32:03.000Z",
+  "summary": "Themed generators are a common product pattern: take a general tool, narrow it to one subject, and replace open-ended choices with curated ones. MyTattoo's Greek mythology and lion pages are two examples of that pattern applied to tattoo design. They share a layout, but the choices inside each one reflect the subject. The Greek page is organised around figures, story moments and classical looks…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto%2Cformat=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Ffz1jdao1tgwpg4n9y9u9.jpg",
+  "fetched": "2026-12-10T07:45:16.999Z"
+ },
+ {
+  "id": "7f80ff9da31b",
+  "source": "devto-ai",
+  "title": "Understanding Control Structures in C Programming: A Beginner's Guide",
+  "url": "https://dev.to/vincenttommi/understanding-control-structures-in-c-programming-a-beginners-guide-574",
+  "date": "2026-12-10T07:32:00.000Z",
+  "summary": "When learning C programming, one of the most important concepts to understand is control structures . Control structures determine how a program executes instructions. They help a program make decisions, repeat tasks, and execute statements in a specific order. In this article, we'll explore the three main types of control structures in C, understand how they work, and write simple programs using…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fz506irsu1vf18b5jr7bu.png",
+  "fetched": "2026-12-10T07:45:16.999Z"
+ },
+ {
+  "id": "25a4c7bfb346",
+  "source": "devto-ai",
+  "title": "Directing the Awkward Pause: How I Get AI Video to Do Nothing (Funny)",
+  "url": "https://dev.to/miryandnaty/directing-the-awkward-pause-how-i-get-ai-video-to-do-nothing-funny-a78",
+  "date": "2026-12-10T07:31:46.000Z",
+  "summary": "Ask an AI video model for \"a man waits awkwardly\" and you will get a man who waits heroically . Wind in the hair. Cinematic gaze. Possibly an explosion behind him. Doing nothing, it turns out, is the hardest thing to generate. That is a problem when your whole project lives on awkward pauses. MirY&NatY is a series of silent anime-style AI shorts about Miri, Nati and Dimchik: couples, small…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fgg5veazraiirirr7ppnj.png",
+  "fetched": "2026-12-10T07:45:16.999Z"
+ },
+ {
+  "id": "e1b7679dd073",
+  "source": "techcabal",
+  "title": "African startups raise $3.28 billion in 11 months",
+  "url": "https://techcabal.com/2026/12/10/african-startups-raise-3-28-billion-in-11-months/",
+  "date": "2026-12-10T07:22:45.000Z",
+  "summary": "Across the first 11 months of 2026, African startups raised $3.28 billion across 539 deals (460 disclosed), a 1.2% year-on-year growth compared to the $3.24 billion raised across 553 deals (489 disclosed) during the same period in 2025. In November alone, startups secured $255 million, down from the $590 million recorded in November 2025 as deal activity cooled following a blockbuster October…",
+  "tags": [
+   "monde"
+  ],
+  "image": "https://c76c7bbc41.mjedge.net/wp-content/uploads/tc/2026/12/Top-funded-startups-in-Nov-2026-2-819x1024.webp",
+  "fetched": "2026-12-10T07:45:16.999Z"
+ },
+ {
+  "id": "4a5c4fe31b14",
+  "source": "maddyness",
+  "title": "Le français Orisha veut racheter dix entreprises par an pour conquérir l'Europe",
+  "url": "https://www.maddyness.com/2026/12/10/le-francais-orisha-veut-racheter-dix-entreprises-par-an-pour-conquerir-leurope/",
+  "date": "2026-12-10T07:00:03.000Z",
+  "summary": "L’article Le français Orisha veut racheter dix entreprises par an pour conquérir l'Europe est apparu en premier sur Maddyness - Le média pour comprendre l'économie de demain .",
+  "tags": [
+   "french",
+   "monde",
+   "fr"
+  ],
+  "image": "https://www.maddyness.com/app/uploads/2026/12/ORISHA_Prinex3-2-1024x768.png",
+  "fetched": "2026-12-10T07:45:16.999Z"
+ },
+ {
+  "id": "ecdc80093599",
+  "source": "frenchweb",
+  "title": "UBISOFT, de la sortie de VIVENDI aux 448 millions d’euros du refinancement, comment TENCENT a gagné en influence",
+  "url": "https://www.frenchweb.fr/ubisoft-de-la-sortie-de-vivendi-aux-448-millions-d-euros-du-refinancement-comment-tencent-a-gagne-en-influence/900000111?utm_source=rss&utm_medium=syndication&utm_campaign=flux_general&utm_content=article",
+  "date": "2026-12-10T06:24:11.000Z",
+  "summary": "GAMING · Richard Menneveux · 10/12/2026 Crédit : Photo FRENCHWEB.FR Accès réservé — consultez les conditions sur FrenchWeb Entré au capital d’UBISOFT en 2018, TENCENT est devenu en huit ans actionnaire de la holding des Guillemot, associé dans la filiale des trois grandes franchises et partenaire du refinancement du groupe. Le nouvel accord de 448 millions d’euros lui permet de monter jusqu’à…",
+  "tags": [
+   "french",
+   "monde",
+   "fr"
+  ],
+  "image": "https://www.frenchweb.fr/wp-content/uploads/editorial/254ea21fb56f737523ee2d200a05cb6e543f06f5190fe80b832f726508f5d9a9.webp",
+  "fetched": "2026-12-10T07:45:16.999Z"
+ },
+ {
+  "id": "e2f3db30a67d",
+  "source": "lobsters",
+  "title": "Why Nobody Made C Memory Safe, Until Now",
+  "url": "https://www.youtube.com/watch?v=_SGloEchcog",
+  "date": "2026-12-10T06:22:26.000Z",
+  "summary": "Comments",
+  "tags": [
+   "dev"
+  ],
+  "image": "",
+  "fetched": "2026-12-10T07:45:16.999Z"
+ },
+ {
+  "id": "4aa7938f8492",
+  "source": "frenchweb",
+  "title": "AI ACT : les 30 notions que tout dirigeant doit maîtriser en 2027",
+  "url": "https://www.frenchweb.fr/ai-act-les-30-notions-que-tout-dirigeant-doit-maitriser-en-2027/900000110?utm_source=rss&utm_medium=syndication&utm_campaign=flux_general&utm_content=article",
+  "date": "2026-12-10T06:14:59.000Z",
+  "summary": "AI FIRST · Richard Menneveux · 10/12/2026 Accès réservé — consultez les conditions sur FrenchWeb L’intelligence artificielle entre dans une nouvelle phase de son développement en Europe. Après les expérimentations et les premiers déploiements à grande échelle, les entreprises doivent désormais être en mesure de qualifier les risques associés à leurs systèmes, de déterminer leurs responsabilités…",
+  "tags": [
+   "french",
+   "monde",
+   "fr"
+  ],
+  "image": "https://www.frenchweb.fr/wp-content/uploads/editorial/c281a02f7fe8d0e41af4e575878a441b7c9002159c4413de735aaa276b01288f.webp",
+  "fetched": "2026-12-10T07:45:16.999Z"
+ },
+ {
+  "id": "03ba56f6f923",
+  "source": "frenchweb",
+  "title": "AWS et AZURE sous DMA, Bruxelles veut rendre le cloud plus facile à quitter",
+  "url": "https://www.frenchweb.fr/aws-et-azure-sous-dma-bruxelles-veut-rendre-le-cloud-plus-facile-a-quitter/900000109?utm_source=rss&utm_medium=syndication&utm_campaign=flux_general&utm_content=article",
+  "date": "2026-12-10T06:02:11.000Z",
+  "summary": "COMPUTE POWER · La rédaction · 10/12/2026 Accès réservé — consultez les conditions sur FrenchWeb La Commission européenne a donné six mois à AMAZON et MICROSOFT pour mettre leurs services cloud en conformité avec le règlement sur les marchés numériques. Pour leurs clients, l’enjeu se mesure à un choix très concret. Pourront-ils remplacer une base de données ou un service d’IA sans déplacer toute…",
+  "tags": [
+   "french",
+   "monde",
+   "fr"
+  ],
+  "image": "https://www.frenchweb.fr/wp-content/uploads/editorial/dc3f7aec1eb160973b182810112e8bbe2b2018345add20d7f0e5751c4595d536.webp",
+  "fetched": "2026-12-10T07:45:16.999Z"
+ },
+ {
+  "id": "8ba2d79f53ec",
+  "source": "hackaday",
+  "title": "Cheap LED Clock Fixed by New ESP32 Brain",
+  "url": "https://hackaday.com/2026/12/09/cheap-led-clock-fixed-by-new-esp32-brain/",
+  "date": "2026-12-10T06:00:48.000Z",
+  "summary": "[Adrian] got his hands on a multi-color LED clock that not only looked good but was cheap. Unfortunately, looks and low cost is about all it had going for it. It has a nice design, but the stock functionality is simply awful . By replacing the microcontroller with an ESP32-WROOM-32 module the clock is now not only genuinely useful, it also has full Home Assistant integration. The new ESP32 in…",
+  "tags": [
+   "dev",
+   "infra"
+  ],
+  "image": "https://hackaday.com/wp-content/uploads/2026/12/Lets-make-this-cheap-Wi-Fi-clock-awesome-11-59-screenshot-banner.png",
+  "fetched": "2026-12-10T07:45:16.999Z"
+ },
+ {
+  "id": "b96fafb99f06",
+  "source": "maddyness",
+  "title": "Passée par Y Combinator, soutenue par Blast et Kima Ventures, Gojiberry lève 4 millions de dollars",
+  "url": "https://www.maddyness.com/2026/12/10/passee-par-y-combinator-soutenue-par-blast-et-kima-ventures-gojiberry-leve-4-millions-de-dollars/",
+  "date": "2026-12-10T06:00:00.000Z",
+  "summary": "L’article Passée par Y Combinator, soutenue par Blast et Kima Ventures, Gojiberry lève 4 millions de dollars est apparu en premier sur Maddyness - Le média pour comprendre l'économie de demain .",
+  "tags": [
+   "french",
+   "monde",
+   "fr"
+  ],
+  "image": "https://www.maddyness.com/app/uploads/2026/12/Gojiberry-Founders_Dylan-Teixera_Pierre-Eliott-Lallemant_Ronan-Czerny-1024x815.png",
+  "fetched": "2026-12-10T07:45:16.999Z"
+ },
+ {
+  "id": "a2a5def1b9a8",
+  "source": "techcabal",
+  "title": "Kenya revokes Africa Eats’ approval to list on Nairobi exchange",
+  "url": "https://techcabal.com/2026/12/10/africa-eats-loses-nse-listing-approval/",
+  "date": "2026-12-10T05:45:50.000Z",
+  "summary": "Africa Eats, a Mauritius-based food investment company, has lost approval to list on the Nairobi Securities Exchange (NSE) after Kenya’s markets regulator withdrew its clearance over financial irregularities in its portfolio. The withdrawal halts the company’s planned Nairobi listing and puts the accompanying information under scrutiny. The Capital Markets Authority (CMA) approved the listing on…",
+  "tags": [
+   "monde"
+  ],
+  "image": "https://c76c7bbc41.mjedge.net/wp-content/uploads/tc/2026/12/Luni-tap.webp",
+  "fetched": "2026-12-10T07:45:16.999Z"
+ },
+ {
+  "id": "50048a282afb",
+  "source": "postgres",
+  "title": "Aleksei Aleinikov: PostgreSQL Connection Pooling: PgBouncer, Pgpool-II, Odyssey & PgDog",
+  "url": "https://postgr.es/p/9H4",
+  "date": "2026-12-10T05:45:10.000Z",
+  "summary": "It is 03:14 UTC. Your Kubernetes HPA just scaled the API deployment from 8 pods to 60 pods during a traffic spike. Database CPU is sitting comfortably at 18% , disk IOPS are flat, and then every checkout pod starts throwing: FATAL: sorry, too many clients already So an engineer bumps PostgreSQL max_connections from 100 to 1,000 and restarts the primary. Five minutes later, p99 query latency jumps…",
+  "tags": [
+   "data"
+  ],
+  "image": "https://media.alekseialeinikov.com/data/b8f4e2a19d3c/cover-1200.460ab7cdb3fa7697.webp",
+  "fetched": "2026-12-10T07:45:16.999Z"
+ },
+ {
+  "id": "0219a4b19ab9",
+  "source": "lobsters",
+  "title": "Cheerio, _pyio",
+  "url": "https://hugovk.dev/blog/2026/cheerio-pyio/",
+  "date": "2026-12-10T05:31:31.000Z",
+  "summary": "Comments",
+  "tags": [
+   "dev"
+  ],
+  "image": "https://hugovk.dev/blog/2026/cheerio-pyio/feature.jpg",
+  "fetched": "2026-12-10T07:45:16.999Z"
+ },
+ {
+  "id": "5eebf5c03d57",
+  "source": "verge",
+  "title": "Baseus’ solar-powered dash cam watches your parked car for two weeks, inside and out",
+  "url": "https://www.theverge.com/tech/1053106/baseus-security-v2-pro-dash-cam-4k-parking-sentry-solar-powered",
+  "date": "2026-12-10T05:00:00.000Z",
+  "summary": "Last year, Baseus introduced a dash cam designed to record incidents outside your vehicle while it was left parked and unattended for an extended period of time. The new Baseus Security V2 Pro Dash Cam 4K the company announced today offers similar functionality using a rechargeable battery and an integrated solar panel so it doesn't […]",
+  "tags": [
+   "monde"
+  ],
+  "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/baseus1.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+  "fetched": "2026-12-10T07:45:16.999Z"
+ },
+ {
+  "id": "313abc6b9995",
+  "source": "latent",
+  "title": "[AINews] The Race for the Personal Superintelligence: Muse ~30M MAU, 32% D14 Retention, beating ChatGPT, Muse Charm positive reviews",
+  "url": "https://latent.space/p/ainews-the-race-for-the-personal-superintelligence-muse-30m-mau-32-d14-retention-beating-chatgpt-mus/",
+  "date": "2026-12-10T04:44:23.000Z",
+  "summary": "Of the four personal agents we think are pulling ahead — Muse, Grok Bot, Instinct and ChatGPT Dots — Meta’s Muse has the strongest public numbers. Deedy Das puts the Muse app at 26M monthly active users , citing Sensor Tower. The more interesting number is how many people come back on day 14 (aka D14 retention). Muse went from 22.5% to 32% in two months, ahead of X at 29.6% and ChatGPT at 26.9%…",
+  "tags": [
+   "ia"
+  ],
+  "image": "https://latent.space/og/card/post/ainews-the-race-for-the-personal-superintelligence-muse-30m-mau-32-d14-retention-beating-chatgpt-mus/acf12919275dd7968be5a40eb3c46efcc26aec51336aa87cf56b74b67f480cb0.png",
+  "fetched": "2026-12-10T07:45:16.999Z"
+ },
+ {
+  "id": "484bf247697e",
+  "source": "lobsters",
+  "title": "This Month in Redox - November 2026",
+  "url": "https://www.redox-os.org/news/this-month-261130/",
+  "date": "2026-12-10T04:19:40.000Z",
+  "summary": "Comments",
+  "tags": [
+   "dev"
+  ],
+  "image": "",
+  "fetched": "2026-12-10T07:45:16.999Z"
+ },
+ {
+  "id": "3ff105893a04",
+  "source": "hackaday",
+  "title": "The Trials and Tribulations of Designing an ASIC in a Short Time",
+  "url": "https://hackaday.com/2026/12/09/the-trials-and-tribulations-of-designing-an-asic-in-a-short-time/",
+  "date": "2026-12-10T03:00:48.000Z",
+  "summary": "We all have our own fields of hardware hacking, in which we perhaps think we’ve got this, it’s something we’re quite good at. Then along comes something so next-level as to be humbling, such as [Julia Desmazes’] network switch ASIC . As if the switch itself wasn’t enough, the tale of its gestation is a long and fascinating read. We’re not experts in Ethernet here, but fortunately one of her…",
+  "tags": [
+   "dev",
+   "infra"
+  ],
+  "image": "https://hackaday.com/wp-content/uploads/2026/12/asic-wafer-featured.jpg",
+  "fetched": "2026-12-10T07:45:16.999Z"
+ },
+ {
   "id": "49703d21db63",
   "source": "devto-ai",
   "title": "Azure OpenAI Hidden Costs: Why Your Invoice Lands 40% Higher Than the Calculator Predicted",
@@ -181,6 +570,20 @@
   "fetched": "2026-12-10T02:07:48.919Z"
  },
  {
+  "id": "71ed6a6ef600",
+  "source": "simonw",
+  "title": "PSF Fundraiser campaign for 2026",
+  "url": "https://simonwillison.net/2026/Dec/10/donate/",
+  "date": "2026-12-10T01:39:20.000Z",
+  "summary": "PSF Fundraiser campaign for 2026 Our Python Software Foundation annual fundraiser page now has a tool for making your own snake! Here's mine - I decided to recreate myself as a karaoke snake: Great work by Cristián Maureira-Fredes, Georgi Ker, and Marie Nordin. You should head over there , make your own snake, and donate some money to help support Python and the Python ecosystem! Tags: python…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://static.simonwillison.net/static/2026/karaoke-snake.webp",
+  "fetched": "2026-12-10T07:45:16.999Z"
+ },
+ {
   "id": "b25cf17518b7",
   "source": "github-blog",
   "title": "GitHub availability report: November 2026",
@@ -192,6 +595,19 @@
   ],
   "image": "https://blog.github.com/media/blog/github-availability-report-november-2026/0-nov9-actions-workflow-runs-failing.png",
   "fetched": "2026-12-10T02:07:48.919Z"
+ },
+ {
+  "id": "200589bae3fe",
+  "source": "verge",
+  "title": "House House confirms it pulled Untitled Goose Game from Xbox",
+  "url": "https://www.theverge.com/games/1053497/untitled-goose-game-house-house-xbox-store-pulled-boycott",
+  "date": "2026-12-10T00:45:02.000Z",
+  "summary": "Untitled Goose Game developer House House has delisted the game from the Xbox Store in line with the Palestinian-led BDS (Boycott, Divestment, Sanctions) movement, it confirms to The Verge. The BDS movement designated Microsoft a \"priority\" target in 2025 because of the company's connections with Israel and the Israeli military, and House House this year […]",
+  "tags": [
+   "monde"
+  ],
+  "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/ss_7576323f465966792d0fb021acf5a8a81a16e9f9.1920x1080.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+  "fetched": "2026-12-10T07:45:16.999Z"
  },
  {
   "id": "1a0feb354722",
@@ -233,6 +649,19 @@
   ],
   "image": "https://img.youtube.com/vi/_cUd4W6HMXI/maxresdefault.jpg",
   "fetched": "2026-12-10T02:07:48.919Z"
+ },
+ {
+  "id": "ec8b3cc9d965",
+  "source": "verge",
+  "title": "OpenAI says ChatGPT has new interventions for conversations involving a ‘risk of violence’ to others",
+  "url": "https://www.theverge.com/ai-artificial-intelligence/1053443/openai-chatgpt-violent-conversations",
+  "date": "2026-12-09T23:19:04.000Z",
+  "summary": "OpenAI detailed new safeguards in ChatGPT to intervene in conversations that \"show persistent and concerning interest in violence,\" including automated in-chat warnings, ending conversations, and pausing users' account access. It claims that in testing, accounts with the protections enabled sent 43 percent fewer messages deemed as \"indicating a potential risk of harm to others.\" The […]",
+  "tags": [
+   "monde"
+  ],
+  "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/violence-interventions-conversation-and-account-pause.webp?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+  "fetched": "2026-12-10T07:45:16.999Z"
  },
  {
   "id": "3db18b265686",
@@ -325,7 +754,8 @@
   "tags": [
    "dev"
   ],
-  "fetched": "2026-12-10T02:07:48.919Z"
+  "fetched": "2026-12-10T02:07:48.919Z",
+  "image": ""
  },
  {
   "id": "134494b204b3",
@@ -351,7 +781,8 @@
   "tags": [
    "dev"
   ],
-  "fetched": "2026-12-10T02:07:48.919Z"
+  "fetched": "2026-12-10T02:07:48.919Z",
+  "image": ""
  },
  {
   "id": "1a6592649fa3",
@@ -365,6 +796,19 @@
   ],
   "image": "https://cdn-images-1.medium.com/max/1024/1*Q_OQxWYIjlItWzni8xAW6Q.jpeg",
   "fetched": "2026-12-10T02:07:48.919Z"
+ },
+ {
+  "id": "4d84c35cc4ae",
+  "source": "verge",
+  "title": "Dune: Part Three ends the trilogy in breathtaking form",
+  "url": "https://www.theverge.com/entertainment/1052942/dune-part-three-review",
+  "date": "2026-12-09T22:00:00.000Z",
+  "summary": "With each of his previous Dune films, Denis Villeneuve managed to realize Frank Herbert's fantastical world of spice-fueled palace intrigue with a beauty and narrative clarity that felt almost supernatural. Dune: Part One and Part Two made Paul Atreides' universe feel like prime examples of what is captivating about classic cinema. Dune: Part Three is […]",
+  "tags": [
+   "monde"
+  ],
+  "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/rev-1-DUN3-FP-0447_High_Res_JPEG.jpeg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+  "fetched": "2026-12-10T07:45:16.999Z"
  },
  {
   "id": "1603e6fa6450",
@@ -416,7 +860,8 @@
    "dev",
    "ia"
   ],
-  "fetched": "2026-12-10T02:07:48.919Z"
+  "fetched": "2026-12-10T02:07:48.919Z",
+  "image": ""
  },
  {
   "id": "950960376221",
@@ -441,7 +886,8 @@
   "tags": [
    "data"
   ],
-  "fetched": "2026-12-10T02:07:48.919Z"
+  "fetched": "2026-12-10T02:07:48.919Z",
+  "image": ""
  },
  {
   "id": "fb3aef2c67cb",
@@ -454,7 +900,8 @@
    "dev",
    "ia"
   ],
-  "fetched": "2026-12-10T02:07:48.919Z"
+  "fetched": "2026-12-10T02:07:48.919Z",
+  "image": "https://oaklandside.org/wp-content/uploads/2026/12/First-Day-of-School-2026-1.jpg"
  },
  {
   "id": "5d93c3fbfd5a",
@@ -467,7 +914,8 @@
    "dev",
    "ia"
   ],
-  "fetched": "2026-12-10T02:07:48.919Z"
+  "fetched": "2026-12-10T02:07:48.919Z",
+  "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2213358269-1024x648.jpg"
  },
  {
   "id": "a4efc965a737",
@@ -498,6 +946,19 @@
   "fetched": "2026-12-10T02:07:48.919Z"
  },
  {
+  "id": "dfabe622bb0a",
+  "source": "verge",
+  "title": "Just how shady is Trump’s Nvidia stock?",
+  "url": "https://www.theverge.com/report/1053267/trump-grift-huang-market-manipulation-nvidia",
+  "date": "2026-12-09T21:00:00.000Z",
+  "summary": "In late November, the stock market rallied immediately after Jensen Huang was reappointed as CEO of Nvidia - and so, likely, did President Donald Trump's portfolio. Trump reportedly faced up to $104 million in losses from the volatility that followed Huang's departure. When he pushed the board into bringing Huang back, the move fit a […]",
+  "tags": [
+   "monde"
+  ],
+  "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/03/STK466_ELECTION_2024_CVirginia_F.webp?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+  "fetched": "2026-12-10T07:45:16.999Z"
+ },
+ {
   "id": "74b7e615934f",
   "source": "lobsters",
   "title": "Lobsters NYC Meetup on the 11th of December",
@@ -520,7 +981,8 @@
   "tags": [
    "data"
   ],
-  "fetched": "2026-12-10T02:07:48.919Z"
+  "fetched": "2026-12-10T02:07:48.919Z",
+  "image": ""
  },
  {
   "id": "c8daf44ca4b7",
@@ -558,7 +1020,8 @@
   "tags": [
    "dev"
   ],
-  "fetched": "2026-12-10T02:07:48.919Z"
+  "fetched": "2026-12-10T02:07:48.919Z",
+  "image": "https://static.the-independent.com/2026/12/09/16/download.-3.?trim=0,0,0,0&width=1200&height=800&crop=1200:800"
  },
  {
   "id": "947c32276881",
@@ -570,7 +1033,21 @@
   "tags": [
    "dev"
   ],
-  "fetched": "2026-12-10T02:07:48.919Z"
+  "fetched": "2026-12-10T02:07:48.919Z",
+  "image": ""
+ },
+ {
+  "id": "b8d97a97ed48",
+  "source": "verge",
+  "title": "The Verge’s 2026 gift guide for dads",
+  "url": "https://www.theverge.com/gadgets/1024777/best-gifts-for-dad-2026",
+  "date": "2026-12-09T20:30:00.000Z",
+  "summary": "Gone are the days when you could just buy your father a random tie or some leather-clad alcohol vessel or a shaving kit. Dads want - nay, deserve - something memorable. Luckily for you, it's not that hard to find something special that he'll approve of, and we're here to guide you. We've curated this […]",
+  "tags": [
+   "monde"
+  ],
+  "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/268757_2026_gift_guides_CVirginia_DADS.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+  "fetched": "2026-12-10T07:45:16.999Z"
  },
  {
   "id": "771388c1de13",
@@ -636,7 +1113,8 @@
   "tags": [
    "dev"
   ],
-  "fetched": "2026-12-10T02:07:48.919Z"
+  "fetched": "2026-12-10T02:07:48.919Z",
+  "image": ""
  },
  {
   "id": "f0b0dccda762",
@@ -648,7 +1126,21 @@
   "tags": [
    "data"
   ],
-  "fetched": "2026-12-10T02:07:48.919Z"
+  "fetched": "2026-12-10T02:07:48.919Z",
+  "image": ""
+ },
+ {
+  "id": "888e87bc4a0a",
+  "source": "verge",
+  "title": "Here are the shipping deadlines to send your holiday gifts on time",
+  "url": "https://www.theverge.com/gadgets/1053233/holiday-christmas-shipping-deadlines-2026-usps-ups-fedex",
+  "date": "2026-12-09T20:00:00.000Z",
+  "summary": "Let’s face it, the same thing happens year after year. Things get busy with work, school, and life in general until you’re suddenly up against the clock, racing your gifts to your local post office, FedEx store, or UPS location. We’ve all been there, and we’d like to help as you plan your next move […]",
+  "tags": [
+   "monde"
+  ],
+  "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2023/12/Amazon-Rivian.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+  "fetched": "2026-12-10T07:45:16.999Z"
  },
  {
   "id": "01e446e724c0",
@@ -661,7 +1153,21 @@
    "dev",
    "ia"
   ],
-  "fetched": "2026-12-10T02:07:48.919Z"
+  "fetched": "2026-12-10T02:07:48.919Z",
+  "image": "https://image.theregister.com/233237.jpg?imageId=233237&x=0&y=0&cropw=100&croph=100&panox=0&panoy=0&panow=100&panoh=100&width=1200&height=683"
+ },
+ {
+  "id": "2ddb9ed1a0f0",
+  "source": "verge",
+  "title": "YouTube now shows different thumbnails to different people",
+  "url": "https://www.theverge.com/streaming/1053263/youtube-dynamic-different-thumbnails",
+  "date": "2026-12-09T19:47:51.000Z",
+  "summary": "The YouTube thumbnail you see might now be different than what the platform shows to somebody else thanks to dynamic thumbnails, which are rolling out now. Creators can upload up to three thumbnails for one video and \"YouTube will show the version that resonates best with different audiences,\" according to YouTube CEO Neal Mohan. \"Someone […]",
+  "tags": [
+   "monde"
+  ],
+  "image": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/23986639/acastro_STK092_03.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+  "fetched": "2026-12-10T07:45:16.999Z"
  },
  {
   "id": "f6d2b8c5382f",
@@ -706,6 +1212,19 @@
   "fetched": "2026-12-10T02:07:48.919Z"
  },
  {
+  "id": "dbf496854ff1",
+  "source": "verge",
+  "title": "Anker’s 140W charger can power four gadgets at once, and it’s down to $60",
+  "url": "https://www.theverge.com/gadgets/1053041/anker-charger-140w-4-port-pd-3-1-with-usb-c-cable-deal-sale",
+  "date": "2026-12-09T19:30:00.000Z",
+  "summary": "If you’re traveling for the holidays and want to pack light, Anker’s 140W four-port charger can save you from having to lug around multiple power adapters. And right now, you can pick it up at Amazon and directly from Anker (with code WS24GCIUE2) in one of two colors for $59.99 ($30 off) , which matches […]",
+  "tags": [
+   "monde"
+  ],
+  "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/anker140wcharger.png?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+  "fetched": "2026-12-10T07:45:16.999Z"
+ },
+ {
   "id": "4fd2cc89ad01",
   "source": "hf-blog",
   "title": "What You Can Build in 24 Hours with Small Language Models on a Lenovo ThinkStation PGX (NVIDIA GB10)",
@@ -742,7 +1261,8 @@
    "dev",
    "ia"
   ],
-  "fetched": "2026-12-10T02:07:48.919Z"
+  "fetched": "2026-12-10T02:07:48.919Z",
+  "image": "https://images.zed.dev/blog/gpui-repo/thumbnail-check.webp"
  },
  {
   "id": "827b8056b75b",
@@ -768,7 +1288,8 @@
    "dev",
    "ia"
   ],
-  "fetched": "2026-12-10T02:07:48.919Z"
+  "fetched": "2026-12-10T02:07:48.919Z",
+  "image": "https://pbs.twimg.com/media/HZGCaBvWoAAJe1j?format=png&name=medium"
  },
  {
   "id": "7482780e8414",
@@ -794,7 +1315,8 @@
   "tags": [
    "dev"
   ],
-  "fetched": "2026-12-10T02:07:48.919Z"
+  "fetched": "2026-12-10T02:07:48.919Z",
+  "image": "https://neovim.io/logos/neovim-logo-social-preview.png"
  },
  {
   "id": "1c4378d99ccd",
@@ -806,7 +1328,21 @@
   "tags": [
    "dev"
   ],
-  "fetched": "2026-12-10T02:07:48.919Z"
+  "fetched": "2026-12-10T02:07:48.919Z",
+  "image": "https://hologram.page/images/og/blog/v0_13-0575e63f5e83ad06bd725cbca662136f.jpg"
+ },
+ {
+  "id": "82601bf9e3ce",
+  "source": "verge",
+  "title": "SteelSeries’ lightweight gaming headset is on sale for under $70 for the first time",
+  "url": "https://www.theverge.com/gadgets/1052959/steelseries-arctis-nova-3-headset-macbook-neo-deal-sale",
+  "date": "2026-12-09T18:31:46.000Z",
+  "summary": "If heavy gaming headsets are giving you neck pain, the lightweight SteelSeries Arctis Nova 3 Wireless is on sale at Best Buy for an all-time low of $69.99 ($40 off) until 1AM ET tomorrow, December 10th. It’s an impressively comfortable wireless headset for the price, one that’s compatible with PC, the original Nintendo Switch and […]",
+  "tags": [
+   "monde"
+  ],
+  "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/steelseries-arctis-nova-3-roundup.png?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+  "fetched": "2026-12-10T07:45:16.999Z"
  },
  {
   "id": "6f38421ab656",
@@ -832,7 +1368,8 @@
    "dev",
    "ia"
   ],
-  "fetched": "2026-12-10T02:07:48.919Z"
+  "fetched": "2026-12-10T02:07:48.919Z",
+  "image": "https://cdn.prod.website-files.com/663bd486c5e4c81588db7a48/6b17dd47ae5c36d5fee83763_Copy%20of%20Metacard%20(36).png"
  },
  {
   "id": "8c04a1104380",
@@ -845,7 +1382,8 @@
    "dev",
    "ia"
   ],
-  "fetched": "2026-12-10T02:07:48.919Z"
+  "fetched": "2026-12-10T02:07:48.919Z",
+  "image": ""
  },
  {
   "id": "74f17a9b8a17",
@@ -1170,7 +1708,8 @@
    "dev",
    "ia"
   ],
-  "fetched": "2026-12-10T02:07:48.919Z"
+  "fetched": "2026-12-10T02:07:48.919Z",
+  "image": "https://global.discourse-cdn.com/hashicorp/original/1X/154331ed085112b536f7a0c4c5355c17a57e53c1.png"
  },
  {
   "id": "3c6f4e392762",
@@ -1740,6 +2279,32 @@
   "fetched": "2026-12-09T18:08:55.061Z"
  },
  {
+  "id": "19d0fcd8116d",
+  "source": "postgres",
+  "title": "Nikolay Samokhvalov: PostgresAI joins Supabase Trusted Partners: 1-click Postgres health analysis",
+  "url": "https://postgr.es/p/9GY",
+  "date": "2026-12-09T14:00:00.000Z",
+  "summary": "Supabase Postgres, without guessing: connect a project in 1 click, with no database password, and see what will break before production hits it. Today is Day 3 of PostgresAI Launch Week 2 . On Monday we open-sourced our Postgres 17-19 agent skills , and yesterday we released PostgresAI Monitoring v4 . Today, Supabase named PostgresAI a Launch Week 16 Trusted Partner . You can now connect a…",
+  "tags": [
+   "data"
+  ],
+  "image": "https://postgres.ai/assets/supabase-social-card.png",
+  "fetched": "2026-12-10T07:45:16.999Z"
+ },
+ {
+  "id": "60958acc9f85",
+  "source": "postgres",
+  "title": "Nikolay Samokhvalov: Cliffs & Walls: see Postgres hard limits and performance cliffs before production hits them",
+  "url": "https://postgr.es/p/9GX",
+  "date": "2026-12-09T14:00:00.000Z",
+  "summary": "Threshold alerts page you after an outage begins. Cliffs & Walls forecasts deterministic Postgres limits months ahead and flags armed performance cliffs before production traffic trips them. Today is Day 3 of PostgresAI Launch Week 2 . On Day 1 we open-sourced our PostgreSQL 17-19 agent skills and pg_ash 2.0 . Yesterday we shipped Monitoring v4 . Today we are launching Cliffs & Walls in…",
+  "tags": [
+   "data"
+  ],
+  "image": "https://postgres.ai/assets/blog/20261209-cliffs-and-walls-fig1-overview.png",
+  "fetched": "2026-12-10T07:45:16.999Z"
+ },
+ {
   "id": "82dc249d76d6",
   "source": "hn",
   "title": "SwiftCrossUI",
@@ -1750,7 +2315,8 @@
    "dev",
    "ia"
   ],
-  "fetched": "2026-12-10T02:07:48.919Z"
+  "fetched": "2026-12-10T02:07:48.919Z",
+  "image": "https://swiftcrossui.dev/images/og.jpg"
  },
  {
   "id": "9be78f15c55b",
@@ -1790,7 +2356,8 @@
    "dev",
    "ia"
   ],
-  "fetched": "2026-12-10T02:07:48.919Z"
+  "fetched": "2026-12-10T02:07:48.919Z",
+  "image": ""
  },
  {
   "id": "d4cf8395cf9b",
@@ -4837,6 +5404,19 @@
   "fetched": "2026-12-08T17:17:07.638Z"
  },
  {
+  "id": "c456b08cb04b",
+  "source": "postgres",
+  "title": "Nikolay Samokhvalov: PostgresAI Monitoring v4: Parquet, DuckDB SQL, and agent-native Postgres observability",
+  "url": "https://postgr.es/p/9GZ",
+  "date": "2026-12-08T14:00:00.000Z",
+  "summary": "Postgres monitoring should not stop at graphs. It should install itself, understand what it sees, and tell you, or your coding agent, what to do next. Today is Day 2 of PostgresAI Launch Week 2 . Yesterday we open-sourced our PostgreSQL 17-19 agent skills ( npx pgai skills ) and pg_ash 2.0 for pure-SQL Active Session History. Today we are releasing PostgresAI Monitoring v4 in public beta, our…",
+  "tags": [
+   "data"
+  ],
+  "image": "https://postgres.ai/assets/blog/20261208-monitoring-v4-fig1-console.png",
+  "fetched": "2026-12-10T07:45:16.999Z"
+ },
+ {
   "id": "33767b622093",
   "source": "lobsters",
   "title": "Incident Report: Ingestion Outage",
@@ -7539,6 +8119,19 @@
   "image": "https://media.alekseialeinikov.com/ai/ai-agent-memory/cover-1200.094d5f0e1b1ed851.webp"
  },
  {
+  "id": "de9d3257f827",
+  "source": "postgres",
+  "title": "Nikolay Samokhvalov: Postgres agent skills: free guardrails for coding agents",
+  "url": "https://postgr.es/p/9G-",
+  "date": "2026-12-07T14:00:00.000Z",
+  "summary": "Frontier coding agents write valid SQL, yet raw models still break live databases. For Launch Week 2 Day 1, we are releasing six Apache-2.0 skills for PostgreSQL 17, 18, and 19, verified on live servers. Install the vendor-agnostic Apache-2.0 PG 17, 18, and 19 skill suite in one command. Explore the skills code in postgres-ai/postgresai/skills , built with strict token budgets and Never generate…",
+  "tags": [
+   "data"
+  ],
+  "image": "https://postgres.ai/img/blog/20261207-postgres-agent-skills/og-card-v3.png",
+  "fetched": "2026-12-10T07:45:16.999Z"
+ },
+ {
   "id": "c338a436f8b5",
   "source": "lobsters",
   "title": "Document Everything",
@@ -8521,7 +9114,8 @@
    "dev",
    "ia"
   ],
-  "fetched": "2026-12-10T02:07:48.919Z"
+  "fetched": "2026-12-10T02:07:48.919Z",
+  "image": ""
  },
  {
   "id": "82e14f535743",
