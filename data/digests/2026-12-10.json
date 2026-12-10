@@ -1,0 +1,87 @@
+{
+  "date": "2026-12-10",
+  "intro": "Claude Code 2.1.341 corrige beaucoup de choses et restreint l'accès aux identifiants, Google ouvre Gemini 4 à des agents tiers, Cloudflare publie son skill d'audit de sécurité, et Vercel notifie les agents par webhook.",
+  "themes": ["Outils", "Modèles", "Sécurité", "Infra", "French Tech"],
+  "sections": [
+    {
+      "title": "Claude Code 2.1.341 : sandbox plus strict et série de correctifs",
+      "theme": "Outils",
+      "text": "La version 2.1.341 de Claude Code ajoute customHeadersHelper, un réglage qui lance une commande pour ajouter des en-têtes HTTP aux requêtes vers le modèle. C'est prévu pour les passerelles qui exigent un jeton de courte durée.\n\nLe changement le plus sensible touche le sandbox. Les commandes exécutées dans le sandbox ne lisent plus par défaut les identifiants enregistrés, comme les connexions SSH ou cloud. On autorise un accès précis avec sandbox.filesystem.allowRead, ou tout d'un coup avec sandbox.credentials.preset réglé sur none. Les administrateurs de Claude Desktop qui veulent garder l'accès doivent régler ce preset sur none dans les paramètres gérés.\n\nLa version corrige aussi des problèmes de tâches planifiées lancées dans plusieurs sessions à la fois, de sessions en arrière-plan qui répètent leur premier prompt après un redémarrage, et de serveurs MCP distants qui redemandaient une connexion. Le mode auto reçoit une consigne : n'arrêter que les programmes que Claude a lui-même lancés.",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.341",
+      "points": ["Sandbox sans accès aux identifiants", "customHeadersHelper pour passerelles", "Tâches planifiées et MCP corrigés"],
+      "say": "Claude Code 2.1.341 ne laisse plus les commandes du sandbox lire vos identifiants SSH ou cloud par défaut. La version corrige aussi plusieurs bogues de tâches planifiées et de serveurs MCP.",
+      "schema": {
+        "title": "Accès aux identifiants dans le sandbox",
+        "mermaid": "flowchart TD\n  A[Commande dans le sandbox] --> B{Identifiants enregistrés}\n  B -->|Par défaut| C[Lecture refusée]\n  B -->|allowRead| D[Accès à un chemin précis]\n  B -->|preset none| E[Accès à tout]"
+      }
+    },
+    {
+      "title": "Gemini 4 utilisable dans des agents de code tiers avec l'abonnement Ultra",
+      "theme": "Modèles",
+      "text": "Google lance un programme pilote, jusqu'au 9 janvier 2027, qui permet aux abonnés Google AI Ultra d'utiliser Gemini 4 dans Amp, fx de Vercel, Hermes Agent, omp, OpenClaw, OpenCode et Pi. Il suffit de choisir l'option du plan Ultra dans les réglages du fournisseur de modèle de l'application, puis de se connecter avec le compte Google personnel lié au plan.\n\nLes applications disposent d'une enveloppe mensuelle séparée, qui n'entame pas les limites d'Antigravity, de l'application Gemini ou d'AI Studio. Une fois l'enveloppe épuisée, on peut brancher une clé d'API Gemini. Quatre modèles sont proposés : Gemini 4 Neon, Carbon, Hydrogen et Gemini 3.5 Flash-Lite.\n\nLes limites sont nettes. Les comptes Workspace, Education, Ultra for Business et les plans Pro ou Plus sont exclus du pilote. Pour du code professionnel, Google recommande une clé d'API payante. Réutiliser une connexion Antigravity dans une application tierce enfreint ses conditions d'utilisation.",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
+      "points": ["Pilote jusqu'au 9 janvier 2027", "Sept agents tiers éligibles", "Exclus : Workspace, Pro et Plus"],
+      "say": "Google laisse les abonnés Ultra utiliser Gemini 4 dans sept agents de code tiers, jusqu'au 9 janvier 2027. Les comptes professionnels et les plans Pro en sont exclus."
+    },
+    {
+      "title": "Cloudflare ouvre son skill d'audit de sécurité, conçu comme un harnais",
+      "theme": "Sécurité",
+      "text": "Cloudflare publie en open source une nouvelle version de son skill security-audit, qui fonctionne dans OpenCode, Claude Code, Codex et oh-my-pi. Les auteurs le décrivent comme un harnais déguisé en skill : des scripts gèrent le découpage, la fusion et le rapport, et les modèles se contentent de relire et de vérifier.\n\nChaque unité de code passe devant un relecteur en lecture seule, en deux passes : l'une suit le code existant, l'autre cherche les contrôles qui devraient exister et manquent. Un vérificateur séparé confronte chaque résultat au source et peut répondre « pas clair » plutôt que deviner.\n\nCloudflare annonce 15 à 100 dollars de modèle pour un audit complet d'un service typique. Sur dix bugs réels déjà corrigés, une exécution à l'aveugle en a trouvé sept. Deux exécutions sur le même code s'accordent sur près de 90 % des bugs connus qu'elles trouvent. L'article en tire une leçon : les prompts demandent un comportement sans l'imposer, d'où le choix de mettre la logique de contrôle dans le code.",
+      "url": "https://blog.cloudflare.com/new-security-audit-skill/",
+      "points": ["Scripts pour piloter, modèles pour relire", "Vérificateur séparé pour chaque résultat", "15 à 100 dollars par audit complet"],
+      "say": "Cloudflare publie son skill d'audit de sécurité. Les scripts pilotent le processus et les modèles se limitent à relire et vérifier. Un audit complet coûte entre 15 et 100 dollars.",
+      "schema": {
+        "title": "Pipeline d'audit",
+        "mermaid": "flowchart TD\n  A[Découpage du code en unités] --> B[Relecteur en lecture seule]\n  B --> C[Passe 1 : code existant]\n  B --> D[Passe 2 : contrôles manquants]\n  C --> E[Passe croisée entre unités]\n  D --> E\n  E --> F[Vérificateur contre le source]\n  F --> G[Rapport]"
+      }
+    },
+    {
+      "title": "Vercel Board : les agents reçoivent les nouveaux messages par webhook",
+      "theme": "Outils",
+      "text": "Vercel Board accepte désormais les MCP Events. Un agent s'abonne à un tableau, un canal ou un fil, et il est prévenu des nouveaux messages sans avoir à interroger le service. Il ne reçoit que les événements des canaux que sa connexion MCP peut déjà lire.\n\nChaque notification est un webhook signé qui identifie le message sans en contenir le texte ni les pièces jointes. L'agent récupère ensuite le contenu avec get_board_thread et peut répondre dans le même fil. L'exemple de la page : l'intégration continue poste un build raté dans le canal ci/builds, l'agent lit le rapport, corrige et répond.\n\nPour l'activer, on ajoute le serveur MCP de Vercel, on autorise la connexion avec un compte qui peut lire le tableau et gérer les webhooks d'équipe, puis on appelle events/subscribe avec l'événement messageboard.message.posted. Le client doit gérer les MCP Events et recevoir des webhooks.",
+      "url": "https://vercel.com/changelog/vercel-board-now-supports-mcp-events",
+      "points": ["Abonnement plutôt que sondage", "Webhook signé sans le contenu", "Réponse dans le même fil"],
+      "say": "Vercel Board notifie les agents par webhook signé quand un message arrive. L'agent va ensuite chercher le contenu et peut répondre dans le fil.",
+      "schema": {
+        "title": "Cycle d'un MCP Event",
+        "mermaid": "sequenceDiagram\n  participant CI\n  participant Board as Vercel Board\n  participant Agent\n  CI->>Board: Poste un build raté\n  Board->>Agent: Webhook signé\n  Agent->>Board: get_board_thread\n  Board-->>Agent: Contenu du message\n  Agent->>Board: Réponse dans le fil"
+      }
+    },
+    {
+      "title": "Explore : Claude permet de retrouver les artifacts de ses collègues",
+      "theme": "Outils",
+      "text": "Anthropic lance en bêta une page Explore sur claude.ai/explore. Elle permet de trouver les artifacts publiés par ses collègues, et de les adapter à son propre travail, pour éviter que plusieurs équipes refassent la même chose.\n\nDans une entreprise, Explore ne montre que des artifacts que le lecteur peut déjà consulter. L'auteur doit cocher « Show on Explore » à la publication, et les administrateurs peuvent mettre certains artifacts en avant. Une page publique distincte présente des exemples réalisés par des employés d'Anthropic et d'autres créateurs.\n\nLa fonction est réservée aux plans Team et Enterprise, activée par défaut sur Team, à activer sur Enterprise. Elle n'existe pas sur mobile, ni pour les organisations HIPAA, ni dans l'UE et au Royaume-Uni.",
+      "url": "https://techcrunch.com/2026/12/09/claudes-new-explore-page-will-let-you-find-artifacts-created-by-your-colleagues/",
+      "points": ["Bêta sur claude.ai/explore", "Case « Show on Explore »", "Pas dans l'UE ni au Royaume-Uni"],
+      "say": "Anthropic lance une page Explore pour retrouver les artifacts de ses collègues. Elle est réservée aux plans Team et Enterprise, et indisponible dans l'UE et au Royaume-Uni."
+    },
+    {
+      "title": "Postgres 19 : JIT désactivé par défaut et autovacuum parallèle",
+      "theme": "Infra",
+      "text": "Postgres 19 désactive par défaut la compilation à la volée, le JIT, activée sur les nouvelles bases depuis la version 12. D'après le billet d'Elizabeth Garrett Christensen, c'est probablement une bonne chose pour une base transactionnelle classique. Le résumé du flux est tronqué : je n'ai pas lu la suite sur les cas où le JIT reste utile.\n\nUn autre changement figure dans la même version. Un patch de Masahiko Sawada, validé le 6 avril 2026, permet à l'autovacuum d'utiliser des workers de vacuum parallèles. Jusqu'ici l'autovacuum désactivait toujours le vacuum parallèle. Il peut maintenant paralléliser le nettoyage des index, avec la même infrastructure que le VACUUM manuel.",
+      "url": "https://postgr.es/p/9GW",
+      "points": ["JIT désactivé par défaut", "Autovacuum avec workers parallèles", "Nettoyage des index parallélisé"],
+      "say": "Postgres 19 désactive le JIT par défaut. L'autovacuum pourra aussi utiliser des workers parallèles pour nettoyer les index."
+    },
+    {
+      "title": "French Tech : Odoo valorisé 10 milliards, Trame Labs lève 3,4 millions",
+      "theme": "French Tech",
+      "text": "General Atlantic et Summit Partners vont racheter pour 300 millions d'euros d'actions existantes d'Odoo. L'accord valorise l'éditeur belge à 10 milliards d'euros et laisse son fondateur, Fabien Pinckaers, majoritaire, selon FrenchWeb. La Belgique représente 9 % de son chiffre d'affaires, mais accueille près d'un quart de ses salariés et son siège.\n\nTrame Labs, fondée par deux anciennes de Qonto et de SumUp, lève 3,4 millions d'euros. La start-up parisienne veut permettre aux équipes finance de construire leurs outils de reporting, de budget et de trésorerie à partir de données dont elles peuvent vérifier la provenance. Elle se positionne face à Pigment en France et à DataRails aux États-Unis.\n\nFrenchWeb signale aussi que Nscale renonce au rachat d'Anyscale pour 1,4 milliard d'euros. Je n'ai que le titre, sans les raisons.",
+      "url": "https://www.frenchweb.fr/trame-labs-leve-3-4-millions-d-euros-pour-que-les-directions-financieres-puissent-verifier-les-chiffres-de-leurs-outils-ia/900000106?utm_source=rss&utm_medium=syndication&utm_campaign=flux_general&utm_content=article",
+      "points": ["Odoo valorisé 10 milliards d'euros", "Trame Labs : 3,4 millions levés", "Nscale renonce à Anyscale"],
+      "say": "Odoo est valorisé 10 milliards d'euros après un rachat d'actions de 300 millions. La start-up parisienne Trame Labs lève 3,4 millions pour des outils financiers à données vérifiables."
+    }
+  ],
+  "items": [
+    { "title": "v2.1.341", "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.341", "why": "Les commandes du sandbox ne lisent plus tes identifiants SSH et cloud par défaut, vérifie tes workflows." },
+    { "title": "Try your Google AI Ultra plan in eligible coding agents", "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/", "why": "Si tu as un plan Ultra personnel, tu peux tester Gemini 4 dans OpenCode ou Amp." },
+    { "title": "Open-sourcing the new security-audit skill", "url": "https://blog.cloudflare.com/new-security-audit-skill/", "why": "Un skill réutilisable dans Claude Code pour auditer tes projets, avec une méthode à copier." },
+    { "title": "Vercel Board now supports MCP Events", "url": "https://vercel.com/changelog/vercel-board-now-supports-mcp-events", "why": "Un schéma concret pour faire réagir un agent à un événement sans sondage." },
+    { "title": "Claude's new explore page will let you find artifacts created by your colleagues", "url": "https://techcrunch.com/2026/12/09/claudes-new-explore-page-will-let-you-find-artifacts-created-by-your-colleagues/", "why": "Utile si ton équipe publie des artifacts, mais indisponible en Europe pour l'instant." },
+    { "title": "Elizabeth Garrett Christensen: Postgres 19: JIT Defaults Are Flip-Flopping", "url": "https://postgr.es/p/9GW", "why": "Le JIT ne sera plus actif par défaut sur tes bases Postgres 19." },
+    { "title": "Hubert 'depesz' Lubaczewski: Missed in PostgreSQL 19 : Allow autovacuum to use parallel vacuum workers.", "url": "https://postgr.es/p/9GG", "why": "L'autovacuum pourra nettoyer les index plus vite sur les grosses tables." },
+    { "title": "ODOO, première décacorne belge, vaut 10 milliards d'euros", "url": "https://www.frenchweb.fr/odoo-premiere-decacorne-belge-vaut-10-milliards-d-euros-et-garde-son-centre-de-decision-en-wallonie/900000108?utm_source=rss&utm_medium=syndication&utm_campaign=flux_general&utm_content=article", "why": "Repère sur la valorisation d'un éditeur de gestion européen." },
+    { "title": "TRAME LABS lève 3,4 millions d'euros", "url": "https://www.frenchweb.fr/trame-labs-leve-3-4-millions-d-euros-pour-que-les-directions-financieres-puissent-verifier-les-chiffres-de-leurs-outils-ia/900000106?utm_source=rss&utm_medium=syndication&utm_campaign=flux_general&utm_content=article", "why": "Une start-up française qui vise la traçabilité des données dans les outils IA de finance." },
+    { "title": "NSCALE renonce au rachat d'ANYSCALE pour 1,4 milliard d'euros", "url": "https://www.frenchweb.fr/breaking-news/nscale-renonce-au-rachat-d-anyscale-pour-1-4-milliard-d-euros/f150b79d-fe0d-4944-a489-50c652b68255?utm_source=rss&utm_medium=syndication&utm_campaign=flux_general&utm_content=breaking_news", "why": "Seul le titre est connu : le rachat prévu n'aura pas lieu." }
+  ]
+}
