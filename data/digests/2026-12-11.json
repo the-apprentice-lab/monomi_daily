@@ -1,0 +1,75 @@
+{
+  "date": "2026-12-11",
+  "intro": "Claude Code 2.1.345 permet de reprendre les workflows interrompus, Cloudflare dévoile les chiffres de ses dépôts Git pour agents, Google sort deux modèles de transcription, et Mistral reçoit un appel de soutien de Macron.",
+  "themes": ["Outils", "Infra", "Modèles", "Réseau", "French Tech"],
+  "sections": [
+    {
+      "title": "Claude Code 2.1.345 : reprise des workflows et changements cassants pour les administrateurs",
+      "theme": "Outils",
+      "text": "La version 2.1.345 de Claude Code permet de reprendre un workflow qui a échoué ou que vous avez arrêté : on appuie sur p dans /workflows, et les agents déjà terminés ne sont pas relancés. Le mode plan laisse maintenant Claude décider seul d'utiliser les agents Explore et Plan. Après une question posée par Claude, les autres actions prévues dans la même réponse ne sont plus exécutées.\n\nPlusieurs changements touchent les équipes qui administrent l'outil. Les paramètres sandbox gérés qui sont invalides ne sont plus ignorés : ils peuvent bloquer des commandes ou le démarrage. Le mode auto ignore les approbations venant des hooks de skills, de commandes et d'agents. Pour le runner auto-hébergé, GIT_SSL_CAINFO remplace probablement GIT_SSL_NO_VERIFY derrière un proxy TLS. Les administrateurs Workforce Identity doivent enregistrer l'URL de redirection finissant par /gateway-sign-in/callback avant la mise à jour.\n\nLa connexion passe aussi par Workforce Identity pour Vertex AI et par Microsoft Entra ID pour Foundry. Les hooks reçoivent le modèle et la taille de la fenêtre de contexte, et OpenTelemetry ajoute le coût par requête. Un autre article de The New Stack indique qu'Anthropic compile désormais Claude Code en code machine avec un compilateur Bun absent des versions stables.",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.345",
+      "points": ["Reprise des workflows avec p", "Paramètres sandbox invalides bloquants", "Connexion Entra ID et Workforce"],
+      "say": "Claude Code 2.1.345 permet de reprendre un workflow interrompu depuis la commande workflows. Les administrateurs doivent vérifier leurs paramètres sandbox, car les valeurs invalides ne sont plus ignorées.",
+      "schema": {
+        "title": "Reprise d'un workflow",
+        "mermaid": "flowchart TD\n  A[Workflow échoué ou arrêté] --> B[Ouvrir /workflows]\n  B --> C[Appuyer sur p]\n  C --> D{Agent terminé ?}\n  D -->|Oui| E[Pas de relance]\n  D -->|Non| F[Reprise de l'agent]"
+      }
+    },
+    {
+      "title": "Cloudflare Artifacts : 40 millions de dépôts Git en trois mois, tirés par les agents",
+      "theme": "Infra",
+      "text": "Cloudflare annonce plus de 40 millions de dépôts dans Artifacts, soit environ cinq fois plus en 90 jours. Le service en crée plus de 500 000 par jour, avec un pic à 750 000, et traite environ 1,5 milliard d'opérations par mois. Le dépôt médian pèse environ 120 Ko. Artifacts passe en disponibilité générale, y compris sur l'offre gratuite : 1 000 opérations par jour, 100 Mo au total, jusqu'à 1 000 dépôts.\n\nChaque dépôt est un Durable Object avec sa propre base SQLite. Il ne coûte rien hors stockage quand il est inactif. Les écritures sont traitées une à une par objet, donc en cas de conflit sur une branche, une seule réussit. Cloudflare a réécrit son moteur Git de Zig vers TypeScript, en gardant un streaming de bout en bout pour tenir sous la limite de 128 Mo de mémoire.\n\nPour les agents, Cloudflare retient trois choses. Un dépôt par projet, session ou tâche donne une isolation forte. Les jetons limités à un seul dépôt réduisent les dégâts en cas de compromission. Les lectures directes par API ou binding Workers dépassent 30 millions par jour, et deviennent pour certains comptes plus fréquentes que git pull.",
+      "url": "https://blog.cloudflare.com/scaling-artifacts-to-40-million-repos/",
+      "points": ["40 millions de dépôts en 90 jours", "Un Durable Object par dépôt", "Jetons limités à un dépôt"],
+      "say": "Cloudflare Artifacts dépasse 40 millions de dépôts Git, créés surtout par des agents. Chaque dépôt est un Durable Object avec sa propre base SQLite, et le service est disponible gratuitement dans une limite d'usage.",
+      "schema": {
+        "title": "Un dépôt, un objet",
+        "mermaid": "flowchart TD\n  A[Agent ou développeur] --> B[Jeton limité à un dépôt]\n  B --> C[Durable Object du dépôt]\n  C --> D[(SQLite du dépôt)]\n  C --> E[Écritures une par une]\n  C --> F[Lectures par API ou binding]"
+      }
+    },
+    {
+      "title": "Gemini Transcribe 1 et Transcribe Live 1 : deux modèles audio disponibles dans l'API",
+      "theme": "Modèles",
+      "text": "Google lance deux modèles de transcription. Gemini Transcribe Live 1 fait du streaming temps réel pour les agents vocaux et les appels téléphoniques à 8 kHz. Gemini Transcribe 1 traite des fichiers audio par lots, jusqu'à 8 heures. Les deux acceptent un vocabulaire personnalisé de 1 000 termes par requête.\n\nLive 1 gère 88 langues et Transcribe 1 en gère 93, avec identification automatique de la langue. Transcribe 1 ajoute l'horodatage au mot et la séparation de jusqu'à 8 locuteurs pour les enregistrements de moins de 15 minutes. Google annonce un traitement des fichiers environ 30 % plus rapide que Gemini 3.5 Transcribe.\n\nSelon Google, Live 1 atteint 2,6 % de taux d'erreur de mots en streaming sur Artificial Analysis, et Transcribe 1 atteint 2,2 % hors streaming. Ce sont des chiffres annoncés par Google. Les modèles sont disponibles dans l'API Gemini et Google AI Studio, et dans l'application Gemini. Pipecat, Agora, LiveKit et Stream intègrent déjà Live 1.",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/",
+      "points": ["Live 1 en streaming, Transcribe 1 par lots", "Jusqu'à 1 000 termes personnalisés", "Dans l'API Gemini et AI Studio"],
+      "say": "Google publie Gemini Transcribe 1 pour les fichiers audio et Transcribe Live 1 pour le streaming. Les deux sont accessibles par l'API Gemini, avec un vocabulaire personnalisé de mille termes."
+    },
+    {
+      "title": "Cloudflare retire 1.1.1.1 de Belgique le 2 janvier 2027 après une décision de justice",
+      "theme": "Réseau",
+      "text": "Un tribunal de commerce francophone de Bruxelles a ordonné à Cloudflare, Google et Cisco de bloquer, via leurs résolveurs DNS publics, l'accès à des sites jugés contrefaisants. La demande vient des ayants droit DAZN et The 12th Player, avec des astreintes de 100 000 euros par jour de retard. Cloudflare estime ce blocage impraticable et a fait appel, mais s'attend à devoir retirer 1.1.1.1 de Belgique au moins temporairement.\n\nLe retrait prendra effet le 2 janvier 2027. Les requêtes venant d'adresses IP géolocalisées en Belgique recevront une erreur DNS. Cela touche aussi des appareils configurés en dur avec 1.1.1.1, comme des routeurs ou des capteurs, et des utilisateurs hors de Belgique dont l'IP est géolocalisée dans le pays, par exemple dans le nord de la France.\n\nLes services Cloudflare Zero Trust et WARP ne sont pas concernés. Pour savoir si un appareil ou un réseau utilise 1.1.1.1, Cloudflare renvoie vers one.one.one.one/help.",
+      "url": "https://blog.cloudflare.com/1111-withdrawal-from-belgium/",
+      "points": ["Retrait effectif le 2 janvier 2027", "Astreinte de 100 000 euros par jour", "Appareils codés en dur touchés"],
+      "say": "Cloudflare va couper son résolveur 1.1.1.1 pour les adresses IP belges le 2 janvier 2027, après une décision d'un tribunal de Bruxelles. Les appareils configurés en dur avec cette adresse seront touchés."
+    },
+    {
+      "title": "Macron demande à l'Europe de faire bloc derrière Mistral",
+      "theme": "French Tech",
+      "text": "Lors d'un discours à l'École de guerre, à Paris, Emmanuel Macron a qualifié Mistral de bien public européen. Il demande de lui garantir des financements et des débouchés, en échange d'une approche souveraine et partenariale. Selon lui, hormis la Chine et les États-Unis, les Européens n'ont que Mistral sur la voie d'un modèle de pointe.\n\nIl juge les investissements nécessaires à titre existentiel et avertit que les retardataires n'auront que des dépendances durables. Le même jour, le président de l'Eurogroupe, Kyriakos Pierrakakis, a présenté Mistral comme un champion européen. Arthur Mensch, PDG de Mistral, réclame de son côté rapidité, financements et coordination entre États membres.\n\nMistral est valorisée à plus de 21 milliards d'euros et a lancé Mistral Large 4 en octobre 2026, selon Maddyness.",
+      "url": "https://www.maddyness.com/2026/12/10/ia-emmanuel-macron-appelle-leurope-a-faire-bloc-derriere-mistral/",
+      "points": ["Mistral qualifiée de bien public", "Valorisation de plus de 21 milliards", "Appel à des débouchés garantis"],
+      "say": "Emmanuel Macron demande à l'Europe de se ranger derrière Mistral et parle de bien public européen. L'entreprise est valorisée à plus de 21 milliards d'euros."
+    },
+    {
+      "title": "Lemlist atteint 270 millions de dollars de valorisation sans avoir levé de fonds",
+      "theme": "French Tech",
+      "text": "Lemlist, plateforme de prospection commerciale fondée par Guillaume Moubeche en 2018, est valorisée 270 millions de dollars après une opération secondaire de 90 millions. Elle n'a jamais levé de fonds. Son chiffre d'affaires récurrent annuel est de 65 millions de dollars, avec une croissance d'environ 50 % et une marge d'EBITDA de 30 %. L'entreprise compte 190 salariés et 30 000 équipes commerciales clientes.\n\nLe fonds Noteus Partners entre au capital avec une participation minoritaire, et une dette bancaire complète le financement. Le fonds Expedition Growth Capital cède une partie de ses actions mais reste actionnaire. Guillaume Moubeche cède aussi une partie de ses parts, garde environ 47 % du capital et n'a plus de fonction opérationnelle. Les salariés avec au moins trois ans d'ancienneté ont pu vendre jusqu'à 30 % de leurs stock-options acquises, pour 10 millions de dollars au total.\n\nLes États-Unis sont le premier marché. L'entreprise vise 100 millions de dollars de revenus récurrents dès 2027 et développe des agents d'IA pour des tâches de recherche et d'administration.",
+      "url": "https://www.maddyness.com/2026/12/10/lemlist-sans-levee-de-fonds-atteint-une-valorisation-de-270-millions-de-dollars/",
+      "points": ["270 millions de dollars de valorisation", "65 millions de dollars de revenus récurrents", "Objectif de 100 millions en 2027"],
+      "say": "Lemlist est valorisée 270 millions de dollars sans levée de fonds. L'entreprise annonce 65 millions de dollars de revenus récurrents et vise 100 millions en 2027."
+    }
+  ],
+  "items": [
+    { "title": "v2.1.345", "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.345", "why": "Les workflows interrompus se reprennent, mais les paramètres sandbox invalides bloquent désormais." },
+    { "title": "What we learned from scaling Git to 40 million repos in 3 months", "url": "https://blog.cloudflare.com/scaling-artifacts-to-40-million-repos/", "why": "Donne un modèle concret de stockage Git par agent, avec une offre gratuite pour l'essayer." },
+    { "title": "Gemini Transcribe 1", "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/", "why": "Deux modèles de transcription utilisables par l'API Gemini pour des agents vocaux ou des fichiers audio." },
+    { "title": "Cloudflare's forced withdrawal of 1.1.1.1 from Belgium", "url": "https://blog.cloudflare.com/1111-withdrawal-from-belgium/", "why": "Les appareils belges réglés en dur sur 1.1.1.1 perdront la résolution DNS le 2 janvier 2027." },
+    { "title": "IA : Emmanuel Macron appelle l'Europe à « faire bloc » derrière Mistral", "url": "https://www.maddyness.com/2026/12/10/ia-emmanuel-macron-appelle-leurope-a-faire-bloc-derriere-mistral/", "why": "Signale un soutien politique appuyé à Mistral comme modèle européen de pointe." },
+    { "title": "Lemlist, sans levée de fonds, atteint une valorisation de 270 millions de dollars", "url": "https://www.maddyness.com/2026/12/10/lemlist-sans-levee-de-fonds-atteint-une-valorisation-de-270-millions-de-dollars/", "why": "Un éditeur SaaS français rentable et autofinancé, qui développe des agents d'IA." },
+    { "title": "Anthropic found a way to speed up Claude Code without a Rust rewrite", "url": "https://thenewstack.io/claude-code-bun-aot/", "why": "Claude Code est compilé en code machine avec un compilateur Bun absent des versions stables, d'après le résumé de l'article." },
+    { "title": "Grafana introduces open-weight models for Observability", "url": "https://grafana.com/press/2026/12/10/grafana-labs-introduces-specialized-open-weight-and-decision-models/", "why": "Grafana publie des modèles ouverts spécialisés pour l'observabilité." },
+    { "title": "Grafana's new AI model is built to catch agents that quietly fail", "url": "https://thenewstack.io/grafana-observability-ai-models/", "why": "Ce modèle vise à repérer les agents qui échouent sans bruit, et de petits modèles dédiés peuvent coûter moins cher que les modèles généralistes." },
+    { "title": "FACTORIAL signe un accord pour racheter KENJO et acquiert AGYN pour lancer son laboratoire d'IA", "url": "https://www.frenchweb.fr/breaking-news/factorial-signe-un-accord-pour-racheter-kenjo-et-acquiert-agyn-pour-lancer-son-laboratoire-d-ia/91f1200b-75b8-49b5-972e-a1ba2512340c?utm_source=rss&utm_medium=syndication&utm_campaign=flux_general&utm_content=breaking_news", "why": "Factorial rachète Kenjo et Agyn pour créer un laboratoire d'IA, d'après le titre de l'article." }
+  ]
+}
