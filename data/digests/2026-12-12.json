@@ -1,0 +1,89 @@
+{
+  "date": "2026-12-12",
+  "intro": "OpenAI sort GPT-6.3 Astra, un projet de loi américain viserait les téléchargements de modèles ouverts, et orjson reste vulnérable sans correctif.",
+  "themes": ["Modèles", "Outils", "Infra", "Sécurité", "French Tech"],
+  "sections": [
+    {
+      "title": "GPT-6.3 Astra : OpenAI vise la tâche longue et le coût par tâche",
+      "theme": "Modèles",
+      "text": "OpenAI a lancé GPT-6.3 Astra, présenté comme son nouveau modèle phare. Selon les chiffres d'OpenAI, il dépasse Gemini 4 Neon et Claude Fable 5.2 sur Terminal-Bench 4.1, pour un dixième du coût par tâche de Fable. Ces résultats sont déclarés par OpenAI.\n\nArtificial Analysis nuance : son classement place Fable 5.2 Max un point devant GPT-6.3 Astra Max. Fable consomme environ 230 000 tokens de sortie de plus par tâche pour ce point d'avance. Par rapport à GPT-6.2 Astra, le gain est de 2 points pour environ 4 000 tokens de sortie en plus.\n\nCôté API, le modèle accepte les images et l'audio dans l'API Responses, avec un outil de lecture vidéo. Un mode de raisonnement persistant permet de fixer une échéance de 24 heures. La vitesse des modes standard et rapide gagne 25 %. The New Stack parle d'un modèle capable de coder une journée entière.",
+      "url": "https://simonwillison.net/2026/Dec/11/gpt-63-astra/",
+      "points": ["Dépasse Fable 5.2 selon OpenAI", "Un point derrière selon Artificial Analysis", "Raisonnement persistant jusqu'à 24 h"],
+      "say": "OpenAI sort GPT-6.3 Astra. Selon ses propres chiffres, il dépasse Claude Fable 5.2 sur Terminal-Bench pour un dixième du coût, mais Artificial Analysis garde Fable un point devant."
+    },
+    {
+      "title": "Le TRACE Act demanderait une identité pour télécharger certains modèles ouverts",
+      "theme": "Modèles",
+      "text": "Deux représentants américains ont déposé mercredi le TRACE Act, un projet bipartisan. Ce n'est pas une loi. Une personne qui publie un modèle couvert devrait présenter une pièce d'identité. Celle qui le télécharge devrait fournir nom, pays, affiliation, courriel et téléphone vérifiés. Le téléchargement en ligne de commande est aussi visé.\n\nLe texte cible d'abord les modèles d'entités étrangères jugées préoccupantes ou dérivés de leurs modèles, au-dessus d'un seuil de paramètres fixé par le département du Commerce. Selon Latent Space, le seuil porte sur le nombre total de paramètres. La quantification en 4 bits ne le change pas, pas plus que le nombre de paramètres actifs d'un modèle MoE.\n\nLes plateformes comme Hugging Face et GitHub devraient vérifier les identités. Semafor, cité par Latent Space, évoque des amendes de 50 000 dollars pour les plateformes et de 10 000 dollars pour les utilisateurs. The New Stack titre que le texte vise des pirates chinois mais toucherait l'IA ouverte bon marché.",
+      "url": "https://latent.space/p/ainews-template-substack-style-02ee96225573512b/",
+      "points": ["Projet de loi, pas une loi", "Identité exigée au téléchargement", "Seuil sur le total de paramètres"],
+      "say": "Un projet de loi américain, le TRACE Act, exigerait une identité vérifiée pour publier ou télécharger certains modèles ouverts. Il n'est pas adopté.",
+      "schema": {
+        "title": "Quels modèles seraient couverts",
+        "mermaid": "flowchart TD\n  A[Modèle ouvert] --> B{Entité étrangère préoccupante ou dérivé}\n  B -->|Non| Z[Hors champ]\n  B -->|Oui| C{Au moins un critère}\n  C --> D[Seuil de paramètres]\n  C --> E[Désigné par le Commerce]\n  C --> F[Usage couvert déclaré]\n  D --> G[Identité exigée]\n  E --> G\n  F --> G"
+      }
+    },
+    {
+      "title": "Claude Code 2.1.346 : sandbox, OpenTelemetry et nombreuses corrections",
+      "theme": "Outils",
+      "text": "Claude Code 2.1.346 ajoute l'option sandbox.allowNewRepositories sur macOS. Activée, elle permet aux commandes sandboxées de cloner ou créer des dépôts git dans le projet. Sous Linux, le sandbox utilise désormais le bwrap et le socat du système, même si d'autres existent dans le PATH. C'est un changement incompatible.\n\nCôté observabilité, les spans OpenTelemetry reçoivent le type d'erreur, les paramètres de requête et les noms d'outils. Les tours en échec ont désormais le statut error, donc les alertes qui les comptent sont à vérifier. La variable OTEL_LOG_SYSTEM_PROMPTS, désactivée par défaut, ajoute les prompts système aux traces.\n\nLa version corrige aussi une suppression de worktree partagé depuis claude agents, des timeouts de plus de 10 minutes coupés trop tôt, et des sous-agents qui s'arrêtaient après le lancement d'un Monitor. La commande claude mcp get masque désormais les en-têtes secrets.",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.346",
+      "points": ["sandbox.allowNewRepositories sur macOS", "Spans OpenTelemetry enrichis", "Sandbox Linux : bwrap du système"],
+      "say": "Claude Code 2.1.346 enrichit les traces OpenTelemetry et change le sandbox Linux, qui utilise désormais les binaires bwrap et socat du système."
+    },
+    {
+      "title": "Cloudflare publie Infire, son moteur d'inférence en Rust, mais ne l'utilisera pas pour les nouveaux modèles",
+      "theme": "Infra",
+      "text": "Cloudflare ouvre le code d'Infire sous licence Apache 2.0. C'est un moteur d'inférence en Rust qui charge les poids sur un ou plusieurs GPU, groupe les requêtes et gère le cache KV. Cloudflare le présente comme un projet de recherche et une implémentation de référence, pas comme un logiciel prêt pour la production.\n\nSur Kimi K2.7 Code, avec des machines 8 GPU H200 et une forte concurrence, Cloudflare mesure jusqu'à 44 % de prefill plus rapide et 14 % de decode plus rapide que SGLang 0.5.18. Ce sont des benchmarks internes. Le moteur sépare prefill et decode et transfère le cache KV par RDMA.\n\nLe coût de la maintenance est la raison du recul. Infire a une génération de retard sur les autres moteurs pour les nouveaux modèles, et Cloudflare ne l'emploiera pas pour les nouveaux déploiements. Les serveurs prefill et decode n'ont pas d'authentification applicative et doivent rester sur un réseau privé.",
+      "url": "https://blog.cloudflare.com/open-sourcing-infire/",
+      "points": ["Apache 2.0, projet de recherche", "Prefill jusqu'à 44 % plus rapide", "Pas d'usage prévu pour les nouveaux modèles"],
+      "say": "Cloudflare publie Infire, son moteur d'inférence en Rust. Il est plus rapide que SGLang sur ses propres tests, mais Cloudflare ne s'en servira pas pour les nouveaux modèles.",
+      "schema": {
+        "title": "Prefill et decode séparés",
+        "mermaid": "flowchart TD\n  A[Requête] --> B[Serveur prefill]\n  B --> C[Cache KV]\n  C -->|RDMA via Mooncake| D[Serveur decode]\n  D --> E[Tokens générés]"
+      }
+    },
+    {
+      "title": "orjson : des failles critiques sans correctif publié",
+      "theme": "Sécurité",
+      "text": "Trail of Bits a trouvé des vulnérabilités critiques dans orjson, la bibliothèque Python et C d'analyse JSON. L'équipe n'a pas obtenu du mainteneur qu'il publie une version corrigée. Le billet relayé par Simon Willison ne détaille ni la nature des failles ni les versions touchées.\n\nLe risque concerne surtout le JSON venant de sources non fiables, un usage courant de cette bibliothèque. Les deux pistes citées sont de retirer orjson ou de passer à meteorjson, un fork. Le billet cite vLLM, AutoGPT, Streamlit et DSPy parmi les dépendants, donc la bibliothèque peut être présente sans avoir été choisie.\n\nUn projet Python qui traite des entrées externes gagne à vérifier ses dépendances directes et indirectes.",
+      "url": "https://simonwillison.net/2026/Dec/11/unpatched-critical-vulnerabilities-in-orjson/",
+      "points": ["Failles critiques sans correctif", "Piste : retirer ou passer à meteorjson", "Présent via vLLM, Streamlit, DSPy"],
+      "say": "Trail of Bits signale des failles critiques dans orjson, sans correctif publié. Il faut vérifier si la bibliothèque est présente dans vos dépendances."
+    },
+    {
+      "title": "Cloudflare prépare les domaines à la cryptographie post-quantique",
+      "theme": "Sécurité",
+      "text": "Cloudflare publie son calendrier. Le 15 janvier 2027, il réémet sur P-384 les certificats qu'il gère pour la connexion entre visiteur et Cloudflare. Si Cloudflare gère vos certificats, rien à faire.\n\nSi vous importez les vôtres, il faut vérifier chaque chaîne. Windows cessera de faire confiance aux racines P-256 le 23 février 2027, puis Chrome, Apple et Edge rejetteront les chaînes avec une clé CA P-256 le 15 mars 2027. Un certificat concerné doit être réémis ou remplacé par un certificat géré par Cloudflare.\n\nCôté nouveautés, le réglage TLS 1.3 minimum est disponible sur tous les plans. À partir de la semaine du 13 décembre, les règles et les Workers pourront lire le groupe d'échange de clés négocié.",
+      "url": "https://blog.cloudflare.com/pq-your-domain/",
+      "points": ["Certificats P-256 à remplacer", "Windows : 23 février 2027", "Navigateurs : 15 mars 2027"],
+      "say": "Si vous importez vos propres certificats dans Cloudflare, vérifiez qu'aucune chaîne n'utilise une clé P-256, avant le 23 février 2027 pour Windows.",
+      "schema": {
+        "title": "Calendrier des échéances",
+        "mermaid": "flowchart TD\n  A[15 janvier 2027 : réémission P-384 par Cloudflare] --> B[23 février 2027 : Windows lâche P-256]\n  B --> C[15 mars 2027 : Chrome, Apple, Edge rejettent P-256]"
+      }
+    },
+    {
+      "title": "French Tech : Luciole en français, BLYNT lève 5,6 millions, le calcul quantique souverain avance",
+      "theme": "French Tech",
+      "text": "Korben présente Luciole, une famille de modèles de langage ouverts développée par LINAGORA et le consortium OpenLLM-France. Elle existe en trois tailles, 1, 8 et 23 milliards de paramètres, avec une version conversationnelle appelée Instruct. La page complète n'était pas lisible, le détail vient du résumé du flux.\n\nBLYNT lève 5,6 millions d'euros en pré-amorçage, un tour mené par DAPHNI. La jeune pousse, fondée par deux anciens de SONOS et Benjamin Lalanne, veut que les entreprises adaptent la reconnaissance vocale à leur vocabulaire métier. Le marché compte déjà des spécialistes de la transcription et de grands fournisseurs cloud.\n\nSelon Maddyness, Alice & Bob, Quandela et Quobly sont retenus pour la prochaine phase du projet d'ordinateur quantique souverain, alors que Pasqal et C12 ne le sont pas.",
+      "url": "https://korben.info/openllm-france-luciole-llm.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+      "points": ["Luciole : 1, 8 et 23 milliards", "BLYNT : 5,6 M€ en pré-amorçage", "Quantique : trois retenus, deux écartés"],
+      "say": "Côté French Tech, Luciole est un modèle ouvert en français, BLYNT lève 5,6 millions d'euros, et trois acteurs du quantique passent à la phase suivante."
+    }
+  ],
+  "items": [
+    { "title": "GPT-6.3 Astra", "url": "https://simonwillison.net/2026/Dec/11/gpt-63-astra/", "why": "Un nouveau modèle à comparer à Fable 5.2 sur le coût par tâche, avec des chiffres d'OpenAI à recouper." },
+    { "title": "The TRACE Act aims at Chinese hackers. It would hit cheap open-weight AI.", "url": "https://thenewstack.io/trace-act-chinese-open-weight/", "why": "Un projet de loi qui pourrait compliquer le téléchargement de modèles ouverts depuis les plateformes." },
+    { "title": "[AINews] TRACE Act tracks Open Weights Downloads", "url": "https://latent.space/p/ainews-template-substack-style-02ee96225573512b/", "why": "Détaille ce que le texte exigerait des utilisateurs et des plateformes." },
+    { "title": "v2.1.346", "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.346", "why": "Le sandbox Linux change de binaires et les alertes OpenTelemetry sur les tours en échec sont à revoir." },
+    { "title": "Open-sourcing Infire: Lessons from building an inference engine in Rust", "url": "https://blog.cloudflare.com/open-sourcing-infire/", "why": "Une référence ouverte pour comprendre la séparation prefill et decode, sans usage en production prévu." },
+    { "title": "Unpatched critical vulnerabilities in orjson", "url": "https://simonwillison.net/2026/Dec/11/unpatched-critical-vulnerabilities-in-orjson/", "why": "Une dépendance Python courante est à vérifier dans tes projets qui lisent du JSON externe." },
+    { "title": "Ahead of the deadline: How Cloudflare is upgrading your domain's cryptography", "url": "https://blog.cloudflare.com/pq-your-domain/", "why": "Des certificats importés avec une chaîne P-256 devront être remplacés avant février 2027." },
+    { "title": "Piratage de GitHub : on connaît enfin les détails", "url": "https://korben.info/github-incident-mai-depots-internes.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal", "why": "GitHub chiffre l'intrusion de mai à environ 4 300 dépôts internes copiés, contre 3 800 annoncés par l'attaquant." },
+    { "title": "HCP Terraform Suspended Amid HashiCorp Breach, 21-Year-Old Linux IPv6 Firewall Bypass", "url": "https://rss.com/podcasts/ship-it-weekly/3406334", "why": "HashiCorp a mis HCP Terraform hors ligne après un accès non autorisé : à suivre si tu l'utilises." },
+    { "title": "Luciole - Le LLM ouvert qui cause français", "url": "https://korben.info/openllm-france-luciole-llm.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal", "why": "Un modèle ouvert en français en trois tailles, utile à tester en local." },
+    { "title": "BLYNT lève 5,6 millions d'euros pour apprendre aux agents vocaux le langage des métiers", "url": "https://www.frenchweb.fr/blynt-leve-5-6-millions-d-euros-pour-apprendre-aux-agents-vocaux-le-langage-des-metiers/900000114?utm_source=rss&utm_medium=syndication&utm_campaign=flux_general&utm_content=article", "why": "Un signal sur l'adaptation de la reconnaissance vocale au vocabulaire des entreprises." },
+    { "title": "Ordinateur quantique souverain : Alice & Bob, Quandela et Quobly retenus pour la prochaine phase", "url": "https://www.maddyness.com/2026/12/11/ordinateur-quantique-souverain-alice-bob-quandela-et-quobly-retenus-pour-la-prochaine-phase-pasqal-et-c12-recales/", "why": "Trois acteurs français avancent dans le projet, deux sont écartés." }
+  ]
+}

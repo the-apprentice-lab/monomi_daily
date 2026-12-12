@@ -1,5 +1,519 @@
 [
  {
+  "id": "78d2bc45f4f7",
+  "source": "devto-ai",
+  "title": "2026 Online Video Object & Text Eraser Cost Math: Local WebGPU vs Cloud Subscriptions",
+  "url": "https://dev.to/linsimon42/2026-online-video-object-text-eraser-cost-math-local-webgpu-vs-cloud-subscriptions-non",
+  "date": "2026-12-12T02:03:09.000Z",
+  "summary": "Most browser video erasers lock clean exports behind recurring monthly subscriptions. You upload a 30-second clip, draw a mask over a burned-in caption or a passerby, and hit a paywall or a platform watermark at download. In late 2026, two distinct architectures handle online video cleanup with nothing to install: local browser inference (WebGPU and WebAssembly) and cloud GPU inpainting. Looking…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F1gap8hu3vvv6tqywap3a.png",
+  "fetched": "2026-12-12T02:10:51.402Z"
+ },
+ {
+  "id": "b49aefbc8835",
+  "source": "devto-ai",
+  "title": "1 White-Background SKU Photo 8 Studio Ad Creatives & Layered PSDs (All 11 AI Image Models 50% OFF)",
+  "url": "https://dev.to/visocanvas/1-white-background-sku-photo-8-studio-ad-creatives-layered-psds-all-11-ai-image-models-50-off-ge5",
+  "date": "2026-12-12T02:02:02.000Z",
+  "summary": "If you run an e-commerce store, indie brand, or design studio, you already know the biggest bottleneck in AI product photography: Fragmented subscriptions — paying $20–$30/mo each for Midjourney, Flux, ChatGPT, and video tools adds up fast, and unused credits expire every month. Flat chat-box outputs — generating one image at a time makes A/B lighting comparison slow, and flat PNGs can't be…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fnminkb72sw00qirao9lu.png",
+  "fetched": "2026-12-12T02:10:51.402Z"
+ },
+ {
+  "id": "dab99e942da3",
+  "source": "devto-ai",
+  "title": "The Selection Is a Request, Not a Guarantee",
+  "url": "https://dev.to/codejs_1959/the-selection-is-a-request-not-a-guarantee-2agi",
+  "date": "2026-12-12T02:01:36.000Z",
+  "summary": "Selecting a region in Doubao Work's client gives you a way to ask for a local edit, and that is all the documentation claims for it. The size of the request and the size of the blast radius are separate facts, so the review you owe afterwards is set by the boundary you drew rather than by the change you wanted. Every boundary has a neighbourhood, and the neighbourhood is where a tool's developer…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F70yt7xke2a60s28zun2j.png",
+  "fetched": "2026-12-12T02:10:51.402Z"
+ },
+ {
+  "id": "541eeb041f55",
+  "source": "devto-ai",
+  "title": "xqc stream reminds me why you still need to learn software developement a good engineer prompting vs a guy who know less about engineering doing prompting is different thing xqc dont know the terms of game development thats why its hard for him to prompt",
+  "url": "https://dev.to/alokverma/xqc-stream-reminds-me-why-you-still-need-to-learn-software-developement-a-good-engineer-prompting-32nf",
+  "date": "2026-12-12T02:01:17.000Z",
+  "summary": "",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fg8xjcttj4i3m4u0vf35k.png",
+  "fetched": "2026-12-12T02:10:51.402Z"
+ },
+ {
+  "id": "bcb0cfb969ea",
+  "source": "devto-ai",
+  "title": "Amex Puts Its Card Discounts Inside ChatGPT So The Bot Finds Deals",
+  "url": "https://dev.to/fathomnews/amex-puts-its-card-discounts-inside-chatgpt-so-the-bot-finds-deals-5bbb",
+  "date": "2026-12-12T02:00:50.000Z",
+  "summary": "American Express is putting its Amex Offers discounts inside ChatGPT, letting eligible U.S. Card Members find and enroll in deals while they chat, a move that lets ChatGPT itself suggest offers based on what a shopper is researching. Key Takeaways American Express launched an Amex Offers plugin in ChatGPT on Dec. 11 for eligible U.S. Card Members Card Members can find, review and enroll in offers…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto/https%3A%2F%2Fwww.fathom.news%2Fwp-content%2Fuploads%2F2026%2F12%2Famerican-express-gives-eligible-u-s-chatgpt-users-card-offer.webp",
+  "fetched": "2026-12-12T02:10:51.402Z"
+ },
+ {
+  "id": "27fa0057bebe",
+  "source": "devto-ai",
+  "title": "GPT-6.3 Astra (3x Limits & Persistent Mode) vs $8/$40 API: Real Developer Cost Math",
+  "url": "https://dev.to/yang_bai_0fe92294684860b3/gpt-63-astra-3x-limits-persistent-mode-vs-840-api-real-developer-cost-math-4dki",
+  "date": "2026-12-12T02:00:19.000Z",
+  "summary": "OpenAI's December 2026 release of GPT-6.3 Astra (succeeding GPT-6.2 Astra) changes the subscription-vs-API math for everyday developers more than any previous tier update. Two numbers explain why: 3x higher usage limits bundled directly into existing ChatGPT Plus ($20/mo), Pro ($100/$200), and Business plans with no extra surcharge. Unchanged frontier API pricing at $8 / 1M input tokens ($4…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F2o1mysfofog0w6o3h74h.png",
+  "fetched": "2026-12-12T02:10:51.402Z"
+ },
+ {
+  "id": "43c7d738665c",
+  "source": "devto-ai",
+  "title": "Software Staff Augmentation Pricing: A 2026 Cost Breakdown",
+  "url": "https://dev.to/imversion_tech/software-staff-augmentation-pricing-a-2026-cost-breakdown-58cc",
+  "date": "2026-12-12T02:00:17.000Z",
+  "summary": "Software Staff Augmentation Pricing in the USA: What to Expect in 2026 A cheap hourly quote can wreck your budget faster than an expensive one if the engineer needs constant oversight, onboarding drags for weeks, or your team ends up fixing preventable mistakes in production. For most U.S. buyers, software staff augmentation pricing in 2026 lands between $45 and $180+ per hour , with AI/ML and…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto%2Cformat=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fm3t7dojbrzs2x85bsv3f.png",
+  "fetched": "2026-12-12T02:10:51.402Z"
+ },
+ {
+  "id": "37b18348f9e3",
+  "source": "devto-ai",
+  "title": "GPT-6 vs GPT-6.2 Astra Cost: The Silent 25% Tax on Your Inference Bill",
+  "url": "https://dev.to/metechtech/gpt-6-vs-gpt-62-astra-cost-the-silent-25-tax-on-your-inference-bill-99p",
+  "date": "2026-12-12T02:00:03.000Z",
+  "summary": "OpenAI's pricing page lists GPT-6 Astra ($10/$50 per million tokens) and GPT-6.2 Astra ($8/$40) as separate, live models — the flagship and its 20% cheaper replacement, both callable, both billing, neither marked deprecated. If your production agents launched before November 17, 2026, they're almost certainly running on the older one, costing you $0.02 extra per million input tokens and $0.10 per…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fqo0z8n6nrizyg1bkm07n.png",
+  "fetched": "2026-12-12T02:10:51.402Z"
+ },
+ {
+  "id": "7c325ddc1e21",
+  "source": "devto-ai",
+  "title": "BujaSaju MCP v0.1.0: Korean Saju personality data for AI agents, and which fields are actually deterministic",
+  "url": "https://dev.to/bujasaju/bujasaju-mcp-v010-korean-saju-personality-data-for-ai-agents-and-which-fields-are-actually-5c19",
+  "date": "2026-12-12T01:58:10.000Z",
+  "summary": "Most \"what kind of person is this customer?\" calls to an LLM are prose: ask twice, get two slightly different people. That is fine in a chat window and useless in a CRM, where you want a field you can segment, sort and store. BujaSaju MCP ( v0.1.0 , MIT) is a thin MCP server around the BujaSaju personality API — Korean four pillars ( saju ). Give it a name, a birth date and the question you…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fppcvfwh2nf39i1rs716p.png",
+  "fetched": "2026-12-12T02:10:51.402Z"
+ },
+ {
+  "id": "d455134b350e",
+  "source": "latent",
+  "title": "[AINews] TRACE Act tracks Open Weights Downloads",
+  "url": "https://latent.space/p/ainews-template-substack-style-02ee96225573512b/",
+  "date": "2026-12-12T01:57:00.000Z",
+  "summary": "Yesterday we linked the first reports that Congress wants to know who’s downloading open weights. We went looking for the government ID requirement in the TRACE Act introduced Wednesday . It’s on page 2, under uploader . An individual uploading a covered model would have to show government ID. To download it, you’d give the platform your name, country, affiliation, verified email and phone…",
+  "tags": [
+   "ia"
+  ],
+  "image": "https://latent.space/og/card/post/ainews-template-substack-style-02ee96225573512b/4be979b83a4bb33ce0fb0b38e98322574dd889644aef5b621cca163aea089d4e.png",
+  "fetched": "2026-12-12T02:10:51.402Z"
+ },
+ {
+  "id": "7743aaa88235",
+  "source": "devto-ai",
+  "title": "Devlog #8: There's a second tower behind the first one",
+  "url": "https://dev.to/studioashbell/devlog-8-theres-a-second-tower-behind-the-first-one-31of",
+  "date": "2026-12-12T01:55:21.000Z",
+  "summary": "Ashbell: The Endless Roll — Studio Ashbell The last devlog ended the night the game finally sat on both stores. This one is written a few days after that, and the tower has already grown. Ashbell's main climb is thirty floors, six zones, fourteen bosses, and it ends. You beat the thing at the top, the run closes, and you start again from the bottom with whatever the tower let you keep. That's the…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto%2Cformat=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fu9nmleqwx2qu69wr834b.jpg",
+  "fetched": "2026-12-12T02:10:51.402Z"
+ },
+ {
+  "id": "5e1029049760",
+  "source": "devto-ai",
+  "title": "Ask Your Phone a Question: Get Answers Back from an AI Phone Agent in Python (Android + ADB)",
+  "url": "https://dev.to/maninaai/ask-your-phone-a-question-get-answers-back-from-an-ai-phone-agent-in-python-android-adb-1a1",
+  "date": "2026-12-12T01:53:47.000Z",
+  "summary": "Most phone-agent demos are about doing things: tap this, open that, type here. But a lot of what people actually want from a phone is reading: How much storage is left? Is Battery Saver on? What does this screen in the app say right now? The data is right there on the screen, but there's often no API for it, and parsing the UI tree by hand breaks on the next OS update. A vision model that looks…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Ftioxboqkmk71szq9urm1.png",
+  "fetched": "2026-12-12T02:10:51.402Z"
+ },
+ {
+  "id": "3518ba2a6bec",
+  "source": "devto-ai",
+  "title": "Doubao Work Selection: Address, Not a Fence",
+  "url": "https://dev.to/devio_3007/doubao-work-selection-address-not-a-fence-glj",
+  "date": "2026-12-12T01:52:39.000Z",
+  "summary": "Doubao Work Selection: Address, Not a Fence The scenario, numbers, and decision rules below are hypothetical. No tool was run for this draft. Consider a hypothetical team that builds a quarterly status spreadsheet from a local project folder. The sheet has two regions and two quarters, plus row totals and column totals. Someone selects only the two Q2 values and asks for them to be doubled. The…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F3r0ucld2vuuaj9m4e7f6.png",
+  "fetched": "2026-12-12T02:10:51.402Z"
+ },
+ {
+  "id": "cc07113791c6",
+  "source": "techcrunch",
+  "title": "Zoox co-founder’s newest project is a shape-shifting delivery robot",
+  "url": "https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot/",
+  "date": "2026-12-12T00:11:21.000Z",
+  "summary": "Hyprlabs, the company co-founded by Tim Kentley-Klay, says it's committed to a business model that eliminates delivery fees for customers.",
+  "tags": [
+   "monde"
+  ],
+  "image": "https://techcrunch.com/wp-content/uploads/2026/12/HYPRLABS-Roobot-20-hypr-crew-san-francisco.jpg?resize=1200,675",
+  "fetched": "2026-12-12T02:10:51.402Z"
+ },
+ {
+  "id": "cfca9e74c8e3",
+  "source": "lobsters",
+  "title": "An Agreement with André, and What's Next",
+  "url": "https://rubycentral.org/news/an-agreement-and-whats-next/",
+  "date": "2026-12-12T00:09:42.000Z",
+  "summary": "Comments",
+  "tags": [
+   "dev"
+  ],
+  "fetched": "2026-12-12T02:10:51.402Z"
+ },
+ {
+  "id": "bb1540950591",
+  "source": "hackaday",
+  "title": "Mostly Reviving Ancient 22-Seg Bubble Displays",
+  "url": "https://hackaday.com/2026/12/11/mostly-reviving-ancient-22-seg-bubble-displays/",
+  "date": "2026-12-12T00:00:26.000Z",
+  "summary": "We’re a little bit jealous of [Joshua Coleman]. He lives in Singapore and makes the occasional trip to an ancient electronics-parts kiosk in the basement of the Sim Lim Tower, where he visits the “electronics elder” who has been running Neetron Electronic Co since 1978. Some of his current stock clearly dates back from that era. This blog entry is about picking up some 1980s-vintage Litronix…",
+  "tags": [
+   "dev",
+   "infra"
+  ],
+  "image": "https://hackaday.com/wp-content/uploads/2026/12/bubble_display_012_featured.png",
+  "fetched": "2026-12-12T02:10:51.402Z"
+ },
+ {
+  "id": "9d66665f419c",
+  "source": "simonw",
+  "title": "Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11)",
+  "url": "https://simonwillison.net/2026/Dec/11/adding-graphql-support-to-datasette/",
+  "date": "2026-12-11T23:52:35.000Z",
+  "summary": "Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11) The datasette-graphql plugin adds a GraphQL endpoint to Datasette, so you can run GraphQL queries against your data in SQLite. The latest release of that plugin adds support for Datasette Agent , so you can get AI assistance constructing your GraphQL queries. This video demonstrates datasette-graphql…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://img.youtube.com/vi/3t8vW4eu6eM/maxresdefault.jpg",
+  "fetched": "2026-12-12T02:10:51.402Z"
+ },
+ {
+  "id": "c40e6b96570a",
+  "source": "lobsters",
+  "title": "Hundreds of papers report randomly generated numbers as data",
+  "url": "https://blacklight.science/posts/papers-report-rng-data",
+  "date": "2026-12-11T23:37:49.000Z",
+  "summary": "Comments",
+  "tags": [
+   "dev"
+  ],
+  "fetched": "2026-12-12T02:10:51.402Z"
+ },
+ {
+  "id": "8d786372dc1e",
+  "source": "hn",
+  "title": "Cosmopolitan v5.0",
+  "url": "https://github.com/jart/cosmopolitan/releases/tag/5.0.0",
+  "date": "2026-12-11T23:10:41.000Z",
+  "summary": "Article URL: https://github.com/jart/cosmopolitan/releases/tag/5.0.0 Comments URL: https://news.ycombinator.com/item?id=50860580 Points: 107 # Comments: 27",
+  "tags": [
+   "dev",
+   "ia"
+  ],
+  "image": "https://opengraph.githubassets.com/b3017e5138184f8a9d45ea7f7abecb0b2816711b1fb98a0cc122421270415a79/jart/cosmopolitan/releases/tag/5.0.0",
+  "fetched": "2026-12-12T02:10:51.402Z"
+ },
+ {
+  "id": "cdb713280ca9",
+  "source": "simonw",
+  "title": "GPT-6.3 Astra",
+  "url": "https://simonwillison.net/2026/Dec/11/gpt-63-astra/",
+  "date": "2026-12-11T22:30:41.000Z",
+  "summary": "GPT-6.3 Astra Presumably OpenAI's last flagship model of 2026? It looks like it's a really good one. OpenAI's self-reported benchmarks are strong: On Terminal-Bench 4.1, GPT‑6.3 Astra scores higher than both Gemini 4 Neon and Claude Fable 5.2, at one-tenth of Fable’s cost per task. Artificial Analysis still rate Fable 5.2 Max a point ahead of GPT 6. Astra Max , but with this note about the cost…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://static.simonwillison.net/static/2026/astra-6.3-xhigh.webp",
+  "fetched": "2026-12-12T02:10:51.402Z"
+ },
+ {
+  "id": "6d7f393f599a",
+  "source": "hn",
+  "title": "Detecting unreported random number generation in scientific papers",
+  "url": "https://moreisdifferent.blog/p/detecting-random-number-generator",
+  "date": "2026-12-11T21:40:53.000Z",
+  "summary": "Article URL: https://moreisdifferent.blog/p/detecting-random-number-generator Comments URL: https://news.ycombinator.com/item?id=50859662 Points: 117 # Comments: 7",
+  "tags": [
+   "dev",
+   "ia"
+  ],
+  "fetched": "2026-12-12T02:10:51.402Z"
+ },
+ {
+  "id": "9902f375a52b",
+  "source": "hn",
+  "title": "Portable Markdown – a PDF alternative",
+  "url": "https://portablemarkdown.com",
+  "date": "2026-12-11T21:32:56.000Z",
+  "summary": "Comments",
+  "tags": [
+   "dev",
+   "ia"
+  ],
+  "fetched": "2026-12-12T02:10:51.402Z"
+ },
+ {
+  "id": "176d910dd271",
+  "source": "simonw",
+  "title": "datasette-graphql 3.2a0",
+  "url": "https://simonwillison.net/2026/Dec/11/datasette-graphql/",
+  "date": "2026-12-11T21:16:05.000Z",
+  "summary": "Release: datasette-graphql 3.2a0 Optional integration with Datasette Agent . If you install datasette-graphql alongside Datasette Agent, the agent gains tools to help compose and test GraphQL queries. #110 Demonstrated in my latest advent video . Tags: datasette , graphql",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "",
+  "fetched": "2026-12-12T02:10:51.402Z"
+ },
+ {
+  "id": "8176e92ea46f",
+  "source": "hn",
+  "title": "GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower cost per task",
+  "url": "https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence",
+  "date": "2026-12-11T21:12:51.000Z",
+  "summary": "Article URL: https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence Comments URL: https://news.ycombinator.com/item?id=50859326 Points: 236 # Comments: 91",
+  "tags": [
+   "dev",
+   "ia"
+  ],
+  "fetched": "2026-12-12T02:10:51.402Z"
+ },
+ {
+  "id": "858e7f81ff52",
+  "source": "hackaday",
+  "title": "The MCA Card You Always Wanted",
+  "url": "https://hackaday.com/2026/12/11/the-mca-card-you-always-wanted/",
+  "date": "2026-12-11T21:00:12.000Z",
+  "summary": "The modern microcontroller is a miraculous component, an all-in-one computer system for relative pennies, whose power easily eclipses the desktop computers of decades ago. So much power in fact, that it can emulate missing hardware on those old systems, as for example with the PicoMem universal ISA card that can emulate everything your PC needs. But not every PC had an ISA bus, and there’s no…",
+  "tags": [
+   "dev",
+   "infra"
+  ],
+  "image": "https://hackaday.com/wp-content/uploads/2026/12/wondermca-featured.jpg",
+  "fetched": "2026-12-12T02:10:51.402Z"
+ },
+ {
+  "id": "258b5fbced17",
+  "source": "techcrunch",
+  "title": "SpaceX is building a 64-foot wall around its data center. Will it stop complaints?",
+  "url": "https://techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-centers-will-it-stop-complaints/",
+  "date": "2026-12-11T20:57:05.000Z",
+  "summary": "SpaceX's Colossus data centers have been the target of lawsuits claiming they're noise nuisances. Maybe a wall will fix things?",
+  "tags": [
+   "monde"
+  ],
+  "image": "https://techcrunch.com/wp-content/uploads/2025/06/GettyImages-2217198328.jpeg?resize=1200,800",
+  "fetched": "2026-12-12T02:10:51.402Z"
+ },
+ {
+  "id": "3a2ab550d381",
+  "source": "hn",
+  "title": "IBM banning communications about HashiCorp incident",
+  "url": "https://twitter.com/GergelyOrosz/status/2131474363119800642",
+  "date": "2026-12-11T20:17:24.000Z",
+  "summary": "Article URL: https://twitter.com/GergelyOrosz/status/2131474363119800642 Comments URL: https://news.ycombinator.com/item?id=50858627 Points: 310 # Comments: 82",
+  "tags": [
+   "dev",
+   "ia"
+  ],
+  "fetched": "2026-12-12T02:10:51.402Z"
+ },
+ {
+  "id": "20abf666788a",
+  "source": "newstack",
+  "title": "NextLM switched to a bigger Nvidia AI model — and performance got worse",
+  "url": "https://thenewstack.io/nextlm-restricts-nemotron-ranking/",
+  "date": "2026-12-11T20:02:29.000Z",
+  "summary": "When NextLM tried replacing its existing prospect ranker with Nvidia’s Nemotron 3.5 Super VL, ranking performance deteriorated. Rather than abandoning The post NextLM switched to a bigger Nvidia AI model — and performance got worse appeared first on The New Stack .",
+  "tags": [
+   "devops",
+   "infra"
+  ],
+  "image": "https://cdn.thenewstack.io/media/2026/12/4d616639-je-design-ytrtsn23m8y-unsplash-1-1024x576.jpg",
+  "fetched": "2026-12-12T02:10:51.402Z"
+ },
+ {
+  "id": "53ea7966c36b",
+  "source": "claude-code",
+  "title": "v2.1.346",
+  "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.346",
+  "date": "2026-12-11T19:54:56.000Z",
+  "summary": "What's changed Added sandbox.allowNewRepositories for macOS: with it on, sandboxed commands can clone or create git repositories inside your project Added a warning to claude plugin uninstall and /plugin when a plugin's saved options or secrets may not have been deleted, with what to do next Added OTEL_LOG_SYSTEM_PROMPTS , which puts custom and appended system prompts on OpenTelemetry trace spans…",
+  "tags": [
+   "ia",
+   "release"
+  ],
+  "image": "https://avatars.githubusercontent.com/u/76263028?s=60&v=4",
+  "fetched": "2026-12-12T02:10:51.402Z"
+ },
+ {
+  "id": "6a88b70ac7af",
+  "source": "lobsters",
+  "title": "RISC-V ISA Manuals Ratified as ISO/IEC 26791 International Standards",
+  "url": "https://riscv.org/blog/riscv-isa-iso-iec-26791-international-standard/",
+  "date": "2026-12-11T19:32:09.000Z",
+  "summary": "Comments",
+  "tags": [
+   "dev"
+  ],
+  "fetched": "2026-12-12T02:10:51.402Z"
+ },
+ {
+  "id": "abfcb58f7cee",
+  "source": "newstack",
+  "title": "OpenAI’s new GPT-6.3 Astra can code for a day straight",
+  "url": "https://thenewstack.io/openai-gpt-6-3-astra/",
+  "date": "2026-12-11T19:03:05.000Z",
+  "summary": "OpenAI on Friday launched GPT-6.3 Astra, the latest version in its flagship Astra model series. The new model, OpenAI says, The post OpenAI’s new GPT-6.3 Astra can code for a day straight appeared first on The New Stack .",
+  "tags": [
+   "devops",
+   "infra"
+  ],
+  "image": "https://cdn.thenewstack.io/media/2026/12/eb4473ba-openai-booth-at-awsreinvent-2026-las-vegas-1024x768.jpg",
+  "fetched": "2026-12-12T02:10:51.402Z"
+ },
+ {
+  "id": "a0beaac744c1",
+  "source": "openai",
+  "title": "Introducing GPT‑6.3 Astra",
+  "url": "https://openai.com/index/introducing-gpt-6-3-astra",
+  "date": "2026-12-11T19:00:00.000Z",
+  "summary": "We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work.",
+  "tags": [
+   "ia"
+  ],
+  "image": "https://cdn.openai.com/mdx-assets/53ee3208-92f2-4220-bf6a-045fcc4ed950/d04bac52-f7d9-4cdb-8046-d4de651ee1ea.318c52cd.jpg",
+  "fetched": "2026-12-12T02:10:51.402Z"
+ },
+ {
+  "id": "622c21d527f9",
+  "source": "hn",
+  "title": "GPT-6.3 Astra",
+  "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
+  "date": "2026-12-11T18:57:48.000Z",
+  "summary": "https://x.com/ArtificialAnlys/status/2131467792155312418 Comments URL: https://news.ycombinator.com/item?id=50857431 Points: 1120 # Comments: 633",
+  "tags": [
+   "dev",
+   "ia"
+  ],
+  "image": "https://cdn.openai.com/mdx-assets/53ee3208-92f2-4220-bf6a-045fcc4ed950/d04bac52-f7d9-4cdb-8046-d4de651ee1ea.318c52cd.jpg",
+  "fetched": "2026-12-12T02:10:51.402Z"
+ },
+ {
+  "id": "a9677bc54862",
+  "source": "uxcollective",
+  "title": "Your plane is built to withstand the worst. Why isn’t your product?",
+  "url": "https://uxdesign.cc/your-plane-is-built-to-withstand-the-worst-why-isnt-your-product-07f4eb291abc?source=rss----138adf9c44c---4",
+  "date": "2026-12-11T18:51:45.000Z",
+  "summary": "Lessons from aviation on how to fail in the best way. Continue reading on UX Collective »",
+  "tags": [
+   "ux"
+  ],
+  "image": "https://cdn-images-1.medium.com/max/1500/0*Dpv-qXDDndoCZ9jx.jpeg",
+  "fetched": "2026-12-12T02:10:51.402Z"
+ },
+ {
+  "id": "121d36dbb213",
+  "source": "techcabal",
+  "title": "Top NMG executives bow out as over 90 staff take voluntary retirement offer",
+  "url": "https://techcabal.com/2026/12/11/top-nmg-execs-90-staff-retire-offer/",
+  "date": "2026-12-11T18:38:48.000Z",
+  "summary": "Over 90 employees of Nation Media Group (NMG) opted for the company’s voluntary early retirement programme by the December 8 deadline, in a shake-up that could see more than half of the executive committee leave East Africa’s largest media company. The departures include senior editorial and corporate executives, among them figures in the group’s Kenyan, Tanzanian, and Ugandan operations…",
+  "tags": [
+   "monde"
+  ],
+  "image": "https://c76c7bbc41.mjedge.net/wp-content/uploads/tc/2026/12/azizi.webp",
+  "fetched": "2026-12-12T02:10:51.402Z"
+ },
+ {
+  "id": "fbd675f3d084",
+  "source": "techcabal",
+  "title": "Bamboo issues second security alert in two months after account breach",
+  "url": "https://techcabal.com/2026/12/11/bamboo-fintech-data-breach/",
+  "date": "2026-12-11T18:36:11.000Z",
+  "summary": "Bamboo , a Nigerian investment fintech, said on Friday that customer accounts were accessed without authorisation in November, less than two months after it warned users that a separate intrusion at its US brokerage partner, DriveWealth, may have exposed personal and financial information. “Late on Friday, November 27, we identified a security incident involving unauthorised access to 87 Bamboo…",
+  "tags": [
+   "monde"
+  ],
+  "image": "https://c76c7bbc41.mjedge.net/wp-content/uploads/tc/2026/12/Tap-to-view-Story-Template-14.webp",
+  "fetched": "2026-12-12T02:10:51.402Z"
+ },
+ {
+  "id": "fe45f9ed3722",
+  "source": "techcrunch",
+  "title": "Anthropic co-founder Tom Brown is giving kids a piece of the AI boom",
+  "url": "https://techcrunch.com/2026/12/11/anthropic-co-founder-tom-brown-is-giving-kids-a-piece-of-the-ai-boom/",
+  "date": "2026-12-11T18:35:40.000Z",
+  "summary": "Every American kid born from 2022 through 2026 is about to get a share of Anthropic, courtesy of one of its founders.",
+  "tags": [
+   "monde"
+  ],
+  "image": "https://techcrunch.com/wp-content/uploads/2026/12/Screenshot-2026-12-11-at-10.12.10-AM.png?w=842",
+  "fetched": "2026-12-12T02:10:51.402Z"
+ },
+ {
+  "id": "b6eb3b962eac",
+  "source": "mit-tr",
+  "title": "Why dim software factories are the way forward",
+  "url": "https://www.technologyreview.com/2026/12/11/1152208/why-dim-software-factories-are-the-way-forward/",
+  "date": "2026-12-11T18:23:07.000Z",
+  "summary": "In the 1980s, most automobiles were not built as well as they are today. Often, the parts didn’t quite fit together, and they came off the assembly line still needing work. Manufacturers were building for volume, with a fix-at-the-end mindset. Then, in 1992, Lexus (Toyota’s luxury brand) ran a commercial showing a ball bearing rolling across the seams of a car body without catching. The ad…",
+  "tags": [
+   "monde",
+   "ia"
+  ],
+  "image": "https://wp.technologyreview.com/wp-content/uploads/2026/12/iStock-1026914886.jpg?w=840",
+  "fetched": "2026-12-12T02:10:51.402Z"
+ },
+ {
   "id": "e24fac4a0e1a",
   "source": "devto-ai",
   "title": "How to Find the Right SEO Expert for Your Business Goals",
@@ -138,6 +652,19 @@
   "fetched": "2026-12-11T18:27:12.859Z"
  },
  {
+  "id": "ce98bd1d2cf6",
+  "source": "hn",
+  "title": "MSNightmare, researcher who disclosed 14 Windows zero days, reportedly dead",
+  "url": "https://blog.projectnightcrawler.dev/posts/2026-12-10-yes-he-is-indeed-gone-and-it-is-difficult-to-process/",
+  "date": "2026-12-11T18:09:45.000Z",
+  "summary": "https://x.com/0x0SojalSec/status/2131363096803586440 https://x.com/frenlick/status/2131201312100688370 https://cybernews.com/security/nightmare-eclipse-abdelhamid-... Comments URL: https://news.ycombinator.com/item?id=50856761 Points: 483 # Comments: 264",
+  "tags": [
+   "dev",
+   "ia"
+  ],
+  "fetched": "2026-12-12T02:10:51.402Z"
+ },
+ {
   "id": "109691e08978",
   "source": "devto-ai",
   "title": "Prompt Pad: Build an AI Tricorder with Gemma on the Arduino UNO Q",
@@ -221,6 +748,20 @@
   "fetched": "2026-12-11T18:27:12.859Z"
  },
  {
+  "id": "ae19a88457b9",
+  "source": "hn",
+  "title": "Crush v1.0",
+  "url": "https://github.com/charmbracelet/crush/releases/tag/v1.0.0",
+  "date": "2026-12-11T18:05:42.000Z",
+  "summary": "https://github.com/charmbracelet/crush Comments URL: https://news.ycombinator.com/item?id=50856699 Points: 183 # Comments: 118",
+  "tags": [
+   "dev",
+   "ia"
+  ],
+  "image": "https://opengraph.githubassets.com/1dfd27c03ecdd099fb634000b8eab563993a9984abe19c546a330ede1d204d15/charmbracelet/crush/releases/tag/v1.0.0",
+  "fetched": "2026-12-12T02:10:51.402Z"
+ },
+ {
   "id": "f3d0786b6ab6",
   "source": "newstack",
   "title": "The TRACE Act aims at Chinese hackers. It would hit cheap open-weight AI.",
@@ -260,6 +801,45 @@
   ],
   "image": "https://hackaday.com/wp-content/uploads/2016/05/microphone.jpg",
   "fetched": "2026-12-11T18:27:12.859Z"
+ },
+ {
+  "id": "8f3c8682d247",
+  "source": "nngroup",
+  "title": "AI for UX: Getting Started with 6 Core Proficiencies",
+  "url": "https://www.nngroup.com/articles/ai-ux-getting-started/?utm_source=rss&utm_medium=feed&utm_campaign=rss-syndication",
+  "date": "2026-12-11T18:00:00.000Z",
+  "summary": "Summary: Frequent AI use doesn’t guarantee skilled use. Building these 6 proficiencies will help you get real value from AI in your UX work. Most UX practitioners already use AI in their work . But the tools have changed a lot in the last few years, and much of the advice about using them is full of terms like harnesses and context engineering . This article covers 6 proficiencies to get started…",
+  "tags": [
+   "ux"
+  ],
+  "image": "https://media.nngroup.com/media/articles/opengraph_images/AI_for_UX__Getting_Started_with_6_Core_Proficiencies.png",
+  "fetched": "2026-12-12T02:10:51.402Z"
+ },
+ {
+  "id": "a623f519ce87",
+  "source": "nngroup",
+  "title": "Top 10 UX Study Guides and Glossaries: 2026 Edition",
+  "url": "https://www.nngroup.com/articles/top-guides-2026/?utm_source=rss&utm_medium=feed&utm_campaign=rss-syndication",
+  "date": "2026-12-11T18:00:00.000Z",
+  "summary": "Summary: The study guides and glossaries that were most popular in 2026 Study guides and glossaries are meant to help readers get acquainted with a particular area of UX: The study guide is a content format that collects our articles and videos about a certain topic, while the glossary includes definitions for vocabulary terms specific to an area. Here are the study guides and glossaries that…",
+  "tags": [
+   "ux"
+  ],
+  "image": "https://media.nngroup.com/media/articles/opengraph_images/Glossaries_2026_sfPaCy6.png",
+  "fetched": "2026-12-12T02:10:51.402Z"
+ },
+ {
+  "id": "66da0675c4fe",
+  "source": "postgres",
+  "title": "Stéphane VAROQUI: Analytics in replication-manager 4.0.1 and on Cloud18",
+  "url": "https://postgr.es/p/9Hj",
+  "date": "2026-12-11T18:00:00.000Z",
+  "summary": "The index A 214-million-row TPC-C sales index, kept up to date by CDC in one copy per replication plugin. One index definition, the same for every replication plugin: the sales join of four TPC-C tables at 700 warehouses, 14 columns, 214,256,667 rows (21,000,000 customers, 100,000 items). SELECT ol.ol_w_id, ol.ol_d_id, ol.ol_o_id, ol.ol_number, ol.ol_quantity, ol.ol_amount, o.o_entry_d…",
+  "tags": [
+   "data"
+  ],
+  "image": "https://www.signal18.io/images/7/e/e/5/e/7ee5eebd8edab0797a5d8c8de6b22c656ab66a7f-analytic-child-dashboard.png",
+  "fetched": "2026-12-12T02:10:51.402Z"
  },
  {
   "id": "4b3acc898c35",
@@ -303,6 +883,33 @@
   "fetched": "2026-12-11T18:27:12.859Z"
  },
  {
+  "id": "e0d9baa5f059",
+  "source": "hn",
+  "title": "Lean is cool, but have you heard of Dafny?",
+  "url": "https://gavinray97.github.io/blog/lean-is-cool-but-have-you-heard-of-dafny",
+  "date": "2026-12-11T17:42:32.000Z",
+  "summary": "Article URL: https://gavinray97.github.io/blog/lean-is-cool-but-have-you-heard-of-dafny Comments URL: https://news.ycombinator.com/item?id=50856392 Points: 173 # Comments: 54",
+  "tags": [
+   "dev",
+   "ia"
+  ],
+  "fetched": "2026-12-12T02:10:51.402Z"
+ },
+ {
+  "id": "816cadca3a4d",
+  "source": "yt-primetime",
+  "title": "🚨🚨 The Data Decathlon - The Greatest Data Competition of All Time 🚨🚨 #ad",
+  "url": "https://www.youtube.com/watch?v=JXigRrJYXVw",
+  "date": "2026-12-11T17:24:08.000Z",
+  "summary": "",
+  "tags": [
+   "dev",
+   "video"
+  ],
+  "image": "https://i3.ytimg.com/vi/JXigRrJYXVw/hqdefault.jpg",
+  "fetched": "2026-12-12T02:10:51.402Z"
+ },
+ {
   "id": "9a4611e1942d",
   "source": "verge",
   "title": "Sneaking a warrantless wiretapping extension into Congress failed — for now",
@@ -314,6 +921,19 @@
   ],
   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/03/STK471_Government_Surveillance_CVirginia_B.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
   "fetched": "2026-12-11T18:27:12.859Z"
+ },
+ {
+  "id": "33cb3a08de18",
+  "source": "hn",
+  "title": "Evolution Strategies at Scale: LLM Fine-Tuning Beyond Reinforcement Learning",
+  "url": "https://arxiv.org/abs/2509.24372",
+  "date": "2026-12-11T17:12:56.000Z",
+  "summary": "Comments",
+  "tags": [
+   "dev",
+   "ia"
+  ],
+  "fetched": "2026-12-12T02:10:51.402Z"
  },
  {
   "id": "63e9e78e8631",
@@ -366,6 +986,19 @@
   ],
   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2305717997.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
   "fetched": "2026-12-11T18:27:12.859Z"
+ },
+ {
+  "id": "ecd947f27e2c",
+  "source": "hn",
+  "title": "Claude suspected I was removing DRM from Kindle books I own and shut itself down",
+  "url": "https://twitter.com/jcenters/status/2131159012800626885",
+  "date": "2026-12-11T16:36:22.000Z",
+  "summary": "Article URL: https://twitter.com/jcenters/status/2131159012800626885 Comments URL: https://news.ycombinator.com/item?id=50855390 Points: 342 # Comments: 253",
+  "tags": [
+   "dev",
+   "ia"
+  ],
+  "fetched": "2026-12-12T02:10:51.402Z"
  },
  {
   "id": "26b407e8823e",
@@ -455,12 +1088,26 @@
   "title": "Jensen Huang had another bad day in Congress",
   "url": "https://techcrunch.com/2026/12/11/jensen-huang-had-another-bad-day-in-congress/",
   "date": "2026-12-11T15:59:27.000Z",
-  "summary": "\"I don't know if it's criminal activity or just incredible neglience,\" Rep. Pat Fallon told reporters. \"It's just nothing good.\"",
+  "summary": "\"I don't know if it's criminal activity or just incredible negligence,\" Rep. Pat Fallon told reporters. \"It's just nothing good.\"",
   "tags": [
    "monde"
   ],
   "image": "https://techcrunch.com/wp-content/uploads/2026/12/Nvidia-CEO-Jensen-Huang-Senate-hearings.png?resize=1200,687",
   "fetched": "2026-12-11T18:27:12.859Z"
+ },
+ {
+  "id": "76cf2a922ea1",
+  "source": "hn",
+  "title": "Ask HN: Technical books for learning AI?",
+  "url": "https://news.ycombinator.com/item?id=50854831",
+  "date": "2026-12-11T15:57:15.000Z",
+  "summary": "Basically the title. I am just curious and wanted to see if anyone has any recommendations for books to learn about AI. A book (or paper) that goes into the nitty gritty mathematical details would be perfect! Comments URL: https://news.ycombinator.com/item?id=50854831 Points: 114 # Comments: 78",
+  "tags": [
+   "dev",
+   "ia"
+  ],
+  "image": "",
+  "fetched": "2026-12-12T02:10:51.402Z"
  },
  {
   "id": "4cbcea2bc131",
@@ -515,6 +1162,19 @@
   ],
   "image": "https://cdn.thenewstack.io/media/2026/12/7ea509b0-jason-hawke-l24pgpgqcsk-unsplash-1024x640.jpg",
   "fetched": "2026-12-11T18:27:12.859Z"
+ },
+ {
+  "id": "5efb64bfeb79",
+  "source": "hn",
+  "title": "Drones that land on live power lines and recharge from the magnetic field",
+  "url": "https://blog.adafruit.com/2026/11/18/drones-that-land-on-live-power-lines-and-recharge-from-the-magnetic-field/",
+  "date": "2026-12-11T15:26:35.000Z",
+  "summary": "Article URL: https://blog.adafruit.com/2026/11/18/drones-that-land-on-live-power-lines-and-recharge-from-the-magnetic-field/ Comments URL: https://news.ycombinator.com/item?id=50854365 Points: 107 # Comments: 55",
+  "tags": [
+   "dev",
+   "ia"
+  ],
+  "fetched": "2026-12-12T02:10:51.402Z"
  },
  {
   "id": "c22192a0625e",
@@ -581,6 +1241,19 @@
   ],
   "image": "https://lh3.googleusercontent.com/l4xAyNdFqTvf7Gq0-vFFb9rOxZsT83EKtwMwrEHPJZ6lWW6tN64FrGiY75EouIScIGGzc34TLs6oUc65zE5BBb4uKSbocqsRCK16hE8mypUIeQlK2w=w528-h297-n-nu-rw-lo",
   "fetched": "2026-12-11T18:27:12.859Z"
+ },
+ {
+  "id": "3253223bdd16",
+  "source": "hn",
+  "title": "Radius",
+  "url": "https://earendil.com/posts/radius/",
+  "date": "2026-12-11T14:57:28.000Z",
+  "summary": "Article URL: https://earendil.com/posts/radius/ Comments URL: https://news.ycombinator.com/item?id=50853931 Points: 249 # Comments: 181",
+  "tags": [
+   "dev",
+   "ia"
+  ],
+  "fetched": "2026-12-12T02:10:51.402Z"
  },
  {
   "id": "f769d315430a",
@@ -723,7 +1396,7 @@
  {
   "id": "7471eda9017f",
   "source": "yt-primetime",
-  "title": "Laravel did what?",
+  "title": "A New Era",
   "url": "https://www.youtube.com/watch?v=6cReLg7e6Zo",
   "date": "2026-12-11T14:00:16.000Z",
   "summary": "",
@@ -747,6 +1420,19 @@
   ],
   "image": "https://blog.cloudflare.com/_emdash/api/media/file/01M9EA2HBFR9G2HWTERVFCYB2D.png",
   "fetched": "2026-12-11T18:27:12.859Z"
+ },
+ {
+  "id": "991e7d7cf9b2",
+  "source": "postgres",
+  "title": "Nikolay Samokhvalov: DBLab 5 beta and DBLab Cloud: git worktree for Postgres",
+  "url": "https://postgr.es/p/9Hk",
+  "date": "2026-12-11T14:00:00.000Z",
+  "summary": "We built Postgres database branching and copy-on-write (CoW) clones in 2019. Today we are opening DBLab 5 (beta) and DBLab Cloud (beta) so every developer and parallel AI coding agent gets an isolated, production-like Postgres branch in seconds. Today is Day 5 of PostgresAI Launch Week 2 . Earlier this week we open-sourced our Postgres agent skills and pg_ash 2.0 , shipped Monitoring v4…",
+  "tags": [
+   "data"
+  ],
+  "image": "https://postgres.ai/assets/blog/20261210-dblab-5-and-dblab-cloud-og.png",
+  "fetched": "2026-12-12T02:10:51.402Z"
  },
  {
   "id": "b3d46b279d4a",
@@ -803,6 +1489,19 @@
   "fetched": "2026-12-11T18:27:12.859Z"
  },
  {
+  "id": "0e2f954bc171",
+  "source": "hn",
+  "title": "A Statement from Cryptography Researchers",
+  "url": "https://cryptography-letter.ai",
+  "date": "2026-12-11T13:13:34.000Z",
+  "summary": "Article URL: https://cryptography-letter.ai Comments URL: https://news.ycombinator.com/item?id=50852427 Points: 355 # Comments: 96",
+  "tags": [
+   "dev",
+   "ia"
+  ],
+  "fetched": "2026-12-12T02:10:51.402Z"
+ },
+ {
   "id": "894e563130c5",
   "source": "lobsters",
   "title": "Why write engineering blog posts?",
@@ -828,6 +1527,19 @@
   ],
   "image": "https://s.w.org/images/core/emoji/17.0.2/72x72/1f609.png",
   "fetched": "2026-12-11T18:27:12.859Z"
+ },
+ {
+  "id": "c1f065810919",
+  "source": "hn",
+  "title": "Dario Amodei wants to destroy open LLMs through the TRACE Act?",
+  "url": "https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants",
+  "date": "2026-12-11T12:28:05.000Z",
+  "summary": "See also: US govt and frontier AI labs plotting to kill off open-weight AI models? https://news.ycombinator.com/item?id=50847856 Comments URL: https://news.ycombinator.com/item?id=50852005 Points: 1821 # Comments: 888",
+  "tags": [
+   "dev",
+   "ia"
+  ],
+  "fetched": "2026-12-12T02:10:51.402Z"
  },
  {
   "id": "1a680db5bbb6",
@@ -1075,6 +1787,19 @@
   ],
   "image": "https://hackaday.com/wp-content/uploads/2026/12/pi-dosbox-featured.jpg",
   "fetched": "2026-12-11T18:27:12.859Z"
+ },
+ {
+  "id": "9a4edaca56c9",
+  "source": "hn",
+  "title": "OpenFace – A permanent archive for open-source AI models",
+  "url": "https://openface.co/",
+  "date": "2026-12-11T08:57:01.000Z",
+  "summary": "Article URL: https://openface.co/ Comments URL: https://news.ycombinator.com/item?id=50850418 Points: 880 # Comments: 179",
+  "tags": [
+   "dev",
+   "ia"
+  ],
+  "fetched": "2026-12-12T02:10:51.402Z"
  },
  {
   "id": "52aa84ffcf76",
@@ -1722,7 +2447,7 @@
   "title": "Nvidia’s stock gives back its Huang bump entirely",
   "url": "https://techcrunch.com/2026/12/10/nvidias-stock-gives-back-its-huang-bump-entirely/",
   "date": "2026-12-11T00:55:42.000Z",
-  "summary": "Jensen Huang received a hero's welcome on Nov. 23. Less than three weeks later, Nvidia's stock has given back virtually all of the gains that came with it.",
+  "summary": "Jensen Huang received a hero's welcome on November 23. Less than three weeks later, Nvidia's stock has given back virtually all of the gains that came with it.",
   "tags": [
    "monde"
   ],
@@ -1807,6 +2532,48 @@
   ],
   "image": "https://datrick.com/assets/datrick-social-card.png",
   "fetched": "2026-12-11T18:27:12.859Z"
+ },
+ {
+  "id": "4d8831ec3252",
+  "source": "vercel",
+  "title": "Two-factor authentication required for all Vercel accounts by January 20, 2027",
+  "url": "https://vercel.com/changelog/two-factor-authentication-required-for-all-vercel-accounts-by-january-20-2027",
+  "date": "2026-12-11T00:00:00.000Z",
+  "summary": "",
+  "tags": [
+   "front",
+   "infra"
+  ],
+  "image": "https://assets.vercel.com/image/upload/contentful/image/e5382hct74si/1SFyXbpK1wuSVTBlpAmfmL/d25ba1a3149a6d2c0412bffd76f943de/image__69_.png",
+  "fetched": "2026-12-12T02:10:51.402Z"
+ },
+ {
+  "id": "fb8fd0357681",
+  "source": "vercel",
+  "title": "Request Vercel Connect connectors for approval",
+  "url": "https://vercel.com/changelog/request-vercel-connect-connectors-for-approval",
+  "date": "2026-12-11T00:00:00.000Z",
+  "summary": "",
+  "tags": [
+   "front",
+   "infra"
+  ],
+  "image": "https://assets.vercel.com/image/upload/contentful/image/e5382hct74si/4SJnTwzaxRhR2sPrUB0pAy/2751f1781b13f0248e02e389fe41e0ed/connect-connector-requests-og.png",
+  "fetched": "2026-12-12T02:10:51.402Z"
+ },
+ {
+  "id": "b3f4cf2c12ce",
+  "source": "vercel",
+  "title": "GPT-6.3 Astra now available on AI Gateway",
+  "url": "https://vercel.com/changelog/gpt-6-3-astra-now-available-on-ai-gateway",
+  "date": "2026-12-11T00:00:00.000Z",
+  "summary": "",
+  "tags": [
+   "front",
+   "infra"
+  ],
+  "image": "https://assets.vercel.com/image/upload/contentful/image/e5382hct74si/2SwiRCJ2yQI6jiStpqx4n4/f327115564457532b4d646d8b597a55f/Vercel_x_OpenAI.png",
+  "fetched": "2026-12-12T02:10:51.402Z"
  },
  {
   "id": "64dd570942d2",
@@ -1949,7 +2716,7 @@
   "title": "Update on the May 2026 GitHub security incident",
   "url": "https://blog.github.com/security/update-on-the-may-2026-github-security-incident/",
   "date": "2026-12-10T22:01:44.000Z",
-  "summary": "Comments",
+  "summary": "GitHub is publishing this update of a previously reported May 2026 data exfiltration incident to provide customers and the broader community with a clear account of what happened, what we learned, and the actions we have taken to protect our systems from similar threats. We are publishing this update now because we have completed the extensive review of the data copied during the incident and…",
   "tags": [
    "dev"
   ],
@@ -7499,7 +8266,7 @@
   "title": "Care as a feature",
   "url": "https://uxdesign.cc/care-as-a-feature-6755b2e6c29a?source=rss----138adf9c44c---4",
   "date": "2026-12-08T23:28:03.000Z",
-  "summary": "What‘s at risk when care disappears. The outage no one logs It’s 6:15 p.m., and Chris is on the shoulder of the highway changing a flat tire. Daycare closes at 6:30 p.m. His spouse is sick, and he got difficult news at work this afternoon. With oily, shaking hands he opens the daycare’s app and types a message: “I’m sorry, running late, be there ASAP.” The app shows the message was received, no…",
+  "summary": "Care as a Feature What‘s at risk when care disappears. The outage no one logs It’s 6:15 p.m., and Chris is on the shoulder of the highway changing a flat tire. Daycare closes at 6:30 p.m. His spouse is sick, and he got difficult news at work this afternoon. With oily, shaking hands he opens the daycare’s app and types a message: “I’m sorry, running late, be there ASAP.” The app shows the message…",
   "tags": [
    "ux"
   ],
@@ -19840,31 +20607,5 @@
   ],
   "fetched": "2026-12-08T12:05:35.392Z",
   "image": "https://softwareengineeringdaily.com/wp-content/uploads/2026/11/2026-11-12-Fraud-Prevention-in-the-Age-of-AI-Agentsv.png"
- },
- {
-  "id": "56dac742ff29",
-  "source": "hf-blog",
-  "title": "The Definitive Fine-Tuning Guide for 3D Generation Models",
-  "url": "https://huggingface.co/blog/3d-lora-finetuning",
-  "date": "2026-11-12T00:00:00.000Z",
-  "summary": "",
-  "tags": [
-   "ia"
-  ],
-  "fetched": "2026-12-08T11:36:38.489Z",
-  "image": "https://huggingface.co/blog/assets/3d-lora-finetuning/thumbnail.gif"
- },
- {
-  "id": "9a0e58e782b2",
-  "source": "google-research",
-  "title": "Using wearables to enable cardiovascular-kidney-metabolic (CKM) risk profiling for personalized coaching",
-  "url": "https://research.google/blog/using-wearables-to-enable-cardiovascular-kidney-metabolic-ckm-risk-profiling-for-personalized-coaching/",
-  "date": "2026-11-11T19:54:00.000Z",
-  "summary": "Health & Bioscience",
-  "tags": [
-   "ia"
-  ],
-  "image": "https://storage.googleapis.com/gweb-research2023-media/original_images/CKMHealthHero.png",
-  "fetched": "2026-12-08T17:17:07.638Z"
  }
 ]
