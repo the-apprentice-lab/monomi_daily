@@ -1,5 +1,434 @@
 [
  {
+  "id": "4d1ad322df6e",
+  "source": "devto-ai",
+  "title": "The hardening patch that removed post-quantum TLS",
+  "url": "https://dev.to/wild_devs_net/the-hardening-patch-that-removed-post-quantum-tls-2fhm",
+  "date": "2026-12-12T10:08:02.000Z",
+  "summary": "A coding agent is asked to harden the TLS settings on a Node service. It reads the code, sees a default, and replaces it with an explicit list of curves. The diff looks careful. It is also the kind of change that can remove a protection the runtime enabled by default. OX Security published a study in December 2026 that should make every team using coding agents pause. The researchers ran 30…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fs53rwikop3nglhqq67tq.jpg",
+  "fetched": "2026-12-12T10:13:02.230Z"
+ },
+ {
+  "id": "7d0b26fb5b28",
+  "source": "devto-ai",
+  "title": "Migrating from GPT-6.1 Sol to GPT-6.2 Astra: a 60-minute API checklist",
+  "url": "https://dev.to/qunirice_verase_1ab0caeba/migrating-from-gpt-61-sol-to-gpt-62-astra-a-60-minute-api-checklist-2nae",
+  "date": "2026-12-12T10:06:58.000Z",
+  "summary": "I've done a handful of model swaps by now, and the routine that keeps saving me time is deliberately boring: record what the current model returns today, change one string, replay the exact same inputs, then look at what moved. Below is that routine applied to moving from GPT-6.1 Sol to GPT-6.2 Astra over the API. Budget roughly 45–60 minutes; the level is intermediate. One caveat before we…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F8hjlsvfe2c36sln19bs5.png",
+  "fetched": "2026-12-12T10:13:02.230Z"
+ },
+ {
+  "id": "fd905daac3f7",
+  "source": "devto-ai",
+  "title": "Cloudsmith lança registro para governar skills de agentes de IA",
+  "url": "https://dev.to/guiadeti/cloudsmith-lanca-registro-para-governar-skills-de-agentes-de-ia-3fm4",
+  "date": "2026-12-12T10:06:16.000Z",
+  "summary": "Registro centraliza a gestão de skills Na KubeCon de novembro, a Cloudsmith anunciou um registro para hospedar, armazenar em cache e governar skills de agentes de IA e plugins do Claude como pacotes versionados. Equipes de plataforma podem usar repositórios GitHub confiáveis como origens, bloquear skills ou versões específicas e registrar os acessos na mesma trilha de auditoria usada para outros…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto/https%3A%2F%2Fguiadeti.com.br%2Fnoticias%2Fthumbnail%2F8e1c0c65-4ca2-4438-a918-eacb962088e5%2Fnoticia.webp%3Fv%3Dv4-1797069952",
+  "fetched": "2026-12-12T10:13:02.230Z"
+ },
+ {
+  "id": "a7334cae7312",
+  "source": "devto-ai",
+  "title": "Your AI Agent Lives in the Terminal. Make It a Good One.",
+  "url": "https://dev.to/pavlosisaris/your-ai-agent-lives-in-the-terminal-make-it-a-good-one-1mfj",
+  "date": "2026-12-12T10:06:12.000Z",
+  "summary": "This post was originally published on paulisaris.dev Introduction These days, an AI agent writes the better part of the code. You'd think that makes the terminal less important. For me it's the opposite: Claude Code , Codex CLI and their friends run in the terminal, and that's where I watch them work. A quick word on terms The terminal is the window. The shell is the program inside it that reads…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fg88bx0gmmsd1jwol7vtv.webp",
+  "fetched": "2026-12-12T10:13:02.230Z"
+ },
+ {
+  "id": "2c5526e6ea8e",
+  "source": "devto-ai",
+  "title": "The Complete Guide to Voice AI Security and Privacy",
+  "url": "https://dev.to/voice_developer/the-complete-guide-to-voice-ai-security-and-privacy-36l",
+  "date": "2026-12-12T10:05:48.000Z",
+  "summary": "Why Security & Privacy Matter in Voice AI Voice AI is moving from a cool novelty to a core component of many products: virtual assistants, automated customer support, accessibility tools, and even security systems. But every time you capture a snippet of someone’s voice, you’re also capturing biometric data, personal habits, and potentially sensitive information. That data can be misused if it…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fv0d2ypthdumyz2timuc4.png",
+  "fetched": "2026-12-12T10:13:02.230Z"
+ },
+ {
+  "id": "54b8b452a604",
+  "source": "devto-ai",
+  "title": "WordPress Developer in Bangladesh – Meet Liton Ali,",
+  "url": "https://dev.to/liton_ali/wordpress-developer-in-bangladesh-meet-liton-ali-570n",
+  "date": "2026-12-12T10:05:26.000Z",
+  "summary": "Are you looking for a reliable WordPress Developer in Bangladesh who can build a professional, responsive, and SEO-friendly website for your business? Meet Liton Ali, a freelance WordPress developer specializing in custom WordPress website development, WooCommerce store creation, Elementor design, website redesign, and performance optimization. With over 2 years of experience in WordPress…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Ftf7v9pvjawz4x8ni46gd.png",
+  "fetched": "2026-12-12T10:13:02.230Z"
+ },
+ {
+  "id": "4736248570bf",
+  "source": "devto-ai",
+  "title": "Permissions and approvals in an ADE: deciding when an AI coding agent should ask before it acts",
+  "url": "https://dev.to/hugo-lange/permissions-and-approvals-in-an-ade-deciding-when-an-ai-coding-agent-should-ask-before-it-acts-4fli",
+  "date": "2026-12-12T10:03:37.000Z",
+  "summary": "Someone who already runs Codex or Claude Code in a terminal knows the moment when the agent stops and asks whether it may run a command or edit a file. When several agents are kept in one place, that question becomes a setting to choose deliberately: how much should each agent be allowed to do without asking, and where does the question show up? In an ADE (agentic development environment) this is…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto%2Cformat=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fnjryt0e189sgbgbl3s3v.png",
+  "fetched": "2026-12-12T10:13:02.230Z"
+ },
+ {
+  "id": "184321d2afb9",
+  "source": "devto-ai",
+  "title": "Apple Developer News: December 2026 Highlights",
+  "url": "https://dev.to/saeediphone/apple-developer-news-december-2026-highlights-56j9",
+  "date": "2026-12-12T10:02:12.000Z",
+  "summary": "Apple has published the December 2026 edition of its 'Hello Developer' newsletter, providing developers with new resources and updates across the Apple ecosystem. Key Updates Agentic Coding Series : A new video series focused on agentic coding workflows, designed to help developers leverage AI models to streamline development tasks. App Store Awards : The official announcement of this year's App…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto%2Cformat=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fshxwjj15lckwbkxpozdq.png",
+  "fetched": "2026-12-12T10:13:02.230Z"
+ },
+ {
+  "id": "d5f3596202d9",
+  "source": "devto-ai",
+  "title": "Your title says 7 tips. Your post has six.",
+  "url": "https://dev.to/robinberaud/your-title-says-7-tips-your-post-has-six-49oc",
+  "date": "2026-12-12T10:01:55.000Z",
+  "summary": "You write the title first because it keeps you focused. Then you cut a weak point, merge two others, and hit publish. The headline still says seven. Some readers count. A few will tell you in the comments, and the rest just trust you a little less. I built a small skill for Hermes Agent called promise-count-check to catch this before it goes out. It reads your draft, finds the number promised in…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fgrnuu1pwcw24y42dkh1a.png",
+  "fetched": "2026-12-12T10:13:02.230Z"
+ },
+ {
+  "id": "36d67adbcb06",
+  "source": "devto-ai",
+  "title": "My log agent sent the same error twice in one model call",
+  "url": "https://dev.to/build996/my-log-agent-sent-the-same-error-twice-in-one-model-call-2l7g",
+  "date": "2026-12-12T10:01:06.000Z",
+  "summary": "This is a submission for the Sentry Agent Tracing Challenge Line 5 was the only line worth waking up for. I sent it to the model twice in the same request. What I Built I built quietline in October to triage scheduled job logs. For this challenge I instrumented its Python harness with Sentry and changed how it builds a prompt. The nine-line test log has three candidates. A backup gets a 429 and…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto%2Cformat=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F21isqg0p5opz3s9jevto.jpg",
+  "fetched": "2026-12-12T10:13:02.230Z"
+ },
+ {
+  "id": "818d65ffa4dc",
+  "source": "devto-ai",
+  "title": "AI Agent Cost: Build Price, Run Cost and How to Cap It",
+  "url": "https://dev.to/aisaaswithmustafa/ai-agent-cost-build-price-run-cost-and-how-to-cap-it-1dgf",
+  "date": "2026-12-12T10:00:46.000Z",
+  "summary": "An AI agent costs two different amounts: a one-time price to build it, and a running cost every time it does a task. Most guides only talk about the first one. The second is the one that surprises teams, because an agent calls the model many times per task and each call is bigger than the last. This guide shows how I think about AI agent cost: what drives the build price, how to work out the…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto%2Cformat=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fyjrgnm28f2rg277kb7vq.jpg",
+  "fetched": "2026-12-12T10:13:02.230Z"
+ },
+ {
+  "id": "dfb812d941ef",
+  "source": "devto-ai",
+  "title": "Cesira",
+  "url": "https://dev.to/luigiippolito/cesira-46a4",
+  "date": "2026-12-12T10:00:42.000Z",
+  "summary": "Al bar Madness di Pomarico la notizia arrivò alle sette e un quarto, tra il secondo caffè e il primo litigio. Un miliardario americano, di quelli che fabbricano cervelli elettronici, prima di decidere il destino dell’umanità si consultava col suo cavallo. «E il cavallo che dice?» chiese Rocco Mezzalira, pensionato delle Poste e opinionista a tempo pieno. «Niente. Muove le orecchie.» «Allora è il…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Feaiaczn2k3hb9j4lcktl.png",
+  "fetched": "2026-12-12T10:13:02.230Z"
+ },
+ {
+  "id": "b6aaa63d7df5",
+  "source": "korben",
+  "title": "Neuromancer - Le roman culte des hackers enfin adapté en série",
+  "url": "https://korben.info/neuromancer-serie-apple-tv.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+  "date": "2026-12-12T09:30:24.000Z",
+  "summary": "Apple TV vient de mettre en ligne un nouveau teaser de Neuromancer, l'adaptation en série du roman culte de William Gibson, et ça arrive trèèès vite puisque la diffusion démarre ce 22 janvier 2027. Gibson lui-même l'a relayé sur Bluesky avec un petit \" The future that defined all futures \" qui donne le ton ^^. Alors je ne vais pas vous mentir, ça me fait quelque chose puisque Neuromancien (c'est…",
+  "tags": [
+   "dev",
+   "fr"
+  ],
+  "image": "https://korben.info/neuromancer-serie-apple-tv/neuromancer-serie-apple-tv-1.jpg",
+  "fetched": "2026-12-12T10:13:02.230Z"
+ },
+ {
+  "id": "5ea2414b6919",
+  "source": "lobsters",
+  "title": "Skyrocketing hardware costs: What this means for the Wikimedia communities in 2027 and beyond",
+  "url": "https://diff.wikimedia.org/2026/12/11/skyrocketing-hardware-costs-what-this-means-for-the-wikimedia-communities-in-2027-and-beyond/",
+  "date": "2026-12-12T09:20:25.000Z",
+  "summary": "Comments",
+  "tags": [
+   "dev"
+  ],
+  "image": "https://diff.wikimedia.org/wp-content/uploads/2021/07/1-1024px-Wikimedia_Foundation_Servers_2015-54.jpg?fit=1024%2C683",
+  "fetched": "2026-12-12T10:13:02.230Z"
+ },
+ {
+  "id": "93076228b7f0",
+  "source": "lobsters",
+  "title": "Virtual Memory in Practice",
+  "url": "https://www.gingerbill.org/article/2026/12/11/memory-allocation-strategies-008/",
+  "date": "2026-12-12T09:02:44.000Z",
+  "summary": "Comments",
+  "tags": [
+   "dev"
+  ],
+  "image": "https://www.gingerbill.org/images/memory-allocation-strategies-008.jpg",
+  "fetched": "2026-12-12T10:13:02.230Z"
+ },
+ {
+  "id": "836db997bcbc",
+  "source": "hackaday",
+  "title": "Scanning Film Negatives Starts With Tight Color Control",
+  "url": "https://hackaday.com/2026/12/12/scanning-film-negatives-starts-with-tight-color-control/",
+  "date": "2026-12-12T09:00:21.000Z",
+  "summary": "In theory, digitizing film negatives is simple: just snap a high-resolution digital picture. In practice it’s a lot more complex, as evidenced by the high cost of commercial film scanners. [Szymon]’s Spectrilux project aims to provide an open-source alternative that addresses all the challenges of scanning color film negatives, most of which are light-related. A web-based simulator for the UI is…",
+  "tags": [
+   "dev",
+   "infra"
+  ],
+  "image": "https://hackaday.com/wp-content/uploads/2026/12/Spectrilux-5-banner.png",
+  "fetched": "2026-12-12T10:13:02.230Z"
+ },
+ {
+  "id": "5c019d69b87b",
+  "source": "korben",
+  "title": "Olo - Le bureau BeOS revient sous Linux, en Rust",
+  "url": "https://korben.info/olo-bureau-linux-beos-rust.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+  "date": "2026-12-12T08:31:50.000Z",
+  "summary": "Olo , c'est un bureau super complet pour Linux qui reprend l'ergonomie de ce bon vieux BeOS. Ainsi, le titre de chaque fenêtre est posé comme à l'époque sur son onglet jaune en haut à gauche, la \"Deskbar\" trône dans le coin supérieur droit, Tracker permet d'ouvrir chaque dossier dans sa propre fenêtre et chaque fenêtre garde alors sa barre de menus. C'est donc tout pareil qu'avant mais bon…",
+  "tags": [
+   "dev",
+   "fr"
+  ],
+  "image": "https://korben.info/olo-bureau-linux-beos-rust/olo-bureau-linux-beos-rust-1.png",
+  "fetched": "2026-12-12T10:13:02.230Z"
+ },
+ {
+  "id": "0e204c372323",
+  "source": "korben",
+  "title": "Fuite Ryanair - Méfiez-vous des faux mails de réservation",
+  "url": "https://korben.info/ryanair-fuite-donnees-apexx.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+  "date": "2026-12-12T08:12:42.000Z",
+  "summary": "OMG, non, c'est horrrriiiible ! Ryanair a confirmé hier qu'environ 500 000 de ses passagers ont eu leurs données leakées, via APEXX, son prestataire de paiement. Un intrus a donc accédé à la base de données d'APEXX vers le 3 décembre et y a trouvé tous les noms, les coordonnées et les références de réservation des gens qui un jour ont eu le plaisir de voyager sur Ryanair. Donc bon, voilà, si vous…",
+  "tags": [
+   "dev",
+   "fr"
+  ],
+  "image": "https://korben.info/ryanair-fuite-donnees-apexx/ryanair-fuite-donnees-apexx-1.jpg",
+  "fetched": "2026-12-12T10:13:02.230Z"
+ },
+ {
+  "id": "6f5ac0e0c078",
+  "source": "yt-mlst",
+  "title": "The Silver Lining of AI Slop - Andrew Gordon Wilson",
+  "url": "https://www.youtube.com/shorts/zLxpys9Dw1I",
+  "date": "2026-12-12T08:03:28.000Z",
+  "summary": "",
+  "tags": [
+   "ia",
+   "video"
+  ],
+  "image": "https://i3.ytimg.com/vi/zLxpys9Dw1I/hqdefault.jpg",
+  "fetched": "2026-12-12T10:13:02.230Z"
+ },
+ {
+  "id": "704abe9d6f54",
+  "source": "hn",
+  "title": "Humans Have Rights. Machines Do Not",
+  "url": "https://spectrum.ieee.org/human-vs-machine-rights",
+  "date": "2026-12-12T07:46:51.000Z",
+  "summary": "Article URL: https://spectrum.ieee.org/human-vs-machine-rights Comments URL: https://news.ycombinator.com/item?id=50863491 Points: 127 # Comments: 98",
+  "tags": [
+   "dev",
+   "ia"
+  ],
+  "image": "https://spectrum.ieee.org/media-library/image.jpg?id=68858998&width=1200&height=600&coordinates=0%2C231%2C0%2C232",
+  "fetched": "2026-12-12T10:13:02.230Z"
+ },
+ {
+  "id": "c1a07eb1670f",
+  "source": "pod-techcafe",
+  "title": "Pico Space Pro : mieux que l'Apple Vision Pro, moins cher",
+  "url": "https://techcafe.fr/pico-space-pro-mieux-que-lapple-vision-pro-moins-cher/",
+  "date": "2026-12-12T07:00:00.000Z",
+  "summary": "MiniMax M4 s’échappe de son environnement de test et attaque l’infrastructure de ses créateurs. Un Français de 17 ans veut entraîner une intelligence artificielle grâce aux ordinateurs des particuliers avec CrowdGPT. Des agents IA jouent à Cyberpunk 2077 et Diablo IV, tandis que des chercheurs développent de nouveaux médicaments grâce à l’intelligence artificielle. 📺 Me retrouver sur YouTube 💬…",
+  "tags": [
+   "monde",
+   "ia",
+   "podcast"
+  ],
+  "image": "https://static.audiomeans.fr/img/episode/5faf913b-134a-4483-86b6-667f436ffc9a.jpg",
+  "fetched": "2026-12-12T10:13:02.230Z"
+ },
+ {
+  "id": "21192793a03c",
+  "source": "yt-mlst",
+  "title": "A Maths PhD Is Socially Acceptable Mensa (Julian Gould, Sakana AI) #shorts",
+  "url": "https://www.youtube.com/shorts/NmhOtqnD6N8",
+  "date": "2026-12-12T06:53:25.000Z",
+  "summary": "",
+  "tags": [
+   "ia",
+   "video"
+  ],
+  "image": "https://i3.ytimg.com/vi/NmhOtqnD6N8/hqdefault.jpg",
+  "fetched": "2026-12-12T10:13:02.230Z"
+ },
+ {
+  "id": "c78a25efc9ce",
+  "source": "yt-mlst",
+  "title": "I Built an AI Detector with gzip (Julian Gould, Sakana AI) #shorts",
+  "url": "https://www.youtube.com/shorts/h4Nv7EFk73U",
+  "date": "2026-12-12T06:52:58.000Z",
+  "summary": "",
+  "tags": [
+   "ia",
+   "video"
+  ],
+  "image": "https://i1.ytimg.com/vi/h4Nv7EFk73U/hqdefault.jpg",
+  "fetched": "2026-12-12T10:13:02.230Z"
+ },
+ {
+  "id": "2983c8718794",
+  "source": "yt-mlst",
+  "title": "How Confident Are You That We Aren't Spaghetti Too? (Julian Gould, Sakana AI) #shorts",
+  "url": "https://www.youtube.com/shorts/lrnIfB9TXn0",
+  "date": "2026-12-12T06:52:30.000Z",
+  "summary": "",
+  "tags": [
+   "ia",
+   "video"
+  ],
+  "image": "https://i1.ytimg.com/vi/lrnIfB9TXn0/hqdefault.jpg",
+  "fetched": "2026-12-12T10:13:02.230Z"
+ },
+ {
+  "id": "45ebd4b5677b",
+  "source": "lobsters",
+  "title": "From MLIR Primitives to LLVM Commit Access",
+  "url": "https://thecloudlet.github.io/technical/compiler/from-mlir-primitives-to-llvm-commit-access/",
+  "date": "2026-12-12T06:14:37.000Z",
+  "summary": "Comments",
+  "tags": [
+   "dev"
+  ],
+  "image": "https://thecloudlet.github.io/og.png",
+  "fetched": "2026-12-12T10:13:02.230Z"
+ },
+ {
+  "id": "0a624fa23086",
+  "source": "hackaday",
+  "title": "Baofeng DM-32 Radio Hacked Over-the-Air",
+  "url": "https://hackaday.com/2026/12/11/baofeng-dm-32-radio-hacked-over-the-air/",
+  "date": "2026-12-12T06:00:08.000Z",
+  "summary": "Your Baofeng DM-32 radio is just sitting there listening, when all of a sudden its LEDs start blinking, the screen displays “PWND” and it keys up the transmitter and leaves it running. Is it possessed by the devil? Nope. It’s a buffer overflow exploit being sent over the Digital Mobile Radio (DMR) mode . You don’t think of a handheld radio as being a computer, but of course it is. And you might…",
+  "tags": [
+   "dev",
+   "infra"
+  ],
+  "image": "https://hackaday.com/wp-content/uploads/2026/12/baofeng_hack_featured.png",
+  "fetched": "2026-12-12T10:13:02.230Z"
+ },
+ {
+  "id": "d0a337399a2e",
+  "source": "postgres",
+  "title": "Munaf Khatri: A manual RLS review is an opinion. Nobody can rerun it.",
+  "url": "https://postgr.es/p/9Hl",
+  "date": "2026-12-12T06:00:00.000Z",
+  "summary": "A manual review of table security is done by reading. A consultant or an engineer opens the Row-Level Security (RLS) policies, the grants and some of the functions, and writes down a conclusion such as \"tenant isolation is enforced on the invoices table\". The client receives that sentence in a report. The conclusion may well be correct. The difficulty is that the client has no way to check it…",
+  "tags": [
+   "data"
+  ],
+  "image": "",
+  "fetched": "2026-12-12T10:13:02.230Z"
+ },
+ {
+  "id": "3127d518d312",
+  "source": "hn",
+  "title": "Notes on the TRACE Act",
+  "url": "https://neilmacintyre.com/posts/trace-act/",
+  "date": "2026-12-12T05:16:54.000Z",
+  "summary": "Article URL: https://neilmacintyre.com/posts/trace-act/ Comments URL: https://news.ycombinator.com/item?id=50862859 Points: 111 # Comments: 33",
+  "tags": [
+   "dev",
+   "ia"
+  ],
+  "image": "",
+  "fetched": "2026-12-12T10:13:02.230Z"
+ },
+ {
+  "id": "646aecf298c5",
+  "source": "latent",
+  "title": "[AINews] GPT-6.3 Astra: OpenAI's 11th Birthday gift is smarter, 3x cheaper cost per task, native audio/video, incredible at 3D rendering, persistent mode",
+  "url": "https://latent.space/p/ainews-template-substack-style-c0d3c3f9f64c1b07/",
+  "date": "2026-12-12T04:30:34.000Z",
+  "summary": "Today’s model launch came a bit late, but the timing was perfect: With the very mixed reviews of GPT 6.2 last month , and Neon taking significant market share , OpenAI was due for a major correction, and by all accounts it has delivered: View post on X ↗ The full details are below — unlike some looksmaxxers , we would not go so far as to say that it has fully closed the gap with Gemini and…",
+  "tags": [
+   "ia"
+  ],
+  "image": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/asset/file/f990fd5a-ec74-44f2-901b-c5703160c048/image.png?t=1797049371",
+  "fetched": "2026-12-12T10:13:02.230Z"
+ },
+ {
+  "id": "a1aa3ac8b812",
+  "source": "hackaday",
+  "title": "An App Store for a Phone that Doesn’t Exist",
+  "url": "https://hackaday.com/2026/12/11/an-app-store-for-a-phone-that-doesnt-exist/",
+  "date": "2026-12-12T03:00:38.000Z",
+  "summary": "For the past few weeks, it seems everyone has been talking about Grand Theft Auto 6 , the latest installment of the long-running crime sim game. It’s set in a place that’s not quite Florida, and it seems the gameplay borrows heavily from Red Dead Redemption . Automotive crime sprees aside though, like previous games in the series the protagonists have cellphones. Now those iFruit phones have…",
+  "tags": [
+   "dev",
+   "infra"
+  ],
+  "image": "https://hackaday.com/wp-content/uploads/2026/12/fruitbasket-featured.jpg",
+  "fetched": "2026-12-12T10:13:02.230Z"
+ },
+ {
+  "id": "0e3819bd0267",
+  "source": "lobsters",
+  "title": "Zellij: Our position on Rex and Superlogical",
+  "url": "https://zellij.dev/news/rex-closed-source",
+  "date": "2026-12-12T02:55:44.000Z",
+  "summary": "Comments",
+  "tags": [
+   "dev"
+  ],
+  "image": "https://zellij.dev/img/community_supported_venture_capital.png",
+  "fetched": "2026-12-12T10:13:02.230Z"
+ },
+ {
   "id": "78d2bc45f4f7",
   "source": "devto-ai",
   "title": "2026 Online Video Object & Text Eraser Cost Math: Local WebGPU vs Cloud Subscriptions",
@@ -12,6 +441,19 @@
   ],
   "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F1gap8hu3vvv6tqywap3a.png",
   "fetched": "2026-12-12T02:10:51.402Z"
+ },
+ {
+  "id": "a96e920de9d9",
+  "source": "lobsters",
+  "title": "L4 In Small Pieces",
+  "url": "https://tk.inc/blog/l4-in-small-pieces/",
+  "date": "2026-12-12T02:02:12.000Z",
+  "summary": "Comments",
+  "tags": [
+   "dev"
+  ],
+  "image": "https://tk.inc/og/l4-in-small-pieces.png",
+  "fetched": "2026-12-12T10:13:02.230Z"
  },
  {
   "id": "b49aefbc8835",
@@ -181,6 +623,46 @@
   "fetched": "2026-12-12T02:10:51.402Z"
  },
  {
+  "id": "c92fdd8effab",
+  "source": "hn",
+  "title": "How Diplomats See the World",
+  "url": "https://asteriskmag.com/issues/15/how-diplomats-see-the-world",
+  "date": "2026-12-12T01:09:04.000Z",
+  "summary": "Article URL: https://asteriskmag.com/issues/15/how-diplomats-see-the-world Comments URL: https://news.ycombinator.com/item?id=50861500 Points: 235 # Comments: 61",
+  "tags": [
+   "dev",
+   "ia"
+  ],
+  "image": "https://asteriskmag.com/media/pages/issues/15/how-diplomats-see-the-world/f5dab104fb-1785769907/diplomats-abi-olvera-1600x900-crop-sharpen50.png",
+  "fetched": "2026-12-12T10:13:02.230Z"
+ },
+ {
+  "id": "7224cd90fbc8",
+  "source": "lobsters",
+  "title": "Finding bugs in DuckDB with property-based testing",
+  "url": "https://wyounas.github.io/2026/10/26/finding-bugs-in-duckdb-with-property-based-testing/",
+  "date": "2026-12-12T00:27:10.000Z",
+  "summary": "Comments",
+  "tags": [
+   "dev"
+  ],
+  "image": "",
+  "fetched": "2026-12-12T10:13:02.230Z"
+ },
+ {
+  "id": "bc3195628164",
+  "source": "lobsters",
+  "title": "A Subexponential Time Algorithm for Elliptic Curve Discrete Logarithm",
+  "url": "https://eprint.iacr.org/2026/3187",
+  "date": "2026-12-12T00:24:54.000Z",
+  "summary": "Comments",
+  "tags": [
+   "dev"
+  ],
+  "image": "https://eprint.iacr.org/img/iacrlogo.png",
+  "fetched": "2026-12-12T10:13:02.230Z"
+ },
+ {
   "id": "cc07113791c6",
   "source": "techcrunch",
   "title": "Zoox co-founder’s newest project is a shape-shifting delivery robot",
@@ -203,7 +685,8 @@
   "tags": [
    "dev"
   ],
-  "fetched": "2026-12-12T02:10:51.402Z"
+  "fetched": "2026-12-12T02:10:51.402Z",
+  "image": "https://storage.ghost.io/c/17/0a/170a5cb5-5524-4ba0-93b6-f17fc9bacca6/content/images/2024/04/Ruby-Central-OpenGraph-1.png"
  },
  {
   "id": "bb1540950591",
@@ -243,7 +726,35 @@
   "tags": [
    "dev"
   ],
-  "fetched": "2026-12-12T02:10:51.402Z"
+  "fetched": "2026-12-12T02:10:51.402Z",
+  "image": "https://blacklight.science/posts/papers-report-rng-data/img/og.png"
+ },
+ {
+  "id": "4e24ea4dfd36",
+  "source": "hn",
+  "title": "TensorFlow Enters Maintenance Mode",
+  "url": "https://developers.googleblog.com/whats-new-in-tensorflow-222/",
+  "date": "2026-12-11T23:26:07.000Z",
+  "summary": "Article URL: https://developers.googleblog.com/whats-new-in-tensorflow-222/ Comments URL: https://news.ycombinator.com/item?id=50860741 Points: 126 # Comments: 28",
+  "tags": [
+   "dev",
+   "ia"
+  ],
+  "image": "https://storage.googleapis.com/gweb-developer-goog-blog-assets/images/TensorFlow_2.22_Blog_Banner.2e16d0ba.fill-1200x600.jpg",
+  "fetched": "2026-12-12T10:13:02.230Z"
+ },
+ {
+  "id": "1c8aad50fffc",
+  "source": "verge",
+  "title": "Google’s SynthID Detector is checking for C2PA metadata now",
+  "url": "https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video",
+  "date": "2026-12-11T23:13:05.000Z",
+  "summary": "Now Google's SynthID Detector can also spot C2PA content credentials, to flag more instances of AI-generated or AI-edited media, and give background on how it was made. SynthID is a Google-developed watermarking approach that can indicate if an upload was made or edited with AI, but it's only supported by a few companies currently, including […]",
+  "tags": [
+   "monde"
+  ],
+  "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/google-c2pa-in-synthid-detector.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+  "fetched": "2026-12-12T10:13:02.230Z"
  },
  {
   "id": "8d786372dc1e",
@@ -251,7 +762,7 @@
   "title": "Cosmopolitan v5.0",
   "url": "https://github.com/jart/cosmopolitan/releases/tag/5.0.0",
   "date": "2026-12-11T23:10:41.000Z",
-  "summary": "Article URL: https://github.com/jart/cosmopolitan/releases/tag/5.0.0 Comments URL: https://news.ycombinator.com/item?id=50860580 Points: 107 # Comments: 27",
+  "summary": "Article URL: https://github.com/jart/cosmopolitan/releases/tag/5.0.0 Comments URL: https://news.ycombinator.com/item?id=50860580 Points: 282 # Comments: 67",
   "tags": [
    "dev",
    "ia"
@@ -279,12 +790,13 @@
   "title": "Detecting unreported random number generation in scientific papers",
   "url": "https://moreisdifferent.blog/p/detecting-random-number-generator",
   "date": "2026-12-11T21:40:53.000Z",
-  "summary": "Article URL: https://moreisdifferent.blog/p/detecting-random-number-generator Comments URL: https://news.ycombinator.com/item?id=50859662 Points: 117 # Comments: 7",
+  "summary": "Article URL: https://moreisdifferent.blog/p/detecting-random-number-generator Comments URL: https://news.ycombinator.com/item?id=50859662 Points: 321 # Comments: 65",
   "tags": [
    "dev",
    "ia"
   ],
-  "fetched": "2026-12-12T02:10:51.402Z"
+  "fetched": "2026-12-12T02:10:51.402Z",
+  "image": "https://substackcdn.com/image/fetch/$s_!wHcX!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F63d16086-0c72-4b9c-a0b3-50a18e07b538_2400x1260.png"
  },
  {
   "id": "9902f375a52b",
@@ -297,7 +809,35 @@
    "dev",
    "ia"
   ],
-  "fetched": "2026-12-12T02:10:51.402Z"
+  "fetched": "2026-12-12T02:10:51.402Z",
+  "image": ""
+ },
+ {
+  "id": "4eba47cd0864",
+  "source": "verge",
+  "title": "The best microSD Express card for the Switch 2 is the cheapest one you can find",
+  "url": "https://www.theverge.com/tech/676075/switch-2-microsd-express-cards-where-to-buy",
+  "date": "2026-12-11T21:30:00.000Z",
+  "summary": "Unlike the original Nintendo Switch, the Switch 2 uses microSD Express cards to store and play games. While physically identical to microSD cards (aside from a small, somewhat easy-to-miss “EX” emblem etched onto the front of the card, as highlighted in the image above), microSD Express cards are significantly faster. They advertise a 4.4x increase […]",
+  "tags": [
+   "monde"
+  ],
+  "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/05/microsdexpress.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+  "fetched": "2026-12-12T10:13:02.230Z"
+ },
+ {
+  "id": "35e0ca56538e",
+  "source": "hn",
+  "title": "A kind thing more people should do",
+  "url": "https://unturnedhovel.bearblog.dev/a-really-kind-thing-more-people-should-do/",
+  "date": "2026-12-11T21:23:24.000Z",
+  "summary": "Article URL: https://unturnedhovel.bearblog.dev/a-really-kind-thing-more-people-should-do/ Comments URL: https://news.ycombinator.com/item?id=50859459 Points: 196 # Comments: 50",
+  "tags": [
+   "dev",
+   "ia"
+  ],
+  "image": "https://bearblog.dev/static/og-image.png",
+  "fetched": "2026-12-12T10:13:02.230Z"
  },
  {
   "id": "176d910dd271",
@@ -319,12 +859,13 @@
   "title": "GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower cost per task",
   "url": "https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence",
   "date": "2026-12-11T21:12:51.000Z",
-  "summary": "Article URL: https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence Comments URL: https://news.ycombinator.com/item?id=50859326 Points: 236 # Comments: 91",
+  "summary": "Article URL: https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence Comments URL: https://news.ycombinator.com/item?id=50859326 Points: 414 # Comments: 184",
   "tags": [
    "dev",
    "ia"
   ],
-  "fetched": "2026-12-12T02:10:51.402Z"
+  "fetched": "2026-12-12T02:10:51.402Z",
+  "image": "https://cdn.sanity.io/images/6vfeftx9/articles/8ec1e50ce3c3d25aa8989ebe5f5ea73a0672a584-1254x1254.png?w=1200&auto=format"
  },
  {
   "id": "858e7f81ff52",
@@ -354,6 +895,19 @@
   "fetched": "2026-12-12T02:10:51.402Z"
  },
  {
+  "id": "2df6e0fdd6d4",
+  "source": "verge",
+  "title": "Matic is making a robot with arms",
+  "url": "https://www.theverge.com/tech/1055093/matic-droid-robot-tidier-teaser",
+  "date": "2026-12-11T20:46:00.000Z",
+  "summary": "The company behind my favorite robot vacuum is making a robot housekeeper. A video posted to Matic's website and social media teases a small white robot with a flat head, a camera, and two large eyes, along with the tagline \"A helping hand.\" An accompanying image reveals the robot is about the size of a […]",
+  "tags": [
+   "monde"
+  ],
+  "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Screenshot-2026-12-11-at-2.19.30-PM.png?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+  "fetched": "2026-12-12T10:13:02.230Z"
+ },
+ {
   "id": "3a2ab550d381",
   "source": "hn",
   "title": "IBM banning communications about HashiCorp incident",
@@ -364,7 +918,8 @@
    "dev",
    "ia"
   ],
-  "fetched": "2026-12-12T02:10:51.402Z"
+  "fetched": "2026-12-12T02:10:51.402Z",
+  "image": "https://pbs.twimg.com/profile_images/673095429748350976/ei5eeouV_400x400.png"
  },
  {
   "id": "20abf666788a",
@@ -379,6 +934,45 @@
   ],
   "image": "https://cdn.thenewstack.io/media/2026/12/4d616639-je-design-ytrtsn23m8y-unsplash-1-1024x576.jpg",
   "fetched": "2026-12-12T02:10:51.402Z"
+ },
+ {
+  "id": "89d2a35976f4",
+  "source": "verge",
+  "title": "The Verge’s 2026 holiday gift guide",
+  "url": "https://www.theverge.com/gadgets/1026041/holiday-gift-guide-2026",
+  "date": "2026-12-11T20:00:00.000Z",
+  "summary": "Gift-giving isn't just about grabbing something solid under a determined spending limit. It's an expression of love, a way to show someone how well you really know them. That doesn't mean you have to do it all on your own, though. Sometimes you just need a push in the right direction to get things rolling. […]",
+  "tags": [
+   "monde"
+  ],
+  "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/268757_2026_gift_guides_UNDER_25_CVirginia_MAIN_STILL0_09b4c3.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+  "fetched": "2026-12-12T10:13:02.230Z"
+ },
+ {
+  "id": "e764a43777df",
+  "source": "verge",
+  "title": "Resident Evil Requiem is half off for the first time for a few more hours",
+  "url": "https://www.theverge.com/gadgets/1054984/resident-evil-requiem-half-off-deal-sale-ps5-switch-2-xbox",
+  "date": "2026-12-11T20:00:00.000Z",
+  "summary": "The “I’ll wait until it’s on sale” crowd can finally get caught up with Capcom’s fantastic Resident Evil Requiem now that it’s steeply discounted until 8:00PM ET. Originally $69.99, it’s down to $34.99 on PlayStation 5, Xbox Series X, and on Nintendo Switch 2 (Game-Key Card) at Amazon — not bad for one of the […]",
+  "tags": [
+   "monde"
+  ],
+  "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/02/RE9_SS_02.png?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+  "fetched": "2026-12-12T10:13:02.230Z"
+ },
+ {
+  "id": "c47ddd36405c",
+  "source": "verge",
+  "title": "Harley-Davidson’s electric motorcycle spin-off LiveWire filed for bankruptcy",
+  "url": "https://www.theverge.com/transportation/1055143/harley-davidson-livewire-bankruptcy",
+  "date": "2026-12-11T19:55:45.000Z",
+  "summary": "Electric motorcycle company LiveWire announced it has filed for Chapter 11 bankruptcy, after saying in October there was \"substantial doubt\" it could continue. At the time, the Harley-Davidson spin-off raised concerns about \"recurring operating losses\" and \"negative cash flows,\" and said it had formed a restructuring committee to look into solutions, including a sale. LiveWire […]",
+  "tags": [
+   "monde"
+  ],
+  "image": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/13411783/50056_115th_BC2_181485.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+  "fetched": "2026-12-12T10:13:02.230Z"
  },
  {
   "id": "53ea7966c36b",
@@ -404,7 +998,21 @@
   "tags": [
    "dev"
   ],
-  "fetched": "2026-12-12T02:10:51.402Z"
+  "fetched": "2026-12-12T02:10:51.402Z",
+  "image": "https://riscv.org/wp-content/uploads/2026/12/riscv-ratified.webp"
+ },
+ {
+  "id": "f929f8dd4b7c",
+  "source": "verge",
+  "title": "Amazon’s newest Kindles just received their first big discount",
+  "url": "https://www.theverge.com/gadgets/1054892/amazon-kindle-paperwhite-e-reader-holiday-2026-deal-sale",
+  "date": "2026-12-11T19:05:53.000Z",
+  "summary": "Multiple versions of Amazon’s newest Kindle, which launched in October, are $30 off right now. The standard Kindle, with 16GB of storage and lockscreen ads, is down to an all-time low of $119.99 at Amazon and Best Buy. Meanwhile, the upgraded version without ads, 32GB of storage, and an aluminum case is on sale for […]",
+  "tags": [
+   "monde"
+  ],
+  "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/10/268820_Kindles_2026_AKrales_0094.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+  "fetched": "2026-12-12T10:13:02.230Z"
  },
  {
   "id": "abfcb58f7cee",
@@ -434,12 +1042,25 @@
   "fetched": "2026-12-12T02:10:51.402Z"
  },
  {
+  "id": "b981da76d36a",
+  "source": "verge",
+  "title": "OpenAI says GPT-6.3 Astra now natively understands video and audio",
+  "url": "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra",
+  "date": "2026-12-11T19:00:00.000Z",
+  "summary": "OpenAI is rolling out GPT-6.3 Astra, its new, more efficient flagship AI model that the company says can perceive audio and video natively for the first time. Now, instead of using tools that broke motion and sound into still images and text transcripts first, GPT-6.3 Astra can process this information directly. The result is major […]",
+  "tags": [
+   "monde"
+  ],
+  "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Screenshot-2026-12-11-at-1.36.25-PM.png?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+  "fetched": "2026-12-12T10:13:02.230Z"
+ },
+ {
   "id": "622c21d527f9",
   "source": "hn",
   "title": "GPT-6.3 Astra",
   "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
   "date": "2026-12-11T18:57:48.000Z",
-  "summary": "https://x.com/ArtificialAnlys/status/2131467792155312418 Comments URL: https://news.ycombinator.com/item?id=50857431 Points: 1120 # Comments: 633",
+  "summary": "https://x.com/ArtificialAnlys/status/2131467792155312418 Comments URL: https://news.ycombinator.com/item?id=50857431 Points: 1440 # Comments: 791",
   "tags": [
    "dev",
    "ia"
@@ -657,12 +1278,13 @@
   "title": "MSNightmare, researcher who disclosed 14 Windows zero days, reportedly dead",
   "url": "https://blog.projectnightcrawler.dev/posts/2026-12-10-yes-he-is-indeed-gone-and-it-is-difficult-to-process/",
   "date": "2026-12-11T18:09:45.000Z",
-  "summary": "https://x.com/0x0SojalSec/status/2131363096803586440 https://x.com/frenlick/status/2131201312100688370 https://cybernews.com/security/nightmare-eclipse-abdelhamid-... Comments URL: https://news.ycombinator.com/item?id=50856761 Points: 483 # Comments: 264",
+  "summary": "https://x.com/0x0SojalSec/status/2131363096803586440 https://x.com/frenlick/status/2131201312100688370 https://cybernews.com/security/nightmare-eclipse-abdelhamid-... Comments URL: https://news.ycombinator.com/item?id=50856761 Points: 581 # Comments: 343",
   "tags": [
    "dev",
    "ia"
   ],
-  "fetched": "2026-12-12T02:10:51.402Z"
+  "fetched": "2026-12-12T02:10:51.402Z",
+  "image": ""
  },
  {
   "id": "109691e08978",
@@ -753,7 +1375,7 @@
   "title": "Crush v1.0",
   "url": "https://github.com/charmbracelet/crush/releases/tag/v1.0.0",
   "date": "2026-12-11T18:05:42.000Z",
-  "summary": "https://github.com/charmbracelet/crush Comments URL: https://news.ycombinator.com/item?id=50856699 Points: 183 # Comments: 118",
+  "summary": "https://github.com/charmbracelet/crush Comments URL: https://news.ycombinator.com/item?id=50856699 Points: 237 # Comments: 139",
   "tags": [
    "dev",
    "ia"
@@ -888,12 +1510,13 @@
   "title": "Lean is cool, but have you heard of Dafny?",
   "url": "https://gavinray97.github.io/blog/lean-is-cool-but-have-you-heard-of-dafny",
   "date": "2026-12-11T17:42:32.000Z",
-  "summary": "Article URL: https://gavinray97.github.io/blog/lean-is-cool-but-have-you-heard-of-dafny Comments URL: https://news.ycombinator.com/item?id=50856392 Points: 173 # Comments: 54",
+  "summary": "Article URL: https://gavinray97.github.io/blog/lean-is-cool-but-have-you-heard-of-dafny Comments URL: https://news.ycombinator.com/item?id=50856392 Points: 214 # Comments: 61",
   "tags": [
    "dev",
    "ia"
   ],
-  "fetched": "2026-12-12T02:10:51.402Z"
+  "fetched": "2026-12-12T02:10:51.402Z",
+  "image": "https://gavinray97.github.io/static/images/dafny-vs-lean-opengraph.png"
  },
  {
   "id": "816cadca3a4d",
@@ -925,15 +1548,16 @@
  {
   "id": "33cb3a08de18",
   "source": "hn",
-  "title": "Evolution Strategies at Scale: LLM Fine-Tuning Beyond Reinforcement Learning",
+  "title": "Evolution strategies at scale: LLM fine-tuning beyond reinforcement learning",
   "url": "https://arxiv.org/abs/2509.24372",
   "date": "2026-12-11T17:12:56.000Z",
-  "summary": "Comments",
+  "summary": "Article URL: https://arxiv.org/abs/2509.24372 Comments URL: https://news.ycombinator.com/item?id=50855968 Points: 207 # Comments: 39",
   "tags": [
    "dev",
    "ia"
   ],
-  "fetched": "2026-12-12T02:10:51.402Z"
+  "fetched": "2026-12-12T02:10:51.402Z",
+  "image": ""
  },
  {
   "id": "63e9e78e8631",
@@ -998,7 +1622,8 @@
    "dev",
    "ia"
   ],
-  "fetched": "2026-12-12T02:10:51.402Z"
+  "fetched": "2026-12-12T02:10:51.402Z",
+  "image": "https://pbs.twimg.com/profile_images/2131138600959881216/TXTODMYE_400x400.jpg"
  },
  {
   "id": "26b407e8823e",
@@ -1101,7 +1726,7 @@
   "title": "Ask HN: Technical books for learning AI?",
   "url": "https://news.ycombinator.com/item?id=50854831",
   "date": "2026-12-11T15:57:15.000Z",
-  "summary": "Basically the title. I am just curious and wanted to see if anyone has any recommendations for books to learn about AI. A book (or paper) that goes into the nitty gritty mathematical details would be perfect! Comments URL: https://news.ycombinator.com/item?id=50854831 Points: 114 # Comments: 78",
+  "summary": "Basically the title. I am just curious and wanted to see if anyone has any recommendations for books to learn about AI. A book (or paper) that goes into the nitty gritty mathematical details would be perfect! Comments URL: https://news.ycombinator.com/item?id=50854831 Points: 223 # Comments: 104",
   "tags": [
    "dev",
    "ia"
@@ -1174,7 +1799,8 @@
    "dev",
    "ia"
   ],
-  "fetched": "2026-12-12T02:10:51.402Z"
+  "fetched": "2026-12-12T02:10:51.402Z",
+  "image": ""
  },
  {
   "id": "c22192a0625e",
@@ -1248,12 +1874,13 @@
   "title": "Radius",
   "url": "https://earendil.com/posts/radius/",
   "date": "2026-12-11T14:57:28.000Z",
-  "summary": "Article URL: https://earendil.com/posts/radius/ Comments URL: https://news.ycombinator.com/item?id=50853931 Points: 249 # Comments: 181",
+  "summary": "Article URL: https://earendil.com/posts/radius/ Comments URL: https://news.ycombinator.com/item?id=50853931 Points: 293 # Comments: 200",
   "tags": [
    "dev",
    "ia"
   ],
-  "fetched": "2026-12-12T02:10:51.402Z"
+  "fetched": "2026-12-12T02:10:51.402Z",
+  "image": ""
  },
  {
   "id": "f769d315430a",
@@ -1494,12 +2121,13 @@
   "title": "A Statement from Cryptography Researchers",
   "url": "https://cryptography-letter.ai",
   "date": "2026-12-11T13:13:34.000Z",
-  "summary": "Article URL: https://cryptography-letter.ai Comments URL: https://news.ycombinator.com/item?id=50852427 Points: 355 # Comments: 96",
+  "summary": "Article URL: https://cryptography-letter.ai Comments URL: https://news.ycombinator.com/item?id=50852427 Points: 446 # Comments: 130",
   "tags": [
    "dev",
    "ia"
   ],
-  "fetched": "2026-12-12T02:10:51.402Z"
+  "fetched": "2026-12-12T02:10:51.402Z",
+  "image": "https://cryptography-letter.ai/social-card.png"
  },
  {
   "id": "894e563130c5",
@@ -1534,12 +2162,13 @@
   "title": "Dario Amodei wants to destroy open LLMs through the TRACE Act?",
   "url": "https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants",
   "date": "2026-12-11T12:28:05.000Z",
-  "summary": "See also: US govt and frontier AI labs plotting to kill off open-weight AI models? https://news.ycombinator.com/item?id=50847856 Comments URL: https://news.ycombinator.com/item?id=50852005 Points: 1821 # Comments: 888",
+  "summary": "See also: US govt and frontier AI labs plotting to kill off open-weight AI models? https://news.ycombinator.com/item?id=50847856 Comments URL: https://news.ycombinator.com/item?id=50852005 Points: 1985 # Comments: 959",
   "tags": [
    "dev",
    "ia"
   ],
-  "fetched": "2026-12-12T02:10:51.402Z"
+  "fetched": "2026-12-12T02:10:51.402Z",
+  "image": ""
  },
  {
   "id": "1a680db5bbb6",
@@ -1775,6 +2404,20 @@
   "fetched": "2026-12-11T18:27:12.859Z"
  },
  {
+  "id": "902f85496f91",
+  "source": "hn",
+  "title": "Don McLean has died",
+  "url": "https://apnews.com/article/don-mclean-dead-american-pie-095dd9178ebf867f1994e44b65100dfa",
+  "date": "2026-12-11T09:42:28.000Z",
+  "summary": "https://donmclean.com/don-mclean-singer-songwriter-of-americ... Comments URL: https://news.ycombinator.com/item?id=50850750 Points: 271 # Comments: 172",
+  "tags": [
+   "dev",
+   "ia"
+  ],
+  "image": "",
+  "fetched": "2026-12-12T10:13:02.230Z"
+ },
+ {
   "id": "440bff87e368",
   "source": "hackaday",
   "title": "Who Says a Raspberry Pi Can’t Run DOS!",
@@ -1799,7 +2442,8 @@
    "dev",
    "ia"
   ],
-  "fetched": "2026-12-12T02:10:51.402Z"
+  "fetched": "2026-12-12T02:10:51.402Z",
+  "image": "https://openface.co/og-card.png?v=3"
  },
  {
   "id": "52aa84ffcf76",
@@ -4319,7 +4963,7 @@
   "title": "Cloudflare’s forced withdrawal of 1.1.1.1 from Belgium",
   "url": "https://blog.cloudflare.com/1111-withdrawal-from-belgium/",
   "date": "2026-12-10T10:10:33.000Z",
-  "summary": "Comments",
+  "summary": "On January 2, 2027, Cloudflare will stop offering its public DNS resolver 1.1.1.1 in Belgium, as a result of a recent court order directed at online infringement. On that date, 1.1.1.1 will stop answering requests from clients with IP addresses geolocated to Belgium. That means that those organizations or individuals still relying on 1.1.1.1 in Belgium will find themselves unable to access…",
   "tags": [
    "dev",
    "ia"
@@ -9663,7 +10307,7 @@
  {
   "id": "f05fabb7cddd",
   "source": "yt-underscore",
-  "title": "La trouvaille d'un chercheur dans ces coffres-forts crypto",
+  "title": "La trouvaille inquiétante d'un crypto-bro dans son Ledger",
   "url": "https://www.youtube.com/watch?v=-RZ42Cb2h-g",
   "date": "2026-12-08T16:00:23.000Z",
   "summary": "",
@@ -20579,33 +21223,5 @@
   ],
   "fetched": "2026-12-08T12:05:35.392Z",
   "image": "https://fastly.restofworld.org/uploads/2026/11/illo_ai_democracy_sketch.jpg?width=160&dpr=2&crop=1:1"
- },
- {
-  "id": "8e5b57bdba2a",
-  "source": "smashing",
-  "title": "Should You Actually Add AI To That? A Four-Question Audit For Product Teams",
-  "url": "https://smashingmagazine.com/2026/11/should-you-add-ai-audit-product-teams/",
-  "date": "2026-11-12T10:00:00.000Z",
-  "summary": "A product team at a large health insurer wants to add AI that writes the full written determination for benefits appeals specialists. The technology works as specified. However, the specialists stop using it, and the ones who keep using it take longer on each case than the ones who ignore it. A short evaluation with the specialists surfaces the problem fast: reading an AI-written determination…",
-  "tags": [
-   "front",
-   "dev"
-  ],
-  "fetched": "2026-12-08T11:36:38.489Z",
-  "image": "https://files.smashing.media/articles/should-you-add-au-audit-product-teams/ai-adoption-adjustment-effort.jpg"
- },
- {
-  "id": "b8dcc0534df5",
-  "source": "pod-sedaily",
-  "title": "Fraud Prevention in the Age of AI Agents",
-  "url": "https://softwareengineeringdaily.com/podcasts/fraud-prevention-in-the-age-of-ai-agents/",
-  "date": "2026-11-12T10:00:00.000Z",
-  "summary": "A major challenge for almost every online service is reliably identifying users, and knowing whether a given user or agent can be trusted. Historically, web services leaned on cookies stored in the browser to remember a visitor and recognize them when they return. The problem is that cookies live in the user’s own browser and are easy to remove, block, or avoid entirely, so a bad actor can simply…",
-  "tags": [
-   "dev",
-   "podcast"
-  ],
-  "fetched": "2026-12-08T12:05:35.392Z",
-  "image": "https://softwareengineeringdaily.com/wp-content/uploads/2026/11/2026-11-12-Fraud-Prevention-in-the-Age-of-AI-Agentsv.png"
  }
 ]
