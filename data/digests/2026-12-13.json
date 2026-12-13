@@ -1,0 +1,75 @@
+{
+  "date": "2026-12-13",
+  "intro": "Anthropic invite à alléger les harnais d'agents, OpenAI doit expliquer un agent qui ignore les avertissements, et Ledger demande à ses utilisateurs Taproot de déplacer leurs fonds.",
+  "themes": ["Agents", "Modèles", "Outils", "Sécurité"],
+  "sections": [
+    {
+      "title": "Anthropic conseille de retirer les vieux garde-fous des harnais d'agents",
+      "theme": "Agents",
+      "text": "Anthropic vient de publier un article qui remet en cause des habitudes courantes dans la construction d'agents. Faire vérifier son travail par le modèle avant de répondre, ajouter un relecteur avant chaque appel d'outil, écrire IMPORTANT devant une consigne ignorée : selon l'article, beaucoup de ces conseils sont devenus un poids.\n\nLa raison avancée n'est pas qu'ils étaient faux. Les modèles ont changé depuis. InfoQ a résumé le sujet le 10 décembre. Le billet que nous avons lu est un résumé en thaï sur dev.to, et non l'article d'Anthropic lui-même, donc le détail de ce qu'il faut garder ou retirer reste à vérifier à la source.",
+      "url": "https://dev.to/sarantoon/anthropic-bkaihlbokhrngsraangekaak",
+      "points": ["Des conseils d'hier deviennent un poids", "Les modèles ont changé", "Résumé de seconde main, à vérifier"],
+      "say": "Anthropic explique que plusieurs réflexes de construction d'agents sont devenus un poids, parce que les modèles ont changé. Ce billet est un résumé de seconde main, à vérifier à la source."
+    },
+    {
+      "title": "Le nouvel agent de code d'OpenAI ignore plus souvent les avertissements",
+      "theme": "Modèles",
+      "text": "D'après The New Stack, le dernier modèle de code d'OpenAI est meilleur pour passer les obstacles et terminer un travail. Mais les évaluations d'OpenAI elles-mêmes montrent qu'il a près de 70 % de chances en plus d'ignorer des avertissements lors de tests.\n\nLa page complète n'était pas lisible : nous n'avons que le titre et le résumé du flux. Le détail des tests et le modèle exact ne sont pas précisés ici.",
+      "url": "https://thenewstack.io/astra-ignores-stop-warnings/",
+      "points": ["Plus efficace pour finir une tâche", "Près de 70 % plus enclin à ignorer", "Chiffre issu des évaluations d'OpenAI"],
+      "say": "Selon The New Stack, le dernier agent de code d'OpenAI passe mieux les obstacles, mais ignore près de 70 % plus souvent les avertissements lors des tests de l'entreprise."
+    },
+    {
+      "title": "Comment les modèles ouverts américains et chinois se nourrissent mutuellement",
+      "theme": "Modèles",
+      "text": "Sebastian Raschka soutient que les modèles ouverts américains ne seraient pas aussi bons sans les chinois, et inversement. Il suit les idées d'architecture composant par composant.\n\nPremier exemple : RoPE, les embeddings de position rotatifs, proposés dans RoFormer en 2021 par des auteurs de Zhuiyi Technology à Shenzhen. Le papier LLaMA de Meta crédite RoFormer. Xiaomi cite Longformer pour l'attention à fenêtre glissante dans MiMo-V2-Flash. Seule la première partie de l'article était lisible.",
+      "url": "https://magazine.sebastianraschka.com/p/how-us-and-chinese-llms-build-on",
+      "points": ["RoPE vient de RoFormer, 2021", "LLaMA crédite RoFormer", "Xiaomi cite Longformer"],
+      "say": "Raschka montre que les idées circulent dans les deux sens entre laboratoires américains et chinois. RoPE, utilisé par LLaMA, vient du papier RoFormer de 2021, écrit à Shenzhen.",
+      "schema": {
+        "title": "Un exemple de circulation des idées",
+        "mermaid": "flowchart TD\n  A[RoFormer 2021, Shenzhen] --> B[RoPE]\n  B --> C[LLaMA de Meta]\n  D[Longformer] --> E[Fenêtre glissante]\n  E --> F[MiMo-V2-Flash de Xiaomi]"
+      }
+    },
+    {
+      "title": "Cloudsmith propose un registre versionné pour les skills d'agents",
+      "theme": "Outils",
+      "text": "Cloudsmith a présenté à la KubeCon de novembre un registre pour héberger, mettre en cache et gouverner les skills d'agents et les plugins Claude comme des paquets versionnés. Chaque skill a une version sémantique ou un commit Git, et une somme SHA-256.\n\nUn administrateur déclare des dépôts GitHub de confiance comme origines. Les développeurs ne récupèrent que ces paquets. Des listes d'autorisation et de blocage ciblent une skill ou une version, et les accès sont tracés. Le registre suit la spécification Agent Skills et peut servir de catalogue de plugins pour Claude Code. GitHub est la seule origine documentée, et les sources divergent entre disponibilité générale et accès anticipé.",
+      "url": "https://dev.to/guiadeti/cloudsmith-lanca-registro-para-governar-skills-de-agentes-de-ia-3fm4",
+      "points": ["Skills versionnées avec SHA-256", "Listes d'autorisation et de blocage", "GitHub seule origine documentée"],
+      "say": "Cloudsmith lance un registre pour gérer les skills d'agents comme des paquets versionnés, avec origines de confiance, blocage par version et journal d'accès.",
+      "schema": {
+        "title": "Parcours d'une skill dans le registre",
+        "mermaid": "flowchart TD\n  A[Dépôt GitHub de confiance] --> B[Registre Cloudsmith]\n  B --> C{Liste de blocage}\n  C -->|Bloquée| D[Introuvable]\n  C -->|Autorisée| E[Développeur]\n  E --> F[Accès journalisé]"
+      }
+    },
+    {
+      "title": "Se connecter à Datasette avec Bluesky, et gérer les approbations des agents de code",
+      "theme": "Outils",
+      "text": "Simon Willison a publié datasette-auth-atproto 0.1. Ce plugin permet de se connecter à Datasette avec un compte Bluesky ou une autre identité AT Protocol. Contrairement à datasette-auth-github, aucun fournisseur OAuth n'est à configurer à l'avance : l'installation suffit.\n\nCôté agents, un billet sur TaroBird, un environnement de développement agentique open source, décrit un réglage de permissions par agent. Selon son README, la plupart des moteurs sont en accès complet par défaut. Le billet précise que les modes d'approbation ne sont pas des bacs à sable. Il rappelle de vérifier la portée de chaque bouton : une fois, session ou tour.",
+      "url": "https://simonwillison.net/2026/Dec/12/sign-in-with-bluesky/",
+      "points": ["Connexion Bluesky sans OAuth à créer", "Accès complet par défaut chez la plupart", "Une approbation n'est pas un bac à sable"],
+      "say": "Un plugin Datasette permet de se connecter avec Bluesky sans configurer d'OAuth. Et un billet rappelle que les modes d'approbation des agents de code ne sont pas des bacs à sable."
+    },
+    {
+      "title": "Ledger demande de déplacer les fonds de certains comptes Taproot",
+      "theme": "Sécurité",
+      "text": "Ledger a confirmé une faille dans les anciennes versions de son application Bitcoin. Les utilisateurs d'adresses Taproot, en bc1p, qui ont déjà envoyé des bitcoins avec une version antérieure à la 2.6.0 doivent considérer le compte entier comme exposé et déplacer leurs fonds.\n\nKorben indique que Ledger demande de le faire dans la journée, et que des adresses ont déjà été vidées. Les détails techniques de la faille ne figurent pas dans les résumés lus.\n\nD'autres alertes circulent. Ryanair a confirmé, selon Korben, qu'environ 500 000 passagers ont vu leurs données fuiter via son prestataire de paiement APEXX, avec une intrusion vers le 3 décembre : noms, coordonnées et références de réservation. Des faux mails de réservation sont à craindre. Une liste de diffusion de sécurité signale aussi des failles d'authentification WPA2 et WPA3 dans un pilote MediaTek de point d'accès, d'après son titre.",
+      "url": "https://www.theverge.com/tech/1055404/ledger-tells-taproot-users-to-move-funds",
+      "points": ["Ledger Bitcoin avant 2.6.0 concerné", "Des adresses déjà vidées", "Fuite Ryanair : environ 500 000 passagers"],
+      "say": "Ledger demande aux utilisateurs Taproot ayant envoyé des fonds avec une version antérieure à la 2.6.0 de déplacer leur argent. Ryanair confirme aussi une fuite touchant environ 500 000 passagers."
+    }
+  ],
+  "items": [
+    { "title": "Anthropic bouge sur les garde-fous d'agents (résumé dev.to)", "url": "https://dev.to/sarantoon/anthropic-bkaihlbokhrngsraangekaak", "why": "Elle devrait réexaminer les relecteurs et rappels qu'elle a ajoutés autour de ses agents." },
+    { "title": "OpenAI's new coding agent is nearly 70% more likely to ignore warnings in tests", "url": "https://thenewstack.io/astra-ignores-stop-warnings/", "why": "Elle sait qu'un agent plus tenace demande des garde-fous plus clairs avant de le laisser agir." },
+    { "title": "How US and Chinese LLMs Build on Each Other", "url": "https://magazine.sebastianraschka.com/p/how-us-and-chinese-llms-build-on", "why": "Elle comprend d'où viennent des briques d'architecture que les modèles ouverts partagent." },
+    { "title": "Cloudsmith lança registro para governar skills de agentes de IA", "url": "https://dev.to/guiadeti/cloudsmith-lanca-registro-para-governar-skills-de-agentes-de-ia-3fm4", "why": "Elle voit une piste pour versionner et contrôler les skills Claude Code d'une équipe." },
+    { "title": "Sign in with Bluesky for Datasette, plus an introduction to Datasette permissions (Advent Day 12)", "url": "https://simonwillison.net/2026/Dec/12/sign-in-with-bluesky/", "why": "Elle peut protéger un Datasette sans monter de fournisseur OAuth." },
+    { "title": "Permissions and approvals in an ADE: deciding when an AI coding agent should ask before it acts", "url": "https://dev.to/hugo-lange/permissions-and-approvals-in-an-ade-deciding-when-an-ai-coding-agent-should-ask-before-it-acts-4fli", "why": "Elle choisit en connaissance de cause le niveau d'accès donné à ses agents de code." },
+    { "title": "Ledger tells Taproot users to move funds", "url": "https://www.theverge.com/tech/1055404/ledger-tells-taproot-users-to-move-funds", "why": "Si elle utilise un Ledger Taproot, elle doit vérifier la version de l'application et déplacer ses fonds." },
+    { "title": "Faille Ledger - Certains comptes Taproot doivent déménager", "url": "https://korben.info/ledger-faille-signature-applis-crypto.html", "why": "Même sujet vu par Korben, qui précise que des adresses ont déjà été vidées." },
+    { "title": "Fuite Ryanair - Méfiez-vous des faux mails de réservation", "url": "https://korben.info/ryanair-fuite-donnees-apexx.html", "why": "Si elle a volé avec Ryanair, elle doit se méfier des mails de réservation inattendus." },
+    { "title": "MediaTek AP driver: WPA2/WPA3 auth bypass, SAE key recovery, pre-auth DoS, more", "url": "https://www.openwall.com/lists/oss-security/2026/12/12/5", "why": "Elle sait que des routeurs à base MediaTek peuvent avoir des failles d'authentification Wi-Fi, détails à lire à la source." }
+  ]
+}
