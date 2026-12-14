@@ -1,5 +1,227 @@
 [
  {
+  "id": "071812ca8a3a",
+  "source": "devto-ai",
+  "title": "Day 11: Build an MCP Client Using C#",
+  "url": "https://dev.to/dev_skillstutorials/day-11-build-an-mcp-client-using-c-43ag",
+  "date": "2026-12-14T06:35:50.000Z",
+  "summary": "Day 11: Build an MCP Client Using C In the previous articles of our 20-Day MCP Series for .NET Developers , we explored MCP Tools, Resources, and Prompts. Now it's time to connect everything. An MCP Server exposes capabilities to AI applications, but how does an application connect to that server, discover its capabilities, and invoke them? That's where an MCP Client comes in. In this article…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fvynbmoahuxedvuyr6er3.png",
+  "fetched": "2026-12-14T06:36:18.619Z"
+ },
+ {
+  "id": "f9f41103ed54",
+  "source": "devto-ai",
+  "title": "Inkling 2 Mini Free: How to Run It Locally",
+  "url": "https://dev.to/hassann/inkling-2-mini-free-how-to-run-it-locally-3717",
+  "date": "2026-12-14T06:35:36.000Z",
+  "summary": "Quick answer: You can run Inkling 2 Mini free on your own machine because Thinking Machines Lab released the weights under Apache 2.0. Install llama.cpp and run llama serve -hf ggml-org/Inkling-2-Mini-GGUF:IQ4_NL , or install Ollama and run ollama run inkling-2-mini . Plan for a 17.6 to 20 GB download and a Mac or GPU box with 32 GB of memory. Try Apidog today Inkling 2 Mini is a 26.4B-parameter…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto%2Cformat=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Ftloyf229y2341ho3z8sn.png",
+  "fetched": "2026-12-14T06:36:18.619Z"
+ },
+ {
+  "id": "4774e95f8f88",
+  "source": "devto-ai",
+  "title": "Your coding agents won't log their own failures. Read the forge instead",
+  "url": "https://dev.to/humanonmute401/your-coding-agents-wont-log-their-own-failures-read-the-forge-instead-1a4",
+  "date": "2026-12-14T06:35:06.000Z",
+  "summary": "If you're wiring coding agents into your pipeline, you've probably planned some telemetry. An event per decision, a tag for defects, a cost line per call. A new paper suggests most of it won't exist when you need it. The authors ran an autonomous issue-to-merge pipeline against a live application with real users for 151 days, then tried to measure it. Their summary is blunt: \"Producer-side…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fbraow59y7peic5xouwra.png",
+  "fetched": "2026-12-14T06:36:18.619Z"
+ },
+ {
+  "id": "97c40c6e009e",
+  "source": "devto-ai",
+  "title": "Apple Brings Mac mini Production to Houston: What It Means for Hardware & AI",
+  "url": "https://dev.to/cashit/apple-brings-mac-mini-production-to-houston-what-it-means-for-hardware-ai-910",
+  "date": "2026-12-14T06:35:02.000Z",
+  "summary": "For more than two decades, the Mac mini has been one of Apple's most compact desktop computers. Now, the small desktop is becoming part of a much bigger story: Apple's expansion of manufacturing operations in the United States. Apple announced plans to begin producing Mac mini computers in Houston, Texas, for the first time. The facility is also home to Apple's expanding AI server manufacturing…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto%2Cformat=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fb2w00jnfmffkvmmygf04.png",
+  "fetched": "2026-12-14T06:36:18.619Z"
+ },
+ {
+  "id": "3c858b52b6ce",
+  "source": "devto-ai",
+  "title": "How to Trace Generated AI Skills Back to Their Source Cases",
+  "url": "https://dev.to/bayu_nh88/how-to-trace-generated-ai-skills-back-to-their-source-cases-18ei",
+  "date": "2026-12-14T06:35:00.000Z",
+  "summary": "Generated AI Skills should remain connected to the Agent Cases that helped create them. When we turn repeated agent experiences into reusable instructions, we also need a way to inspect the original task records behind those instructions. This connection is important for debugging, reviewing, and maintaining agent memory. Without it, we may understand what a Skill tells an agent to do but not why…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Finid0vmjkte67pe2zx64.png",
+  "fetched": "2026-12-14T06:36:18.619Z"
+ },
+ {
+  "id": "c5a4988bbc2a",
+  "source": "devto-ai",
+  "title": "How AI Assistants Decide Which Businesses to Recommend",
+  "url": "https://dev.to/rankmesh/how-ai-assistants-decide-which-businesses-to-recommend-541k",
+  "date": "2026-12-14T06:34:56.000Z",
+  "summary": "This guide was originally published on the RankMesh blog . Ask an AI assistant \"who's a good plumber near me\" and something different happens than a Google search. There's no ten blue links to scan. The assistant picks (usually two or three names) and says them with confidence. Your business is either in that shortlist or it isn't. This guide explains how AI assistants make those choices and what…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fxp34feq80w16eg1nva8b.png",
+  "fetched": "2026-12-14T06:36:18.619Z"
+ },
+ {
+  "id": "e9ae4f09f807",
+  "source": "devto-ai",
+  "title": "Inkling 2 Mini vs Qwen3.8-27B: Which Is Better for Agents?",
+  "url": "https://dev.to/hassann/inkling-2-mini-vs-qwen38-27b-which-is-better-for-agents-28im",
+  "date": "2026-12-14T06:34:21.000Z",
+  "summary": "Inkling 2 Mini vs Qwen3.8-27B: Which Model Wins for Agent Work? Quick answer: Inkling 2 Mini vs Qwen3.8-27B comes down to the job. On the lab's own table, Inkling 2 Mini leads on coding and search (DeepSWE 48.2% vs 42.2%, BrowseComp 79.0% vs 61.6%, MCP Atlas 82.7% vs 77.3%), and Qwen3.8-27B leads on Terminal Bench v2.1, AutomationBench, AA-Briefcase and hallucination avoidance. Both are Apache…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto%2Cformat=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F237gk9mkvw0klysbmtdq.png",
+  "fetched": "2026-12-14T06:36:18.619Z"
+ },
+ {
+  "id": "f9240c86b49f",
+  "source": "devto-ai",
+  "title": "Bigger context windows aren't automatically fixing chatbot amnesia",
+  "url": "https://dev.to/sisidididi/bigger-context-windows-arent-automatically-fixing-chatbot-amnesia-3d08",
+  "date": "2026-12-14T06:33:43.000Z",
+  "summary": "Every time a model bumps its context limit to 128k or higher, people assume chat apps will suddenly remember everything from the start of a thread. In practice, they still forget basic rules after an hour. Once a chat gets super long, the model pays way more attention to the last ten messages than the instructions at the very top. If a user spends fifty turns just doing small talk, the original…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fwkredwra3e73omy86fso.png",
+  "fetched": "2026-12-14T06:36:18.619Z"
+ },
+ {
+  "id": "8006498631eb",
+  "source": "devto-ai",
+  "title": "The Monitor Missed the Flood Until It Was Told the Time",
+  "url": "https://dev.to/stepinto/the-monitor-missed-the-flood-until-it-was-told-the-time-3he3",
+  "date": "2026-12-14T06:32:50.000Z",
+  "summary": "This post runs the monitor from 109 over the night my office flooded. The model is the one from 104 , refitted to the water in the room's air, and the log is the real one from 105 . The monitor as 109 built it does not ring. Its thresholds are set by ordinary mornings, which are six times noisier than the night, and a flood at three in the morning is smaller than an ordinary nine o'clock. Once…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fjgocom6dpyj7jh3s1mns.png",
+  "fetched": "2026-12-14T06:36:18.619Z"
+ },
+ {
+  "id": "d4ea39720443",
+  "source": "devto-ai",
+  "title": "AI SDR vs human SDR: cost, what each does better, and what our AI SDR showed",
+  "url": "https://dev.to/cueston/ai-sdr-vs-human-sdr-cost-what-each-does-better-and-what-our-ai-sdr-showed-25cd",
+  "date": "2026-12-14T06:31:29.000Z",
+  "summary": "An AI SDR answers every lead in seconds, at any hour, and asks the same qualifying questions every time; inbound AI SDRs publish plans from $299 to $4,000 a month. A human SDR is better at phone calls, objections and judging whether a lead is real, and costs about $114,000 a year once benefits are counted (our estimate from an $80,000 median pay). Most teams don’t pick one. They give each task to…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto%2Cformat=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fla9v7pfnvpavfdjvbjk9.png",
+  "fetched": "2026-12-14T06:36:18.619Z"
+ },
+ {
+  "id": "e71b61c62560",
+  "source": "devto-ai",
+  "title": "My agent passed its eval and still read the wrong document. Sentry traces showed me which one.",
+  "url": "https://dev.to/rustam335/my-agent-passed-its-eval-and-still-read-the-wrong-document-sentry-traces-showed-me-which-one-2d2",
+  "date": "2026-12-14T06:31:09.000Z",
+  "summary": "This is a submission for the Sentry Agent Tracing Challenge . What I Built bpy-compass answers Blender Python ( bpy ) scripting questions for the Blender version you pick. The bpy API breaks in almost every release, old tutorials keep ranking, and a plain LLM answers from a memory where every version is blended together. The agent searches and reads a Knowledge Base built from the official…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto%2Cformat=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fksz6lxcws53s7fyi9nj7.png",
+  "fetched": "2026-12-14T06:36:18.619Z"
+ },
+ {
+  "id": "a4bb3df5222f",
+  "source": "devto-ai",
+  "title": "Validate Multilingual Character Voices with Fixed Scripts and Audio Checks",
+  "url": "https://dev.to/rtykdj/validate-multilingual-character-voices-with-fixed-scripts-and-audio-checks-2b94",
+  "date": "2026-12-14T06:30:57.000Z",
+  "summary": "Cover illustration. AI-generated illustration made for this article; not a product screenshot. A speech API decision for a multilingual game should be based on evidence from the game’s own scripts, voice mappings, playback conditions, and review process. The relevant questions are whether a character remains recognizable across languages, whether words and names are intelligible, whether…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto%2Cformat=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F5rh9lj6tomtra7d3mnx7.jpg",
+  "fetched": "2026-12-14T06:36:18.619Z"
+ },
+ {
+  "id": "3f3fa1f63e7b",
+  "source": "lobsters",
+  "title": "goboscript is a text-based programming language that compiles to Scratch",
+  "url": "https://aspiz.uk/goboscript/docs/getting-started/basic-examples.html",
+  "date": "2026-12-14T06:23:34.000Z",
+  "summary": "Comments",
+  "tags": [
+   "dev"
+  ],
+  "image": "",
+  "fetched": "2026-12-14T06:36:18.619Z"
+ },
+ {
+  "id": "f2c1fc701501",
+  "source": "lobsters",
+  "title": "A Language For Nobody",
+  "url": "https://lucumr.pocoo.org/2026/12/13/a-language-for-nobody/",
+  "date": "2026-12-14T06:21:04.000Z",
+  "summary": "Comments",
+  "tags": [
+   "dev"
+  ],
+  "image": "https://lucumr.pocoo.org/social/2026-12-13-a-language-for-nobody-social.png",
+  "fetched": "2026-12-14T06:36:18.619Z"
+ },
+ {
+  "id": "6b3bd8d283dd",
+  "source": "hackaday",
+  "title": "ESP32 Helps Keep IKEA Air Quality Monitor on Track",
+  "url": "https://hackaday.com/2026/12/13/esp32-helps-keep-ikea-air-quality-monitor-on-track/",
+  "date": "2026-12-14T06:00:11.000Z",
+  "summary": "The IKEA ALPSTUGA is an affordable environmental monitor that can detect the current temperature, humidity, and carbon dioxide levels in the room. It can even count particles in the air, and will report its findings to the rest of your smart home gear via Matter over Thread if you’re into that sort of thing. Unfortunately [Tobias Stanzel] discovered the temperature value reported by the ALPSTUGA…",
+  "tags": [
+   "dev",
+   "infra"
+  ],
+  "image": "https://hackaday.com/wp-content/uploads/2026/12/alpstuga_feat.jpg",
+  "fetched": "2026-12-14T06:36:18.619Z"
+ },
+ {
+  "id": "fa686caa7081",
+  "source": "hackaday",
+  "title": "A Close Approach Shines Light on Nearby Asteroids",
+  "url": "https://hackaday.com/2026/12/13/a-close-approach-shines-light-on-nearby-asteroids/",
+  "date": "2026-12-14T03:00:11.000Z",
+  "summary": "Astronomers are currently tracking tens of thousands of near-Earth objects (NEOs), and while none of them pose a threat to the planet so far as we know, it’s still a good idea to keep an eye on them. It’s with this idea in mind that [rootkid] has created A Close Approach — by projecting a beam of light that points towards nearby asteroids as they sail silently past our world, the piece provides a…",
+  "tags": [
+   "dev",
+   "infra"
+  ],
+  "image": "https://hackaday.com/wp-content/uploads/2026/12/approach_feat.jpg",
+  "fetched": "2026-12-14T06:36:18.619Z"
+ },
+ {
   "id": "1ae19b82faf8",
   "source": "devto-ai",
   "title": "Um recibo verificável não prova tudo — e essa distinção importa",
@@ -168,6 +390,34 @@
   "fetched": "2026-12-14T02:10:51.213Z"
  },
  {
+  "id": "1a4e79a5012f",
+  "source": "hn",
+  "title": "Young viewers are losing interest in AI-made content",
+  "url": "https://kidscreen.com/2026/05/04/report-young-viewers-are-rapidly-losing-interest-in-ai-made-content/",
+  "date": "2026-12-14T01:37:28.000Z",
+  "summary": "Article URL: https://kidscreen.com/2026/05/04/report-young-viewers-are-rapidly-losing-interest-in-ai-made-content/ Comments URL: https://news.ycombinator.com/item?id=50883914 Points: 326 # Comments: 374",
+  "tags": [
+   "dev",
+   "ia"
+  ],
+  "image": "",
+  "fetched": "2026-12-14T06:36:18.619Z"
+ },
+ {
+  "id": "292fc8532a31",
+  "source": "hn",
+  "title": "CVE-2026-146431: Dropbear SSH Timing Leak Allows Extraction of Ecdsa Private Key",
+  "url": "https://nvd.nist.gov/vuln/detail/cve-2026-146431",
+  "date": "2026-12-14T00:31:21.000Z",
+  "summary": "Article URL: https://nvd.nist.gov/vuln/detail/cve-2026-146431 Comments URL: https://news.ycombinator.com/item?id=50883369 Points: 215 # Comments: 78",
+  "tags": [
+   "dev",
+   "ia"
+  ],
+  "image": "",
+  "fetched": "2026-12-14T06:36:18.619Z"
+ },
+ {
   "id": "4dea889828bc",
   "source": "hackaday",
   "title": "Hackaday Links: December 13, 2026",
@@ -198,15 +448,16 @@
  {
   "id": "b4412a361374",
   "source": "hn",
-  "title": "Why I Am Leaving Canonical",
+  "title": "I’m leaving Canonical and planning to support open source software in Namibia",
   "url": "https://vurt.org/articles/leaving-canonical/",
   "date": "2026-12-13T23:31:19.000Z",
-  "summary": "Article URL: https://vurt.org/articles/leaving-canonical/ Comments URL: https://news.ycombinator.com/item?id=50882876 Points: 132 # Comments: 27",
+  "summary": "Article URL: https://vurt.org/articles/leaving-canonical/ Comments URL: https://news.ycombinator.com/item?id=50882876 Points: 263 # Comments: 52",
   "tags": [
    "dev",
    "ia"
   ],
-  "fetched": "2026-12-14T02:10:51.213Z"
+  "fetched": "2026-12-14T02:10:51.213Z",
+  "image": ""
  },
  {
   "id": "16ea7e81057c",
@@ -218,7 +469,8 @@
   "tags": [
    "dev"
   ],
-  "fetched": "2026-12-14T02:10:51.213Z"
+  "fetched": "2026-12-14T02:10:51.213Z",
+  "image": "https://blog.scottlowe.org/public/img/cards/2021-08-04-starting-wireguard-interfaces-automatically-launchd-macos.png"
  },
  {
   "id": "f24328c7d8e4",
@@ -230,7 +482,8 @@
   "tags": [
    "data"
   ],
-  "fetched": "2026-12-14T02:10:51.213Z"
+  "fetched": "2026-12-14T02:10:51.213Z",
+  "image": "https://now-next.nl/og/en-insights.jpg"
  },
  {
   "id": "ae819e39d3f5",
@@ -283,7 +536,8 @@
   "tags": [
    "data"
   ],
-  "fetched": "2026-12-14T02:10:51.213Z"
+  "fetched": "2026-12-14T02:10:51.213Z",
+  "image": "https://boringsql.com/og-images/auth-uid-cargo-cult-og.jpg"
  },
  {
   "id": "0786e71d42a9",
@@ -291,7 +545,7 @@
   "title": "Native macOS on OnePlus Pad 2 Pro",
   "url": "https://github.com/yzddmr6/onepluspad-2pro-macos/blob/main/README.en.md",
   "date": "2026-12-13T21:00:41.000Z",
-  "summary": "Article URL: https://github.com/yzddmr6/onepluspad-2pro-macos/blob/main/README.en.md Comments URL: https://news.ycombinator.com/item?id=50881180 Points: 114 # Comments: 46",
+  "summary": "Article URL: https://github.com/yzddmr6/onepluspad-2pro-macos/blob/main/README.en.md Comments URL: https://news.ycombinator.com/item?id=50881180 Points: 168 # Comments: 64",
   "tags": [
    "dev",
    "ia"
@@ -323,7 +577,8 @@
   "tags": [
    "dev"
   ],
-  "fetched": "2026-12-14T02:10:51.213Z"
+  "fetched": "2026-12-14T02:10:51.213Z",
+  "image": "https://cdn.hashnode.com/uploads/covers/61c72cae1de80a7fb227e235/866bbadd-22d5-46a4-8091-a52ec8ac776e.jpg"
  },
  {
   "id": "2dd85e8c219c",
@@ -344,7 +599,7 @@
   "title": "Ask HN: What are you working on? (December 2026)",
   "url": "https://news.ycombinator.com/item?id=50880426",
   "date": "2026-12-13T19:58:37.000Z",
-  "summary": "What are you working on? What have you been curious about lately? Comments URL: https://news.ycombinator.com/item?id=50880426 Points: 162 # Comments: 550",
+  "summary": "What are you working on? What have you been curious about lately? Comments URL: https://news.ycombinator.com/item?id=50880426 Points: 228 # Comments: 734",
   "tags": [
    "dev",
    "ia"
@@ -353,17 +608,31 @@
   "fetched": "2026-12-14T02:10:51.213Z"
  },
  {
+  "id": "708375277e8f",
+  "source": "verge",
+  "title": "Justice made more music for GTA VI than the rest of their albums combined",
+  "url": "https://www.theverge.com/entertainment/1055558/justice-gta-vi-bbc-interview",
+  "date": "2026-12-13T19:43:13.000Z",
+  "summary": "Justice have already had a storied career, but now the French electronic duo can add scoring the biggest video game ever to their resume. Xavier de Rosnay and Gaspard Augé created the score for Grand Theft Auto VI, scored the biggest hit of their career, and recently sat down with the BBC to talk about […]",
+  "tags": [
+   "monde"
+  ],
+  "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Justice-X-Grand-Theft-Auto-6-art.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+  "fetched": "2026-12-14T06:36:18.619Z"
+ },
+ {
   "id": "d3f217c09bf6",
   "source": "hn",
   "title": "Linux for M4 Macs with Vulkan 1.4; M5 Launch Imminent; Gravity Linux Release",
   "url": "https://gravitylinux.org/blog/m4-release/",
   "date": "2026-12-13T19:39:58.000Z",
-  "summary": "Article URL: https://gravitylinux.org/blog/m4-release/ Comments URL: https://news.ycombinator.com/item?id=50880229 Points: 367 # Comments: 169",
+  "summary": "Article URL: https://gravitylinux.org/blog/m4-release/ Comments URL: https://news.ycombinator.com/item?id=50880229 Points: 454 # Comments: 204",
   "tags": [
    "dev",
    "ia"
   ],
-  "fetched": "2026-12-14T02:10:51.213Z"
+  "fetched": "2026-12-14T02:10:51.213Z",
+  "image": ""
  },
  {
   "id": "602f3ea3b04b",
@@ -389,7 +658,8 @@
    "dev",
    "ia"
   ],
-  "fetched": "2026-12-14T02:10:51.213Z"
+  "fetched": "2026-12-14T02:10:51.213Z",
+  "image": "https://www.sid.ai/share.png"
  },
  {
   "id": "ca5d63000dc5",
@@ -397,7 +667,7 @@
   "title": "Google Fi adds Verizon as a second 5G network",
   "url": "https://blog.google/products-and-platforms/products/google-fi-wireless/super-network/",
   "date": "2026-12-13T18:56:23.000Z",
-  "summary": "https://www.reddit.com/r/GoogleFi/comments/1xt0uqi/fis_new_n... https://arstechnica.com/google/2026/11/google-fi-adds-suppor... Comments URL: https://news.ycombinator.com/item?id=50879762 Points: 183 # Comments: 129",
+  "summary": "https://www.reddit.com/r/GoogleFi/comments/1xt0uqi/fis_new_n... https://arstechnica.com/google/2026/11/google-fi-adds-suppor... Comments URL: https://news.ycombinator.com/item?id=50879762 Points: 228 # Comments: 165",
   "tags": [
    "dev",
    "ia"
@@ -411,12 +681,13 @@
   "title": "Consider the Lobster (2004) [pdf]",
   "url": "https://www.columbia.edu/~col8/lobsterarticle.pdf",
   "date": "2026-12-13T18:50:14.000Z",
-  "summary": "Article URL: https://www.columbia.edu/~col8/lobsterarticle.pdf Comments URL: https://news.ycombinator.com/item?id=50879699 Points: 121 # Comments: 34",
+  "summary": "Article URL: https://www.columbia.edu/~col8/lobsterarticle.pdf Comments URL: https://news.ycombinator.com/item?id=50879699 Points: 146 # Comments: 41",
   "tags": [
    "dev",
    "ia"
   ],
-  "fetched": "2026-12-14T02:10:51.213Z"
+  "fetched": "2026-12-14T02:10:51.213Z",
+  "image": ""
  },
  {
   "id": "a53e858f3d34",
@@ -663,7 +934,8 @@
    "dev",
    "ia"
   ],
-  "fetched": "2026-12-14T02:10:51.213Z"
+  "fetched": "2026-12-14T02:10:51.213Z",
+  "image": ""
  },
  {
   "id": "afc9bbeb56b5",
@@ -791,7 +1063,7 @@
   "title": "First steps on a new server",
   "url": "https://david.alvarezrosa.com/posts/first-steps-on-a-new-server/",
   "date": "2026-12-13T14:28:14.000Z",
-  "summary": "Article URL: https://david.alvarezrosa.com/posts/first-steps-on-a-new-server/ Comments URL: https://news.ycombinator.com/item?id=50876802 Points: 406 # Comments: 194",
+  "summary": "Article URL: https://david.alvarezrosa.com/posts/first-steps-on-a-new-server/ Comments URL: https://news.ycombinator.com/item?id=50876802 Points: 470 # Comments: 221",
   "tags": [
    "dev",
    "ia"
@@ -805,7 +1077,7 @@
   "title": "Deterministic BitTorrent Infohashes for Open-Weight Models",
   "url": "https://github.com/pirateface/pirateface_cli/blob/main/docs/PACKING_SPEC.md",
   "date": "2026-12-13T14:26:20.000Z",
-  "summary": "Article URL: https://github.com/pirateface/pirateface_cli/blob/main/docs/PACKING_SPEC.md Comments URL: https://news.ycombinator.com/item?id=50876782 Points: 253 # Comments: 40",
+  "summary": "Article URL: https://github.com/pirateface/pirateface_cli/blob/main/docs/PACKING_SPEC.md Comments URL: https://news.ycombinator.com/item?id=50876782 Points: 281 # Comments: 43",
   "tags": [
    "dev",
    "ia"
@@ -819,12 +1091,13 @@
   "title": "I turned my hometown into a 144 km² open world by talking to an old Echo Dot",
   "url": "https://quesma.com/blog/i-talked-my-hometown-into-a-3d-game-with-an-old-echo-dot/",
   "date": "2026-12-13T14:14:38.000Z",
-  "summary": "Article URL: https://quesma.com/blog/i-talked-my-hometown-into-a-3d-game-with-an-old-echo-dot/ Comments URL: https://news.ycombinator.com/item?id=50876644 Points: 303 # Comments: 145",
+  "summary": "Article URL: https://quesma.com/blog/i-talked-my-hometown-into-a-3d-game-with-an-old-echo-dot/ Comments URL: https://news.ycombinator.com/item?id=50876644 Points: 335 # Comments: 149",
   "tags": [
    "dev",
    "ia"
   ],
-  "fetched": "2026-12-14T02:10:51.213Z"
+  "fetched": "2026-12-14T02:10:51.213Z",
+  "image": "https://quesma.com/_astro/kudowa-in-play-poster.CXQd94OF.jpg"
  },
  {
   "id": "027d9323e266",
@@ -871,7 +1144,7 @@
   "title": "Ask HN: Best podcasts of 2026?",
   "url": "https://news.ycombinator.com/item?id=50876124",
   "date": "2026-12-13T13:22:22.000Z",
-  "summary": "For me: - TBPN - World War II with Tom Hanks - Bear Hunt - Prof G Markets - Philosphize This! - Stratechery - Sean Carroll’s Mindscape - Cheeky Pint Comments URL: https://news.ycombinator.com/item?id=50876124 Points: 205 # Comments: 267",
+  "summary": "For me: - TBPN - World War II with Tom Hanks - Bear Hunt - Prof G Markets - Philosphize This! - Stratechery - Sean Carroll’s Mindscape - Cheeky Pint Comments URL: https://news.ycombinator.com/item?id=50876124 Points: 291 # Comments: 364",
   "tags": [
    "dev",
    "ia"
@@ -1009,7 +1282,7 @@
   "title": "Disappearing White Christmas",
   "url": "https://www.adriankrebs.ch/blog/white-christmas/",
   "date": "2026-12-13T10:33:27.000Z",
-  "summary": "Article URL: https://www.adriankrebs.ch/blog/white-christmas/ Comments URL: https://news.ycombinator.com/item?id=50874752 Points: 392 # Comments: 220",
+  "summary": "Article URL: https://www.adriankrebs.ch/blog/white-christmas/ Comments URL: https://news.ycombinator.com/item?id=50874752 Points: 426 # Comments: 236",
   "tags": [
    "dev",
    "ia"
@@ -1128,17 +1401,32 @@
   "fetched": "2026-12-13T16:18:35.773Z"
  },
  {
+  "id": "7309c4b10776",
+  "source": "hn",
+  "title": "A guide through civil court for people who show up alone",
+  "url": "https://free.law/justice-initiatives/litigant-portal/",
+  "date": "2026-12-13T04:08:35.000Z",
+  "summary": "Article URL: https://free.law/justice-initiatives/litigant-portal/ Comments URL: https://news.ycombinator.com/item?id=50872748 Points: 145 # Comments: 36",
+  "tags": [
+   "dev",
+   "ia"
+  ],
+  "image": "https://free.law/og-image-1280x640.png",
+  "fetched": "2026-12-14T06:36:18.619Z"
+ },
+ {
   "id": "1d51a88bf842",
   "source": "hn",
   "title": "Opus and Sonnet keep breaking written rules in skills",
   "url": "https://ajaychavda.com/blog/turn-off-superpowers-frontier-models",
   "date": "2026-12-13T03:53:26.000Z",
-  "summary": "Article URL: https://ajaychavda.com/blog/turn-off-superpowers-frontier-models Comments URL: https://news.ycombinator.com/item?id=50872677 Points: 102 # Comments: 76",
+  "summary": "Article URL: https://ajaychavda.com/blog/turn-off-superpowers-frontier-models Comments URL: https://news.ycombinator.com/item?id=50872677 Points: 161 # Comments: 113",
   "tags": [
    "dev",
    "ia"
   ],
-  "fetched": "2026-12-14T02:10:51.213Z"
+  "fetched": "2026-12-14T02:10:51.213Z",
+  "image": ""
  },
  {
   "id": "e6b76b44b14f",
@@ -1544,12 +1832,13 @@
   "title": "AI agent cracks HDMI's HDCP 2.x encryption with keys from 303 monitors",
   "url": "https://mlq.ai/news/ai-agent-cracks-hdcp-2x-hdmi-encryption-using-private-keys-from-303-monitor-models/",
   "date": "2026-12-12T21:18:38.000Z",
-  "summary": "Article URL: https://mlq.ai/news/ai-agent-cracks-hdcp-2x-hdmi-encryption-using-private-keys-from-303-monitor-models/ Comments URL: https://news.ycombinator.com/item?id=50869724 Points: 426 # Comments: 143",
+  "summary": "Article URL: https://mlq.ai/news/ai-agent-cracks-hdcp-2x-hdmi-encryption-using-private-keys-from-303-monitor-models/ Comments URL: https://news.ycombinator.com/item?id=50869724 Points: 527 # Comments: 180",
   "tags": [
    "dev",
    "ia"
   ],
-  "fetched": "2026-12-14T02:10:51.213Z"
+  "fetched": "2026-12-14T02:10:51.213Z",
+  "image": ""
  },
  {
   "id": "7e00cb7fa79a",
@@ -4573,6 +4862,20 @@
   "fetched": "2026-12-11T18:27:12.859Z"
  },
  {
+  "id": "c816306ff227",
+  "source": "hn",
+  "title": "Ancient DNA shows no sign of modern dog breeds until the Middle Ages",
+  "url": "https://arstechnica.com/science/2026/12/europes-dog-breeds-can-be-traced-back-to-the-middle-ages/",
+  "date": "2026-12-11T11:08:44.000Z",
+  "summary": "Article URL: https://arstechnica.com/science/2026/12/europes-dog-breeds-can-be-traced-back-to-the-middle-ages/ Comments URL: https://news.ycombinator.com/item?id=50851402 Points: 139 # Comments: 68",
+  "tags": [
+   "dev",
+   "ia"
+  ],
+  "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2238018189-1152x648.jpg",
+  "fetched": "2026-12-14T06:36:18.619Z"
+ },
+ {
   "id": "b1c98640f1eb",
   "source": "frenchweb",
   "title": "BLYNT lève 5,6 millions d’euros pour apprendre aux agents vocaux le langage des métiers",
@@ -6645,12 +6948,13 @@
   "title": "The SØPHIA Android app can spot undercover cop cars using WiFi and Bluetooth",
   "url": "https://www.thedrive.com/news/your-phone-can-spot-undercover-cop-cars-for-you-using-wifi-and-bluetooth",
   "date": "2026-12-10T15:54:36.000Z",
-  "summary": "Article URL: https://www.thedrive.com/news/your-phone-can-spot-undercover-cop-cars-for-you-using-wifi-and-bluetooth Comments URL: https://news.ycombinator.com/item?id=50839932 Points: 236 # Comments: 109",
+  "summary": "Article URL: https://www.thedrive.com/news/your-phone-can-spot-undercover-cop-cars-for-you-using-wifi-and-bluetooth Comments URL: https://news.ycombinator.com/item?id=50839932 Points: 303 # Comments: 138",
   "tags": [
    "dev",
    "ia"
   ],
-  "fetched": "2026-12-14T02:10:51.213Z"
+  "fetched": "2026-12-14T02:10:51.213Z",
+  "image": "https://www.thedrive.com/wp-content/uploads/2026/11/Sophia-Ops-YT.jpg?w=1200"
  },
  {
   "id": "4dbe8aecbbdb",
