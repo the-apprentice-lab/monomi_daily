@@ -1,5 +1,464 @@
 [
  {
+  "id": "1ae19b82faf8",
+  "source": "devto-ai",
+  "title": "Um recibo verificável não prova tudo — e essa distinção importa",
+  "url": "https://dev.to/reinaldo_freitas_2f1d4b5e/um-recibo-verificavel-nao-prova-tudo-e-essa-distincao-importa-4877",
+  "date": "2026-12-14T02:10:11.000Z",
+  "summary": "Este texto parte de um problema operacional e o transforma em perguntas que engenharia, segurança e governança podem revisar. Em automações empresariais, registrar que uma tarefa terminou é diferente de demonstrar o que foi autorizado, o que foi executado e qual observação sustenta a conclusão. Notas práticas para a equipe Uma trilha útil separa intenção, autorização, execução, observação e…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fwn30ytcwyus2lvpekl9e.png",
+  "fetched": "2026-12-14T02:10:51.213Z"
+ },
+ {
+  "id": "75ecc661ec91",
+  "source": "devto-ai",
+  "title": "Antes de executar: torne explícita a autorização dos agentes de IA",
+  "url": "https://dev.to/reinaldo_freitas_2f1d4b5e/antes-de-executar-torne-explicita-a-autorizacao-dos-agentes-de-ia-2o91",
+  "date": "2026-12-14T02:10:06.000Z",
+  "summary": "Este texto parte de um problema operacional e o transforma em perguntas que engenharia, segurança e governança podem revisar. Quando um agente de IA pode acionar ferramentas, alterar dados ou iniciar fluxos, a pergunta decisiva vem antes da execução: qual ação foi autorizada, em qual escopo e sob quais limites? Notas práticas para a equipe Uma política escrita depois do fato não impede uma ação…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Ftc6ihiza5s69fh5co0fv.png",
+  "fetched": "2026-12-14T02:10:51.213Z"
+ },
+ {
+  "id": "5b491e93ef87",
+  "source": "devto-ai",
+  "title": "Exposição de dados: comece pelo mapa dos fluxos e das evidências",
+  "url": "https://dev.to/reinaldo_freitas_2f1d4b5e/exposicao-de-dados-comece-pelo-mapa-dos-fluxos-e-das-evidencias-266i",
+  "date": "2026-12-14T02:10:00.000Z",
+  "summary": "Este texto parte de um problema operacional e o transforma em perguntas que engenharia, segurança e governança podem revisar. Uma suspeita de vazamento exige método antes de conclusões. Notas práticas para a equipe É preciso delimitar quais informações podem estar expostas, por quais fluxos passam, quem tem acesso e quais evidências sustentam a hipótese. Sem escopo, uma lista de riscos pode gerar…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fefis243334jhv6ymm0kx.png",
+  "fetched": "2026-12-14T02:10:51.213Z"
+ },
+ {
+  "id": "5d0529f3a289",
+  "source": "devto-ai",
+  "title": "Cibersegurança sem exagero: postura declarada não é varredura",
+  "url": "https://dev.to/reinaldo_freitas_2f1d4b5e/ciberseguranca-sem-exagero-postura-declarada-nao-e-varredura-3a9",
+  "date": "2026-12-14T02:09:49.000Z",
+  "summary": "Este texto parte de um problema operacional e o transforma em perguntas que engenharia, segurança e governança podem revisar. Uma avaliação de segurança começa com perguntas concretas: quais ativos existem, onde estão os dados, quem tem acesso, quais integrações operam e quais controles foram declarados? Notas práticas para a equipe Organizar essas respostas pode ajudar a priorizar uma revisão…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fbpvfun2iwo32dto6r3lw.png",
+  "fetched": "2026-12-14T02:10:51.213Z"
+ },
+ {
+  "id": "2db7bf0f4be1",
+  "source": "devto-ai",
+  "title": "Un recibo verificable no lo demuestra todo, y esa diferencia importa",
+  "url": "https://dev.to/reinaldo_freitas_2f1d4b5e/un-recibo-verificable-no-lo-demuestra-todo-y-esa-diferencia-importa-3858",
+  "date": "2026-12-14T02:09:44.000Z",
+  "summary": "Este texto parte de un problema operativo y lo convierte en preguntas que los equipos de ingeniería, seguridad y gobernanza pueden revisar. En la automatización empresarial, registrar que una tarea terminó no es lo mismo que demostrar qué se autorizó, qué se ejecutó y qué observación respalda la conclusión. Notas prácticas para el equipo Una trazabilidad útil separa intención, autorización…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fkt7a0j94qc4s7u0wsrvl.png",
+  "fetched": "2026-12-14T02:10:51.213Z"
+ },
+ {
+  "id": "fdd01e511ed7",
+  "source": "devto-ai",
+  "title": "Antes de ejecutar: haga explícita la autorización de los agentes de IA",
+  "url": "https://dev.to/reinaldo_freitas_2f1d4b5e/antes-de-ejecutar-haga-explicita-la-autorizacion-de-los-agentes-de-ia-18gl",
+  "date": "2026-12-14T02:09:38.000Z",
+  "summary": "Este texto parte de un problema operativo y lo convierte en preguntas que los equipos de ingeniería, seguridad y gobernanza pueden revisar. Cuando un agente de IA puede utilizar herramientas, modificar datos o iniciar flujos, la pregunta aparece antes de ejecutar: ¿qué acción fue autorizada, dentro de qué alcance y con cuáles límites? Notas prácticas para el equipo Una política escrita después…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fhiaaf9a1syzcl7evc3py.png",
+  "fetched": "2026-12-14T02:10:51.213Z"
+ },
+ {
+  "id": "e2b3a0e07a13",
+  "source": "devto-ai",
+  "title": "Exposición de datos: comience por mapear flujos y evidencias",
+  "url": "https://dev.to/reinaldo_freitas_2f1d4b5e/exposicion-de-datos-comience-por-mapear-flujos-y-evidencias-3a14",
+  "date": "2026-12-14T02:09:31.000Z",
+  "summary": "Este texto parte de un problema operativo y lo convierte en preguntas que los equipos de ingeniería, seguridad y gobernanza pueden revisar. Una sospecha de fuga de datos requiere método antes de llegar a conclusiones. Notas prácticas para el equipo El equipo debe delimitar qué información podría estar expuesta, cómo circula, quién tiene acceso y qué evidencia respalda la preocupación. Sin…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fqyk4bgb9khs0trh57gwn.png",
+  "fetched": "2026-12-14T02:10:51.213Z"
+ },
+ {
+  "id": "46ecef54eeec",
+  "source": "devto-ai",
+  "title": "Ciberseguridad sin exageraciones: la postura declarada no es un escaneo",
+  "url": "https://dev.to/reinaldo_freitas_2f1d4b5e/ciberseguridad-sin-exageraciones-la-postura-declarada-no-es-un-escaneo-2669",
+  "date": "2026-12-14T02:09:20.000Z",
+  "summary": "Este texto parte de un problema operativo y lo convierte en preguntas que los equipos de ingeniería, seguridad y gobernanza pueden revisar. Una revisión de seguridad comienza con preguntas prácticas: qué activos existen, dónde circulan los datos, quién tiene acceso, qué integraciones están activas y qué controles se han declarado. Notas prácticas para el equipo Organizar esas respuestas ayuda a…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F9sgs802dio8bjhn8cp2x.png",
+  "fetched": "2026-12-14T02:10:51.213Z"
+ },
+ {
+  "id": "2869e2576202",
+  "source": "devto-ai",
+  "title": "A verifiable receipt does not prove everything—and that matters",
+  "url": "https://dev.to/reinaldo_freitas_2f1d4b5e/a-verifiable-receipt-does-not-prove-everything-and-that-matters-4d7f",
+  "date": "2026-12-14T02:09:14.000Z",
+  "summary": "This post starts from an operational problem and turns it into questions engineering, security, and governance teams can review. In business automation, recording that a task finished is different from showing what was authorized, what was executed, and which observation supports the conclusion. Practical notes for the team A useful evidence trail separates intent, authorization, execution…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F42o1532umnahk2uwkd5k.png",
+  "fetched": "2026-12-14T02:10:51.213Z"
+ },
+ {
+  "id": "e810e7fa8b3f",
+  "source": "devto-ai",
+  "title": "Before execution: make AI-agent authorization explicit",
+  "url": "https://dev.to/reinaldo_freitas_2f1d4b5e/before-execution-make-ai-agent-authorization-explicit-310o",
+  "date": "2026-12-14T02:09:09.000Z",
+  "summary": "This post starts from an operational problem and turns it into questions engineering, security, and governance teams can review. When an AI agent can call tools, change data, or start workflows, the key governance question comes before execution: which action was authorized, within what scope, and under which limits? Practical notes for the team A policy written after the event cannot prevent an…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fmgqc057wxce6i7hcrvhx.png",
+  "fetched": "2026-12-14T02:10:51.213Z"
+ },
+ {
+  "id": "72220a079189",
+  "source": "devto-ai",
+  "title": "Data exposure: start with a map of flows and evidence",
+  "url": "https://dev.to/reinaldo_freitas_2f1d4b5e/data-exposure-start-with-a-map-of-flows-and-evidence-j3m",
+  "date": "2026-12-14T02:09:03.000Z",
+  "summary": "This post starts from an operational problem and turns it into questions engineering, security, and governance teams can review. A suspected data leak calls for a method before conclusions. Practical notes for the team Teams need to define which information may be exposed, how it moves, who can access it, and which evidence supports the concern. Without scope, a risk list can create alarm without…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fquehwhq49moqwn7frbqt.png",
+  "fetched": "2026-12-14T02:10:51.213Z"
+ },
+ {
+  "id": "7db8dd6ae5c2",
+  "source": "devto-ai",
+  "title": "Cybersecurity without overclaiming: declared posture is not scanning",
+  "url": "https://dev.to/reinaldo_freitas_2f1d4b5e/cybersecurity-without-overclaiming-declared-posture-is-not-scanning-4clo",
+  "date": "2026-12-14T02:08:36.000Z",
+  "summary": "This post starts from an operational problem and turns it into questions engineering, security, and governance teams can review. A security review starts with practical questions: which assets exist, where data moves, who has access, which integrations are active, and which controls have been declared? Practical notes for the team Organizing those answers can help prioritize a review, but it is…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fdu5gn4sye8zqa2zec1vq.png",
+  "fetched": "2026-12-14T02:10:51.213Z"
+ },
+ {
+  "id": "4dea889828bc",
+  "source": "hackaday",
+  "title": "Hackaday Links: December 13, 2026",
+  "url": "https://hackaday.com/2026/12/13/hackaday-links-december-13-2026/",
+  "date": "2026-12-14T00:00:33.000Z",
+  "summary": "Good news for fans of being covertly recorded everywhere they go, rumors suggest that Motorola will be introducing a pair of earbuds with forward-looking cameras, potentially to be unveiled officially at CES 2027 in January. Leaked images show a pair of earbuds that have a strong resemblance to the company’s existing Moto Buds Loop, but with the addition of two tiny windows on the front for the…",
+  "tags": [
+   "dev",
+   "infra"
+  ],
+  "image": "https://hackaday.com/wp-content/uploads/2014/11/had-links-banner.jpg",
+  "fetched": "2026-12-14T02:10:51.213Z"
+ },
+ {
+  "id": "01e948f56401",
+  "source": "simonw",
+  "title": "shot-scraper video, to help agents make videos of their work (Datasette Advent Day 13)",
+  "url": "https://simonwillison.net/2026/Dec/13/shot-scraper-video/",
+  "date": "2026-12-13T23:45:15.000Z",
+  "summary": "shot-scraper video, to help agents make videos of their work (Datasette Advent Day 13) Earlier this year I added the shot-scraper video command to my shot-scraper CLI tool for taking screenshots and interacting with web pages from the terminal. shot-scraper video uses a YAML format to describe a sequence of actions to be taken against a website while recording a video. The format is designed to…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://img.youtube.com/vi/jvSoHC_Phfg/maxresdefault.jpg",
+  "fetched": "2026-12-14T02:10:51.213Z"
+ },
+ {
+  "id": "b4412a361374",
+  "source": "hn",
+  "title": "Why I Am Leaving Canonical",
+  "url": "https://vurt.org/articles/leaving-canonical/",
+  "date": "2026-12-13T23:31:19.000Z",
+  "summary": "Article URL: https://vurt.org/articles/leaving-canonical/ Comments URL: https://news.ycombinator.com/item?id=50882876 Points: 132 # Comments: 27",
+  "tags": [
+   "dev",
+   "ia"
+  ],
+  "fetched": "2026-12-14T02:10:51.213Z"
+ },
+ {
+  "id": "16ea7e81057c",
+  "source": "lobsters",
+  "title": "Starting WireGuard Interfaces Automatically with Launchd on macOS",
+  "url": "https://blog.scottlowe.org/2021/08/04/starting-wireguard-interfaces-automatically-launchd-macos/",
+  "date": "2026-12-13T23:25:25.000Z",
+  "summary": "Comments",
+  "tags": [
+   "dev"
+  ],
+  "fetched": "2026-12-14T02:10:51.213Z"
+ },
+ {
+  "id": "f24328c7d8e4",
+  "source": "postgres",
+  "title": "Chris van Eijk: Hibernate 6 to 7: which PostgreSQL exceptions changed",
+  "url": "https://postgr.es/p/9Hq",
+  "date": "2026-12-13T22:30:12.000Z",
+  "summary": "Thirty-four PostgreSQL errors through Hibernate 6.6 and 7.4: ten change class, and Spring's JPA layer turns permission denied into JpaSystemException.",
+  "tags": [
+   "data"
+  ],
+  "fetched": "2026-12-14T02:10:51.213Z"
+ },
+ {
+  "id": "ae819e39d3f5",
+  "source": "simonw",
+  "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
+  "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
+  "date": "2026-12-13T22:16:51.000Z",
+  "summary": "It's only been generally available for about 48 hours, but it's quickly becoming apparent that one of the most impressive capabilities of OpenAI's new GPT-6.3 Astra is its talent for 2D and 3D animation and modeling. I'll share some of my own experiments and dig into how it achieved these results. 2D animated AI mega-slop Matthew Berman shared his result for the prompt \"Make the most AI-slop…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://static.simonwillison.net/static/2026/triptych.jpg",
+  "fetched": "2026-12-14T02:10:51.213Z"
+ },
+ {
+  "id": "4cb1a47d42cb",
+  "source": "yt-latent",
+  "title": "⚡ Silicon Valley Is Reward Hacking — Jessy Huang",
+  "url": "https://www.youtube.com/watch?v=c6005rsvdAg",
+  "date": "2026-12-13T22:14:15.000Z",
+  "summary": "Watch the full show on YouTube: https://www.youtube.com/watch?v=c6005rsvdAg Full show notes and links",
+  "tags": [
+   "ia",
+   "video"
+  ],
+  "image": "https://i4.ytimg.com/vi/c6005rsvdAg/hqdefault.jpg",
+  "fetched": "2026-12-14T02:10:51.213Z"
+ },
+ {
+  "id": "8f5741f38e62",
+  "source": "techcrunch",
+  "title": "In 2027, Apple could launch smart glasses and so many iPhones",
+  "url": "https://techcrunch.com/2026/12/13/next-year-apple-could-launch-smart-glasses-and-so-many-iphones/",
+  "date": "2026-12-13T21:51:05.000Z",
+  "summary": "Apple will mark the 20-year anniversary of the iPhone with a barrage of new products.",
+  "tags": [
+   "monde"
+  ],
+  "image": "https://techcrunch.com/wp-content/uploads/2026/11/iphone-duo-GettyImages-2301595744.jpg?w=1024",
+  "fetched": "2026-12-14T02:10:51.213Z"
+ },
+ {
+  "id": "7b2a54f34f6e",
+  "source": "postgres",
+  "title": "Radim Marek: The (SELECT ...) in your RLS policy",
+  "url": "https://postgr.es/p/9Hp",
+  "date": "2026-12-13T21:45:37.000Z",
+  "summary": "Row-Level Security isn't a feature most PostgreSQL users reach for every day. Personally I know only a handful of cases where it's used successfully. Because it's interesting and relatively niche, it attracts a fair bit of cargo-culting. One piece of advice shows up in both Supabase's RLS guide and Neon's RLS guide : wrap auth.uid() or current_setting() in (SELECT ...) so the planner turns it…",
+  "tags": [
+   "data"
+  ],
+  "fetched": "2026-12-14T02:10:51.213Z"
+ },
+ {
+  "id": "0786e71d42a9",
+  "source": "hn",
+  "title": "Native macOS on OnePlus Pad 2 Pro",
+  "url": "https://github.com/yzddmr6/onepluspad-2pro-macos/blob/main/README.en.md",
+  "date": "2026-12-13T21:00:41.000Z",
+  "summary": "Article URL: https://github.com/yzddmr6/onepluspad-2pro-macos/blob/main/README.en.md Comments URL: https://news.ycombinator.com/item?id=50881180 Points: 114 # Comments: 46",
+  "tags": [
+   "dev",
+   "ia"
+  ],
+  "image": "https://opengraph.githubassets.com/060a36c2ca84445a146aa12de54f2a24ed1be221abd8a051bed96bf30b0147ca/yzddmr6/onepluspad-2pro-macos",
+  "fetched": "2026-12-14T02:10:51.213Z"
+ },
+ {
+  "id": "cd88e31807d4",
+  "source": "hackaday",
+  "title": "Restoring a Philips PM 4422 Microcomputer Development System",
+  "url": "https://hackaday.com/2026/12/13/restoring-a-philips-pm-4422-microcomputer-development-system/",
+  "date": "2026-12-13T21:00:00.000Z",
+  "summary": "Recently [Rik] got another offer he could not refuse . Fortunately the only violence that was involved in this transaction entailed lugging a very bulky 68000-based Philips computer with built-in CRT monitor into and out of his car. Although reminiscent of a general purpose 68000 computer, this Philips PM 4422 is a microcomputer development system, running Unix V7 and having special VMEbus…",
+  "tags": [
+   "dev",
+   "infra"
+  ],
+  "image": "https://hackaday.com/wp-content/uploads/2026/12/philips_pm_4422_microcomputer_development_system_rik.jpg",
+  "fetched": "2026-12-14T02:10:51.213Z"
+ },
+ {
+  "id": "b7ddbe51d8d6",
+  "source": "lobsters",
+  "title": "Is xsync.Map Still Worth It After Go's sync.Map Rewrite?",
+  "url": "https://puzpuzpuz.dev/is-xsync-map-still-worth-it-after-go-s-sync-map-rewrite",
+  "date": "2026-12-13T20:19:31.000Z",
+  "summary": "Comments",
+  "tags": [
+   "dev"
+  ],
+  "fetched": "2026-12-14T02:10:51.213Z"
+ },
+ {
+  "id": "2dd85e8c219c",
+  "source": "techcrunch",
+  "title": "The best apps to make new friends right now",
+  "url": "https://techcrunch.com/2026/12/13/as-people-look-for-ways-to-make-new-friends-here-are-the-apps-promising-to-help/",
+  "date": "2026-12-13T20:00:00.000Z",
+  "summary": "We've compiled a list of friendship apps, from friend discovery platforms like BFF to event-focused ones like Timeleft.",
+  "tags": [
+   "monde"
+  ],
+  "image": "https://techcrunch.com/wp-content/uploads/2021/10/GettyImages-596631439.jpg?resize=1200,800",
+  "fetched": "2026-12-14T02:10:51.213Z"
+ },
+ {
+  "id": "4fe17e090b07",
+  "source": "hn",
+  "title": "Ask HN: What are you working on? (December 2026)",
+  "url": "https://news.ycombinator.com/item?id=50880426",
+  "date": "2026-12-13T19:58:37.000Z",
+  "summary": "What are you working on? What have you been curious about lately? Comments URL: https://news.ycombinator.com/item?id=50880426 Points: 162 # Comments: 550",
+  "tags": [
+   "dev",
+   "ia"
+  ],
+  "image": "",
+  "fetched": "2026-12-14T02:10:51.213Z"
+ },
+ {
+  "id": "d3f217c09bf6",
+  "source": "hn",
+  "title": "Linux for M4 Macs with Vulkan 1.4; M5 Launch Imminent; Gravity Linux Release",
+  "url": "https://gravitylinux.org/blog/m4-release/",
+  "date": "2026-12-13T19:39:58.000Z",
+  "summary": "Article URL: https://gravitylinux.org/blog/m4-release/ Comments URL: https://news.ycombinator.com/item?id=50880229 Points: 367 # Comments: 169",
+  "tags": [
+   "dev",
+   "ia"
+  ],
+  "fetched": "2026-12-14T02:10:51.213Z"
+ },
+ {
+  "id": "602f3ea3b04b",
+  "source": "techcrunch",
+  "title": "Claude users’ biggest request is AI safety",
+  "url": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/",
+  "date": "2026-12-13T19:33:17.000Z",
+  "summary": "Anthropic asked 490,074 Claude and Claude Code users about how AI has affected their lives and what they want from the company.",
+  "tags": [
+   "monde"
+  ],
+  "image": "https://techcrunch.com/wp-content/uploads/2026/04/GettyImages-2269811684.jpg?w=1024",
+  "fetched": "2026-12-14T02:10:51.213Z"
+ },
+ {
+  "id": "d80592ee5eb6",
+  "source": "hn",
+  "title": "AI is writing the equivalent of the public internet every 15 days",
+  "url": "https://www.sid.ai/research/llm-output-vs-human-text",
+  "date": "2026-12-13T19:06:06.000Z",
+  "summary": "Article URL: https://www.sid.ai/research/llm-output-vs-human-text Comments URL: https://news.ycombinator.com/item?id=50879862 Points: 352 # Comments: 233",
+  "tags": [
+   "dev",
+   "ia"
+  ],
+  "fetched": "2026-12-14T02:10:51.213Z"
+ },
+ {
+  "id": "ca5d63000dc5",
+  "source": "hn",
+  "title": "Google Fi adds Verizon as a second 5G network",
+  "url": "https://blog.google/products-and-platforms/products/google-fi-wireless/super-network/",
+  "date": "2026-12-13T18:56:23.000Z",
+  "summary": "https://www.reddit.com/r/GoogleFi/comments/1xt0uqi/fis_new_n... https://arstechnica.com/google/2026/11/google-fi-adds-suppor... Comments URL: https://news.ycombinator.com/item?id=50879762 Points: 183 # Comments: 129",
+  "tags": [
+   "dev",
+   "ia"
+  ],
+  "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Super_Network_SocialShare.width-1300.png",
+  "fetched": "2026-12-14T02:10:51.213Z"
+ },
+ {
+  "id": "ae1b2b438d8b",
+  "source": "hn",
+  "title": "Consider the Lobster (2004) [pdf]",
+  "url": "https://www.columbia.edu/~col8/lobsterarticle.pdf",
+  "date": "2026-12-13T18:50:14.000Z",
+  "summary": "Article URL: https://www.columbia.edu/~col8/lobsterarticle.pdf Comments URL: https://news.ycombinator.com/item?id=50879699 Points: 121 # Comments: 34",
+  "tags": [
+   "dev",
+   "ia"
+  ],
+  "fetched": "2026-12-14T02:10:51.213Z"
+ },
+ {
+  "id": "a53e858f3d34",
+  "source": "techcrunch",
+  "title": "The quiet DC outfit that helped crack open Megaspeed says it’s ‘just the tip of the iceberg’",
+  "url": "https://techcrunch.com/2026/12/13/the-quiet-dc-outfit-that-helped-crack-open-megaspeed-says-its-just-the-tip-of-the-iceberg/",
+  "date": "2026-12-13T18:46:34.000Z",
+  "summary": "A 60-person DC group helped crack open Megaspeed, and its leader, who runs it like a startup, says the chip-smuggling problem is much bigger than people appreciate.",
+  "tags": [
+   "monde"
+  ],
+  "image": "https://techcrunch.com/wp-content/uploads/2026/12/Varun-Vira-Headshot2026.jpg?resize=1200,903",
+  "fetched": "2026-12-14T02:10:51.213Z"
+ },
+ {
+  "id": "c40bc727fca2",
+  "source": "hackaday",
+  "title": "OpenSCAD Generates a Printable Pet Palace",
+  "url": "https://hackaday.com/2026/12/13/openscad-generates-a-printable-pet-palace/",
+  "date": "2026-12-13T18:00:37.000Z",
+  "summary": "We know OpenSCAD isn’t for everyone. Expressing complex 3D designs with code is an acquired taste, to say the least. But if it clicks for you, OpenSCAD is an incredibly powerful tool. If you want to see a practical example of what you can accomplish in the “Programmers Solid 3D CAD Modeller,” check out this printable cat cottage created by [Nicolas Barcet] . As a demonstration of how OpenSCAD can…",
+  "tags": [
+   "dev",
+   "infra"
+  ],
+  "image": "https://hackaday.com/wp-content/uploads/2026/12/scadcat_feat.jpg",
+  "fetched": "2026-12-14T02:10:51.213Z"
+ },
+ {
+  "id": "2d9a66113ad6",
+  "source": "techcrunch",
+  "title": "TechCrunch Mobility: Rivian’s big autonomy bet is starting to pay off",
+  "url": "https://techcrunch.com/2026/12/13/techcrunch-mobility-rivians-big-autonomy-bet-is-starting-to-pay-off/",
+  "date": "2026-12-13T17:05:00.000Z",
+  "summary": "Welcome back to TechCrunch Mobility, your hub for the future of transportation and, now more than ever, the role AI is playing in it.",
+  "tags": [
+   "monde"
+  ],
+  "image": "https://techcrunch.com/wp-content/uploads/2026/12/rivian-point-korosec-2.jpg?resize=1200,900",
+  "fetched": "2026-12-14T02:10:51.213Z"
+ },
+ {
   "id": "dbee53bbbf1b",
   "source": "lobsters",
   "title": "Setting the DHCP DNS server on a Funbox (SoftAtHome) router",
@@ -194,6 +653,19 @@
   "fetched": "2026-12-13T16:18:35.773Z"
  },
  {
+  "id": "fbe5f7aee020",
+  "source": "hn",
+  "title": "Rust needs to decentralize",
+  "url": "https://jyn.dev/rust-needs-to-decentralize/",
+  "date": "2026-12-13T15:46:35.000Z",
+  "summary": "Comments",
+  "tags": [
+   "dev",
+   "ia"
+  ],
+  "fetched": "2026-12-14T02:10:51.213Z"
+ },
+ {
   "id": "afc9bbeb56b5",
   "source": "verge",
   "title": "Nintendo’s Switch 2 Sports Resort bundle is $30 off for the holidays",
@@ -316,16 +788,43 @@
  {
   "id": "c2d1c84be267",
   "source": "hn",
-  "title": "First Steps on a New Server",
+  "title": "First steps on a new server",
   "url": "https://david.alvarezrosa.com/posts/first-steps-on-a-new-server/",
   "date": "2026-12-13T14:28:14.000Z",
-  "summary": "Article URL: https://david.alvarezrosa.com/posts/first-steps-on-a-new-server/ Comments URL: https://news.ycombinator.com/item?id=50876802 Points: 107 # Comments: 62",
+  "summary": "Article URL: https://david.alvarezrosa.com/posts/first-steps-on-a-new-server/ Comments URL: https://news.ycombinator.com/item?id=50876802 Points: 406 # Comments: 194",
   "tags": [
    "dev",
    "ia"
   ],
   "image": "https://david.alvarezrosa.com/images/home-illustration.png",
   "fetched": "2026-12-13T16:18:35.773Z"
+ },
+ {
+  "id": "9b5140f983a4",
+  "source": "hn",
+  "title": "Deterministic BitTorrent Infohashes for Open-Weight Models",
+  "url": "https://github.com/pirateface/pirateface_cli/blob/main/docs/PACKING_SPEC.md",
+  "date": "2026-12-13T14:26:20.000Z",
+  "summary": "Article URL: https://github.com/pirateface/pirateface_cli/blob/main/docs/PACKING_SPEC.md Comments URL: https://news.ycombinator.com/item?id=50876782 Points: 253 # Comments: 40",
+  "tags": [
+   "dev",
+   "ia"
+  ],
+  "image": "https://repository-images.githubusercontent.com/1414466549/6daf9d2a-46c7-48f3-9348-f645a75b48cf",
+  "fetched": "2026-12-14T02:10:51.213Z"
+ },
+ {
+  "id": "650eeb60f92d",
+  "source": "hn",
+  "title": "I turned my hometown into a 144 km² open world by talking to an old Echo Dot",
+  "url": "https://quesma.com/blog/i-talked-my-hometown-into-a-3d-game-with-an-old-echo-dot/",
+  "date": "2026-12-13T14:14:38.000Z",
+  "summary": "Article URL: https://quesma.com/blog/i-talked-my-hometown-into-a-3d-game-with-an-old-echo-dot/ Comments URL: https://news.ycombinator.com/item?id=50876644 Points: 303 # Comments: 145",
+  "tags": [
+   "dev",
+   "ia"
+  ],
+  "fetched": "2026-12-14T02:10:51.213Z"
  },
  {
   "id": "027d9323e266",
@@ -365,6 +864,20 @@
   ],
   "image": "",
   "fetched": "2026-12-13T16:18:35.773Z"
+ },
+ {
+  "id": "3b69687c43d8",
+  "source": "hn",
+  "title": "Ask HN: Best podcasts of 2026?",
+  "url": "https://news.ycombinator.com/item?id=50876124",
+  "date": "2026-12-13T13:22:22.000Z",
+  "summary": "For me: - TBPN - World War II with Tom Hanks - Bear Hunt - Prof G Markets - Philosphize This! - Stratechery - Sean Carroll’s Mindscape - Cheeky Pint Comments URL: https://news.ycombinator.com/item?id=50876124 Points: 205 # Comments: 267",
+  "tags": [
+   "dev",
+   "ia"
+  ],
+  "image": "",
+  "fetched": "2026-12-14T02:10:51.213Z"
  },
  {
   "id": "eaec5629e3fc",
@@ -469,7 +982,7 @@
   "title": "Engineered fabric cools skin by up to 12°C in extreme heat",
   "url": "https://www.kaust.edu.sa/en/news/engineered-fabric-cools-skin-by-up-to-12-degrees-celsius-in-extreme-heat",
   "date": "2026-12-13T11:30:43.000Z",
-  "summary": "Article URL: https://www.kaust.edu.sa/en/news/engineered-fabric-cools-skin-by-up-to-12-degrees-celsius-in-extreme-heat Comments URL: https://news.ycombinator.com/item?id=50875205 Points: 103 # Comments: 54",
+  "summary": "Article URL: https://www.kaust.edu.sa/en/news/engineered-fabric-cools-skin-by-up-to-12-degrees-celsius-in-extreme-heat Comments URL: https://news.ycombinator.com/item?id=50875205 Points: 255 # Comments: 116",
   "tags": [
    "dev",
    "ia"
@@ -496,7 +1009,7 @@
   "title": "Disappearing White Christmas",
   "url": "https://www.adriankrebs.ch/blog/white-christmas/",
   "date": "2026-12-13T10:33:27.000Z",
-  "summary": "Article URL: https://www.adriankrebs.ch/blog/white-christmas/ Comments URL: https://news.ycombinator.com/item?id=50874752 Points: 200 # Comments: 105",
+  "summary": "Article URL: https://www.adriankrebs.ch/blog/white-christmas/ Comments URL: https://news.ycombinator.com/item?id=50874752 Points: 392 # Comments: 220",
   "tags": [
    "dev",
    "ia"
@@ -606,13 +1119,26 @@
   "title": "Ask HN: What are you optimistic about?",
   "url": "https://news.ycombinator.com/item?id=50872798",
   "date": "2026-12-13T04:16:47.000Z",
-  "summary": "I’m trying to do a Brockman/edge.org (https://www.edge.org/annual-questions) style annual question series on HN. Link to the question on edge.org (https://www.edge.org/annual-question/what-are-you-optimistic-about) Comments URL: https://news.ycombinator.com/item?id=50872798 Points: 371 # Comments: 749",
+  "summary": "I’m trying to do a Brockman/edge.org (https://www.edge.org/annual-questions) style annual question series on HN. Link to the question on edge.org (https://www.edge.org/annual-question/what-are-you-optimistic-about) Comments URL: https://news.ycombinator.com/item?id=50872798 Points: 607 # Comments: 1172",
   "tags": [
    "dev",
    "ia"
   ],
   "image": "",
   "fetched": "2026-12-13T16:18:35.773Z"
+ },
+ {
+  "id": "1d51a88bf842",
+  "source": "hn",
+  "title": "Opus and Sonnet keep breaking written rules in skills",
+  "url": "https://ajaychavda.com/blog/turn-off-superpowers-frontier-models",
+  "date": "2026-12-13T03:53:26.000Z",
+  "summary": "Article URL: https://ajaychavda.com/blog/turn-off-superpowers-frontier-models Comments URL: https://news.ycombinator.com/item?id=50872677 Points: 102 # Comments: 76",
+  "tags": [
+   "dev",
+   "ia"
+  ],
+  "fetched": "2026-12-14T02:10:51.213Z"
  },
  {
   "id": "e6b76b44b14f",
@@ -1011,6 +1537,19 @@
   ],
   "image": "",
   "fetched": "2026-12-13T02:07:37.770Z"
+ },
+ {
+  "id": "421169943485",
+  "source": "hn",
+  "title": "AI agent cracks HDMI's HDCP 2.x encryption with keys from 303 monitors",
+  "url": "https://mlq.ai/news/ai-agent-cracks-hdcp-2x-hdmi-encryption-using-private-keys-from-303-monitor-models/",
+  "date": "2026-12-12T21:18:38.000Z",
+  "summary": "Article URL: https://mlq.ai/news/ai-agent-cracks-hdcp-2x-hdmi-encryption-using-private-keys-from-303-monitor-models/ Comments URL: https://news.ycombinator.com/item?id=50869724 Points: 426 # Comments: 143",
+  "tags": [
+   "dev",
+   "ia"
+  ],
+  "fetched": "2026-12-14T02:10:51.213Z"
  },
  {
   "id": "7e00cb7fa79a",
@@ -6099,6 +6638,19 @@
   ],
   "image": "https://cdn.thenewstack.io/media/2026/12/f91967cc-anthropic-claude-logo-booth-at-awsreinvent-2026-las-vegas-scaled-e1796869340626-1024x614.jpg",
   "fetched": "2026-12-11T01:44:46.397Z"
+ },
+ {
+  "id": "a442c71c7ea6",
+  "source": "hn",
+  "title": "The SØPHIA Android app can spot undercover cop cars using WiFi and Bluetooth",
+  "url": "https://www.thedrive.com/news/your-phone-can-spot-undercover-cop-cars-for-you-using-wifi-and-bluetooth",
+  "date": "2026-12-10T15:54:36.000Z",
+  "summary": "Article URL: https://www.thedrive.com/news/your-phone-can-spot-undercover-cop-cars-for-you-using-wifi-and-bluetooth Comments URL: https://news.ycombinator.com/item?id=50839932 Points: 236 # Comments: 109",
+  "tags": [
+   "dev",
+   "ia"
+  ],
+  "fetched": "2026-12-14T02:10:51.213Z"
  },
  {
   "id": "4dbe8aecbbdb",
@@ -22703,99 +23255,5 @@
   ],
   "fetched": "2026-12-08T12:05:35.392Z",
   "image": "https://i1.ytimg.com/vi/x7iwI6WfWS0/hqdefault.jpg"
- },
- {
-  "id": "90d40fe08702",
-  "source": "google-research",
-  "title": "Advancing science & engineering with Antigravity’s /teamwork",
-  "url": "https://research.google/blog/advancing-science-engineering-with-antigravitys-teamwork-feature/",
-  "date": "2026-11-13T20:47:18.000Z",
-  "summary": "Education Innovation",
-  "tags": [
-   "ia"
-  ],
-  "image": "https://storage.googleapis.com/gweb-research2023-media/original_images/AntigravityTeamwork_HeroFinal.jpg",
-  "fetched": "2026-12-08T17:17:07.638Z"
- },
- {
-  "id": "76962f5e09a0",
-  "source": "cloudflare",
-  "title": "Kitesurf is now open source",
-  "url": "https://blog.cloudflare.com/kitesurf-open-source/",
-  "date": "2026-11-13T20:20:21.000Z",
-  "summary": "We introduced Kitesurf , our stateless browser for AI agents that runs entirely on top of Workers, in August and followed up in September with WebMCP support, new APIs, and improved compatibility. On every occasion, we mentioned our commitment to open sourcing it so that developers could run their own browser engine on their own Cloudflare accounts if they want to. That promise is now real…",
-  "tags": [
-   "infra",
-   "secu"
-  ],
-  "fetched": "2026-12-08T11:36:38.489Z",
-  "image": "https://blog.cloudflare.com/_emdash/api/media/file/01M7B8M53647Q1KNRABY8VM2G7.png"
- },
- {
-  "id": "de58dd928045",
-  "source": "cloudflare",
-  "title": "Adapting to AI penetration testing orchestrators: The Modern Security Model",
-  "url": "https://blog.cloudflare.com/adapting-to-ai-penetration-testing-orchestrators/",
-  "date": "2026-11-13T19:26:07.000Z",
-  "summary": "Over the last month, the number of Large Language Model (LLM) penetration testing and orchestration frameworks has exploded. Just a few weeks ago, ARTEX — an open source agentic penetration testing system that automates offensive security workflows — was the only framework available. In just the last three days, we have seen over 50 framework families attempt to scan Cloudflare customers…",
-  "tags": [
-   "infra",
-   "secu"
-  ],
-  "fetched": "2026-12-08T11:36:38.489Z",
-  "image": "https://blog.cloudflare.com/_emdash/api/media/file/01M7B3YN6VXD98D313GQ0MHPM2.png"
- },
- {
-  "id": "66ac7640324a",
-  "source": "nngroup",
-  "title": "Journey Mapping 101",
-  "url": "https://www.nngroup.com/articles/journey-mapping-101/?utm_source=rss&utm_medium=feed&utm_campaign=rss-syndication",
-  "date": "2026-11-13T18:00:00.000Z",
-  "summary": "Summary: A journey map is a visualization of the process that a person goes through in order to accomplish a goal. Journey maps are a common UX tool. They come in many shapes, sizes, and formats, and serve different purposes depending on the context. This article covers what a journey map is (and is not), its key components, related terminology, and how we can use it. Definition: Journey Map A…",
-  "tags": [
-   "ux"
-  ],
-  "fetched": "2026-12-08T12:05:35.392Z",
-  "image": "https://media.nngroup.com/media/articles/opengraph_images/Journey_Mapping_101.png"
- },
- {
-  "id": "bbb4a2ad5bbc",
-  "source": "nngroup",
-  "title": "Research-In-The-Loop: How UXR Adapts to Development at AI Speed",
-  "url": "https://www.nngroup.com/articles/research-in-the-loop/?utm_source=rss&utm_medium=feed&utm_campaign=rss-syndication",
-  "date": "2026-11-13T18:00:00.000Z",
-  "summary": "Summary: As AI speeds up development, it can be a challenge for research to adapt. Research can define what each release must measure and what it can help teams discover. Shipping Can Be Faster than Research As AI agents write more code, the economics of building software is changing, and long-standing practices for making usable software are changing with them. This has happened in technology…",
-  "tags": [
-   "ux"
-  ],
-  "fetched": "2026-12-08T12:05:35.392Z",
-  "image": "https://media.nngroup.com/media/articles/opengraph_images/Research-In-The-Loop__How_UXR_Adapts__to_Development_at__AI_Speed.png"
- },
- {
-  "id": "3c42ca3aa07c",
-  "source": "pod-practicalai",
-  "title": "Implementing Federated Learning to enhance Agentic AI",
-  "url": "https://share.transistor.fm/s/58a69653",
-  "date": "2026-11-13T17:59:46.000Z",
-  "summary": "How can AI models learn from private data without compromising privacy? Chris is joined by Lorenzo Sani, Research Scientist at Flower Labs and PhD researcher at Cambridge, to explore federated learning and privacy-preserving AI. They discuss how collaborative learning can expand access to private data for LLM training, how model trajectories can help improve agentic AI systems, and the benefits…",
-  "tags": [
-   "ia",
-   "podcast"
-  ],
-  "fetched": "2026-12-08T12:05:35.392Z",
-  "image": "https://img.transistorcdn.com/Z_yiD5zbawT4ibSILHrGMx5UfIVs1jh9nMexNizXXJI/rs:fill:0:0:1/w:1400/h:1400/q:60/mb:500000/aHR0cHM6Ly9pbWct/dXBsb2FkLXByb2R1/Y3Rpb24udHJhbnNp/c3Rvci5mbS9lZjFl/YWQ4ODZjMjcyNDc1/ZDExZjg2NjdlZGQy/MDBhMS5wbmc.jpg"
- },
- {
-  "id": "958bef4751bf",
-  "source": "restofworld",
-  "title": "How Jensen Huang’s exit from Nvidia impacts China’s AI supply chain",
-  "url": "https://restofworld.org/2026/jensen-huang-nvidia-exit-china-ai-chip-impact/?utm_source=rss&utm_medium=rss&utm_campaign=feeds",
-  "date": "2026-11-13T16:24:10.000Z",
-  "summary": "Nvidia Chief Executive Jensen Huang resigned on Thursday, days after he admitted to having an affair with a Chinese data center executive, whom the U.S. intelligence agency believed to be...",
-  "tags": [
-   "monde"
-  ],
-  "fetched": "2026-12-08T12:05:35.392Z",
-  "image": "https://fastly.restofworld.org/uploads/2026/11/GettyImages-2299248530.jpg?width=160&dpr=2&crop=1:1"
  }
 ]

@@ -1,0 +1,158 @@
+{
+  "date": "2026-12-14",
+  "intro": "GPT-6.3 Astra monte en puissance côté animation et code, Anthropic publie une grande enquête auprès de ses utilisateurs, et la revue de code reste le point dur du travail avec l'IA.",
+  "themes": [
+    "Modèles",
+    "Outils",
+    "Pratiques",
+    "Web",
+    "Sécurité",
+    "Données"
+  ],
+  "sections": [
+    {
+      "title": "GPT-6.3 Astra écrit son propre moteur d'animation",
+      "theme": "Modèles",
+      "text": "Simon Willison teste GPT-6.3 Astra, disponible depuis environ 48 heures. Pour une vidéo de 30 secondes, le modèle n'utilise pas de modèle vidéo. Il génère six images en triptyques, puis écrit un moteur d'animation en C++ pour les animer.\n\nLe code compte environ 1 635 lignes de C++, 660 de Python et 158 de JavaScript. La narration passe par le moteur vocal Flite, la musique est composée en Python avec FluidSynth, et les sous-titres sont rendus par un script Node.js.\n\nWillison a aussi demandé à Codex d'améliorer son jeu de stratégie, dans une branche non fusionnée : Astra a ajouté un mode arcade, des traces de pneus et un écran de lancement. Il note que la fonction mémoire de ChatGPT a ajouté des notes à son insu. Un article de dev.to sur la même sortie parle d'une mise à jour de Codex avec des limites de code élargies, mais seul son titre est lisible.",
+      "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
+      "points": [
+        "Six images en triptyques",
+        "Moteur d'animation écrit en C++",
+        "Voix Flite, musique FluidSynth"
+      ],
+      "say": "Pour une vidéo de 30 secondes, GPT-6.3 Astra génère six images, puis écrit lui-même un moteur d'animation en C++ pour les animer.",
+      "schema": {
+        "title": "Comment Astra fabrique la vidéo",
+        "mermaid": "flowchart TD\n  A[Prompt] --> B[Six images en triptyques]\n  B --> C[Moteur d'animation C++]\n  D[Voix Flite] --> F[Vidéo finale]\n  E[Musique FluidSynth] --> F\n  G[Sous-titres Node.js] --> F\n  C --> F"
+      }
+    },
+    {
+      "title": "Ce que 490 074 utilisateurs de Claude demandent à Anthropic",
+      "theme": "Modèles",
+      "text": "Anthropic a interrogé 490 074 utilisateurs de Claude et de Claude Code sur l'effet de l'IA dans leur vie. La première demande est un développement plus sûr de l'IA, citée par 32 % des répondants, devant un meilleur accès à l'IA, à 27 %.\n\nPlus un pays est riche, plus on y réclame de la sécurité. Plus il est pauvre, plus l'IA est jugée trop chère. Chez les professionnels du logiciel, l'écart entre bénéficiaires et perdants est faible, à +5 %. Les métiers des médias, du design et des arts sont les plus touchés négativement.\n\nL'échantillon est composé de volontaires qui utilisent déjà les produits d'Anthropic, il ne représente donc pas le public général. Le sentiment positif passe de 67 % en décembre 2025 à 70 % en octobre 2026, avec des questions qui ont changé entre les deux.",
+      "url": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/",
+      "points": [
+        "32 % veulent une IA plus sûre",
+        "27 % demandent un meilleur accès",
+        "Échantillon de volontaires"
+      ],
+      "say": "Sur 490 074 utilisateurs interrogés, 32 % demandent d'abord une IA plus sûre. L'échantillon est composé de volontaires, il n'est pas représentatif."
+    },
+    {
+      "title": "shot-scraper video pour que les agents filment leur travail",
+      "theme": "Outils",
+      "text": "Simon Willison présente la commande shot-scraper video, ajoutée cette année à son outil en ligne de commande. Elle enregistre une vidéo pendant qu'une suite d'actions est exécutée sur un site.\n\nLes actions se décrivent dans un fichier YAML. Selon l'auteur, ce format est pensé pour être facile à écrire par des agents, qui lisent d'abord la sortie de l'aide de la commande pour apprendre la syntaxe. Le but est qu'un agent puisse produire une vidéo de ce qu'il a fait.\n\nLa page ne donne pas d'exemple de YAML. Elle renvoie à une vidéo de présentation et à la documentation.",
+      "url": "https://simonwillison.net/2026/Dec/13/shot-scraper-video/",
+      "points": [
+        "Actions décrites en YAML",
+        "L'agent lit l'aide de la commande",
+        "Sortie : une vidéo du travail"
+      ],
+      "say": "La commande shot-scraper video enregistre une vidéo à partir d'un fichier YAML. Elle est conçue pour que les agents montrent ce qu'ils ont fait.",
+      "schema": {
+        "title": "De l'agent à la vidéo",
+        "mermaid": "flowchart TD\n  A[Agent] --> B[Lit l'aide de la commande]\n  B --> C[Écrit le fichier YAML]\n  C --> D[shot-scraper video]\n  D --> E[Vidéo du travail]"
+      }
+    },
+    {
+      "title": "Le goulot de la revue de code est un choix d'équipe",
+      "theme": "Pratiques",
+      "text": "Un article de dev.to défend l'idée que la revue de code n'est pas un goulot subi. Pour l'auteur, c'est le résultat de choix : quand la production est récompensée, on raccourcit la relecture.\n\nIl cite le rapport State of Code 2026, selon lequel 48 % des développeurs seulement vérifient toujours le code généré avant de le committer. Il cite aussi un rapport Faros AI de 2025 : les équipes très adoptrices ont fusionné 98 % de PR en plus, avec un temps de revue en hausse de 91 % et aucun gain visible au niveau de l'entreprise.\n\nSa proposition est de viser trois fois plus de productivité plutôt que dix, en gardant des standards élevés. Il parle d'une tragédie des biens communs : chacun gagne à produire plus, mais la revue est payée par tous.",
+      "url": "https://dev.to/belgamo/the-review-bottleneck-is-a-choice-3c64",
+      "points": [
+        "48 % vérifient toujours le code IA",
+        "PR fusionnées : +98 %, revue : +91 %",
+        "Viser 3x plutôt que 10x"
+      ],
+      "say": "Selon cet article, la revue de code bloque parce que les équipes récompensent la production. L'auteur propose de viser trois fois plus de productivité, pas dix."
+    },
+    {
+      "title": "Un test de 101 sites : près de la moitié refusent les crawlers IA",
+      "theme": "Données",
+      "text": "Un développeur a testé les pages d'accueil de 101 sites connus avec des requêtes de crawlers IA, en une seule journée. 25,7 % bloquent au moins un crawler dans leur fichier robots.txt, et 48,5 % répondent avec un code autre que 200 sans que robots.txt l'explique.\n\nLes médias sont les plus nets : 85 % ont un groupe qui interdit les crawlers IA. Dans la banque, aucun site ne bloque via robots.txt, mais 45 % échouent à la requête.\n\nL'auteur prévient qu'une erreur 403 ne prouve pas un blocage voulu. Certains sites vérifient les plages d'adresses publiées des crawlers, et ses requêtes venaient de serveurs. Seuls 26,7 % publient un fichier llms.txt.",
+      "url": "https://dev.to/kele8studio/i-asked-101-well-known-homepages-for-their-site-as-an-ai-crawler-half-refused-125e",
+      "points": [
+        "101 pages d'accueil testées",
+        "48,5 % répondent autre chose que 200",
+        "26,7 % publient un llms.txt"
+      ],
+      "say": "Sur 101 sites testés, 25,7 % bloquent au moins un crawler IA dans robots.txt. Mais une erreur 403 ne prouve pas toujours un blocage voulu."
+    },
+    {
+      "title": "Des failles dans le pilote Wi-Fi mt_wifi de MediaTek",
+      "theme": "Sécurité",
+      "text": "D'après Korben, le chercheur Mohammed al-Ramadany a publié sur la liste oss-security plusieurs failles dans mt_wifi, le pilote Wi-Fi propriétaire que MediaTek fournit aux fabricants de routeurs.\n\nLa plus grave lui a permis d'ouvrir une session sur son propre routeur GL.iNet Flint 2, pourtant configuré en WPA3 seul.\n\nSeul le début de l'article est lisible dans le flux, car la page complète refuse la lecture. La liste des routeurs concernés et l'état des correctifs ne sont donc pas précisés ici.",
+      "url": "https://korben.info/mediatek-mt-wifi-faille-wpa3.html",
+      "points": [
+        "Pilote mt_wifi de MediaTek",
+        "Session ouverte sur un Flint 2",
+        "Correctifs : non précisés"
+      ],
+      "say": "Un chercheur a publié des failles dans le pilote mt_wifi de MediaTek. L'une lui a donné accès à son routeur Flint 2 configuré en WPA3."
+    },
+    {
+      "title": "Faut-il vraiment écrire (SELECT ...) dans une politique RLS ?",
+      "theme": "Données",
+      "text": "Radim Marek s'intéresse à un conseil répété dans les guides RLS de Supabase et de Neon : entourer auth.uid() ou current_setting() d'un (SELECT ...) pour que le planificateur de PostgreSQL le traite autrement.\n\nIl présente le Row-Level Security comme une fonction de niche, autour de laquelle il voit beaucoup de réflexes appliqués sans vérification.\n\nLe site de l'article n'était pas accessible depuis ce poste, donc seul le début du résumé du flux est lu. Sa conclusion et ses mesures ne sont pas rapportées ici.",
+      "url": "https://postgr.es/p/9Hp",
+      "points": [
+        "Conseil des guides Supabase et Neon",
+        "Enveloppe (SELECT ...) à vérifier",
+        "Conclusion : non lue"
+      ],
+      "say": "Un article interroge le conseil d'entourer auth.uid() d'un SELECT dans les politiques RLS. Sa conclusion n'a pas pu être lue."
+    }
+  ],
+  "items": [
+    {
+      "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
+      "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
+      "why": "Elle voit comment un modèle de code peut produire une vidéo en écrivant ses propres outils."
+    },
+    {
+      "title": "OpenAI updates Codex with GPT-6.3 Astra, expands coding limits and code review tools (résumé dev.to)",
+      "url": "https://dev.to/ainexus/openai-updates-codex-with-gpt-63-astra-expands-coding-limits-and-code-review-t-4e78",
+      "why": "Le titre annonce Astra dans Codex, à vérifier à la source avant d'en tirer quoi que ce soit."
+    },
+    {
+      "title": "Claude users' biggest request is AI safety",
+      "url": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/",
+      "why": "Elle y voit ce que les utilisateurs de Claude Code attendent d'Anthropic."
+    },
+    {
+      "title": "shot-scraper video, to help agents make videos of their work",
+      "url": "https://simonwillison.net/2026/Dec/13/shot-scraper-video/",
+      "why": "Elle peut faire filmer à un agent le résultat de son travail sur une page web."
+    },
+    {
+      "title": "The Review Bottleneck Is a Choice",
+      "url": "https://dev.to/belgamo/the-review-bottleneck-is-a-choice-3c64",
+      "why": "Elle y trouve des chiffres à opposer à l'idée qu'il suffit de générer plus de code."
+    },
+    {
+      "title": "I asked 101 well-known homepages for their site as an AI crawler. Half refused.",
+      "url": "https://dev.to/kele8studio/i-asked-101-well-known-homepages-for-their-site-as-an-ai-crawler-half-refused-125e",
+      "why": "Elle sait ce qu'un crawler IA peut lire ou non, utile pour un site comme le sien."
+    },
+    {
+      "title": "Votre routeur MediaTek est-il une passoire Wi-Fi ?",
+      "url": "https://korben.info/mediatek-mt-wifi-faille-wpa3.html",
+      "why": "Elle doit vérifier si son routeur utilise ce pilote MediaTek."
+    },
+    {
+      "title": "The (SELECT ...) in your RLS policy",
+      "url": "https://postgr.es/p/9Hp",
+      "why": "Elle peut revoir ses politiques RLS si elle utilise Supabase ou Neon."
+    },
+    {
+      "title": "How to Work Out How Much GPU Memory Training an LLM Needs (résumé dev.to)",
+      "url": "https://dev.to/theaicommit/how-to-work-out-how-much-gpu-memory-training-an-llm-needs-1bg",
+      "why": "Le résumé donne un ordre de grandeur : 181 Go pour entraîner un modèle de 8 milliards de paramètres sur un GPU."
+    },
+    {
+      "title": "Artificial intelligence behind new attacks on dozens of banks (résumé dev.to)",
+      "url": "https://dev.to/hacksgr/artificial-intelligence-behind-new-attacks-on-dozens-of-banks-3eif",
+      "why": "Le résumé évoque une intrusion de 54 heures analysée par Group-IB, à confirmer à la source."
+    }
+  ]
+}
