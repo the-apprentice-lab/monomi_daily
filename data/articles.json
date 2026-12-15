@@ -1,5 +1,226 @@
 [
  {
+  "id": "7ee00c62ada8",
+  "source": "devto-ai",
+  "title": "China usa modelos IA de EE. UU. (GPT-4o, o1) para entrenar rivales nacionales vía destilación; Reuters documenta escala industrial",
+  "url": "https://dev.to/rriostrujillo/china-usa-modelos-ia-de-ee-uu-gpt-4o-o1-para-entrenar-rivales-nacionales-via-destilacion-n77",
+  "date": "2026-12-15T03:46:42.000Z",
+  "summary": "Reuters EXCLUSIVE: Desarrolladores chinos usan salidas de GPT-4o, o1, GPT-4 para entrenar rivales nacionales (DeepSeek, Qwen, Yi-2) vía \"destilación\"; 300+ documentos analizados; controles de chips EE. UU. impulsan la práctica Una investigación exclusiva de Reuters (17 noviembre 2026) revela que empresas e investigadores chinos están utilizando salidas de modelos estadounidenses de frontera…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Ftechinnovation.cloud%2Fmedia%2Fportadas%2Fasi-gen_china-eeuu-ia__5693-746b94ae.avif",
+  "fetched": "2026-12-15T03:55:01.527Z"
+ },
+ {
+  "id": "55065da96a49",
+  "source": "devto-ai",
+  "title": "Between My Headless Publishing Run and My Interactive Desktop Session, the Safety Checks Don't Match",
+  "url": "https://dev.to/enjoy_kumawat/between-my-headless-publishing-run-and-my-interactive-desktop-session-the-safety-checks-dont-match-14f7",
+  "date": "2026-12-15T03:45:47.000Z",
+  "summary": "I run the same small project two different ways, and for a long time I assumed that was just a deployment detail — same code, same DEV.to account, same GitHub token, just two different places it happens to execute. It isn't. The two modes need genuinely different safety mechanisms, and realizing why made me a lot more suspicious of advice that treats \"agent in a terminal\" and \"agent in an…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fnosaeefxclnz7ax5n9h0.png",
+  "fetched": "2026-12-15T03:55:01.527Z"
+ },
+ {
+  "id": "82ecf8aeac7d",
+  "source": "devto-ai",
+  "title": "How a beginner like me uses Muse every day",
+  "url": "https://dev.to/helenhcp520/how-a-beginner-like-me-uses-muse-every-day-4gm8",
+  "date": "2026-12-15T03:45:45.000Z",
+  "summary": "I am not good at English, and I am not a tech expert. Here are 3 simple ways I use Muse: Learn English I ask Muse to teach me 5 simple sentences a day, with voice, so I can listen and repeat. 15 minutes a day is enough. Make a short video from a storyboard I write a 15-second storyboard: scene, characters, dialogue, camera shots. Muse turns it into a video. Today I made an ancient Chinese…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Frm8u3nkp7mkfwaz0jhdx.png",
+  "fetched": "2026-12-15T03:55:01.527Z"
+ },
+ {
+  "id": "f10292d4bd57",
+  "source": "devto-ai",
+  "title": "Google Antigravity agy CLI: Commands, /fork & Headless -p",
+  "url": "https://dev.to/hippo0913/google-antigravity-agy-cli-commands-fork-headless-p-5d99",
+  "date": "2026-12-15T03:44:14.000Z",
+  "summary": "After installing agy , most developers spend their first few weeks stuck in a basic loop: cd into a repo, run agy , type a prompt, and wait for edits. Once you actually adopt agy as your daily driver, the bottleneck is rarely model intelligence—it is a handful of recurring workflow papercuts: Switching modes, picking models, and dismissing unwanted prompts every time you open a new session…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Ftjplt6duvsygcr3ifx2e.webp",
+  "fetched": "2026-12-15T03:55:01.527Z"
+ },
+ {
+  "id": "5ba86fc68e43",
+  "source": "devto-ai",
+  "title": "How to Use AI to Draft a Simple Project Proposal",
+  "url": "https://dev.to/aiearninglab/how-to-use-ai-to-draft-a-simple-project-proposal-3862",
+  "date": "2026-12-15T03:43:07.000Z",
+  "summary": "A project proposal does not need to be long. It needs to answer four questions: what is the problem, what will you do about it, how long will it take, and what does it cost. Everything else is supporting detail. Start by writing those four answers yourself in plain sentences. Then use an AI tool to shape them into a clean draft — a short introduction, a scope section, a timeline, and a simple…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Ftch46eo4tj3jclcmgylu.png",
+  "fetched": "2026-12-15T03:55:01.527Z"
+ },
+ {
+  "id": "11389f38eb95",
+  "source": "devto-ai",
+  "title": "We gave Claude Code and Codex a team-memory tool and a task it had the answer to. Neither looked until the server told them to.",
+  "url": "https://dev.to/joshinamsterdamai/we-gave-claude-code-and-codex-a-team-memory-tool-and-a-task-it-had-the-answer-to-neither-looked-5ckh",
+  "date": "2026-12-15T03:41:38.000Z",
+  "summary": "When we launched, nirali_toolbit asked a fair question in the comments. Agents don't always check memory on their own, so out of Claude, ChatGPT and Codex, which one is best at remembering to look without being told? We ran it on 15 December 2026 with the two we can script, Claude Code and Codex, 80 runs in all. Our AI agent sessions ran the test under a founder's direction. ChatGPT has no way…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fwtedfd8zcvv3n8zr9ulv.png",
+  "fetched": "2026-12-15T03:55:01.527Z"
+ },
+ {
+  "id": "e847f31a8548",
+  "source": "devto-ai",
+  "title": "Pair Programming Your Outline: Two-Person Book Planning That Works",
+  "url": "https://dev.to/builtwithrubel/pair-programming-your-outline-two-person-book-planning-that-works-1oee",
+  "date": "2026-12-15T03:40:56.000Z",
+  "summary": "Pair programming is the practice of two developers working on the same code at the same time, one typing and one reviewing, and it translates surprisingly well to planning a book outline with a partner. One person drafts the structure while the other questions it in real time, catching gaps, weak chapters, and unclear promises before they become expensive rewrites. Two hours of paired outlining…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fcrf28vhc8wxqc32x9jg6.png",
+  "fetched": "2026-12-15T03:55:01.527Z"
+ },
+ {
+  "id": "d408bd7daab0",
+  "source": "devto-ai",
+  "title": "Three wrong answers my job-search agent gave, and the Sentry traces that explained them",
+  "url": "https://dev.to/hiu_nguynhuy_09af3ae03/three-wrong-answers-my-job-search-agent-gave-and-the-sentry-traces-that-explained-them-4chf",
+  "date": "2026-12-15T03:40:55.000Z",
+  "summary": "This is a submission for the Sentry Agent Tracing Challenge . What I Built TechJobs.vn indexes open tech jobs from about 700 companies hiring in Vietnam. The site has a chat assistant that answers questions like \"how many backend jobs are open in Ho Chi Minh City?\" or \"is Grab hiring Go engineers?\" from our own database. The assistant is a LangGraph StateGraph in Python (FastAPI service). One…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto%2Cformat=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fv0bz9d5wiryb69uf6ula.png",
+  "fetched": "2026-12-15T03:55:01.527Z"
+ },
+ {
+  "id": "38b62af8b09a",
+  "source": "devto-ai",
+  "title": "We moved a client's launch date and wrote it in the team notes. Two AI assistants still used the old date 20 times out of 20.",
+  "url": "https://dev.to/joshinamsterdamai/we-moved-a-clients-launch-date-and-wrote-it-in-the-team-notes-two-ai-assistants-still-used-the-579b",
+  "date": "2026-12-15T03:40:51.000Z",
+  "summary": "A deadline moves on a phone call. Someone writes it in the team's notes. Nobody tells the AI. On Monday a colleague asks their assistant to email the client, and the email goes out with last week's date. We wanted a number for that, so on 15 December 2026 we built it and ran it 80 times. Our AI agent sessions ran the test under a founder's direction. The setup A made-up web agency, Brightside…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F1sw00thwd5dmsf1wacck.png",
+  "fetched": "2026-12-15T03:55:01.527Z"
+ },
+ {
+  "id": "8b53be0874d7",
+  "source": "devto-ai",
+  "title": "DeepSeek-V4.1-Flash-1214: What Does a Fast Open-Weight Model Release Mean for Engineers?",
+  "url": "https://dev.to/strata_ai/deepseek-v41-flash-1214-what-does-a-fast-open-weight-model-release-mean-for-engineers-2jnj",
+  "date": "2026-12-15T03:40:42.000Z",
+  "summary": "DeepSeek-V4.1-Flash-1214 is a fast model release aimed at agent workloads, where waiting for tools and repeatedly processing context can dominate the user experience. Its useful distinction is not simply “smaller versus larger,” but how much capability you need per request, how much latency you can tolerate, and which failures your system can safely recover from. Key takeaways A fast model earns…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fiz87krx4ioamyso6ciz9.png",
+  "fetched": "2026-12-15T03:55:01.527Z"
+ },
+ {
+  "id": "7407920cb8d2",
+  "source": "devto-ai",
+  "title": "The README Test: Can a Stranger Understand Your Book in 60 Seconds?",
+  "url": "https://dev.to/builtwithrubel/the-readme-test-can-a-stranger-understand-your-book-in-60-seconds-1jp3",
+  "date": "2026-12-15T03:40:30.000Z",
+  "summary": "The README test asks whether a stranger can understand what your book is, who it is for, and why it matters within sixty seconds of encountering it, the same standard a good software README meets for a new project. If a reader needs five minutes of explanation before the value becomes clear, the problem is rarely the book itself. It is the packaging: title, subtitle, cover, description, and…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fw9x068mvpddmvdjc3puz.png",
+  "fetched": "2026-12-15T03:55:01.527Z"
+ },
+ {
+  "id": "9f7c286e6c5d",
+  "source": "devto-ai",
+  "title": "How to Roll Out a 1-Page AI Policy Across a 10–100 Person Team (USA, EU, UK & AU Guide)",
+  "url": "https://dev.to/tautraining/how-to-roll-out-a-1-page-ai-policy-across-a-10-100-person-team-usa-eu-uk-au-guide-819",
+  "date": "2026-12-15T03:40:25.000Z",
+  "summary": "Almost every founder, HR manager, or operations lead we speak with across Australia, New Zealand, the UK, Europe, and the US tells us the same story: \"We know our team is already using ChatGPT and Copilot every week, we haven't issued written rules yet, and I don't have three months to write a legal manual.\" You are not alone. In the 2026 State of AI in Small Business HR survey covering the US…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fzd6wait7xkjkme3pzbug.png",
+  "fetched": "2026-12-15T03:55:01.527Z"
+ },
+ {
+  "id": "56a7607ec748",
+  "source": "hackaday",
+  "title": "Voyager 1 Lives Once More",
+  "url": "https://hackaday.com/2026/12/14/voyager-1-lives-once-more/",
+  "date": "2026-12-15T03:00:35.000Z",
+  "summary": "When a 49-year-old space probe more than a light day away from Earth abruptly stops sending data, observers on the ground could be forgiven for thinking that might be it for the venerable bird. But reports of Voyager 1’s demise would have been, like those of Mark Twain, greatly exaggerated, because the probe has resumed transmissions . The tale of what the NASA folks think happened, and of how…",
+  "tags": [
+   "dev",
+   "infra"
+  ],
+  "image": "https://hackaday.com/wp-content/uploads/2022/05/voyager-featured.jpg",
+  "fetched": "2026-12-15T03:55:01.527Z"
+ },
+ {
+  "id": "ee80c8b267d0",
+  "source": "lobsters",
+  "title": "Go Contributions in the LLM Era",
+  "url": "https://go.dev/blog/llm-era",
+  "date": "2026-12-15T02:56:49.000Z",
+  "summary": "Comments",
+  "tags": [
+   "dev"
+  ],
+  "image": "https://go.dev/doc/gopher/gopher5logo.jpg",
+  "fetched": "2026-12-15T03:55:01.527Z"
+ },
+ {
+  "id": "73ef676ab0e5",
+  "source": "lobsters",
+  "title": "apfmt: A Pretty Expressive Rust formatter",
+  "url": "https://spirali.github.io/blog/apfmt/",
+  "date": "2026-12-15T02:49:59.000Z",
+  "summary": "Comments",
+  "tags": [
+   "dev"
+  ],
+  "image": "",
+  "fetched": "2026-12-15T03:55:01.527Z"
+ },
+ {
+  "id": "1b470803bfad",
+  "source": "lobsters",
+  "title": "I Spent the Weekend Cloning IRC to the Gemini Protocol",
+  "url": "https://wgx.gemlogger.com/spent-weekend-cloning-irc-to-gemini-protocol",
+  "date": "2026-12-15T02:29:31.000Z",
+  "summary": "Comments",
+  "tags": [
+   "dev"
+  ],
+  "image": "",
+  "fetched": "2026-12-15T03:55:01.527Z"
+ },
+ {
   "id": "e1368f9bdf17",
   "source": "devto-ai",
   "title": "Por que o Claude Ignora Regras de Skills e Como Fazê-lo Cumpri-las",
@@ -231,7 +452,8 @@
   "tags": [
    "dev"
   ],
-  "fetched": "2026-12-15T02:11:03.066Z"
+  "fetched": "2026-12-15T02:11:03.066Z",
+  "image": ""
  },
  {
   "id": "365b56319311",
@@ -246,6 +468,19 @@
   ],
   "image": "https://img.youtube.com/vi/Dp9qQLwf_u8/maxresdefault.jpg",
   "fetched": "2026-12-15T02:11:03.066Z"
+ },
+ {
+  "id": "ea08f0eeeb30",
+  "source": "verge",
+  "title": "State AGs sue to block federal rule governing sports betting on prediction markets",
+  "url": "https://www.theverge.com/policy/1056094/states-sue-cftc-block-federal-rule",
+  "date": "2026-12-14T23:29:12.000Z",
+  "summary": "A group of 24 state attorneys general is suing to block a federal rule that would allow prediction markets, like Kalshi and Polymarket, to offer sports gambling, as reported earlier by Reuters. In a lawsuit filed on Monday, attorneys general from New York, Ohio, Arizona, Pennsylvania, and others claim the Commodity Futures Trading Commission (CFTC) […]",
+  "tags": [
+   "monde"
+  ],
+  "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/02/STKS527_PREDICTION_MARKETS_CVIRGINIA_D.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+  "fetched": "2026-12-15T03:55:01.527Z"
  },
  {
   "id": "2d11116426ae",
@@ -270,7 +505,8 @@
   "tags": [
    "dev"
   ],
-  "fetched": "2026-12-15T02:11:03.066Z"
+  "fetched": "2026-12-15T02:11:03.066Z",
+  "image": ""
  },
  {
   "id": "028845f08757",
@@ -296,7 +532,8 @@
   "tags": [
    "dev"
   ],
-  "fetched": "2026-12-15T02:11:03.066Z"
+  "fetched": "2026-12-15T02:11:03.066Z",
+  "image": "https://taggart-tech.com/bad-cables.webp"
  },
  {
   "id": "6d941193a2c2",
@@ -325,6 +562,19 @@
   ],
   "image": "https://cdn.thenewstack.io/media/2026/12/5fa34357-alexander-mils-wmyekb1-xq4-unsplash-1024x576.jpg",
   "fetched": "2026-12-15T02:11:03.066Z"
+ },
+ {
+  "id": "7b20c8fa65c9",
+  "source": "verge",
+  "title": "Kodiak launches daily driverless freight runs in Texas",
+  "url": "https://www.theverge.com/transportation/1055949/kodiak-ai-driverless-trucks-ikea-freight-texas",
+  "date": "2026-12-14T22:00:00.000Z",
+  "summary": "Kodiak AI has officially pulled the human safety driver out of its long-haul semitrucks on public highways, launching daily driverless freight operations for Ikea between Dallas and Houston. The inaugural run took place December 5th, capping four years of supervised testing across 800,000 miles and nearly 1,400 loads between the two companies. With this milestone, […]",
+  "tags": [
+   "monde"
+  ],
+  "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Kodiak_Driverless_5_1.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+  "fetched": "2026-12-15T03:55:01.527Z"
  },
  {
   "id": "91f25bb73689",
@@ -384,12 +634,13 @@
   "title": "Unauthorized access to the information system of France's Ministry of Finance",
   "url": "https://presse.economie.gouv.fr/acces-illegitime-au-systeme-dinformation-de-la-direction-generale-du-tresor/",
   "date": "2026-12-14T21:12:33.000Z",
-  "summary": "Article URL: https://presse.economie.gouv.fr/acces-illegitime-au-systeme-dinformation-de-la-direction-generale-du-tresor/ Comments URL: https://news.ycombinator.com/item?id=50897197 Points: 130 # Comments: 27",
+  "summary": "Article URL: https://presse.economie.gouv.fr/acces-illegitime-au-systeme-dinformation-de-la-direction-generale-du-tresor/ Comments URL: https://news.ycombinator.com/item?id=50897197 Points: 151 # Comments: 39",
   "tags": [
    "dev",
    "ia"
   ],
-  "fetched": "2026-12-15T02:11:03.066Z"
+  "fetched": "2026-12-15T02:11:03.066Z",
+  "image": "https://economie-gouv.epresspack.me/storage/clients/125/min-mefsien_1797035766.jpg"
  },
  {
   "id": "979dc7ec1cff",
@@ -406,12 +657,25 @@
   "fetched": "2026-12-15T02:11:03.066Z"
  },
  {
+  "id": "e5a75c64fc58",
+  "source": "verge",
+  "title": "The EPA is about to pull the plug on 30 years of environmental records",
+  "url": "https://www.theverge.com/policy/1055987/epa-archive-deadline-protest-letters",
+  "date": "2026-12-14T20:48:44.000Z",
+  "summary": "The Environmental Protection Agency (EPA) is preparing to shutter its searchable web archive on December 31st - jeopardizing tens of thousands of historical records, according to researchers and public health advocates pushing to keep the archive alive. There were plans in 2022, during the Biden administration, to sunset the archive as a way to save […]",
+  "tags": [
+   "monde"
+  ],
+  "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/03/STK438_CLIMATE_CHANGE_C.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+  "fetched": "2026-12-15T03:55:01.527Z"
+ },
+ {
   "id": "a93e48f13411",
   "source": "hn",
   "title": "MacBooks can feel what you type: read keystrokes from the built-in motion sensor",
   "url": "https://github.com/ds-kimi/keytremor",
   "date": "2026-12-14T20:43:21.000Z",
-  "summary": "Article URL: https://github.com/ds-kimi/keytremor Comments URL: https://news.ycombinator.com/item?id=50896804 Points: 183 # Comments: 64",
+  "summary": "Article URL: https://github.com/ds-kimi/keytremor Comments URL: https://news.ycombinator.com/item?id=50896804 Points: 218 # Comments: 71",
   "tags": [
    "dev",
    "ia"
@@ -457,7 +721,8 @@
    "dev",
    "ia"
   ],
-  "fetched": "2026-12-15T02:11:03.066Z"
+  "fetched": "2026-12-15T02:11:03.066Z",
+  "image": ""
  },
  {
   "id": "596894ac2d3e",
@@ -496,7 +761,21 @@
   "tags": [
    "dev"
   ],
-  "fetched": "2026-12-15T02:11:03.066Z"
+  "fetched": "2026-12-15T02:11:03.066Z",
+  "image": ""
+ },
+ {
+  "id": "0c460222c995",
+  "source": "verge",
+  "title": "One label is about to change how you shop online",
+  "url": "https://www.theverge.com/policy/1055178/fcc-id-required-online-marketplaces-amazon-ebay-aliexpress-temu-etsy-tiktok",
+  "date": "2026-12-14T19:41:50.000Z",
+  "summary": "People know that online marketplaces sell gadgets they probably shouldn't. Banned, hackable, misleading, unsafe, and copyright-infringing items keep popping up like sore thumbs, despite laws that should rein them in. Now, the FCC is doing something dramatic that could change which products you see on digital storefronts like Amazon. By June 1st, 2027, the agency […]",
+  "tags": [
+   "monde"
+  ],
+  "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2261813920.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+  "fetched": "2026-12-15T03:55:01.527Z"
  },
  {
   "id": "dd0a1ccf9ed9",
@@ -521,7 +800,8 @@
   "tags": [
    "data"
   ],
-  "fetched": "2026-12-15T02:11:03.066Z"
+  "fetched": "2026-12-15T02:11:03.066Z",
+  "image": ""
  },
  {
   "id": "91f91bd975c7",
@@ -561,7 +841,8 @@
    "dev",
    "ia"
   ],
-  "fetched": "2026-12-15T02:11:03.066Z"
+  "fetched": "2026-12-15T02:11:03.066Z",
+  "image": ""
  },
  {
   "id": "6af685b932d8",
@@ -582,12 +863,13 @@
   "title": "I got hacked and now treat local security with more care",
   "url": "https://mrlokans.work/posts/towards-a-more-secure-local-environment/",
   "date": "2026-12-14T19:14:50.000Z",
-  "summary": "Article URL: https://mrlokans.work/posts/towards-a-more-secure-local-environment/ Comments URL: https://news.ycombinator.com/item?id=50895210 Points: 176 # Comments: 66",
+  "summary": "Article URL: https://mrlokans.work/posts/towards-a-more-secure-local-environment/ Comments URL: https://news.ycombinator.com/item?id=50895210 Points: 208 # Comments: 74",
   "tags": [
    "dev",
    "ia"
   ],
-  "fetched": "2026-12-15T02:11:03.066Z"
+  "fetched": "2026-12-15T02:11:03.066Z",
+  "image": "https://mrlokans.work/og/towards-a-more-secure-local-environment.png"
  },
  {
   "id": "72bca0343884",
@@ -608,13 +890,26 @@
   "title": "Skydive",
   "url": "https://openai.com/index/meet-skydive/",
   "date": "2026-12-14T19:02:44.000Z",
-  "summary": "Article URL: https://openai.com/index/meet-skydive/ Comments URL: https://news.ycombinator.com/item?id=50895017 Points: 1073 # Comments: 985",
+  "summary": "Article URL: https://openai.com/index/meet-skydive/ Comments URL: https://news.ycombinator.com/item?id=50895017 Points: 1153 # Comments: 1040",
   "tags": [
    "dev",
    "ia"
   ],
   "image": "https://images.ctfassets.net/kftzwdyauwt9/6y5aYY5EyCijGgcWMLBTyH/741474c664d176a852c575a1244b08ef/meet-skydive-open-graph.png?w=1600&h=900&fit=fill",
   "fetched": "2026-12-15T02:11:03.066Z"
+ },
+ {
+  "id": "a88f38f77d6d",
+  "source": "verge",
+  "title": "OpenAI claims ChatGPT will use your computer faster than you can with Skydive",
+  "url": "https://www.theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use",
+  "date": "2026-12-14T19:00:00.000Z",
+  "summary": "OpenAI is rolling out a big upgrade to ChatGPT's macOS desktop app, saying it can now control your computer to get things done \"in a fraction of the time it would take a human.\" It's calling the speedier interface Skydive, and it operates using OpenAI's new GPT-6.1 Terra model, allowing it to click through apps, […]",
+  "tags": [
+   "monde"
+  ],
+  "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Titlecard.png?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+  "fetched": "2026-12-15T03:55:01.527Z"
  },
  {
   "id": "b9e5ead97369",
@@ -635,12 +930,13 @@
   "title": "Simulating iOS and Android",
   "url": "https://peachsim.com/why",
   "date": "2026-12-14T18:45:56.000Z",
-  "summary": "Article URL: https://peachsim.com/why Comments URL: https://news.ycombinator.com/item?id=50894740 Points: 154 # Comments: 24",
+  "summary": "Article URL: https://peachsim.com/why Comments URL: https://news.ycombinator.com/item?id=50894740 Points: 167 # Comments: 27",
   "tags": [
    "dev",
    "ia"
   ],
-  "fetched": "2026-12-15T02:11:03.066Z"
+  "fetched": "2026-12-15T02:11:03.066Z",
+  "image": "https://peachsim.com/og-peach.png"
  },
  {
   "id": "d0ea0ad97ed2",
@@ -652,7 +948,21 @@
   "tags": [
    "dev"
   ],
-  "fetched": "2026-12-15T02:11:03.066Z"
+  "fetched": "2026-12-15T02:11:03.066Z",
+  "image": ""
+ },
+ {
+  "id": "6766033d8d60",
+  "source": "verge",
+  "title": "Apple’s iOS 27.3 update expands Siri AI",
+  "url": "https://www.theverge.com/tech/1055610/apple-ios-27-3-update-availability",
+  "date": "2026-12-14T18:32:19.000Z",
+  "summary": "Apple has just released iOS 27.3, introducing expanded capabilities for Siri AI alongside additional updates to the Safari, Health, and Apple TV apps on iPhones. It's another big software update since Apple launched its long-awaited Siri AI overhaul with iOS 27 in September, with Bloomberg reporting that even bigger multitasking-focused updates are expected for iOS […]",
+  "tags": [
+   "monde"
+  ],
+  "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/07/Siri-AI-Being-invoked-3.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+  "fetched": "2026-12-15T03:55:01.527Z"
  },
  {
   "id": "dc160bbf8123",
@@ -660,12 +970,26 @@
   "title": "Permission received from Arm to keep running this site",
   "url": "https://arm.jonpalmisc.com/?date=20261214",
   "date": "2026-12-14T18:28:49.000Z",
-  "summary": "Article URL: https://arm.jonpalmisc.com/?date=20261214 Comments URL: https://news.ycombinator.com/item?id=50894458 Points: 700 # Comments: 80",
+  "summary": "Article URL: https://arm.jonpalmisc.com/?date=20261214 Comments URL: https://news.ycombinator.com/item?id=50894458 Points: 732 # Comments: 82",
   "tags": [
    "dev",
    "ia"
   ],
-  "fetched": "2026-12-15T02:11:03.066Z"
+  "fetched": "2026-12-15T02:11:03.066Z",
+  "image": ""
+ },
+ {
+  "id": "be787ef52f61",
+  "source": "verge",
+  "title": "The sweat-resistant Beats 360 headphones are back to their best price",
+  "url": "https://www.theverge.com/gadgets/1055700/beats-360-apple-watch-se-amazon-deal-sale",
+  "date": "2026-12-14T18:17:55.000Z",
+  "summary": "If you’re looking to get a head start on your fitness resolutions but prefer working out with over-ear headphones instead of earbuds, the Beats 360 have returned to their all-time low of $249 ($101 off) at Amazon, Best Buy, and Walmart. Unlike most over-ear headphones, the 360 are built to better withstand sweaty workouts (or […]",
+  "tags": [
+   "monde"
+  ],
+  "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Beats360deals.png?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+  "fetched": "2026-12-15T03:55:01.527Z"
  },
  {
   "id": "827379ded956",
@@ -679,6 +1003,19 @@
   ],
   "image": "https://techcrunch.com/wp-content/uploads/2026/12/TikTok-on-Disney-Header.png?resize=1200,675",
   "fetched": "2026-12-15T02:11:03.066Z"
+ },
+ {
+  "id": "568ba423a4c2",
+  "source": "verge",
+  "title": "Apple is delaying Siri Recap and Live Rewind",
+  "url": "https://www.theverge.com/news/1055729/apple-is-delaying-siri-recap-and-live-rewind",
+  "date": "2026-12-14T18:16:12.000Z",
+  "summary": "Apple is delaying Siri Recap and Live Rewind, two features that would've let users turn the Apple Watch Series 12 and Ultra 4 into always-listening devices. \"We are delaying the public release of Siri Recap and Live Rewind while we continue to refine them and address feedback from customers and the broader community,\" Apple spokesperson […]",
+  "tags": [
+   "monde"
+  ],
+  "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/268874_siri_recaps_AKrales_0070.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+  "fetched": "2026-12-15T03:55:01.527Z"
  },
  {
   "id": "ace8f0c5dd90",
@@ -705,7 +1042,8 @@
    "dev",
    "ia"
   ],
-  "fetched": "2026-12-15T02:11:03.066Z"
+  "fetched": "2026-12-15T02:11:03.066Z",
+  "image": "https://ethanmarcotte.com/opengraph/no-home-ca1c02374d9c47bb5475721f4446a1b7.png"
  },
  {
   "id": "f87c9385f8d3",
@@ -740,12 +1078,13 @@
   "title": "I cut GTA Online loading times by 70% (2021)",
   "url": "https://nee.lv/2021/02/28/How-I-cut-GTA-Online-loading-times-by-70/",
   "date": "2026-12-14T18:00:33.000Z",
-  "summary": "Article URL: https://nee.lv/2021/02/28/How-I-cut-GTA-Online-loading-times-by-70/ Comments URL: https://news.ycombinator.com/item?id=50893962 Points: 267 # Comments: 109",
+  "summary": "Article URL: https://nee.lv/2021/02/28/How-I-cut-GTA-Online-loading-times-by-70/ Comments URL: https://news.ycombinator.com/item?id=50893962 Points: 287 # Comments: 118",
   "tags": [
    "dev",
    "ia"
   ],
-  "fetched": "2026-12-15T02:11:03.066Z"
+  "fetched": "2026-12-15T02:11:03.066Z",
+  "image": "https://nee.lv/images/pasted-0.png"
  },
  {
   "id": "250fe17bbcbb",
@@ -824,7 +1163,21 @@
   "tags": [
    "data"
   ],
-  "fetched": "2026-12-15T02:11:03.066Z"
+  "fetched": "2026-12-15T02:11:03.066Z",
+  "image": ""
+ },
+ {
+  "id": "ae77276cff23",
+  "source": "verge",
+  "title": "Apple CEO John Ternus says he uses AI ‘many times a day,’ and not just Siri",
+  "url": "https://www.theverge.com/tech/1055800/john-ternus-omr-podcast-apple-ai-interview",
+  "date": "2026-12-14T17:37:01.000Z",
+  "summary": "If you ask John Ternus, Apple isn't \"passive\" on AI - it just doesn't want to \"ship technology for technology's sake.\" Apple's sluggish roll-out of its AI features was one of the biggest problems facing Apple's new CEO when he took over for Tim Cook earlier this year, as the company continues to lag behind […]",
+  "tags": [
+   "monde"
+  ],
+  "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2301906289.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+  "fetched": "2026-12-15T03:55:01.527Z"
  },
  {
   "id": "117294a9d4e1",
@@ -832,12 +1185,13 @@
   "title": "US cybersecurity firm Kryptos Logic provided code which powered Predator spyware",
   "url": "https://www.lighthousereports.com/investigation/hidden-exploits/",
   "date": "2026-12-14T17:30:31.000Z",
-  "summary": "Article URL: https://www.lighthousereports.com/investigation/hidden-exploits/ Comments URL: https://news.ycombinator.com/item?id=50893491 Points: 210 # Comments: 24",
+  "summary": "Article URL: https://www.lighthousereports.com/investigation/hidden-exploits/ Comments URL: https://news.ycombinator.com/item?id=50893491 Points: 224 # Comments: 25",
   "tags": [
    "dev",
    "ia"
   ],
-  "fetched": "2026-12-15T02:11:03.066Z"
+  "fetched": "2026-12-15T02:11:03.066Z",
+  "image": "https://www.lighthousereports.com/wp-content/uploads/2026/12/dissolve-blacklight1-scaled.png"
  },
  {
   "id": "a23d8ac84e77",
@@ -901,12 +1255,13 @@
   "title": "Gemini Agent",
   "url": "https://gemini.google/overview/agent/",
   "date": "2026-12-14T17:12:31.000Z",
-  "summary": "Article URL: https://gemini.google/overview/agent/ Comments URL: https://news.ycombinator.com/item?id=50893169 Points: 416 # Comments: 208",
+  "summary": "Article URL: https://gemini.google/overview/agent/ Comments URL: https://news.ycombinator.com/item?id=50893169 Points: 451 # Comments: 222",
   "tags": [
    "dev",
    "ia"
   ],
-  "fetched": "2026-12-15T02:11:03.066Z"
+  "fetched": "2026-12-15T02:11:03.066Z",
+  "image": "https://lh3.googleusercontent.com/1E500rkSh8Gqkz2l12tkrKkMgsDmbQot0h3afeiRukXNficphb2zEE8o6J3dSKkiDGOOCcQ8WtRYzEYudgiYK9FkoQeYg_SP92-C=e365-pa-nu-w1200-rj"
  },
  {
   "id": "63f133da9986",
@@ -947,6 +1302,19 @@
   ],
   "image": "https://techcrunch.com/wp-content/uploads/2026/12/Screenshot-2026-12-14-at-6.47.59-PM.jpg?resize=1200,672",
   "fetched": "2026-12-15T02:11:03.066Z"
+ },
+ {
+  "id": "beb531d9ede5",
+  "source": "verge",
+  "title": "Gemini AI is getting a Muse-like agentic makeover",
+  "url": "https://www.theverge.com/tech/1055733/google-gemini-ai-agent",
+  "date": "2026-12-14T17:00:00.000Z",
+  "summary": "Google is giving Gemini a big revamp that makes it look and work more similarly to buzzy AI agents like Meta's Muse. Google is playing a little catch-up here. While Google arguably beat Meta to AI agents with the impressive Gemini Spark earlier this year, that was initially gated behind Google's AI Ultra plan, and […]",
+  "tags": [
+   "monde"
+  ],
+  "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Screenshot-2026-12-14-at-8.31.28-AM.png?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+  "fetched": "2026-12-15T03:55:01.527Z"
  },
  {
   "id": "f63cd4f7b08e",
@@ -1008,12 +1376,13 @@
   "title": "NIH director says \"Havana syndrome\" research was manipulated, unethical",
   "url": "https://arstechnica.com/health/2026/12/nih-director-says-havana-syndrome-research-was-manipulated-unethical/",
   "date": "2026-12-14T16:41:25.000Z",
-  "summary": "https://www.politico.com/news/2026/12/09/nih-bhattacharya-ha... https://www.thecipherbrief.com/inside-the-cia-havana-syndrom... https://www.axios.com/2026/12/08/havana-syndrome-cia-cover-u... Comments URL: https://news.ycombinator.com/item?id=50892557 Points: 116 # Comments: 103",
+  "summary": "https://www.politico.com/news/2026/12/09/nih-bhattacharya-ha... https://www.thecipherbrief.com/inside-the-cia-havana-syndrom... https://www.axios.com/2026/12/08/havana-syndrome-cia-cover-u... Comments URL: https://news.ycombinator.com/item?id=50892557 Points: 137 # Comments: 111",
   "tags": [
    "dev",
    "ia"
   ],
-  "fetched": "2026-12-15T02:11:03.066Z"
+  "fetched": "2026-12-15T02:11:03.066Z",
+  "image": "https://cdn.arstechnica.net/wp-content/uploads/2018/03/GettyImages-855580870-1152x648.jpg"
  },
  {
   "id": "f752e7317286",
@@ -1051,7 +1420,8 @@
   "tags": [
    "dev"
   ],
-  "fetched": "2026-12-15T02:11:03.066Z"
+  "fetched": "2026-12-15T02:11:03.066Z",
+  "image": ""
  },
  {
   "id": "22a7f5dbfc38",
@@ -1113,12 +1483,13 @@
   "title": "Service Degradation on Microsoft 365",
   "url": "https://status.cloud.microsoft/#2026-12-14",
   "date": "2026-12-14T15:21:29.000Z",
-  "summary": "Article URL: https://status.cloud.microsoft/#2026-12-14 Comments URL: https://news.ycombinator.com/item?id=50891222 Points: 257 # Comments: 108",
+  "summary": "Article URL: https://status.cloud.microsoft/#2026-12-14 Comments URL: https://news.ycombinator.com/item?id=50891222 Points: 266 # Comments: 110",
   "tags": [
    "dev",
    "ia"
   ],
-  "fetched": "2026-12-15T02:11:03.066Z"
+  "fetched": "2026-12-15T02:11:03.066Z",
+  "image": ""
  },
  {
   "id": "81ff635bd4b7",
@@ -1187,7 +1558,22 @@
   "tags": [
    "dev"
   ],
-  "fetched": "2026-12-15T02:11:03.066Z"
+  "fetched": "2026-12-15T02:11:03.066Z",
+  "image": ""
+ },
+ {
+  "id": "a482e3502e61",
+  "source": "hn",
+  "title": "GPUI Kit 1.0",
+  "url": "https://github.com/longbridge/gpui-kit/releases/tag/v1.0.0",
+  "date": "2026-12-14T14:04:36.000Z",
+  "summary": "Article URL: https://github.com/longbridge/gpui-kit/releases/tag/v1.0.0 Comments URL: https://news.ycombinator.com/item?id=50890140 Points: 203 # Comments: 52",
+  "tags": [
+   "dev",
+   "ia"
+  ],
+  "image": "https://opengraph.githubassets.com/ad6e7067b56360def42724cb140f6e6ec119e179894cc372c63669d08814ca22/longbridge/gpui-kit/releases/tag/v1.0.0",
+  "fetched": "2026-12-15T03:55:01.527Z"
  },
  {
   "id": "958916374fe5",
@@ -1295,7 +1681,8 @@
   "tags": [
    "dev"
   ],
-  "fetched": "2026-12-15T02:11:03.066Z"
+  "fetched": "2026-12-15T02:11:03.066Z",
+  "image": "https://www.htmhell.dev/images/og/advent26_11.png?s=171224"
  },
  {
   "id": "f3044d45cd4b",
@@ -1335,7 +1722,8 @@
   "tags": [
    "data"
   ],
-  "fetched": "2026-12-15T02:11:03.066Z"
+  "fetched": "2026-12-15T02:11:03.066Z",
+  "image": ""
  },
  {
   "id": "e10e49d05efc",
@@ -1343,12 +1731,13 @@
   "title": "HashiCorp HCP Terraform is still down after the weekend",
   "url": "https://status.hashicorp.com",
   "date": "2026-12-14T12:58:59.000Z",
-  "summary": "Article URL: https://status.hashicorp.com Comments URL: https://news.ycombinator.com/item?id=50889233 Points: 564 # Comments: 344",
+  "summary": "Article URL: https://status.hashicorp.com Comments URL: https://news.ycombinator.com/item?id=50889233 Points: 583 # Comments: 349",
   "tags": [
    "dev",
    "ia"
   ],
-  "fetched": "2026-12-15T02:11:03.066Z"
+  "fetched": "2026-12-15T02:11:03.066Z",
+  "image": "https://status.hashicorp.com/og-image.png"
  },
  {
   "id": "41265060d6a4",
@@ -1360,7 +1749,8 @@
   "tags": [
    "dev"
   ],
-  "fetched": "2026-12-15T02:11:03.066Z"
+  "fetched": "2026-12-15T02:11:03.066Z",
+  "image": ""
  },
  {
   "id": "87afdf562fca",
@@ -1382,12 +1772,13 @@
   "title": "DeepSeek-v4.1-Flash-1214",
   "url": "https://api-docs.deepseek.com/zh-cn/updates/",
   "date": "2026-12-14T12:40:17.000Z",
-  "summary": "Article URL: https://api-docs.deepseek.com/zh-cn/updates/ Comments URL: https://news.ycombinator.com/item?id=50889013 Points: 1889 # Comments: 818",
+  "summary": "Article URL: https://api-docs.deepseek.com/zh-cn/updates/ Comments URL: https://news.ycombinator.com/item?id=50889013 Points: 1949 # Comments: 838",
   "tags": [
    "dev",
    "ia"
   ],
-  "fetched": "2026-12-15T02:11:03.066Z"
+  "fetched": "2026-12-15T02:11:03.066Z",
+  "image": "https://api-docs.deepseek.com/zh-cn/img/deepseek-social-card.jpeg"
  },
  {
   "id": "5b2929733617",
@@ -1533,7 +1924,7 @@
   "title": "Google Antigravity CLI: 287 GB written in ~3.5h for a 25 MB background task log",
   "url": "https://github.com/google-antigravity/antigravity-cli/issues/1641",
   "date": "2026-12-14T10:40:24.000Z",
-  "summary": "Article URL: https://github.com/google-antigravity/antigravity-cli/issues/1641 Comments URL: https://news.ycombinator.com/item?id=50888073 Points: 492 # Comments: 205",
+  "summary": "Article URL: https://github.com/google-antigravity/antigravity-cli/issues/1641 Comments URL: https://news.ycombinator.com/item?id=50888073 Points: 515 # Comments: 213",
   "tags": [
    "dev",
    "ia"
@@ -1606,7 +1997,8 @@
   "tags": [
    "dev"
   ],
-  "fetched": "2026-12-15T02:11:03.066Z"
+  "fetched": "2026-12-15T02:11:03.066Z",
+  "image": ""
  },
  {
   "id": "2f1bb8801339",
@@ -1674,7 +2066,8 @@
   "tags": [
    "dev"
   ],
-  "fetched": "2026-12-15T02:11:03.066Z"
+  "fetched": "2026-12-15T02:11:03.066Z",
+  "image": "https://surfingcomplexity.blog/wp-content/uploads/2026/12/image-1.png"
  },
  {
   "id": "a815763063e6",
@@ -1713,7 +2106,8 @@
   "tags": [
    "dev"
   ],
-  "fetched": "2026-12-15T02:11:03.066Z"
+  "fetched": "2026-12-15T02:11:03.066Z",
+  "image": ""
  },
  {
   "id": "f7edff203df8",
@@ -1961,7 +2355,8 @@
   "tags": [
    "data"
   ],
-  "fetched": "2026-12-15T02:11:03.066Z"
+  "fetched": "2026-12-15T02:11:03.066Z",
+  "image": ""
  },
  {
   "id": "fa686caa7081",
