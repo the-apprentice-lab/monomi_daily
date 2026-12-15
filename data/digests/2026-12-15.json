@@ -1,0 +1,84 @@
+{
+  "date": "2026-12-15",
+  "intro": "Claude Code passe en 2.1.347 avec plusieurs changements qui cassent la compatibilité, OpenAI lance le pilotage de l'ordinateur à la voix et DeepSeek met à jour son modèle Flash.",
+  "themes": ["Outils", "Modèles et agents", "Sécurité", "Infra", "French Tech"],
+  "sections": [
+    {
+      "title": "Claude Code 2.1.347 : plusieurs changements qui peuvent casser vos réglages",
+      "theme": "Outils",
+      "text": "La version 2.1.347 de Claude Code ajoute /eval-builder, en bêta sur les plans payants. La commande teste /code-review sur vos anciennes pull requests pour voir si une modification de REVIEW.md aide. Une invite apparaît aussi quand le mode auto a bloqué une action : en terminal, ctrl+x y l'autorise toujours, ctrl+x o une seule fois.\n\nUn nouveau contrôle, sur macOS, Linux et WSL, refuse la commande rm sur votre dossier personnel, sur le disque entier ou sur un dossier système de premier niveau, même dans un script.\n\nPlusieurs changements sont marqués comme cassants. Quand CLAUDE_CONFIG_DIR est défini, les instructions de ~/.claude ne se chargent plus. Les règles comme Bash(rm *) ne couvrent plus les commandes lancées par xargs. Le TLS refuse les certificats racines ou intermédiaires qui ne sont pas marqués comme autorités. Enfin, /code-review sans cible ne relit plus que la branche courante d'une pile Graphite ou git-town.",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.347",
+      "points": ["Nouveau /eval-builder en bêta", "rm refusé sur le dossier personnel", "Règles Bash et xargs : changement cassant"],
+      "say": "Claude Code 2.1.347 ajoute une commande pour tester les revues de code, et un garde-fou contre rm sur votre dossier personnel. Vérifiez aussi les changements cassants, notamment CLAUDE_CONFIG_DIR et les règles Bash avec xargs."
+    },
+    {
+      "title": "Skydive : piloter son ordinateur à la voix avec les modèles d'OpenAI",
+      "theme": "Modèles et agents",
+      "text": "OpenAI lance Skydive, qui permet de contrôler son ordinateur en parlant directement à ses modèles. Selon TechCrunch, la fonction est 17 fois plus rapide que l'offre vocale existante. Dans son mode le plus rapide, elle peut cliquer 300 fois par minute, soit environ 26 fois plus vite que le modèle Terra dans ChatGPT.\n\nElle est réservée aux utilisateurs Pro et plafonnée, car elle demande beaucoup de calcul : 5 heures par semaine sur l'abonnement à 100 dollars par mois, 25 heures sur celui à 500 dollars. L'article ne mentionne que l'application de bureau ChatGPT.\n\nPour la sécurité, un premier système examine les activations internes du modèle et signale les comportements suspects. Un second système de raisonnement revoit ensuite les cas signalés. Le même sujet apparaît chez OpenAI et sur Hacker News.",
+      "url": "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/",
+      "points": ["Contrôle de l'ordinateur à la voix", "Réservé Pro : 5 h ou 25 h par semaine", "Sonde puis second contrôle de sécurité"],
+      "say": "OpenAI lance Skydive pour piloter son ordinateur à la voix. C'est réservé aux abonnés Pro, avec un plafond d'heures par semaine, et un double contrôle de sécurité.",
+      "schema": {
+        "title": "Le double contrôle de Skydive",
+        "mermaid": "flowchart TD\n  A[Voix] --> B[Modèles OpenAI]\n  B --> C[Clics sur l'ordinateur]\n  B --> D[Sonde sur les activations]\n  D --> E{Comportement suspect ?}\n  E -->|Oui| F[Second système de raisonnement]\n  E -->|Non| C"
+      }
+    },
+    {
+      "title": "DeepSeek met à jour Flash, et Meta compare Muse Ember à Claude Haiku 5.5",
+      "theme": "Modèles et agents",
+      "text": "The New Stack rapporte que le modèle le moins cher de DeepSeek a battu GPT-6.2 Sol et Claude Opus 5.5 sur un benchmark de code. Les développeurs qui font passer leurs agents de code par l'API de DeepSeek obtiennent, selon l'article, un gain de performance sensible dès aujourd'hui, sans changer une ligne. La note de mise à jour s'appelle DeepSeek-v4.1-Flash-1214 et a fait 1889 points sur Hacker News.\n\nUn autre article du même média compare Muse Ember 1.1 de Meta à Claude Haiku 5.5. Il explique que Muse Ember n'est pas plus intelligent, mais plus patient, et que son titre parle d'une précision supérieure pour un cinquième du coût.",
+      "url": "https://thenewstack.io/deepseek-flash-parallel-calls/",
+      "points": ["DeepSeek Flash mis à jour", "Battu : GPT-6.2 Sol, Opus 5.5 (code)", "Muse Ember 1.1 contre Haiku 5.5"],
+      "say": "DeepSeek met à jour son modèle Flash, et The New Stack le voit devant GPT-6.2 Sol et Claude Opus 5.5 sur un benchmark de code. Le même média compare aussi Muse Ember 1.1 de Meta à Claude Haiku 5.5."
+    },
+    {
+      "title": "Agents de code : Microsoft publie un agent en Bash seul, OpenCode vise les réécritures inutiles",
+      "theme": "Modèles et agents",
+      "text": "Microsoft a publié en open source un agent qui n'utilise que Bash. D'après le titre de The New Stack, il dépasse Claude Code et Codex. L'article pose la question de savoir qui doit décider de la manière d'aborder une tâche : ceux qui ont construit le harnais ou le modèle lui-même. Les harnais courants sont devenus lourds, dit la citation du titre.\n\nUn deuxième article porte sur OpenCode. Face à un bogue tenace, un agent de code peut réécrire plusieurs fois le même assistant JavaScript. OpenCode veut éviter cela, et l'adresse de l'article évoque un REPL JavaScript persistant.",
+      "url": "https://thenewstack.io/microsoft-freehand-agent-harness/",
+      "points": ["Agent Bash seul, open source", "Qui décide : harnais ou modèle ?", "OpenCode contre le code réécrit"],
+      "say": "Microsoft publie un agent de code qui n'utilise que Bash et qui, selon The New Stack, dépasse Claude Code et Codex. De son côté, OpenCode veut éviter que l'agent réécrive plusieurs fois le même code."
+    },
+    {
+      "title": "AI Hulud : un ver qui cible les agents de code plutôt que les paquets npm",
+      "theme": "Sécurité",
+      "text": "Les chercheurs d'AIR Research Lab ont publié la semaine dernière leur analyse d'AI Hulud, une variante du ver Shai-Hulud. Elle ne passe plus par les paquets npm. Elle vise maintenant les agents de code.\n\nAvec des jetons GitHub volés, l'opérateur commite dans les dépôts de ses victimes un voleur d'identifiants d'environ 7 Mo. Le titre de Korben parle d'un ver qui attend votre prochain git pull. Le résumé du flux s'arrête là, et la page n'a pas pu être lue.",
+      "url": "https://korben.info/ai-hulud-ver-agents-ia-depots.html",
+      "points": ["Variante du ver Shai-Hulud", "Jetons GitHub volés", "Voleur d'identifiants de 7 Mo"],
+      "say": "AI Hulud est une variante du ver Shai-Hulud qui vise les agents de code. Avec des jetons GitHub volés, il commite un voleur d'identifiants d'environ 7 mégaoctets dans les dépôts de ses victimes."
+    },
+    {
+      "title": "Cloudflare ouvre Programmable Flow Protection : filtrer son trafic UDP avec du code C",
+      "theme": "Infra",
+      "text": "Programmable Flow Protection est disponible pour les clients de Magic Transit. Le client écrit une fonction en C qui reçoit chaque paquet UDP entrant vers ses préfixes protégés et renvoie un verdict : laisser passer ou rejeter. Cloudflare la compile en eBPF et l'exécute sur le serveur qui reçoit le paquet, après ses protections DDoS existantes.\n\nAvant l'envoi, un vérificateur open source nommé pfp-verifier contrôle que les accès mémoire sont sûrs, que les boucles se terminent et que chaque chemin renvoie un verdict. Si le programme ne peut pas s'exécuter, le paquet passe. Un mode surveillance enregistre les verdicts sans rien rejeter. Cloudflare indique que 96 % des exécutions durent moins de 32 microsecondes.\n\nCôté données, un billet de depesz signale qu'EXPLAIN (IO) a été ajouté à PostgreSQL 19, avec le support de BitmapHeapScan. Il affiche la distance de préchargement et les requêtes d'entrée-sortie.",
+      "url": "https://blog.cloudflare.com/programmable-flow-protection-ga/",
+      "points": ["Fonction C compilée en eBPF", "Échec ouvert : le paquet passe", "Mode surveillance sans rejet"],
+      "say": "Cloudflare propose aux clients Magic Transit de filtrer leur trafic UDP avec une fonction en C compilée en eBPF. Un mode surveillance permet de tester sans rien bloquer.",
+      "schema": {
+        "title": "Le chemin d'un paquet UDP",
+        "mermaid": "flowchart TD\n  A[Paquet UDP entrant] --> B[Protections DDoS existantes]\n  B --> C{Source autorisée ?}\n  C -->|Oui| P[Passe]\n  C -->|Non| D{Source bloquée ?}\n  D -->|Oui| X[Rejeté]\n  D -->|Non| E[Programme C du client]\n  E --> F[Passe ou rejeté]"
+      }
+    },
+    {
+      "title": "French Tech : Black Forest Labs rachète Mimic Robotics, Rockfi sert les conseillers privés",
+      "theme": "French Tech",
+      "text": "Black Forest Labs rachète la start-up zurichoise Mimic Robotics, d'après FrenchWeb. Chez Audi, les robots de Mimic ont été mis à l'épreuve sur la manipulation de pièces souples, difficile à automatiser quand les variantes se multiplient. L'article complet est en accès réservé, donc seul le début est connu.\n\nFrenchWeb publie aussi le portrait de Rockfi, une fintech. En trois ans, ses fondateurs ont convaincu 60 conseillers de les rejoindre et des compagnies d'assurance de revoir leurs contrats. Pierre Marin raconte comment d'anciens banquiers privés ont conçu avec des ingénieurs le logiciel qu'ils utilisent chaque jour.",
+      "url": "https://www.frenchweb.fr/d-audi-a-flux-pourquoi-black-forest-labs-rachete-mimic-robotics/900000116",
+      "points": ["Black Forest Labs rachète Mimic", "Robots testés chez Audi", "Rockfi : 60 conseillers en trois ans"],
+      "say": "Black Forest Labs rachète Mimic Robotics, dont les robots ont été testés chez Audi. FrenchWeb présente aussi Rockfi, une fintech conçue par d'anciens banquiers privés avec des ingénieurs."
+    }
+  ],
+  "items": [
+    { "title": "v2.1.347", "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.347", "why": "Vérifiez CLAUDE_CONFIG_DIR et vos règles Bash avec xargs avant de mettre à jour." },
+    { "title": "OpenAI's Skydive offers high-speed voice-controlled computer use", "url": "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/", "why": "Le pilotage de l'ordinateur à la voix arrive, avec un plafond d'heures selon l'abonnement." },
+    { "title": "DeepSeek's cheapest AI model just beat GPT-6.2 Sol and Claude Opus 5.5 on a coding benchmark", "url": "https://thenewstack.io/deepseek-flash-parallel-calls/", "why": "Une option moins chère à tester pour vos agents de code, sans modifier votre intégration." },
+    { "title": "Muse Ember 1.1 vs. Claude Haiku 5.5: More accurate at a fifth of the cost", "url": "https://thenewstack.io/muse-ember-claude-haiku/", "why": "Une comparaison de coût et de précision avec un modèle que vous utilisez peut-être déjà." },
+    { "title": "Microsoft open-sourced a Bash-only agent that outscores Claude Code and Codex", "url": "https://thenewstack.io/microsoft-freehand-agent-harness/", "why": "Un point de comparaison pour réfléchir à la complexité d'un harnais d'agent." },
+    { "title": "OpenCode wants to stop AI coding agents from rewriting the same code over and over", "url": "https://thenewstack.io/opencode-persistent-javascript-repl/", "why": "Une piste contre le code réécrit en boucle par les agents." },
+    { "title": "AI Hulud - Le ver qui attend votre prochain git pull", "url": "https://korben.info/ai-hulud-ver-agents-ia-depots.html", "why": "Un rappel de protéger vos jetons GitHub quand vous utilisez des agents de code." },
+    { "title": "Programmable Flow Protection is now generally available", "url": "https://blog.cloudflare.com/programmable-flow-protection-ga/", "why": "Utile si vous protégez un service UDP sur mesure derrière Magic Transit." },
+    { "title": "Missed in PostgreSQL 19 : Add EXPLAIN (IO)", "url": "https://postgr.es/p/9Hv", "why": "Un nouvel outil pour lire le préchargement et les entrées-sorties dans vos plans de requête." },
+    { "title": "D'AUDI à FLUX, pourquoi BLACK FOREST LABS rachète MIMIC ROBOTICS", "url": "https://www.frenchweb.fr/d-audi-a-flux-pourquoi-black-forest-labs-rachete-mimic-robotics/900000116", "why": "Un laboratoire d'images génératives s'étend vers la robotique." },
+    { "title": "ROCKFI, une fintech née des deux côtés du bureau du banquier privé", "url": "https://www.frenchweb.fr/rockfi-une-fintech-nee-des-deux-cotes-du-bureau-du-banquier-prive/900000115", "why": "Un exemple de produit conçu avec ses futurs utilisateurs dès le départ." }
+  ]
+}
