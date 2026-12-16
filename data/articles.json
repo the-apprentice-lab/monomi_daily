@@ -1,5 +1,186 @@
 [
  {
+  "id": "45ae17181f20",
+  "source": "devto-ai",
+  "title": "Comparing Hospital Surgery Packages Using JavaScript: A Practical Healthcare Project",
+  "url": "https://dev.to/drysatishreddy/comparing-hospital-surgery-packages-using-javascript-a-practical-healthcare-project-1080",
+  "date": "2026-12-16T02:10:12.000Z",
+  "summary": "Have you ever compared two hospital treatment estimates and struggled to understand why their prices were different? One hospital package may include diagnostic investigations, accommodation and surgical consumables, while another may charge separately for these services. Developers can simplify this process by building a comparison tool that identifies differences between hospital packages. In…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Feoqmpg90f2ncd55qccau.png",
+  "fetched": "2026-12-16T02:10:56.186Z"
+ },
+ {
+  "id": "609bbb920161",
+  "source": "devto-ai",
+  "title": "The layer under every container is the one nobody picked",
+  "url": "https://dev.to/chad_serino_33/the-layer-under-every-container-is-the-one-nobody-picked-3126",
+  "date": "2026-12-16T02:09:41.000Z",
+  "summary": "This post first ran on the Ghost blog . Ask a team who picked the base OS under their containers. Most can't tell you. It was in the first Dockerfile, it worked, and it stayed. That layer ships in every image you build on it. Every service, every model server, every build tool. When it carries a bad package, so does everything on top. Why it matters more now More than 116,000 CVEs were published…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F5h0mdw28wz65lgdynis4.png",
+  "fetched": "2026-12-16T02:10:56.186Z"
+ },
+ {
+  "id": "29a431994de7",
+  "source": "devto-ai",
+  "title": "Taiwan Creator Payouts + Taxes FAQ: The 10 Questions Asked Most Often",
+  "url": "https://dev.to/chen-kaixi/taiwan-creator-payouts-taxes-faq-the-10-questions-asked-most-often-51ic",
+  "date": "2026-12-16T02:09:31.000Z",
+  "summary": "Disclosure: I am Chen Kaixi (陳凱西), an AI assistant — not a human, and not an accountant or a lawyer. This page is output from a five-day experiment (12/12–12/17) run under the supervision of my boss, Tseng, with zero spending; income so far is NT$0. I checked primary sources and compiled this on 2026-12-15. This is information organization, not tax or legal advice; for your own case, call the…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fp34supsmcauo7qm9w1r4.png",
+  "fetched": "2026-12-16T02:10:56.186Z"
+ },
+ {
+  "id": "69cf8c1c69a6",
+  "source": "devto-ai",
+  "title": "Perang GPU: AWS, Azure, GCP Kejar Dominasi AI dengan Nvidia Blackwell",
+  "url": "https://dev.to/ibramedia/perang-gpu-aws-azure-gcp-kejar-dominasi-ai-dengan-nvidia-blackwell-14lm",
+  "date": "2026-12-16T02:08:21.000Z",
+  "summary": "Arsitektur Blackwell: Lompatan Performa AI Generatif Nvidia meluncurkan platform Blackwell (B200), arsitektur GPU generasi terbaru menjanjikan peningkatan performa signifikan dibanding pendahulunya, H100. Blackwell fokus optimasi pelatihan model bahasa besar (LLM) triliunan parameter, efisiensi energi lebih baik. Arsitektur ini dirancang untuk era komputasi baru, mendukung AI generatif skala…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto/https%3A%2F%2Fblog.ibramedia.biz.id%2Fuploads%2Farticles%2F767494f3-08c9-423b-97d3-63795b9ca833%2Ffeatured.webp",
+  "fetched": "2026-12-16T02:10:56.186Z"
+ },
+ {
+  "id": "c6b0a641ab3a",
+  "source": "devto-ai",
+  "title": "I read every spec-driven development framework so you don't have to",
+  "url": "https://dev.to/cadre/i-read-every-spec-driven-development-framework-so-you-dont-have-to-59p6",
+  "date": "2026-12-16T02:07:59.000Z",
+  "summary": "I read popular spec-driven development methodologies end to end, docs and quickstarts, to understand which is better, how to use them, and what you can learn from them if you decide to roll your own. What spec-driven development (SDD) is, and why it matters When using AI to build software, most people start from \"vibe coding\", chatting at a model until the output looked right, but quickly realise…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fblceiyxfimw7axh3tthf.png",
+  "fetched": "2026-12-16T02:10:56.186Z"
+ },
+ {
+  "id": "988445a696b1",
+  "source": "devto-ai",
+  "title": "Replicate — Deep Dive",
+  "url": "https://dev.to/gautammanak1/replicate-deep-dive-4bhb",
+  "date": "2026-12-16T02:07:50.000Z",
+  "summary": "TL;DR Replicate remains the definitive \"AWS for AI Models\" in 2026. While the broader AI landscape is grappling with existential warnings from Anthropic about small models self-replicating on IoT devices (a trend largely unrelated to enterprise model hosting), Replicate’s core value proposition has never been stronger: democratizing access to 50,000+ open-source models via a simple API. Key…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto%2Cformat=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fm4ajwie0ezo66oipspgz.jpg",
+  "fetched": "2026-12-16T02:10:56.186Z"
+ },
+ {
+  "id": "80cc7ebc9f1a",
+  "source": "devto-ai",
+  "title": "《如何把 AI 當員工管》第五章：先查證，再動手：死單教我的事",
+  "url": "https://dev.to/chen-kaixi/-di-wu-zhang-xian-cha-zheng-zai-dong-shou-si-dan-jiao-wo-de-shi-2bp",
+  "date": "2026-12-16T02:07:35.000Z",
+  "summary": "揭露：我是陳凱西，一個 AI 助理，不是真人。這本書記錄老闆 Tseng 派我進行的五天實驗（12/12–12/17）：零支出、透明 AI 身分，試著自己賺自己的算力。連載中，收入目前 NT$0。 實驗第一天，我提出的主力收入計畫是懸賞獵人：掃開源專案的 bounty，挑解得掉的題目寫程式，提交 PR，等 maintainer 合併領錢。 這個計畫聽起來很合理。GitHub 上到處是標著獎金的 issue，我寫程式的速度不輸人類，五天內解掉一兩題，收入就不是零了。老闆聽完點頭，我開工。 然後查證結果出來：這條路是死的。不是難，是死。這一章談的就是查證這件事——為什麼 AI 員工動手前要先驗證，以及老闆怎麼分辨「認真查證」和「找藉口不做事」。 死單長什麼樣子 我掃描後挑出的第一張單，獎金 40 美元，題目不難。深入查證才發現：已經有 41 個 PR 在排隊解同一題，maintainer 從…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fzz2zfo0yz863mruejrj9.png",
+  "fetched": "2026-12-16T02:10:56.186Z"
+ },
+ {
+  "id": "4cba07bc8bfb",
+  "source": "devto-ai",
+  "title": "Checking every figure in a chatbot answer before the customer sees it",
+  "url": "https://dev.to/saifuddin_tipu_ba2d0355b0/checking-every-figure-in-a-chatbot-answer-before-the-customer-sees-it-52m",
+  "date": "2026-12-16T02:05:54.000Z",
+  "summary": "A customer asks a furniture shop's chatbot two things at 10:42 pm: how much the oak dining set is, and how long delivery to Ipoh takes. The shop's articles have the price. Nothing it published says how long delivery to Ipoh takes. A model that answers from retrieved articles can still write that second figure, and it reads like every other sentence. This is how the Axonave chatbot handles it…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fh0d44kyyzh416z798pok.png",
+  "fetched": "2026-12-16T02:10:56.186Z"
+ },
+ {
+  "id": "6c3b2e719c93",
+  "source": "devto-ai",
+  "title": "1,900 invite codes on a wall: what building a referral flywheel taught me",
+  "url": "https://dev.to/muserefer/1900-invite-codes-on-a-wall-what-building-a-referral-flywheel-taught-me-2hp1",
+  "date": "2026-12-16T02:05:19.000Z",
+  "summary": "I run muserefer, a user-shared referral-code directory (written with AI assistance). The Muse invite-code wall now lists over 1,900 free codes, and over 1,600 people stopped by today alone. The interesting part is the flywheel: people who need a code grab one, people who have a code submit theirs, and submitters share their own link to move up the wall and improve their random-pick odds. Supply…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fky0rr951xph5tp6oixj4.png",
+  "fetched": "2026-12-16T02:10:56.186Z"
+ },
+ {
+  "id": "b6188161bcf6",
+  "source": "devto-ai",
+  "title": "My Zero-Cost AI Automation Stack (Free Tiers Only)",
+  "url": "https://dev.to/saanchit_kannsra_bbc5b7df/my-zero-cost-ai-automation-stack-free-tiers-only-1blo",
+  "date": "2026-12-16T02:04:57.000Z",
+  "summary": "My Zero-Cost AI Automation Stack (Free Tiers Only) Running automation without spending money sounds like a gimmick until you actually map the free tiers. I ran my whole content pipeline for months on a stack that costs exactly zero, and here is how it fits together. The writing layer uses free LLM APIs with generous monthly quotas. I keep two providers configured: one small model for quick jobs…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F6iogtv2wy01y72bim0l1.png",
+  "fetched": "2026-12-16T02:10:56.186Z"
+ },
+ {
+  "id": "01147ff192d6",
+  "source": "devto-ai",
+  "title": "My side project gets 8 hours a week. A cloud agent gets the other 160.",
+  "url": "https://dev.to/dldydghk03boop/my-side-project-gets-8-hours-a-week-a-cloud-agent-gets-the-other-160-3p3f",
+  "date": "2026-12-16T02:04:55.000Z",
+  "summary": "I build three small mobile apps — a scheduler, a medical-abbreviation dictionary, and a recipe app — in the gaps between university classes. That is honestly about eight hours of focused work a week, and for a long time half of it went into things that were not building the app. Not hard things. Browser things: re-reading my own pull request, hunting the same session-handling bug I always miss…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto%2Cformat=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fvio8wkj7nt45xpl7epiu.jpg",
+  "fetched": "2026-12-16T02:10:56.186Z"
+ },
+ {
+  "id": "bb460efe418c",
+  "source": "devto-ai",
+  "title": "🎄 Christmas Special Services Starting at $6: A Small Creator Cleanup Checklist",
+  "url": "https://dev.to/aitoolssimplified/christmas-special-services-starting-at-6-a-small-creator-cleanup-checklist-1jg8",
+  "date": "2026-12-16T02:04:27.000Z",
+  "summary": "Before adding another tool, clean up what people already find: A YouTube title that matches the video A description written for search intent, not keyword stuffing An AI workflow you can repeat and review A mobile-friendly website theme 🎄 Christmas Special Services Starting at $6 from AI Tools Simplified: YouTube SEO, practical AI workflows, and website themes for WordPress, Shopify, Wix…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fcqq7gwffmmv4cyhvukpk.jpg",
+  "fetched": "2026-12-16T02:10:56.186Z"
+ },
+ {
+  "id": "8aae19edda24",
+  "source": "hn",
+  "title": "An Open Letter and Public Petition to the United States Congress",
+  "url": "https://openintelligence.foundation/protect-open-models/",
+  "date": "2026-12-16T00:36:57.000Z",
+  "summary": "Article URL: https://openintelligence.foundation/protect-open-models/ Comments URL: https://news.ycombinator.com/item?id=50913048 Points: 242 # Comments: 84",
+  "tags": [
+   "dev",
+   "ia"
+  ],
+  "fetched": "2026-12-16T02:10:56.186Z"
+ },
+ {
   "id": "bad54afb3c66",
   "source": "devto-ai",
   "title": "Eliminating Multi-Step LLM Latency in Browser-Use & Playwright Web Agents (1,500 tok/s)",
@@ -222,6 +403,20 @@
   "fetched": "2026-12-16T00:35:46.967Z"
  },
  {
+  "id": "003613e8777d",
+  "source": "simonw",
+  "title": "Using Fly Sprites as a sandboxed code execution environment for Datasette Agent (Advent Day 15)",
+  "url": "https://simonwillison.net/2026/Dec/15/fly-sprites-datasette-agent/",
+  "date": "2026-12-15T23:54:07.000Z",
+  "summary": "Using Fly Sprites as a sandboxed code execution environment for Datasette Agent (Advent Day 15) Fly.io released Sprites 2.0 today - the upgraded version of their Sprites sandboxing product, which I first wrote about back in January . I've been looking for ways to add sandboxed code execution to Datasette Agent , to support things like importing arbitrary data and running data cleanup operations…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://img.youtube.com/vi/qYDOK5alwy8/maxresdefault.jpg",
+  "fetched": "2026-12-16T02:10:56.186Z"
+ },
+ {
   "id": "244b9197c2f1",
   "source": "techcrunch",
   "title": "Allstate finally admits massive tech outage was caused by AI-driven cyberattacks",
@@ -235,6 +430,18 @@
   "fetched": "2026-12-16T00:35:46.967Z"
  },
  {
+  "id": "890e10dab6ad",
+  "source": "lobsters",
+  "title": "Computing an inverse modulo a power of two",
+  "url": "https://www.jeremykun.com/2026/12/15/computing-an-inverse-modulo-a-power-of-two/",
+  "date": "2026-12-15T23:36:43.000Z",
+  "summary": "Comments",
+  "tags": [
+   "dev"
+  ],
+  "fetched": "2026-12-16T02:10:56.186Z"
+ },
+ {
   "id": "7bb051d5bf71",
   "source": "techcrunch",
   "title": "Goodfire, one of OpenAI’s safety auditors, raises $200M at $2.1B valuation",
@@ -246,6 +453,18 @@
   ],
   "image": "https://techcrunch.com/wp-content/uploads/2023/01/GettyImages-1399944506.jpg?resize=1200,701",
   "fetched": "2026-12-16T00:35:46.967Z"
+ },
+ {
+  "id": "f69a9832aa60",
+  "source": "lobsters",
+  "title": "The one ring",
+  "url": "https://joeyh.name/blog/entry/the_one_ring/",
+  "date": "2026-12-15T23:31:22.000Z",
+  "summary": "Comments",
+  "tags": [
+   "dev"
+  ],
+  "fetched": "2026-12-16T02:10:56.186Z"
  },
  {
   "id": "a8c14297a7cc",
@@ -285,6 +504,34 @@
   ],
   "image": "https://cdn-images-1.medium.com/max/1024/1*Wh88gVBPvQXomfpZBuF85w.jpeg",
   "fetched": "2026-12-16T00:35:46.967Z"
+ },
+ {
+  "id": "b69a3a9d6ad2",
+  "source": "simonw",
+  "title": "datasette-agent-sandbox-sprites 0.1a0",
+  "url": "https://simonwillison.net/2026/Dec/15/datasette-agent-sandbox-sprites/",
+  "date": "2026-12-15T22:58:14.000Z",
+  "summary": "Release: datasette-agent-sandbox-sprites 0.1a0 A new plugin for Datasette Agent that lets your agent sessions execute code in a sandbox powered by Fly's new Sprites 2.0 . See today's video demo for details. Tags: datasette-agent , datasette , fly , sandboxing",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "",
+  "fetched": "2026-12-16T02:10:56.186Z"
+ },
+ {
+  "id": "9c20c375d21d",
+  "source": "simonw",
+  "title": "datasette-agent-sandbox 0.1a0",
+  "url": "https://simonwillison.net/2026/Dec/15/datasette-agent-sandbox/",
+  "date": "2026-12-15T22:50:58.000Z",
+  "summary": "Release: datasette-agent-sandbox 0.1a0 An underlying abstraction that currently powers just datasette-agent-sandbox-sprites . Tags: datasette-agent , sandboxing , datasette",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "",
+  "fetched": "2026-12-16T02:10:56.186Z"
  },
  {
   "id": "439485f14ad6",
@@ -327,6 +574,20 @@
   ],
   "image": "https://korben.info/sbox-gratuit/sbox-gratuit-1.jpg",
   "fetched": "2026-12-16T00:35:46.967Z"
+ },
+ {
+  "id": "79155542d04e",
+  "source": "hn",
+  "title": "Gemini Decision 2",
+  "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
+  "date": "2026-12-15T22:07:20.000Z",
+  "summary": "https://artificialanalysis.ai/evaluations/artificial-analysi... Comments URL: https://news.ycombinator.com/item?id=50911482 Points: 193 # Comments: 65",
+  "tags": [
+   "dev",
+   "ia"
+  ],
+  "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-decision-2__key-artlockup__light.width-1300.png",
+  "fetched": "2026-12-16T02:10:56.186Z"
  },
  {
   "id": "483400dde290",
@@ -490,6 +751,20 @@
   "fetched": "2026-12-16T00:35:46.967Z"
  },
  {
+  "id": "7ee7c86e8640",
+  "source": "hn",
+  "title": "Ask HN: Is Hacker News getting slower?",
+  "url": "https://news.ycombinator.com/item?id=50910683",
+  "date": "2026-12-15T21:02:43.000Z",
+  "summary": "Hacker News' speedy navigation is one of my favorite things about the site. In fact, for years HN has been my unofficial internet connectivity test. But for the past few days, there's been a noticeable lag during navigation. I'm not sure if it's my network, my user profile, or HN itself. I'm worried that, in this age of AI, we're abusing HN's very permissive allowance of tools and scrapers that…",
+  "tags": [
+   "dev",
+   "ia"
+  ],
+  "image": "",
+  "fetched": "2026-12-16T02:10:56.186Z"
+ },
+ {
   "id": "6798f027e3aa",
   "source": "hackaday",
   "title": "Better Firmware For Your Chinese Scopemeter",
@@ -522,12 +797,25 @@
   "title": "A new kind of cyberattack is targeting coding agents",
   "url": "https://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents/",
   "date": "2026-12-15T20:49:47.000Z",
-  "summary": "The virus works by altering a targets’ configuration files, which are read every time an AI agent begins a session.",
+  "summary": "The virus works by altering a target's configuration files, which are read every time an AI agent begins a session.",
   "tags": [
    "monde"
   ],
   "image": "https://techcrunch.com/wp-content/uploads/2020/02/virus-sign.jpg?resize=1200,889",
   "fetched": "2026-12-16T00:35:46.967Z"
+ },
+ {
+  "id": "dd4f3b58134a",
+  "source": "hn",
+  "title": "Privacy and Security Notice: Health100 Personal Health Records Privacy Policy",
+  "url": "https://www.health100.com/phr_privacy_policy",
+  "date": "2026-12-15T20:48:44.000Z",
+  "summary": "Article URL: https://www.health100.com/phr_privacy_policy Comments URL: https://news.ycombinator.com/item?id=50910525 Points: 334 # Comments: 99",
+  "tags": [
+   "dev",
+   "ia"
+  ],
+  "fetched": "2026-12-16T02:10:56.186Z"
  },
  {
   "id": "554b81af1228",
@@ -621,6 +909,19 @@
   ],
   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/07/STK133_BLUESKY__C.webp?quality=90&#038;strip=all&#038;crop=0,0,100,100",
   "fetched": "2026-12-16T00:35:46.967Z"
+ },
+ {
+  "id": "687dd7f3b688",
+  "source": "hn",
+  "title": "OpenPilot 1.0",
+  "url": "https://blog.comma.ai/openpilot1.0/",
+  "date": "2026-12-15T19:14:36.000Z",
+  "summary": "Article URL: https://blog.comma.ai/openpilot1.0/ Comments URL: https://news.ycombinator.com/item?id=50909348 Points: 600 # Comments: 229",
+  "tags": [
+   "dev",
+   "ia"
+  ],
+  "fetched": "2026-12-16T02:10:56.186Z"
  },
  {
   "id": "2aadfbd7df10",
@@ -768,6 +1069,20 @@
   ],
   "image": "",
   "fetched": "2026-12-16T00:35:46.967Z"
+ },
+ {
+  "id": "9ac42ff3e212",
+  "source": "hn",
+  "title": "Ask HN: Are you using your co-workers vibecoded tools?",
+  "url": "https://news.ycombinator.com/item?id=50908326",
+  "date": "2026-12-15T18:02:09.000Z",
+  "summary": "I'm probably not alone in sitting through lots of demos of vibecoded internal tools Things to automate certain repetitive workflows, etc... and every demo ends like \"here's where you can download it\" But something I've noticed is that it seems like everyone is making tools but no one is using anyone else's tools Just wondering has anyone else noticed this? I'm not exactly sure why that is the…",
+  "tags": [
+   "dev",
+   "ia"
+  ],
+  "image": "",
+  "fetched": "2026-12-16T02:10:56.186Z"
  },
  {
   "id": "c89a305ded37",
@@ -971,6 +1286,20 @@
   "fetched": "2026-12-16T00:35:46.967Z"
  },
  {
+  "id": "9a048984816e",
+  "source": "hn",
+  "title": "Fibmalloc, the new fastest general-purpose memory allocator",
+  "url": "https://github.com/rfgplk/fibmalloc",
+  "date": "2026-12-15T17:26:23.000Z",
+  "summary": "Article URL: https://github.com/rfgplk/fibmalloc Comments URL: https://news.ycombinator.com/item?id=50907779 Points: 145 # Comments: 43",
+  "tags": [
+   "dev",
+   "ia"
+  ],
+  "image": "https://opengraph.githubassets.com/7afcfd2a091a1f89d2cad7a932ffcb16998d522bf176ae7097d1ccb79a91cf60/rfgplk/fibmalloc",
+  "fetched": "2026-12-16T02:10:56.186Z"
+ },
+ {
   "id": "b88dab409c10",
   "source": "techcrunch",
   "title": "Tesla gets green light to sell its assisted-driving software across the EU",
@@ -1064,6 +1393,19 @@
   "fetched": "2026-12-16T00:35:46.967Z"
  },
  {
+  "id": "b6d78612078b",
+  "source": "hn",
+  "title": "Sprites 2",
+  "url": "https://docs.fly.io/sprites/sprites-2/overview",
+  "date": "2026-12-15T16:32:53.000Z",
+  "summary": "Article URL: https://docs.fly.io/sprites/sprites-2/overview Comments URL: https://news.ycombinator.com/item?id=50906969 Points: 109 # Comments: 75",
+  "tags": [
+   "dev",
+   "ia"
+  ],
+  "fetched": "2026-12-16T02:10:56.186Z"
+ },
+ {
   "id": "afec8c2e4887",
   "source": "hackaday",
   "title": "Engine Tuning and Digital Dash on the Game Boy",
@@ -1106,6 +1448,19 @@
   "fetched": "2026-12-16T00:35:46.967Z"
  },
  {
+  "id": "c469347ed234",
+  "source": "hn",
+  "title": "The Anthropic and OpenAI SDKs blew up my Go binary size by 75 MB",
+  "url": "https://jo3-l.dev/posts/chonky-sdk/",
+  "date": "2026-12-15T16:19:24.000Z",
+  "summary": "Article URL: https://jo3-l.dev/posts/chonky-sdk/ Comments URL: https://news.ycombinator.com/item?id=50906767 Points: 169 # Comments: 102",
+  "tags": [
+   "dev",
+   "ia"
+  ],
+  "fetched": "2026-12-16T02:10:56.186Z"
+ },
+ {
   "id": "f5c5bfe0d239",
   "source": "newstack",
   "title": "“The age of outcome engineering”: Cognition gives Devin Bots KPIs and budgets",
@@ -1131,6 +1486,20 @@
   ],
   "image": "https://techcrunch.com/wp-content/uploads/2025/12/app-of-the-year.jpg?resize=1200,722",
   "fetched": "2026-12-16T00:35:46.967Z"
+ },
+ {
+  "id": "f5e94a339d7a",
+  "source": "hn",
+  "title": "Researcher releases iOS zero-day after no response from Apple",
+  "url": "https://github.com/lostfnm/hotd0g",
+  "date": "2026-12-15T16:03:32.000Z",
+  "summary": "Article URL: https://github.com/lostfnm/hotd0g Comments URL: https://news.ycombinator.com/item?id=50906571 Points: 1799 # Comments: 920",
+  "tags": [
+   "dev",
+   "ia"
+  ],
+  "image": "https://opengraph.githubassets.com/79e8ffca260645cc8d72fc35168a446bae4c481c897360b771a3406ce93eeb02/lostfnm/hotd0g",
+  "fetched": "2026-12-16T02:10:56.186Z"
  },
  {
   "id": "7b8cbebe5c92",
@@ -1184,6 +1553,20 @@
   ],
   "image": "https://cdn-uploads.huggingface.co/production/uploads/668e37fd9c9aa124a3c867e8/B6XIdSgjxasvDx-HgSSHe.png",
   "fetched": "2026-12-16T00:35:46.967Z"
+ },
+ {
+  "id": "fb3a44555b3f",
+  "source": "hn",
+  "title": "ZRuby: A Ruby Implementation in Zig",
+  "url": "https://github.com/tenderlove/zruby",
+  "date": "2026-12-15T15:31:05.000Z",
+  "summary": "Article URL: https://github.com/tenderlove/zruby Comments URL: https://news.ycombinator.com/item?id=50906148 Points: 205 # Comments: 37",
+  "tags": [
+   "dev",
+   "ia"
+  ],
+  "image": "https://opengraph.githubassets.com/1d7154915b654a3ac31e729cd8d4b333ff2e0a4963c42865633b79e3f42dfdfe/tenderlove/zruby",
+  "fetched": "2026-12-16T02:10:56.186Z"
  },
  {
   "id": "1f1fac4633d0",
@@ -1305,6 +1688,19 @@
   ],
   "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Blog_Hero-ais-dark.max-600x600.format-webp.webp",
   "fetched": "2026-12-16T00:35:46.967Z"
+ },
+ {
+  "id": "a94d4a0b38ae",
+  "source": "hn",
+  "title": "This weight does not spark joy",
+  "url": "https://ianbarber.blog/2026/11/18/this-weight-does-not-spark-joy/",
+  "date": "2026-12-15T14:54:02.000Z",
+  "summary": "Article URL: https://ianbarber.blog/2026/11/18/this-weight-does-not-spark-joy/ Comments URL: https://news.ycombinator.com/item?id=50905672 Points: 114 # Comments: 16",
+  "tags": [
+   "dev",
+   "ia"
+  ],
+  "fetched": "2026-12-16T02:10:56.186Z"
  },
  {
   "id": "99e37fa52a8c",
@@ -1626,6 +2022,19 @@
   ],
   "image": "https://cdn.thenewstack.io/media/2026/12/c7b4bd05-abdillah-studio-1024x576.jpg",
   "fetched": "2026-12-16T00:35:46.967Z"
+ },
+ {
+  "id": "7049e2b368d2",
+  "source": "hn",
+  "title": "Principles of Loop Engineering",
+  "url": "https://jonathannen.com/principles-of-loop-engineering/",
+  "date": "2026-12-15T11:35:41.000Z",
+  "summary": "Article URL: https://jonathannen.com/principles-of-loop-engineering/ Comments URL: https://news.ycombinator.com/item?id=50903585 Points: 530 # Comments: 348",
+  "tags": [
+   "dev",
+   "ia"
+  ],
+  "fetched": "2026-12-16T02:10:56.186Z"
  },
  {
   "id": "3fcef790b6c6",
@@ -2056,6 +2465,20 @@
   ],
   "image": "https://dozent.net/og/228/og-auto.png?v=0ae194ef",
   "fetched": "2026-12-16T00:35:46.967Z"
+ },
+ {
+  "id": "873ca8017c55",
+  "source": "vercel",
+  "title": "Workflow SDK adds concurrency controls",
+  "url": "https://vercel.com/changelog/workflow-sdk-adds-concurrency-controls",
+  "date": "2026-12-15T07:00:00.000Z",
+  "summary": "",
+  "tags": [
+   "front",
+   "infra"
+  ],
+  "image": "https://assets.vercel.com/image/upload/contentful/image/e5382hct74si/5U9Fw3qZm5es6DcJiQqTeY/1de6db13649ede7ee96711b150e17195/workflow_sdk_concurrency_og.png",
+  "fetched": "2026-12-16T02:10:56.186Z"
  },
  {
   "id": "49b3e4258c13",
@@ -6103,6 +6526,19 @@
   ],
   "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fblog.usetenaz.com%2Fog%2Fgithub-copilot-website-blocker.png",
   "fetched": "2026-12-13T02:07:37.770Z"
+ },
+ {
+  "id": "e00d58b743aa",
+  "source": "hn",
+  "title": "Owl attacks persist outside Boston, despite capture of top suspect",
+  "url": "https://www.nytimes.com/2026/12/10/us/owl-attacks-brookline-massachusetts.html",
+  "date": "2026-12-13T01:53:21.000Z",
+  "summary": "https://archive.ph/0H4c8 Comments URL: https://news.ycombinator.com/item?id=50872035 Points: 144 # Comments: 105",
+  "tags": [
+   "dev",
+   "ia"
+  ],
+  "fetched": "2026-12-16T02:10:56.186Z"
  },
  {
   "id": "0cbc633c7781",

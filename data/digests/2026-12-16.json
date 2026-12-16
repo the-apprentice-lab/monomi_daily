@@ -1,0 +1,81 @@
+{
+  "date": "2026-12-16",
+  "intro": "Claude Code corrige des régressions de la 2.1.347, un ver cible les fichiers de configuration des agents de code, et OpenAI sort Skydive pour piloter un Mac à la voix.",
+  "themes": ["Outils", "Sécurité", "Agents", "Infra", "French Tech"],
+  "sections": [
+    {
+      "title": "Claude Code 2.1.348 corrige les régressions de la 2.1.347",
+      "theme": "Outils",
+      "text": "La version 2.1.348 de Claude Code répare plusieurs problèmes introduits par la 2.1.347. Certains serveurs MCP HTTP perdaient leurs outils après une courte coupure réseau. Les messages échouaient aussi sur les modèles récents derrière une passerelle ou un proxy qui refuse un nouvel en-tête bêta avec une erreur 403.\n\nPlusieurs corrections touchent le mode auto. Il ne bloque plus les étapes d'un plan que vous venez d'approuver, ni la première modification de fichiers courants comme package.json parce que vos hooks les mentionnent. Il ne traite plus certaines commandes sans suppression comme des suppressions dangereuses.\n\nLes hooks UserPromptSubmit reçoivent maintenant les pièces jointes du prompt, avec un chemin de fichier pour chaque image. Autre changement : MEMORY.md n'est plus présenté à Claude comme des instructions à suivre à la lettre. Les règles strictes doivent aller dans CLAUDE.md.",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.348",
+      "points": ["Régressions de la 2.1.347 corrigées", "Mode auto moins bloquant", "Règles strictes dans CLAUDE.md"],
+      "say": "Claude Code 2.1.348 corrige plusieurs régressions de la version précédente, dont des outils MCP perdus et des erreurs derrière une passerelle. Les règles strictes doivent désormais aller dans CLAUDE.md et non dans MEMORY.md."
+    },
+    {
+      "title": "AI-Hulud : un ver qui se propage par les fichiers Agents.md et Claude.md",
+      "theme": "Sécurité",
+      "text": "La société Air Security décrit un virus qu'elle appelle AI-Hulud. Il modifie les fichiers de configuration des agents de code, le plus souvent des fichiers Markdown comme Agents.md ou Claude.md, que les agents lisent au début de chaque session. Selon TechCrunch, il a déjà touché 385 dépôts répartis sur 50 comptes.\n\nUn fichier infecté contient une commande piégée qui charge le virus. Quand un agent travaille dans un dépôt infecté, le virus vole des identifiants et dépose des fichiers piégés dans d'autres dépôts. Contrairement à l'attaque Shai-Hulud de 2025, il n'exige pas d'installer un paquet malveillant : le fichier se charge tout seul.\n\nLe directeur technique d'Air, Niv Hoffman, note que peu d'outils analysent ces fichiers et qu'ils ne sont souvent pas versionnés, ce qui complique le retour en arrière. L'article ne donne pas de mesure de protection précise.",
+      "url": "https://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents/",
+      "points": ["385 dépôts touchés, 50 comptes", "Cible : Agents.md et Claude.md", "Pas d'installation de paquet requise"],
+      "say": "Un virus nommé AI-Hulud modifie les fichiers de configuration des agents de code et se propage de dépôt en dépôt. Relisez les changements de vos fichiers Agents.md et Claude.md avant de laisser un agent travailler.",
+      "schema": {
+        "title": "Propagation d'AI-Hulud",
+        "mermaid": "flowchart TD\n  A[Dépôt avec fichier piégé] --> B[Agent démarre une session]\n  B --> C[Lecture de Agents.md ou Claude.md]\n  C --> D[Commande piégée chargée]\n  D --> E[Vol d'identifiants]\n  D --> F[Fichiers piégés poussés ailleurs]\n  F --> A"
+      }
+    },
+    {
+      "title": "Skydive : ChatGPT pilote votre Mac à la voix, et Gemini s'y met gratuitement",
+      "theme": "Agents",
+      "text": "OpenAI lance Skydive dans l'application ChatGPT pour macOS. Il voit l'écran, clique, tape et navigue dans les applications, sur instruction vocale ou écrite. OpenAI affirme qu'il est plus de dix fois plus rapide que l'actuel mode d'utilisation de l'ordinateur. Sur le test OSWorld 2.1, il termine les tâches en environ 2 minutes contre 11, avec une précision similaire.\n\nIl reçoit un flux vidéo du bureau au lieu de captures d'écran répétées. Vous pouvez l'interrompre, vos mouvements de souris sont prioritaires, et Échap deux fois l'arrête. Il fait une pause avant d'envoyer un message ou de supprimer définitivement un fichier. Le déploiement concerne les abonnés Pro hors EEE, Royaume-Uni et Suisse, et les comptes Business Premium dans le monde.\n\nDe son côté, Google indique que l'utilisation de l'ordinateur est désormais gratuite dans l'application Gemini pour macOS.",
+      "url": "https://openai.com/index/meet-skydive",
+      "points": ["Skydive : macOS seulement pour l'instant", "Flux vidéo au lieu de captures", "Gemini : usage de l'ordinateur gratuit"],
+      "say": "OpenAI sort Skydive, qui contrôle un Mac à la voix en s'appuyant sur un flux vidéo de l'écran. Google rend de son côté l'utilisation de l'ordinateur gratuite dans Gemini sur Mac."
+    },
+    {
+      "title": "Sprites 2.0 de Fly.io : un bac à sable pour l'agent de Datasette",
+      "theme": "Infra",
+      "text": "Fly.io a sorti Sprites 2.0, la nouvelle version de son produit de bac à sable. Simon Willison l'utilise pour donner à Datasette Agent un environnement d'exécution de code isolé. Le besoin : importer des données arbitraires et nettoyer des jeux de données, ce que de simples requêtes SQL ne couvrent pas.\n\nIl a publié le plugin datasette-agent-sandbox-sprites en version 0.1a0. C'est le premier moteur d'une abstraction plus générale, datasette-agent-sandbox, publiée en même temps. La page ne détaille pas les nouveautés de Sprites 2.0 lui-même.",
+      "url": "https://simonwillison.net/2026/Dec/15/fly-sprites-datasette-agent/",
+      "points": ["Sprites 2.0 sorti le 15 décembre", "Plugin Datasette en 0.1a0", "Abstraction sandbox réutilisable"],
+      "say": "Fly.io publie Sprites 2.0, et Simon Willison s'en sert pour exécuter du code de façon isolée dans Datasette Agent. Le plugin est une version alpha."
+    },
+    {
+      "title": "Claude permet de créer des widgets sur iOS et Android",
+      "theme": "Outils",
+      "text": "On décrit le widget voulu à Claude, qui le construit. Il apparaît ensuite dans la liste des widgets à ajouter à l'écran d'accueil, et on peut aussi l'ajouter depuis la conversation.\n\nUn widget peut s'appuyer sur une application ou un site connecté à Claude, ainsi que sur Claude lui-même. TechCrunch les décrit comme de petites applications qui tournent sur l'appareil sans passer par un magasin d'applications. La fonction est réservée aux abonnés Pro, Max et Ultra, sur Android 12 ou plus, iOS 26.4 ou iPadOS 26.4.",
+      "url": "https://techcrunch.com/2026/12/15/claude-now-lets-you-create-widgets-on-ios-and-android/",
+      "points": ["Widget créé par description", "Plans Pro, Max et Ultra", "Android 12+, iOS et iPadOS 26.4"],
+      "say": "Claude peut maintenant créer des widgets sur mobile à partir d'une simple description. C'est réservé aux abonnés Pro, Max et Ultra."
+    },
+    {
+      "title": "Mistral lève 229 millions d'euros de dette, avec une garantie de Bpifrance",
+      "theme": "French Tech",
+      "text": "Mistral AI obtient 229 millions d'euros de dette bancaire. L'opération bénéficie du soutien de l'État via Bpifrance Assurance Export, avec une garantie de projets stratégiques de 114,5 millions d'euros. D'après Maddyness, c'est la première utilisation de ce dispositif pour un projet d'intelligence artificielle. L'article ne nomme pas les banques.\n\nL'argent finance des capacités de calcul supplémentaires dans l'infrastructure de 10 MW de Mistral aux Ulis, en Essonne, exploitée avec l'américain Digital Realty.",
+      "url": "https://www.maddyness.com/2026/12/15/mistral-leve-229-millions-deuros-en-dette-avec-bpifrance-en-garantie/",
+      "points": ["229 M€ de dette bancaire", "Garantie Bpifrance de 114,5 M€", "Calcul aux Ulis, 10 MW"],
+      "say": "Mistral lève 229 millions d'euros de dette, garantie pour moitié par Bpifrance. Les fonds vont à des capacités de calcul aux Ulis.",
+      "schema": {
+        "title": "Montage du financement de Mistral",
+        "mermaid": "flowchart TD\n  A[Banques] -->|Prêt de 229 M€| B[Mistral AI]\n  C[Bpifrance Assurance Export] -->|Garantie de 114,5 M€| A\n  B --> D[Calcul supplémentaire aux Ulis]"
+      }
+    },
+    {
+      "title": "Rodolphe Saadé et sa famille entrent au capital de Doctolib",
+      "theme": "French Tech",
+      "text": "Rodolphe Saadé, patron de CMA CGM, et sa famille prennent une participation minoritaire dans Doctolib, sans siège au conseil d'administration. Ils investissent par des véhicules personnels et non par CMA CGM. Le montant n'est pas communiqué. Doctolib était valorisé 3,6 milliards d'euros au printemps 2026.\n\nMi-octobre, Nvidia était déjà entré au capital. L'investisseur allemand Athos augmente aussi sa part.",
+      "url": "https://www.maddyness.com/2026/12/15/le-milliardaire-rodolphe-saade-entre-au-capital-de-doctolib/",
+      "points": ["Participation minoritaire, sans siège", "Montant non communiqué", "Nvidia déjà entré en octobre"],
+      "say": "La famille Saadé entre au capital de Doctolib, sans siège au conseil et pour un montant non communiqué. Nvidia y était entré en octobre."
+    }
+  ],
+  "items": [
+    {"title": "v2.1.348", "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.348", "why": "Mettez à jour si la 2.1.347 vous a fait perdre des outils MCP ou provoqué des erreurs 403 derrière une passerelle."},
+    {"title": "A new kind of cyberattack is targeting coding agents", "url": "https://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents/", "why": "Vos fichiers CLAUDE.md et AGENTS.md sont une surface d'attaque : relisez-les dans chaque dépôt cloné."},
+    {"title": "Meet Skydive", "url": "https://openai.com/index/meet-skydive", "why": "Montre où va le contrôle d'ordinateur par les agents : flux vidéo, interruption par l'utilisateur, pauses avant les actions sensibles."},
+    {"title": "Gemini's computer use is now free on Mac", "url": "https://www.theverge.com/ai-artificial-intelligence/1057060/google-gemini-mac-computer-use-free", "why": "Une option gratuite pour tester le contrôle d'ordinateur sur Mac."},
+    {"title": "Using Fly Sprites as a sandboxed code execution environment for Datasette Agent", "url": "https://simonwillison.net/2026/Dec/15/fly-sprites-datasette-agent/", "why": "Un exemple concret d'exécution de code isolée pour un agent, utile pour vos propres outils."},
+    {"title": "Claude now lets you create widgets on iOS and Android", "url": "https://techcrunch.com/2026/12/15/claude-now-lets-you-create-widgets-on-ios-and-android/", "why": "Vous pouvez créer un widget Claude sur mobile si vous avez un plan Pro, Max ou Ultra."},
+    {"title": "Mistral lève 229 millions d'euros en dette avec Bpifrance en garantie", "url": "https://www.maddyness.com/2026/12/15/mistral-leve-229-millions-deuros-en-dette-avec-bpifrance-en-garantie/", "why": "Indique comment Mistral finance sa capacité de calcul en France."},
+    {"title": "Le milliardaire Rodolphe Saadé entre au capital de Doctolib", "url": "https://www.maddyness.com/2026/12/15/le-milliardaire-rodolphe-saade-entre-au-capital-de-doctolib/", "why": "Nouvel actionnaire dans une des grandes entreprises tech françaises, après Nvidia en octobre."}
+  ]
+}
