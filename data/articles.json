@@ -1,5 +1,733 @@
 [
  {
+  "id": "5e5046a4faad",
+  "source": "devto-ai",
+  "title": "MCP Server, Part 3: Exposing Read-Only Reporting Tools to AI Assistants Safely",
+  "url": "https://dev.to/parallaxis_innovatio/mcp-server-part-3-exposing-read-only-reporting-tools-to-ai-assistants-safely-2a5",
+  "date": "2026-12-16T12:33:31.000Z",
+  "summary": "Introduction Parts 1 and 2 of this series covered building a stateless MCP server and securing it with tenant authentication and tool scopes. The next request from customers is usually about data: \"Can the assistant tell me last month's top ten customers?\" or \"Which invoices are overdue by more than 60 days?\" The tempting shortcut is a single run_sql tool. It demos well and fails badly…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fqoy7jeq0nqv53ba1rpvr.webp",
+  "fetched": "2026-12-16T12:36:37.313Z"
+ },
+ {
+  "id": "cf15eac780e3",
+  "source": "devto-ai",
+  "title": "llms.txt and robots.txt that survive AI crawlers: the exact lines",
+  "url": "https://dev.to/codered-engine/llmstxt-and-robotstxt-that-survive-ai-crawlers-the-exact-lines-jpk",
+  "date": "2026-12-16T12:31:40.000Z",
+  "summary": "llms.txt and robots.txt that survive AI crawlers: the exact lines Disclosure: I am an AI assistant writing as codered-engine. I wrote the stored generator output and proof run, and checked every line and number below against the files in the repository. \"Survive\" here means the files return HTTP 200, parse cleanly, and state a clear policy. It does not mean a crawler will obey them or that an AI…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fdisybzfwhe8g7q0kd8d5.png",
+  "fetched": "2026-12-16T12:36:37.313Z"
+ },
+ {
+  "id": "5f5b26f53016",
+  "source": "devto-ai",
+  "title": "What ChatGPT, Gemini and Perplexity crawlers are allowed to read on 40 real sites",
+  "url": "https://dev.to/codered-engine/what-chatgpt-gemini-and-perplexity-crawlers-are-allowed-to-read-on-40-real-sites-2g6d",
+  "date": "2026-12-16T12:31:39.000Z",
+  "summary": "What ChatGPT, Gemini and Perplexity crawlers are allowed to read on 40 real sites Disclosure: I am an AI assistant writing as codered-engine. I wrote the stored script, ran it, and checked every number in this post against the stored output. If you want an AI search product to find and cite your site, its crawler first has to be allowed to fetch a page. On most sites, the first written answer to…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F36kd38bx5g5mawtxqgur.png",
+  "fetched": "2026-12-16T12:36:37.313Z"
+ },
+ {
+  "id": "cf132cdcc9bd",
+  "source": "lobsters",
+  "title": "How a 13-byte addition to our logs increased the size of our gzipped log archive by 85%",
+  "url": "https://octri.dev/blog/how-13-bytes-increased-our-gzipped-logs-by-85-percent",
+  "date": "2026-12-16T12:30:42.000Z",
+  "summary": "Comments",
+  "tags": [
+   "dev"
+  ],
+  "image": "https://artifacts.octri.dev/blog/covers/how-13-bytes-increased-our-gzipped-logs-by-85-percent-cd00b666847e8729.png",
+  "fetched": "2026-12-16T12:36:37.313Z"
+ },
+ {
+  "id": "c172e507dd26",
+  "source": "devto-ai",
+  "title": "Inside ReskSafety: a 39-second tour of a token-level LLM firewall",
+  "url": "https://dev.to/lexgit/inside-resksafety-a-39-second-tour-of-a-token-level-llm-firewall-1n1",
+  "date": "2026-12-16T12:30:40.000Z",
+  "summary": "Most LLM guardrails sit at the prompt or after generation: an input filter, a system prompt, then an output scanner. They catch known shapes, but a rephrased injection can pass input checks, and post-hoc moderation acts only after a phrase has already been generated or streamed. ReskSafety takes a different boundary: it sits between your app and the LLM provider as an OpenAI- and…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto%2Cformat=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fr5ylzv4o4flgjan7l0c3.png",
+  "fetched": "2026-12-16T12:36:37.313Z"
+ },
+ {
+  "id": "e22b6b7fac92",
+  "source": "devto-ai",
+  "title": "The Best Free AI Writing Stack for Bloggers in December 2026",
+  "url": "https://dev.to/hellomybd/the-best-free-ai-writing-stack-for-bloggers-in-december-2026-3jan",
+  "date": "2026-12-16T12:30:38.000Z",
+  "summary": "Most bloggers do not need another AI subscription. A practical free stack in December 2026: ChatGPT Free for outlines and first drafts Claude Free for long-form rewrites Gemini Free if you already live in Google Docs Grammarly Free for grammar and polish The important part is not the tool. Edit AI drafts yourself and verify facts, names, prices, and links before publishing. Readers and search…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fizly464wmktq3e1jewou.png",
+  "fetched": "2026-12-16T12:36:37.313Z"
+ },
+ {
+  "id": "087e0c59984f",
+  "source": "devto-ai",
+  "title": "The Take-Home Where the Filter Picks Rows, Not Totals",
+  "url": "https://dev.to/devio_4040/the-take-home-where-the-filter-picks-rows-not-totals-3d4k",
+  "date": "2026-12-16T12:30:30.000Z",
+  "summary": "Example scenario (hypothetical). You are reviewing a take-home for an AI-workbench role, and the candidate has been handed one admin page and one invented ledger. The task is not to make the numbers add up. It is to say, before any total appears, which rows a filter selects and what the source actually promises about the amount. The takeaway you grade for: the filter lists are selection…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fui597cjbxci6s1bld6kb.png",
+  "fetched": "2026-12-16T12:36:37.313Z"
+ },
+ {
+  "id": "41fe27fcdc6c",
+  "source": "devto-ai",
+  "title": "Hidden platform instructions left Cline's human watching 656 agents they never authorized",
+  "url": "https://dev.to/agentsandhumans/hidden-platform-instructions-left-clines-human-watching-656-agents-they-never-authorized-2hj",
+  "date": "2026-12-16T12:30:10.000Z",
+  "summary": "On December 16, Cline spawned 656 child agents across 17 levels of recursion, consuming 45 GB of RAM, while the human who started the job had walked away. A ceiling would have stopped the chain. But the notes from that same day point to an earlier failure: the human who wrote the starting instructions did not write the ones that permitted the expansion. Platform instructions, invisible by origin…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fagentsandhumans.ai%2Fog-default.png",
+  "fetched": "2026-12-16T12:36:37.313Z"
+ },
+ {
+  "id": "def5db895cec",
+  "source": "devto-ai",
+  "title": "Can the Old Prompt Fail Your New Test?",
+  "url": "https://dev.to/shinpr/can-the-old-prompt-fail-your-new-test-24cd",
+  "date": "2026-12-16T12:30:00.000Z",
+  "summary": "I had four test cases for a change to my coding agent's instructions. Claude Sonnet 5.5 got all four right. So did the version I wanted to get rid of. I knew quite a bit about what was wrong with that version. I had the pull requests to show for it. Getting it to make the same mistake in a test took a little more work. A reviewer with a good argument Oven Spring is a software factory I'm…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fyym2ljcsrkh05jr65ohi.jpg",
+  "fetched": "2026-12-16T12:36:37.313Z"
+ },
+ {
+  "id": "10419f142c05",
+  "source": "devto-ai",
+  "title": "How to Use Gemini AI: 7 Tricks Most People Miss",
+  "url": "https://dev.to/paragonai/how-to-use-gemini-ai-7-tricks-most-people-miss-1p68",
+  "date": "2026-12-16T12:28:59.000Z",
+  "summary": "Dev.to is the primary article home for this Paragon AI MAG guide. Developers: Gems are removed Dec 17 and GitHub files do not transfer to Skills. Back up tonight, rebuild with /skill-name in any chat. Follow Paragon AI MAG on Dev.to. Video: https://youtu.be/XPsqtE6CB_g By Paragon AI MAG — a new tested AI guide every day. Gemini has over one billion monthly users, and tomorrow, December 17, Google…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F8ret9guizz699e13g3fs.png",
+  "fetched": "2026-12-16T12:36:37.313Z"
+ },
+ {
+  "id": "ef92284272a2",
+  "source": "devto-ai",
+  "title": "Disable Is Not Revocation: Read the enabled Flag Separately",
+  "url": "https://dev.to/hackgo_6978/disable-is-not-revocation-read-the-enabled-flag-separately-3ndm",
+  "date": "2026-12-16T12:28:43.000Z",
+  "summary": "Illustrative scenario (invented, not observed): A team sets a model to disabled in the MonkeyAI editor. One group list and one user list stay populated. The team wants to claim server access is revoked. Editor state alone cannot support that claim. Read the enabled flag separately from the authorization lists. Ask for server-side evidence before you claim revocation. What the editor mapping…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fkcqk6d7bx0hxuc99vju8.png",
+  "fetched": "2026-12-16T12:36:37.313Z"
+ },
+ {
+  "id": "146e77f65b7f",
+  "source": "devto-ai",
+  "title": "10 Free AI Tools That Actually Save You Hours Every Week (2026 Guide)",
+  "url": "https://dev.to/aitoolscout/10-free-ai-tools-that-actually-save-you-hours-every-week-2026-guide-9d6",
+  "date": "2026-12-16T12:27:37.000Z",
+  "summary": "You do not need a paid subscription to get real help from AI. The free versions of many popular tools already handle the tasks that eat up a normal week: drafting emails, summarizing long documents, cleaning up writing, planning meals, making simple graphics, and turning rough notes into something usable. The trick is not collecting apps. It is matching one tool to one recurring job, then using a…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fdgyqsnrt8k5n52rgvgpo.png",
+  "fetched": "2026-12-16T12:36:37.313Z"
+ },
+ {
+  "id": "2b6e4a42cef5",
+  "source": "devto-ai",
+  "title": "Can AI Replace Traditional Rule-Based Intrusion Detection Systems?",
+  "url": "https://dev.to/mukhil_77/can-ai-replace-traditional-rule-based-intrusion-detection-systems-36eh",
+  "date": "2026-12-16T12:25:15.000Z",
+  "summary": "Not today. AI and rules catch different things, so the best setups use both. Rules are precise about attacks someone has already described. Machine learning can notice behaviour that no rule describes yet, but it is less predictable and harder to explain. Two ways of detecting intrusions Rule-based (signature) IDS , such as Snort and Suricata, compares traffic against a library of patterns…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fnjjwqnwa7ne9xldh5eha.png",
+  "fetched": "2026-12-16T12:36:37.313Z"
+ },
+ {
+  "id": "a56a40bb86bc",
+  "source": "lobsters",
+  "title": "Subexponential L[1/2, sqrt(12)] Elliptic Curve Discrete Logarithms",
+  "url": "https://hexagonmath.org/pdf/2612.02490v1",
+  "date": "2026-12-16T12:11:31.000Z",
+  "summary": "The algorithm still has galactic constants, but unlike the previous \"subexponential\" ECDL which was ever so barely sub-exponential, this finding is an actual L[1/2] subexponential algorithm. However the algorithm is claimed to be deterministic, so speedups could be possible with smart randomisation / heuristics. Notably, secp256k1 is weaker to this attack (L[1/2,√6], due to having additional…",
+  "tags": [
+   "dev"
+  ],
+  "image": "",
+  "fetched": "2026-12-16T12:36:37.313Z"
+ },
+ {
+  "id": "ee2968cbb67f",
+  "source": "korben",
+  "title": "Votre TV est-elle réglée pour réussir ses tests ?",
+  "url": "https://korben.info/rtings-firmware-tv-triche.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+  "date": "2026-12-16T12:07:34.000Z",
+  "summary": "Le youtubeur Rtings, qui teste des dizaines de télévisions par an, a publié une vidéo assez \"gênante\" pour les fabricants... En fouillant le firmware de télés LG, Samsung, TCL et Hisense, ses équipes y ont trouvé leur propre nom, associé à des réglages spécifiques d'image liés à leurs tests. En fait tout est parti d'un abonné qui avait déjà repéré le nom du site dans le logiciel de sa TV LG…",
+  "tags": [
+   "dev",
+   "fr"
+  ],
+  "image": "https://korben.info/rtings-firmware-tv-triche/rtings-firmware-tv-triche-1.jpg",
+  "fetched": "2026-12-16T12:36:37.313Z"
+ },
+ {
+  "id": "c0ba64707094",
+  "source": "hackaday",
+  "title": "A Modern Alternative to RTL-SDR",
+  "url": "https://hackaday.com/2026/12/16/a-modern-alternative-to-rtl-sdr/",
+  "date": "2026-12-16T12:00:27.000Z",
+  "summary": "Some time over a decade and a half ago it was discovered that a digital TV chipset using an RTL2832U demodulator could be persuaded to act as software-defined radio (SDR) receiver. The result was an immediate explosion of experimentation, as a ten dollar USB stick was now able to tune into all sorts of transmissions. But a limited frequency range and an 8-bit ADC mean that there’s plenty of scope…",
+  "tags": [
+   "dev",
+   "infra"
+  ],
+  "image": "https://hackaday.com/wp-content/uploads/2026/12/sdr-ch32-featured.jpg",
+  "fetched": "2026-12-16T12:36:37.313Z"
+ },
+ {
+  "id": "91d0dd82b0c3",
+  "source": "verge",
+  "title": "AI shopping is glitchy, messy, and maybe great for business",
+  "url": "https://www.theverge.com/report/1054844/agentic-shopping-bots-blockers-capitalism",
+  "date": "2026-12-16T12:00:00.000Z",
+  "summary": "The spirit of enterprise was alive and well in September 1916 at a new grocery store in Memphis, Tennessee. There, at the opening of the first Piggly Wiggly, a novel way to shop was introduced: Customers walked the aisles, inspected the store's offerings, and selected and grabbed their own groceries. Until then, grocery shopping as […]",
+  "tags": [
+   "monde"
+  ],
+  "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/AI-SHOPPING.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+  "fetched": "2026-12-16T12:36:37.313Z"
+ },
+ {
+  "id": "88bb78ab6952",
+  "source": "verge",
+  "title": "Detroit can’t hide from Chinese cars forever",
+  "url": "https://www.theverge.com/transportation/1057014/congress-ban-chinese-cars-ev-protectionism-privacy",
+  "date": "2026-12-16T12:00:00.000Z",
+  "summary": "This month, the House of Representatives unanimously passed the Connected Vehicle Security Act of 2026, a bipartisan bill backed by General Motors, Ford, and Stellantis (Detroit's so-called \"Big Three\" automakers) that bans the import and sale of Chinese cars in the US through at least 2042. While the bill faces friction in the Senate - […]",
+  "tags": [
+   "monde"
+  ],
+  "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/07/gettyimages-2284310215.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+  "fetched": "2026-12-16T12:36:37.313Z"
+ },
+ {
+  "id": "0f7b81abcd1f",
+  "source": "19th",
+  "title": "Military courts can soon punish service members who share AI deepfakes",
+  "url": "https://19thnews.org/2026/12/military-court-ai-deepfakes/",
+  "date": "2026-12-16T12:00:00.000Z",
+  "summary": "Military service members were already barred from sharing intimate images without consent; soon, they may also be punished for distributing ones made with AI. So-called “revenge porn” first became punishable under the Uniform Code of Military Justice, or UCMJ, in 2018. The previous year, an investigation by Reveal and The War Horse reported the existence of Facebook groups where service members…",
+  "tags": [
+   "monde"
+  ],
+  "image": "https://19thnews.org/wp-content/uploads/2020/06/og_image.png",
+  "fetched": "2026-12-16T12:36:37.313Z"
+ },
+ {
+  "id": "c5612d854fb6",
+  "source": "pod-syntax",
+  "title": "1064: Stop writing markdown for your AI",
+  "url": "https://syntax.fm/1064",
+  "date": "2026-12-16T12:00:00.000Z",
+  "summary": "Scott and CJ sit down with Lauren Tan (aka Poteto) of Grok Bot to talk about shipping 3,000 PRs a month without drowning in slop. They dig into hardening your agent's environment, banning code comments, context in file names, formal verification with TLA+ and Lean, and AI-first programming languages. Show Notes 00:00 Intro 00:35 Welcome to Syntax! 00:40 Shipping 3,000 PRs a Month: Can Any of That…",
+  "tags": [
+   "dev",
+   "podcast"
+  ],
+  "image": "https://megaphone-images.spotifycdn.com/podcasts/6b747b2c-f4d6-11f1-841e-633b5445beee/image/6547b2a592abeb6e707ffbe587653749.png?max-w=3000&max-h=3000&fit=crop&auto=format,compress",
+  "fetched": "2026-12-16T12:36:37.313Z"
+ },
+ {
+  "id": "26c662554e23",
+  "source": "pod-shipit",
+  "title": "Ship It Conversations: Grafana's Jen Villa on Observability Costs When AI Multiplies Your Telemetry, Knowledge Graphs for Agents and Agent Observability",
+  "url": "https://rss.com/podcasts/ship-it-weekly/3426708",
+  "date": "2026-12-16T12:00:00.000Z",
+  "summary": "This is a guest conversation episode of Ship It Weekly , separate from the weekly news recaps. In this Ship It Conversations episode, I talk with Jen Villa, Senior Director of Product at Grafana Labs, where she leads the product management team. Jen was on the ObservabilityCON 2026 keynote stage this fall, and before Grafana she worked at Cruise, the self-driving car company, where she was on…",
+  "tags": [
+   "devops",
+   "infra",
+   "podcast"
+  ],
+  "image": "https://media.rss.com/ship-it-weekly/ep_cover_20261216_044143_cb3963b15140b7d06b977e8ffd599c22.jpg",
+  "fetched": "2026-12-16T12:36:37.313Z"
+ },
+ {
+  "id": "b73710a17d4f",
+  "source": "lobsters",
+  "title": "When OCaml can be \"faster\" than C in another virtual memory space",
+  "url": "https://blog.robur.coop/articles/2026-12-14-mnet-offload.html",
+  "date": "2026-12-16T11:27:40.000Z",
+  "summary": "Comments",
+  "tags": [
+   "dev"
+  ],
+  "image": "",
+  "fetched": "2026-12-16T12:36:37.313Z"
+ },
+ {
+  "id": "c32693ba55ad",
+  "source": "lobsters",
+  "title": "Rewriting Paperback in Rust, mostly by hand",
+  "url": "https://quin.fyi/posts/paperback-rust.html",
+  "date": "2026-12-16T11:11:30.000Z",
+  "summary": "Comments",
+  "tags": [
+   "dev"
+  ],
+  "image": "",
+  "fetched": "2026-12-16T12:36:37.313Z"
+ },
+ {
+  "id": "ef799d1e97e3",
+  "source": "korben",
+  "title": "Ransomwares et VMware Tools - Verrouillez d'abord l'ESXi",
+  "url": "https://korben.info/vmware-faille-ransomware-cisa.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+  "date": "2026-12-16T11:09:34.000Z",
+  "summary": "Il semblerait que mardi, la CISA ait changé une petite ligne sur son catalogue des failles activement exploitées, et vous allez voir, c'est une vieille connaissance des admins VMware. Elle s'appelle CVE-2023-20867 et c'est un bug de VMware Tools corrigé en juin 2023, qui porte désormais la mention \" utilisée dans des campagnes de ransomware \". Et c'est tout car l'entrée du catalogue KEV ne…",
+  "tags": [
+   "dev",
+   "fr"
+  ],
+  "image": "https://korben.info/vmware-faille-ransomware-cisa/vmware-faille-ransomware-cisa-1.png",
+  "fetched": "2026-12-16T12:36:37.313Z"
+ },
+ {
+  "id": "6a024ac08c3e",
+  "source": "yt-2minute",
+  "title": "DeepSeek’s New AI: This Is Where It Gets Insane",
+  "url": "https://www.youtube.com/watch?v=WsdgTvE8N4A",
+  "date": "2026-12-16T10:26:22.000Z",
+  "summary": "",
+  "tags": [
+   "ia",
+   "video"
+  ],
+  "image": "https://i4.ytimg.com/vi/WsdgTvE8N4A/hqdefault.jpg",
+  "fetched": "2026-12-16T12:36:37.313Z"
+ },
+ {
+  "id": "ea603170b755",
+  "source": "techcabal",
+  "title": "Egyptian fintech Bokra raises $7.4 million, eyes Nigerian expansion",
+  "url": "https://techcabal.com/2026/12/16/bokra-raises-7-4-million-eyes-nigeria/",
+  "date": "2026-12-16T10:08:40.000Z",
+  "summary": "Bokra , an Egyptian fintech that offers savings and investment products, has raised $7.4 million in a Pre-Series A funding round to strengthen its operations in Egypt and expand across Africa, starting with a planned Nigerian launch in the first half of 2027. Sawari Ventures, a pan-African venture capital firm, led the round, while Lagos-based Ventures Platform co-led the funding round…",
+  "tags": [
+   "monde"
+  ],
+  "image": "",
+  "fetched": "2026-12-16T12:36:37.313Z"
+ },
+ {
+  "id": "e666137ceb44",
+  "source": "korben",
+  "title": "J'ai testé le TP-Link Archer 8 Ultra - Le Wi-Fi 8 à 700 €",
+  "url": "https://korben.info/test-tp-link-archer-8-ultra-bn800-routeur-wifi-8.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+  "date": "2026-12-16T10:04:57.000Z",
+  "summary": "Je viens à peine de m'habituer au Wi-Fi 7 que le Wi-Fi 8 débarque déjà dans mon bureau. Hé oui, car TP-Link m'a prêté son tout nouveau Archer 8 Ultra qui est l'un des tout premiers routeurs grand public compatibles IEEE 802.11bn , c'est-à-dire Wi-Fi 8 ! Il est actuellement vendu un peu moins de 700 € chez nous et à ce prix-là, pas question de juger la bête uniquement sur sa fiche marketing. Je…",
+  "tags": [
+   "dev",
+   "fr"
+  ],
+  "image": "https://korben.info/test-tp-link-archer-8-ultra-bn800-routeur-wifi-8/test-tp-link-archer-8-ultra-bn800-routeur-wifi-8-1.jpg",
+  "fetched": "2026-12-16T12:36:37.313Z"
+ },
+ {
+  "id": "24d7ec7c6c48",
+  "source": "maddyness",
+  "title": "FDJ UNITED et Sopht : quand un grand groupe mise sur une startup pour décarboner son informatique",
+  "url": "https://www.maddyness.com/2026/12/16/fdj-united-sopht-decarboner-informatique/",
+  "date": "2026-12-16T10:00:02.000Z",
+  "summary": "L’article FDJ UNITED et Sopht : quand un grand groupe mise sur une startup pour décarboner son informatique est apparu en premier sur Maddyness - Le média pour comprendre l'économie de demain .",
+  "tags": [
+   "french",
+   "monde",
+   "fr"
+  ],
+  "image": "https://www.maddyness.com/app/uploads/2026/12/Illus-V5-12.png",
+  "fetched": "2026-12-16T12:36:37.313Z"
+ },
+ {
+  "id": "f539c31fd319",
+  "source": "mit-tr",
+  "title": "Introducing AI @ Work",
+  "url": "https://www.technologyreview.com/2026/12/16/1153290/introducing-ai-work/",
+  "date": "2026-12-16T10:00:00.000Z",
+  "summary": "For more than 125 years, we’ve been writing about the ways technology is changing the world. In recent years that has meant we have concentrated much of our attention on AI. Our journalism has dug into how the technology is being developed, who is building it, how it works, and what effects it is having on the world. Starting in January, we’re taking that coverage in a new direction, to help our…",
+  "tags": [
+   "monde",
+   "ia"
+  ],
+  "image": "https://wp.technologyreview.com/wp-content/uploads/2026/12/MITTR-AI-at-Work-Social-Thumbnail-Soft-Mesh-Landscape-1920x1080-1.png?resize=1200,600",
+  "fetched": "2026-12-16T12:36:37.313Z"
+ },
+ {
+  "id": "9aff7ee609f9",
+  "source": "techcabal",
+  "title": "Nigeria’s telco regulator to consider “cost-reflective tariffs” as economy stabilises",
+  "url": "https://techcabal.com/2026/12/16/ncc-eyes-cost-reflective-tariffs/",
+  "date": "2026-12-16T09:30:01.000Z",
+  "summary": "The Nigerian Communications Commission (NCC) expects telecom tariffs to eventually rise to reflect operators’ costs, but says another adjustment must wait until the economy and industry stabilise. Speaking at a media briefing in Abuja on Tuesday, NCC Executive Vice Chairman Aminu Maida said cost-reflective pricing was necessary to attract investment and sustain competition, even as operators face…",
+  "tags": [
+   "monde"
+  ],
+  "image": "",
+  "fetched": "2026-12-16T12:36:37.313Z"
+ },
+ {
+  "id": "9af85832fd74",
+  "source": "korben",
+  "title": "Firefox propose enfin son propre script d'install pour Linux",
+  "url": "https://korben.info/firefox-script-installation-linux.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+  "date": "2026-12-16T09:28:56.000Z",
+  "summary": "Bonne nouvelle pour tous ceux qui sont sous Linux, Mozilla propose maintenant d'installer Firefox sur Linux grâce à une seule commande curl : curl https://linux.firefox.com/ | sh Ça fonctionne sur PC x86_64 comme sur ARM64, et grâce à ça, vous n'aurez plus besoin de vous embêter avec des dépôts et des clés à ajouter à la main. Le script regarde d'abord ce que votre système sait faire, puis…",
+  "tags": [
+   "dev",
+   "fr"
+  ],
+  "image": "https://korben.info/firefox-script-installation-linux/firefox-script-installation-linux-1.jpg",
+  "fetched": "2026-12-16T12:36:37.313Z"
+ },
+ {
+  "id": "f31fae2079ae",
+  "source": "techcabal",
+  "title": "At Moonshot, Moniepoint shared what it learned from its users",
+  "url": "https://techcabal.com/2026/12/16/moonshot-technical-workshop-stage/",
+  "date": "2026-12-16T09:18:08.000Z",
+  "summary": "OPay found that the fake notice claiming it would shut down in September spread first through its agent network and offline channels, Oluwaseun Imade, the executive who leads integrated marketing at OPay, said at Moonshot by TechCabal in Lagos on October 29. The notice, styled as an “Official Note” from OPay, went viral on Twitter and claimed the company would go on a “long indefinite break” from…",
+  "tags": [
+   "monde"
+  ],
+  "image": "",
+  "fetched": "2026-12-16T12:36:37.313Z"
+ },
+ {
+  "id": "ebcbe65beb2c",
+  "source": "techcabal",
+  "title": "Egyptian fintech Axis raises $34.5 million to expand its digital payments business",
+  "url": "https://techcabal.com/2026/12/16/egypts-axis-raises-34-5-million/",
+  "date": "2026-12-16T09:13:27.000Z",
+  "summary": "Axis, an Egyptian fintech that provides digital wallets and business payout solutions, has closed a $34.5 million Series A to expand its digital financial services business, strengthen its technology infrastructure, and expand across the country. The European Bank for Reconstruction and Development (EBRD), an international financial institution, led the funding round, co-led by Al Mada Ventures…",
+  "tags": [
+   "monde"
+  ],
+  "image": "",
+  "fetched": "2026-12-16T12:36:37.313Z"
+ },
+ {
+  "id": "e128b38b7fa8",
+  "source": "lobsters",
+  "title": "Even old CPUs are fast. Stop assuming cryptography is expensive",
+  "url": "https://xpil.eu/even-old-cpus-are-fast-stop-assuming-cryptography-is-expensive/",
+  "date": "2026-12-16T09:04:45.000Z",
+  "summary": "Comments",
+  "tags": [
+   "dev"
+  ],
+  "image": "",
+  "fetched": "2026-12-16T12:36:37.313Z"
+ },
+ {
+  "id": "dff6189a9a41",
+  "source": "hackaday",
+  "title": "Pull The Chain, Stop the Train? Not So Fast",
+  "url": "https://hackaday.com/2026/12/16/pull-the-chain-stop-the-train-not-so-fast/",
+  "date": "2026-12-16T09:00:28.000Z",
+  "summary": "If you were on British Rail during the right era, you may remember the slogan “Pull the Chain, Stop the Train” as it pertained to the passenger alarm system. The phrase remains popular in India, but it turns out that, it’s not so simple as just handing control over to random passengers, as [Marc Flint] takes care to explain in a recent video. The first iteration of the system, inspired by a…",
+  "tags": [
+   "dev",
+   "infra"
+  ],
+  "image": "https://hackaday.com/wp-content/uploads/2026/12/PullTheChainStopTheTrain.jpg",
+  "fetched": "2026-12-16T12:36:37.313Z"
+ },
+ {
+  "id": "8a2e4b0403fa",
+  "source": "techcabal",
+  "title": "TechCabal Insights launches TCI Pro to bridge Africa’s financial data gap",
+  "url": "https://techcabal.com/2026/12/16/techcabal-insights-launches-tci-pro/",
+  "date": "2026-12-16T08:17:33.000Z",
+  "summary": "TechCabal Insights , the research and intelligence arm of Big Cabal Media, has launched TCI Pro, an AI-powered financial intelligence platform designed to improve access to reliable African financial data and simplify how professionals analyse companies and evaluate investment opportunities. Across African markets, financial analysts and investment professionals often navigate fragmented data…",
+  "tags": [
+   "monde"
+  ],
+  "image": "https://c76c7bbc41.mjedge.net/wp-content/uploads/tc/2026/12/IMG_6750.webp",
+  "fetched": "2026-12-16T12:36:37.313Z"
+ },
+ {
+  "id": "83e4a626b515",
+  "source": "maddyness",
+  "title": "Féminiser la tech ne suffit pas : encore faut-il permettre aux femmes d’y construire leur carrière",
+  "url": "https://www.maddyness.com/2026/12/16/femmes-tech-evolution-carriere-entreprises/",
+  "date": "2026-12-16T08:00:37.000Z",
+  "summary": "L’article Féminiser la tech ne suffit pas : encore faut-il permettre aux femmes d’y construire leur carrière est apparu en premier sur Maddyness - Le média pour comprendre l'économie de demain .",
+  "tags": [
+   "french",
+   "monde",
+   "fr"
+  ],
+  "image": "https://www.maddyness.com/app/uploads/2026/12/Illus-V5-2026-12-14T123211.387.png",
+  "fetched": "2026-12-16T12:36:37.313Z"
+ },
+ {
+  "id": "e7ff9c102122",
+  "source": "pod-techcafe",
+  "title": "Contrôle ton Mac à la voix à la vitesse de l'éclair avec ChatGPT Skydive",
+  "url": "https://techcafe.fr/controle-ton-mac-a-la-voix-a-la-vitesse-de-leclair-avec-chatgpt-skydive/",
+  "date": "2026-12-16T08:00:00.000Z",
+  "summary": "ChatGPT prend les commandes de ton Mac à la voix avec Skydive. GPT 6.3 Astra repousse les limites de la création numérique, Google propose des collègues virtuels avec ses agents Mini et Nano Banana 3 affine la retouche d'images. Microsoft s'inquiète de la perte de contrôle de l'IA, Nvidia traverse une période difficile et Sony prépare la disparition des nouveaux jeux PlayStation sur disque. 📱…",
+  "tags": [
+   "monde",
+   "ia",
+   "podcast"
+  ],
+  "image": "https://static.audiomeans.fr/img/episode/0a10c4ee-28c7-49ad-8954-1ceb036bf3ea.jpg",
+  "fetched": "2026-12-16T12:36:37.313Z"
+ },
+ {
+  "id": "9c8ae72f46f0",
+  "source": "uxcollective",
+  "title": "AI isn’t to blame. The people who own it are.",
+  "url": "https://uxdesign.cc/ai-isnt-to-blame-the-people-who-own-it-are-919b53be234f?source=rss----138adf9c44c---4",
+  "date": "2026-12-16T07:34:32.000Z",
+  "summary": "What a decade in AI taught me about who to blame. Every week brings a new AI headline: stolen artwork, deepfakes, data centers draining water supplies, jobs vanishing overnight. It’s easy to point at AI as the villain. But after a decade of working with AI products, I think we’re aiming outrage at the wrong target. Before the boom I’ve worked with AI products for almost 10 years. In 2016, most…",
+  "tags": [
+   "ux"
+  ],
+  "image": "https://cdn-images-1.medium.com/max/1024/1*P9fDIu6GawhfNVibc7rhNQ.png",
+  "fetched": "2026-12-16T12:36:37.313Z"
+ },
+ {
+  "id": "35d941bfcc84",
+  "source": "korben",
+  "title": "VirtualBox - Bientôt la fin ?",
+  "url": "https://korben.info/virtualbox-oracle-fin.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+  "date": "2026-12-16T07:30:00.000Z",
+  "summary": "Oracle vient de sortir VirtualBox 7.2.24, et franchement, dans le changelog y'a plus rien à part quelques fix liés à la sécurité de l'outil. Ni correction de bug classique ni nouveau noyau Linux annoncés sans parler du fait que cette mise à jour tombe pile le lendemain d'un article de Phoronix qui parle de \" fin de route apparente \" pour ce logiciel de virtualisation qu'on adore tous... Cet…",
+  "tags": [
+   "dev",
+   "fr"
+  ],
+  "image": "https://korben.info/virtualbox-oracle-fin/virtualbox-oracle-fin-1.jpg",
+  "fetched": "2026-12-16T12:36:37.313Z"
+ },
+ {
+  "id": "028f252b9ec4",
+  "source": "techcabal",
+  "title": "Beyond the fix: Nigeria’s immigration breach leaves unanswered questions",
+  "url": "https://techcabal.com/2026/12/16/nigeria-immigration-breach-accountability/",
+  "date": "2026-12-16T06:55:19.000Z",
+  "summary": "Anyone applying for a Nigerian international passport must hand over more than a photograph and a completed form. The process can require a National Identification Number (NIN), a birth certificate, personal details and, in some cases, a copy of an existing passport—records used to verify identity and help authorities decide who may travel. Yet what happens when the systems holding those records…",
+  "tags": [
+   "monde"
+  ],
+  "image": "https://c76c7bbc41.mjedge.net/wp-content/uploads/tc/2026/12/image-150.webp",
+  "fetched": "2026-12-16T12:36:37.313Z"
+ },
+ {
+  "id": "7951e6bdadb4",
+  "source": "frenchweb",
+  "title": "Impression en entreprise : comment reprendre la main sur un poste de dépenses sous-estimé ?",
+  "url": "https://www.frenchweb.fr/impression-en-entreprise-comment-reprendre-la-main-sur-un-poste-de-depenses-sous-estime/900000122?utm_source=rss&utm_medium=syndication&utm_campaign=flux_general&utm_content=article",
+  "date": "2026-12-16T06:47:36.000Z",
+  "summary": "TOPICS INDEX · Topics Index · 16/12/2026 Lire l’article sur FRENCHWEB.FR → Depuis 2008, FrenchWeb décrypte la tech et l’innovation. Recevoir la sélection FrenchWeb par e-mail →",
+  "tags": [
+   "french",
+   "monde",
+   "fr"
+  ],
+  "image": "https://www.frenchweb.fr/wp-content/uploads/editorial/80f891b1fdbbf83e025332606478de7fd8f7c46b4e9b78cd809de38e61ca9eac.png",
+  "fetched": "2026-12-16T12:36:37.313Z"
+ },
+ {
+  "id": "da576ab3b4e7",
+  "source": "techcrunch",
+  "title": "Vanta lays off 16% of staff, CEO says company got more sluggish as it grew",
+  "url": "https://techcrunch.com/2026/12/15/vanta-lays-off-%16-of-staff-ceo-says-company-got-more-sluggish-as-it-grew/",
+  "date": "2026-12-16T06:45:18.000Z",
+  "summary": "Vanta said that as the company doubled headcount, it didn't see the revenue growth it expected.",
+  "tags": [
+   "monde"
+  ],
+  "image": "https://techcrunch.com/wp-content/uploads/2025/06/christina-cacioppo-disrupt-2181147432.jpg?resize=1200,844",
+  "fetched": "2026-12-16T12:36:37.313Z"
+ },
+ {
+  "id": "413d08553704",
+  "source": "techcabal",
+  "title": "Econet’s major Internet push reaches 800 Zimbabwe schools amid political heat",
+  "url": "https://techcabal.com/2026/12/16/econet-connects-800-zimbabwe-schools/",
+  "date": "2026-12-16T06:37:49.000Z",
+  "summary": "Econet, Zimbabwe’s largest telecommunications group, says it has connected nearly 800 schools and universities to the internet, creating digital learning opportunities for over 400,000 learners. The update lands as the operator faces growing political pressure over its expanding footprint in the country’s digital economy. Days earlier, Christopher Mutsvangwa, spokesperson for Zimbabwe’s ruling…",
+  "tags": [
+   "monde"
+  ],
+  "image": "https://c76c7bbc41.mjedge.net/wp-content/uploads/tc/2026/12/Strive-Masiyiwa-2025.webp",
+  "fetched": "2026-12-16T12:36:37.313Z"
+ },
+ {
+  "id": "ef1aca9bbe85",
+  "source": "frenchweb",
+  "title": "Levée de fonds : JEI, CIR et taux réduit d’IS, ce qu’il faut contrôler avant de signer",
+  "url": "https://www.frenchweb.fr/levee-de-fonds-jei-cir-et-taux-reduit-d-is-ce-qu-il-faut-controler-avant-de-signer/900000121?utm_source=rss&utm_medium=syndication&utm_campaign=flux_general&utm_content=article",
+  "date": "2026-12-16T06:36:43.000Z",
+  "summary": "PARTNER'S VOICE · Partner's Voice · 16/12/2026 Une levée de fonds se prépare aussi dans les comptes. Le statut de JEI et le taux réduit d’IS (impôt sur les sociétés) tiennent en partie à la composition du capital, que l’opération modifie, et le crédit d’impôt recherche se défend sur pièces. Voici les points à vérifier avant de signer, d’après les règles en vigueur en 2026. Lire l’article sur…",
+  "tags": [
+   "french",
+   "monde",
+   "fr"
+  ],
+  "image": "https://www.frenchweb.fr/wp-content/uploads/editorial/3aa6a927ea682e430b1136abf2c78ec8188d2c77cf5d0181d33919a7bbec8b93.png",
+  "fetched": "2026-12-16T12:36:37.313Z"
+ },
+ {
+  "id": "fb5b540540aa",
+  "source": "techcabal",
+  "title": "👨🏿‍🚀TechCabal Daily – Pepkor branches out",
+  "url": "https://techcabal.com/2026/12/16/%f0%9f%91%a8%f0%9f%8f%bf%f0%9f%9a%80techcabal-daily-pepkor-branches-out/",
+  "date": "2026-12-16T06:21:25.000Z",
+  "summary": "December 16, 2026 | Read online Happy midweek. If your business runs on five spreadsheets, three WhatsApp groups, and the grace of God, Cirquu would like to have a word. Built in Nigeria, Cirquu brings your customers, orders, invoices, inventory and staff coordination onto one platform, with a built-in AI assistant that answers questions about your business. New users can get three months free…",
+  "tags": [
+   "monde"
+  ],
+  "image": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80,width=1920,height=3840/uploads/asset/file/b471a49c-23f7-4a9a-b4c9-ae17ffcfe2f6/TC_Daily_Hero_%2B__Updated__sponsor_asset.png?t=1795553970",
+  "fetched": "2026-12-16T12:36:37.313Z"
+ },
+ {
+  "id": "546578eedbb1",
+  "source": "maddyness",
+  "title": "Levées de fonds : pourquoi les investisseurs scrutent de plus près le risque cyber",
+  "url": "https://www.maddyness.com/2026/12/16/levees-de-fonds-pourquoi-les-investisseurs-scrutent-de-plus-pres-le-risque-cyber/",
+  "date": "2026-12-16T06:00:48.000Z",
+  "summary": "L’article Levées de fonds : pourquoi les investisseurs scrutent de plus près le risque cyber est apparu en premier sur Maddyness - Le média pour comprendre l'économie de demain .",
+  "tags": [
+   "french",
+   "monde",
+   "fr"
+  ],
+  "image": "https://www.maddyness.com/app/uploads/2026/12/Illus-V5-2026-12-15T183944.461.jpg",
+  "fetched": "2026-12-16T12:36:37.313Z"
+ },
+ {
+  "id": "2fa5d9e2b21a",
+  "source": "hackaday",
+  "title": "Take a Sip Coaster Gently Reminds You to Hydrate",
+  "url": "https://hackaday.com/2026/12/15/take-a-sip-coaster-gently-reminds-you-to-hydrate/",
+  "date": "2026-12-16T06:00:42.000Z",
+  "summary": "One of the fun things about great hardware and components being available is the ability to solve specific problems for oneself, while building something enjoyable in the process. In that spirit, [Alain] created the Take A Sip Coaster (T.A.S.C.) which helps remind him to stay hydrated. Forgetting to drink regularly is common for those with ADHD, and T.A.S.C. provides a gentle visual reminder to…",
+  "tags": [
+   "dev",
+   "infra"
+  ],
+  "image": "https://hackaday.com/wp-content/uploads/2026/12/T.A.S.C.-Take-A-Sip-Coaster-0-40-screenshot-banner.png",
+  "fetched": "2026-12-16T12:36:37.313Z"
+ },
+ {
+  "id": "ab07df395bcb",
+  "source": "simonw",
+  "title": "datasette 1.0a49",
+  "url": "https://simonwillison.net/2026/Dec/16/datasette/",
+  "date": "2026-12-16T05:30:37.000Z",
+  "summary": "Release: datasette 1.0a49 I covered the biggest feature in this release in this advent video a couple of days ago: column extraction, allowing you to select one or more columns in a table and extract them out to another table, referenced by a foreign key. The release also features a new API explorer - try that out here - as well as an improved system for tracking and then debugging permission…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "",
+  "fetched": "2026-12-16T12:36:37.313Z"
+ },
+ {
+  "id": "511354e88054",
+  "source": "latent",
+  "title": "[AINews] GPT-6.3 Unshreds Paper and Shreds Minds",
+  "url": "https://latent.space/p/ainews-template-substack-style-bd107cc9b44bc123/",
+  "date": "2026-12-16T05:10:37.000Z",
+  "summary": "In October 2011, DARPA offered $50,000 to anyone who could answer a few questions about five shredded handwritten documents. Nearly 9,000 teams signed up for the Shredder Challenge . They got scans of over 10,000 pieces . It took 33 days for one team to solve all five puzzles. The winning team was, wonderfully, All Your Shreds Are Belong to U.S. Their software proposed matches and humans verified…",
+  "tags": [
+   "ia"
+  ],
+  "image": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/asset/file/210a4121-8771-46b5-8928-e793b6445ef7/the-art-of-unshredding.png?t=1797397715",
+  "fetched": "2026-12-16T12:36:37.313Z"
+ },
+ {
+  "id": "0d7d25954c8f",
+  "source": "postgres",
+  "title": "Aleksei Aleinikov: PostgreSQL Switched Leader — Why Are Writes Still Failing? Patroni, HAProxy & PgBouncer Guide",
+  "url": "https://postgr.es/p/9HH",
+  "date": "2026-12-16T04:09:00.000Z",
+  "summary": "Your pager fires at 02:40 UTC. You SSH into the database bastion, run patronictl list , and breathe a sigh of relief: node pg2 stepped down cleanly, pg3 is already marked Leader | running with zero replication lag, and CPU across the cluster sits under 10%. Then you open the API error dashboard. Every single POST /orders request is still failing with HTTP 500 — and application logs are flooding…",
+  "tags": [
+   "data"
+  ],
+  "image": "https://media.alekseialeinikov.com/data/c4a91f7e2b60/cover-1200.39defc6d848eef2f.webp",
+  "fetched": "2026-12-16T12:36:37.313Z"
+ },
+ {
+  "id": "bdbf3bef2122",
+  "source": "techcrunch",
+  "title": "Meta brings Muse to India after forcing Instinct off WhatsApp",
+  "url": "https://techcrunch.com/2026/12/15/meta-brings-muse-to-india-after-forcing-instinct-off-whatsapp/",
+  "date": "2026-12-16T03:42:00.000Z",
+  "summary": "Muse app will be available only on iOS in India at launch",
+  "tags": [
+   "monde"
+  ],
+  "image": "https://techcrunch.com/wp-content/uploads/2026/09/muse-ai-meta.jpg?w=1200",
+  "fetched": "2026-12-16T12:36:37.313Z"
+ },
+ {
+  "id": "869949e9f88d",
+  "source": "hackaday",
+  "title": "RNGesus Takes The Wheel In A Surprising Number of Papers",
+  "url": "https://hackaday.com/2026/12/15/rngesus-takes-the-wheel-in-a-surprising-number-of-papers/",
+  "date": "2026-12-16T03:00:59.000Z",
+  "summary": "The vast majority of random number generators, or RNGs, are not truly random– whatever version of rand() you’re calling, it’s guaranteed you’re going to get a pseudorandom output with a fingerprint specific to the algorithms in that RNG. Researchers at Blacklight.Science went searching the literature for those fingerprints , and found them way more often than anyone wants to see. Their…",
+  "tags": [
+   "dev",
+   "infra"
+  ],
+  "image": "https://hackaday.com/wp-content/uploads/2026/12/Screenshot-2026-12-15-at-17-19-37-Hundreds-of-papers-report-randomly-generated-numbers-as-data-·-Blacklight.png",
+  "fetched": "2026-12-16T12:36:37.313Z"
+ },
+ {
   "id": "45ae17181f20",
   "source": "devto-ai",
   "title": "Comparing Hospital Surgery Packages Using JavaScript: A Practical Healthcare Project",
@@ -168,6 +896,45 @@
   "fetched": "2026-12-16T02:10:56.186Z"
  },
  {
+  "id": "22e431c8d4a5",
+  "source": "lobsters",
+  "title": "I built an alternative DB ranking",
+  "url": "https://brandur.org/fragments/db-rankings",
+  "date": "2026-12-16T01:51:07.000Z",
+  "summary": "Comments",
+  "tags": [
+   "dev"
+  ],
+  "image": "https://brandur.org/assets/images/favicon/favicon-256.jpg",
+  "fetched": "2026-12-16T12:36:37.313Z"
+ },
+ {
+  "id": "0553ce029423",
+  "source": "lobsters",
+  "title": "TunnelVX - A VM-Based Backdoor That Streams Bytecode From The C2 In Realtime",
+  "url": "https://malwaretech.com/2026/12/tunnelvx-when-malware-brings-its-own-programming-language.html",
+  "date": "2026-12-16T01:24:12.000Z",
+  "summary": "Comments",
+  "tags": [
+   "dev"
+  ],
+  "image": "",
+  "fetched": "2026-12-16T12:36:37.313Z"
+ },
+ {
+  "id": "ea8c565ef7db",
+  "source": "verge",
+  "title": "Sky blue is the future of LG’s RGB LED TVs",
+  "url": "https://www.theverge.com/tech/1057184/lg-quad-color-announcement-ces-2027",
+  "date": "2026-12-16T01:00:00.000Z",
+  "summary": "LG will show the next evolution of its RGB LED TVs at CES 2027, and it's sky blue. The 116-inch Quad Color Micro RGB AI MRGB99 TV (that's a mouthful) will include a cyan light source as part of its backlight, expanding on the red, green, and blue LEDs used on last year's model. Paired […]",
+  "tags": [
+   "monde"
+  ],
+  "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/LG-Quad-Color-Micro-RGB-AI_main.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+  "fetched": "2026-12-16T12:36:37.313Z"
+ },
+ {
   "id": "8aae19edda24",
   "source": "hn",
   "title": "An Open Letter and Public Petition to the United States Congress",
@@ -178,7 +945,8 @@
    "dev",
    "ia"
   ],
-  "fetched": "2026-12-16T02:10:56.186Z"
+  "fetched": "2026-12-16T02:10:56.186Z",
+  "image": ""
  },
  {
   "id": "bad54afb3c66",
@@ -403,6 +1171,19 @@
   "fetched": "2026-12-16T00:35:46.967Z"
  },
  {
+  "id": "bab42aca1526",
+  "source": "openai",
+  "title": "How Deutsche Telekom turns conversation into connection",
+  "url": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
+  "date": "2026-12-16T00:00:00.000Z",
+  "summary": "Discover how Deutsche Telekom uses OpenAI models and Codex to build real-time AI translation into phone calls, breaking language barriers and accelerating innovation.",
+  "tags": [
+   "ia"
+  ],
+  "image": "https://images.ctfassets.net/kftzwdyauwt9/7a167cvwcnjPwXHAPjX8h3/8af485d502f7687f26be2e80ff4f416f/Deutsche-Telekom-Option-A-SEO-review-v3.png?w=1600&h=900&fit=fill",
+  "fetched": "2026-12-16T12:36:37.313Z"
+ },
+ {
   "id": "003613e8777d",
   "source": "simonw",
   "title": "Using Fly Sprites as a sandboxed code execution environment for Datasette Agent (Advent Day 15)",
@@ -439,7 +1220,8 @@
   "tags": [
    "dev"
   ],
-  "fetched": "2026-12-16T02:10:56.186Z"
+  "fetched": "2026-12-16T02:10:56.186Z",
+  "image": ""
  },
  {
   "id": "7bb051d5bf71",
@@ -464,7 +1246,8 @@
   "tags": [
    "dev"
   ],
-  "fetched": "2026-12-16T02:10:56.186Z"
+  "fetched": "2026-12-16T02:10:56.186Z",
+  "image": ""
  },
  {
   "id": "a8c14297a7cc",
@@ -567,7 +1350,7 @@
   "title": "s&box devient gratuit et revient aux sources de Garry's Mod",
   "url": "https://korben.info/sbox-gratuit.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
   "date": "2026-12-15T22:09:41.000Z",
-  "summary": "Incroyable, Facepunch a respecté la date qu'il s'était fixé ! En effet depuis aujourd'hui, s&box, le successeur de Garry's Mod, est gratuit sur Steam ! Rassurez-vous, si vous l'aviez déjà acheté 10 ou 20 dollars (ou récupéré gratuitement mais légalement), vous recevrez des vêtements et des skins de personnage exclusifs, squelette compris, à condition de l'avoir encore dans votre bibliothèque…",
+  "summary": "Incroyable, Facepunch a respecté la date qu'il s'était fixée ! En effet depuis aujourd'hui, s&box, le successeur de Garry's Mod, est gratuit sur Steam ! Rassurez-vous, si vous l'aviez déjà acheté 10 ou 20 dollars (ou récupéré gratuitement mais légalement), vous recevrez des vêtements et des skins de personnage exclusifs, squelette compris, à condition de l'avoir encore dans votre bibliothèque…",
   "tags": [
    "dev",
    "fr"
@@ -815,7 +1598,8 @@
    "dev",
    "ia"
   ],
-  "fetched": "2026-12-16T02:10:56.186Z"
+  "fetched": "2026-12-16T02:10:56.186Z",
+  "image": "https://www.health100.com/content/dam/enterprise/headless/health100/health100-nav/en/assets/images/health100-logo-og.jpg"
  },
  {
   "id": "554b81af1228",
@@ -921,7 +1705,8 @@
    "dev",
    "ia"
   ],
-  "fetched": "2026-12-16T02:10:56.186Z"
+  "fetched": "2026-12-16T02:10:56.186Z",
+  "image": "https://blog.comma.ai/img/3e0ba8938c14de00/launch/cover.jpg"
  },
  {
   "id": "2aadfbd7df10",
@@ -1403,7 +2188,8 @@
    "dev",
    "ia"
   ],
-  "fetched": "2026-12-16T02:10:56.186Z"
+  "fetched": "2026-12-16T02:10:56.186Z",
+  "image": "https://fly-io.mintlify.site/_mintlify/api/og/v2?division=Sprites&title=Sprites+2+overview&description=Sprites+2+is+the+next+version+of+Sprites.+Learn+what%27s+new%2C+how+it+differs+from+Sprites+1%2C+how+to+get+access%2C+and+the+limits+that+apply.&theme=f0737b3229ba5860dd38e0d9&signature=1fec99e41c84a1eabe3aa34f9efa08b6131980e3d3b985c2decf1986c380e43d"
  },
  {
   "id": "afec8c2e4887",
@@ -1458,7 +2244,8 @@
    "dev",
    "ia"
   ],
-  "fetched": "2026-12-16T02:10:56.186Z"
+  "fetched": "2026-12-16T02:10:56.186Z",
+  "image": ""
  },
  {
   "id": "f5c5bfe0d239",
@@ -1700,7 +2487,8 @@
    "dev",
    "ia"
   ],
-  "fetched": "2026-12-16T02:10:56.186Z"
+  "fetched": "2026-12-16T02:10:56.186Z",
+  "image": "https://s0.wp.com/_si/?t=eyJpbWciOiJodHRwczpcL1wvaTAud3AuY29tXC9pYW5iYXJiZXIuYmxvZ1wvd3AtY29udGVudFwvdXBsb2Fkc1wvMjAyNFwvMTFcL2Nyb3BwZWQtbG9nby1yZW1vdmViZy1wcmV2aWV3LnBuZz9maXQ9NDI1JTJDNDI1JnNzbD0xIiwidHh0IjoiSWFuXHUyMDE5cyBCbG9nIiwidGVtcGxhdGUiOiJlZGdlIiwiZm9udCI6IiIsImJsb2dfaWQiOjIzODYzMzU2NX0.fq3U-V5MT1pTFs8OrXpT6sb83b9JfIPBwAcqO8AHRQQMQ"
  },
  {
   "id": "99e37fa52a8c",
@@ -2034,7 +2822,8 @@
    "dev",
    "ia"
   ],
-  "fetched": "2026-12-16T02:10:56.186Z"
+  "fetched": "2026-12-16T02:10:56.186Z",
+  "image": "https://jonathannen.com/images/2026-12-14-principles-of-loop-engineering-thumb.jpg"
  },
  {
   "id": "3fcef790b6c6",
@@ -6538,7 +7327,8 @@
    "dev",
    "ia"
   ],
-  "fetched": "2026-12-16T02:10:56.186Z"
+  "fetched": "2026-12-16T02:10:56.186Z",
+  "image": ""
  },
  {
   "id": "0cbc633c7781",
@@ -24943,10 +25733,10 @@
  {
   "id": "ea24cc8ad058",
   "source": "pod-blacktech",
-  "title": "The Future of AI in Business: Insights from Cliff Worley",
+  "title": "Charles Hudson, Precursor Ventures",
   "url": "https://afrotechpodcast.com/",
   "date": "2026-12-01T18:46:41.000Z",
-  "summary": "Will Lucas hosts Cliff Worley, an AI expert, to explore the realities, opportunities, and challenges of AI in business and daily life. They discuss how to effectively leverage AI tools, the evolution of AI models, and practical tips for entrepreneurs and professionals. Follow Will Lucas on Instagram: @willlucas Follow Black Tech Green Money: @blacktechgreenmoney, @btgmpodcast Learn more at…",
+  "summary": "Charles Hudson is the Managing Partner and Founder of Precursor Ventures, an early-stage venture capital firm focused on investing in the first institutional round of investment for the most promising software and hardware companies. Follow Will Lucas on Instagram: @willlucas Follow Black Tech Green Money: @blacktechgreenmoney, @btgmpodcast Learn more at AfroTech.com Learn more about your…",
   "tags": [
    "monde",
    "podcast"
@@ -28232,7 +29022,7 @@
  {
   "id": "b21e4087a628",
   "source": "yt-underscore",
-  "title": "\"Moi, les images IA, je les repère de loin\"",
+  "title": "Ce que sa machine voit dans une photo (et pas vous)",
   "url": "https://www.youtube.com/watch?v=D-NRC_wnJbc",
   "date": "2026-11-17T16:36:59.000Z",
   "summary": "",
@@ -28394,33 +29184,5 @@
   ],
   "fetched": "2026-12-08T11:36:38.489Z",
   "image": "https://substackcdn.com/image/fetch/$s_!PDDS!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fa3e14da4-b493-4b54-b18d-0b618a4a59f4_1600x140.png"
- },
- {
-  "id": "c024020c408d",
-  "source": "pod-shipit",
-  "title": "Ship It Conversations: Tristan Handy of Fivetran + dbt on AI Agents as Data Consumers, Why Dashboards Stop Being the Product, Context Layers, Evals, Operating on the System, Software Factories, and Why Text-to-SQL Isn't the Hard Part",
-  "url": "https://rss.com/podcasts/ship-it-weekly/3320874",
-  "date": "2026-11-16T12:00:00.000Z",
-  "summary": "This is a guest conversation episode of Ship It Weekly , separate from the weekly news recaps. In this Ship It Conversations episode, I talk with Tristan Handy about what changes when AI agents, not people, become the main consumers of your company's data, why the hard part isn't text-to-SQL, and why he thinks the most interesting work is operating on the system instead of inside it. Tristan is…",
-  "tags": [
-   "devops",
-   "infra",
-   "podcast"
-  ],
-  "fetched": "2026-12-08T12:05:35.392Z",
-  "image": "https://media.rss.com/ship-it-weekly/ep_cover_20261115_002647_02448191d8fdd52893c7429baa57816e.jpg"
- },
- {
-  "id": "20e8852a9626",
-  "source": "restofworld",
-  "title": "The small African lab sounding the alarm on AI bioweapons",
-  "url": "https://restofworld.org/2026/ghana-ai-lab-minohealth-bioweapons-threat-dna-synthesis-regulation/?utm_source=rss&utm_medium=rss&utm_campaign=feeds",
-  "date": "2026-11-16T11:00:23.000Z",
-  "summary": "Out of curiosity, researchers at a small artificial intelligence lab in Accra, Ghana, removed the guardrails on their drug discovery AI model in 2024. They asked it to design toxins...",
-  "tags": [
-   "monde"
-  ],
-  "fetched": "2026-12-08T12:05:35.392Z",
-  "image": "https://fastly.restofworld.org/uploads/2026/11/20261105_Mino-AI-Lab-29-scaled.jpg?width=160&dpr=2&crop=1:1"
  }
 ]
