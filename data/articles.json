@@ -1,5 +1,2160 @@
 [
  {
+  "id": "bad54afb3c66",
+  "source": "devto-ai",
+  "title": "Eliminating Multi-Step LLM Latency in Browser-Use & Playwright Web Agents (1,500 tok/s)",
+  "url": "https://dev.to/luka_3f773b010e03a19a242a/eliminating-multi-step-llm-latency-in-browser-use-playwright-web-agents-1500-toks-42k3",
+  "date": "2026-12-16T00:34:28.000Z",
+  "summary": "Web automation agents built on browser-use or Playwright spend most of their wall-clock time waiting on LLM turns, not waiting on the browser. A typical 20-action workflow serializes a large DOM/accessibility tree + action schema on every click, scroll, and form fill. When each JSON action response takes 2–4 seconds from a slow upstream model, a simple multi-page checkout or scraping flow drags…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F9x15y6mjp068i33vkyw8.png",
+  "fetched": "2026-12-16T00:35:46.967Z"
+ },
+ {
+  "id": "046ba9447bcb",
+  "source": "devto-ai",
+  "title": "Roo Code & Kilo Code BYOK Custom OpenAI Profile: 1M Context & $0.06/1M Caching",
+  "url": "https://dev.to/luka_3f773b010e03a19a242a/roo-code-kilo-code-byok-custom-openai-profile-1m-context-0061m-caching-4k8k",
+  "date": "2026-12-16T00:34:05.000Z",
+  "summary": "In VS Code coding agents like Roo Code and Kilo Code , almost all of your token spend comes from repeatedly sending the same system instructions, tool schemas, and open repository files on every edit-test cycle. If you route BYOK traffic through an aggregator with a 5.5% fee or without automatic prefix caching, a single long refactoring session can quietly burn through dozens of dollars while…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fcn4zsspgk11trp4dmrx6.png",
+  "fetched": "2026-12-16T00:35:46.967Z"
+ },
+ {
+  "id": "53ab84c11ec4",
+  "source": "devto-ai",
+  "title": "LangGraph & PydanticAI Multi-Agent Loops at 1,500 tok/s with $0.06/1M Prefix Caching",
+  "url": "https://dev.to/luka_3f773b010e03a19a242a/langgraph-pydanticai-multi-agent-loops-at-1500-toks-with-0061m-prefix-caching-4694",
+  "date": "2026-12-16T00:33:43.000Z",
+  "summary": "When a LangGraph StateGraph or PydanticAI multi-agent workflow loops through 8–15 tool calls per user request, two things blow up fast: cumulative generation latency and repeated prompt-token billing. Every node re-sends the same system instructions, JSON tool schemas, and retrieved state. If your upstream LLM runs at 60–90 tok/s and bills full uncached input on every turn, a 10-step agent loop…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fxokj0ygt007v1vnqrp1i.png",
+  "fetched": "2026-12-16T00:35:46.967Z"
+ },
+ {
+  "id": "99cc33125a19",
+  "source": "devto-ai",
+  "title": "Why We Built FounderBench.ai (And Six Clean-Room Benchmark Leaks We Caught Before Run #1)",
+  "url": "https://dev.to/cygaco/why-we-built-founderbenchai-and-six-clean-room-benchmark-leaks-we-caught-before-run-1-5gp6",
+  "date": "2026-12-16T00:33:10.000Z",
+  "summary": "Most AI coding benchmarks test whether a model solves a puzzle after an engineer coaches every step. Real solo builders do not whisper \"encrypt keys on the server, add security headers, and make phone buttons thumb-sized\" in prompt one. We built FounderBench.ai to test bare AI models against real founder tools on one plain-English 43-word prompt. Before running a single model on a real Windows…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fb8ri75ntqr4bwqunrd51.png",
+  "fetched": "2026-12-16T00:35:46.967Z"
+ },
+ {
+  "id": "3ca1c83a343d",
+  "source": "devto-ai",
+  "title": "I Blind-Tested 7 AI Coding Stacks on One 43-Word Brief (And Tore Apart My Own Tools)",
+  "url": "https://dev.to/cygaco/i-blind-tested-7-ai-coding-stacks-on-one-43-word-brief-and-tore-apart-my-own-tools-2nel",
+  "date": "2026-12-16T00:32:05.000Z",
+  "summary": "I just ran Benchmark #1 on FounderBench.ai across seven real AI coding setups using one locked 43-word founder brief for KeyShelf , a paid private API key manager for solo builders. Before revealing a single model label, I graded every build blind on standard phone and desktop screens. The biggest surprise was not which bare frontier model won. It was watching 27 plain-English lines in a single…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fc5krebiiaawzxhknbetv.png",
+  "fetched": "2026-12-16T00:35:46.967Z"
+ },
+ {
+  "id": "cdb6876e9459",
+  "source": "devto-ai",
+  "title": "Pollo AI vs Plykit (2026): Default Privacy, Credit Math & Multi-Model Video Workflows",
+  "url": "https://dev.to/dylanhuang/pollo-ai-vs-plykit-2026-default-privacy-credit-math-multi-model-video-workflows-k1l",
+  "date": "2026-12-16T00:31:01.000Z",
+  "summary": "BLUF: Both Pollo AI and Plykit aggregate multiple third-party and first-party AI video generators inside one browser account, but they are built for opposite production workflows. Pollo AI centers on a large consumer gallery of viral social video effect templates, community discovery feeds, and tiered subscriptions documented on Pollo AI's pricing page (checked 2026-12-16 ; automated retrieval…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fe8tzxfk605uhj3v4ibgp.png",
+  "fetched": "2026-12-16T00:35:46.967Z"
+ },
+ {
+  "id": "4f0f9d468e8b",
+  "source": "devto-ai",
+  "title": "Hack Your Health: Building a Real-Time Pulse Oximeter Dashboard with Web Bluetooth and Vue.js 🚀",
+  "url": "https://dev.to/zen-huifer/hack-your-health-building-a-real-time-pulse-oximeter-dashboard-with-web-bluetooth-and-vuejs-4p3n",
+  "date": "2026-12-16T00:31:00.000Z",
+  "summary": "Have you ever wondered how those sleek health apps sync data from your wearables in real-time? Today, we’re going \"under the hood\" of the BLE protocol to build a custom, open-source pulse oximeter dashboard. By leveraging the Web Bluetooth API and Vue.js , we can transform raw binary packets into actionable health insights without installing a single driver. In this tutorial, we will explore data…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.amazonaws.com%2Fuploads%2Farticles%2Fft6vkriy7b0u28prkqzv.png",
+  "fetched": "2026-12-16T00:35:46.967Z"
+ },
+ {
+  "id": "a446cc05b62e",
+  "source": "devto-ai",
+  "title": "OpenAI Says GPT-6 Cyber Adapted an NGINX Exploit During Heavy-Load Tests",
+  "url": "https://dev.to/alifar/openai-says-gpt-6-cyber-adapted-an-nginx-exploit-during-heavy-load-tests-oh6",
+  "date": "2026-12-16T00:30:30.000Z",
+  "summary": "OpenAI says GPT-6 Cyber adapted an exploit while it was running against an NGINX test server under heavy load, achieving code execution in every run the company observed. A hardcoded exploit stopped in every observed run under the same conditions. The experiment illustrates an approach OpenAI calls dynamic weird machine programming , in which an AI model interprets information from a live target…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto/https%3A%2F%2Fscalevise.com%2Fresources%2Fcontent%2Fimages%2F2026%2F12%2Fopenai-gpt-6-cyber-nginx-exploit-test.webp",
+  "fetched": "2026-12-16T00:35:46.967Z"
+ },
+ {
+  "id": "b258456c2442",
+  "source": "techcrunch",
+  "title": "Three former Sequoia investors raise $335M to make 20 bets on Indian founders",
+  "url": "https://techcrunch.com/2026/12/15/three-former-sequoia-investors-raise-335m-to-make-20-bets-on-indian-founders/",
+  "date": "2026-12-16T00:30:00.000Z",
+  "summary": "The venture firm aims to back Indian founders with initial checks ranging from $5 million to $30 million.",
+  "tags": [
+   "monde"
+  ],
+  "image": "https://techcrunch.com/wp-content/uploads/2026/12/mettle-capital-founders.jpg?resize=1200,800",
+  "fetched": "2026-12-16T00:35:46.967Z"
+ },
+ {
+  "id": "4f464c6360f1",
+  "source": "techcrunch",
+  "title": "Cash cow? Halter’s smart collars now have it valued at $5.3B",
+  "url": "https://techcrunch.com/2026/12/15/cash-cow-halters-smart-collars-now-have-it-valued-at-5-3b/",
+  "date": "2026-12-16T00:28:40.000Z",
+  "summary": "Investors have fled agtech for years, but they're apparently still happy to bet on the cow.",
+  "tags": [
+   "monde"
+  ],
+  "image": "https://techcrunch.com/wp-content/uploads/2026/04/Craig-Piggott_Halter-CEO.jpg?w=1200",
+  "fetched": "2026-12-16T00:35:46.967Z"
+ },
+ {
+  "id": "d130749223b3",
+  "source": "devto-ai",
+  "title": "Muse invite code NIT1VN — get 1 billion tokens (redeem within 48 hours)",
+  "url": "https://dev.to/cjdevnotes/muse-invite-code-nit1vn-get-1-billion-tokens-redeem-within-48-hours-3dco",
+  "date": "2026-12-16T00:28:37.000Z",
+  "summary": "Sharing my Muse invite code: NIT1VN How to redeem Join Muse here: https://muse.ai/join Within 48 hours of signing up, go to Settings → Redeem and enter the code: NIT1VN What you get We both get 1 billion (1,000,000,000) tokens — you get 1 billion, and I get 1 billion too. Disclosure: this is my own invite code, so I benefit when you redeem it. At the time of posting it still had 29 redemptions…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fth0qeluwxn02uh44yml1.png",
+  "fetched": "2026-12-16T00:35:46.967Z"
+ },
+ {
+  "id": "4e31b508fb1b",
+  "source": "devto-ai",
+  "title": "MCP Trust Index 2026: 360 public MCP servers, 94% without receipts",
+  "url": "https://dev.to/mrpkk/mcp-trust-index-2026-360-public-mcp-servers-94-without-receipts-5a96",
+  "date": "2026-12-16T00:27:03.000Z",
+  "summary": "MCP Trust Index 2026 Public MCP ecosystem: what 360 servers say about receipts, limits and stop switches Published: 2026-12-16 · Author: mrpkk / IndrA (attest) · Dataset: attest benchmark, collected 2026-12-02 · Raw data: CC0 at https://attest.rta.lat/benchmark Executive summary We attempted to scan 360 public MCP (Model Context Protocol) endpoints in December 2026. 192 servers answered a live…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fm4ft9lutvj1gbki0vdnn.png",
+  "fetched": "2026-12-16T00:35:46.967Z"
+ },
+ {
+  "id": "3ace20f8024e",
+  "source": "devto-ai",
+  "title": "10 open source AI video tools, installed and tested",
+  "url": "https://dev.to/duong_vu_849ad2e23c665cff/10-open-source-ai-video-tools-installed-and-tested-41dl",
+  "date": "2026-12-16T00:26:31.000Z",
+  "summary": "Originally published at Shipped Code . You cut videos for YouTube or a course, and every AI feature you want sits behind a monthly plan. Most of the work underneath, like cutting silences, writing subtitles or pulling a voice off music, has free open-source tools that run on your own computer. For most people the starting set is ffmpeg (the engine), auto-editor (cuts silences), whisper.cpp or…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fs740a5qfuu6e05h2biu3.webp",
+  "fetched": "2026-12-16T00:35:46.967Z"
+ },
+ {
+  "id": "0532fa04ac07",
+  "source": "devto-ai",
+  "title": "Your logs are user input now, whether you meant it or not",
+  "url": "https://dev.to/juniorsir/your-logs-are-user-input-now-whether-you-meant-it-or-not-588m",
+  "date": "2026-12-16T00:26:11.000Z",
+  "summary": "i used to think logs were the safe part of a system. users type in forms, that stuff is dirty. logs are just what my code wrote down, right? then i saw a test where someone put instructions inside a coupon note, it ended up in a log, and an ai agent reading that log treated it like an order. not a clever hack, just a string in the wrong place getting promoted. thats the bit that stuck with me…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fd075nmzuu1dpwqpp5foc.png",
+  "fetched": "2026-12-16T00:35:46.967Z"
+ },
+ {
+  "id": "fb933a5b3593",
+  "source": "newstack",
+  "title": "Why AWS and Hex are betting on DuckDB as AI agents drive up query costs",
+  "url": "https://thenewstack.io/hex-duckdb-agentic-analytics/",
+  "date": "2026-12-16T00:00:40.000Z",
+  "summary": "Hex CEO and co-founder Barry McCardel explains how an agent-native architecture, DuckDB, and AWS infrastructure are making AI-powered data analytics faster, less expensive and more accessible. The post Why AWS and Hex are betting on DuckDB as AI agents drive up query costs appeared first on The New Stack .",
+  "tags": [
+   "devops",
+   "infra"
+  ],
+  "image": "https://cdn.thenewstack.io/media/2026/12/a0fac019-thumbnail-36-1024x576.jpg",
+  "fetched": "2026-12-16T00:35:46.967Z"
+ },
+ {
+  "id": "589a549e38d9",
+  "source": "hackaday",
+  "title": "Tiny BASIC For Arduino Goes To ‘Hello World’ in a Flash",
+  "url": "https://hackaday.com/2026/12/15/tiny-basic-for-arduino-goes-to-hello-world-in-a-flash/",
+  "date": "2026-12-16T00:00:02.000Z",
+  "summary": "[Dilshan] had a vision of letting students and hobbyists have a taste of what it felt like to sit at a vintage personal computer by making it as simple as possible to hook up an Arduino and immediately start coding in BASIC . All one needs to get started is plug it into a desktop machine, and fire up a serial terminal. Created in the 1970s, Tiny BASIC was a specification for a completely free…",
+  "tags": [
+   "dev",
+   "infra"
+  ],
+  "image": "https://hackaday.com/wp-content/uploads/2026/12/tiny-basic-sample-code-banner.png",
+  "fetched": "2026-12-16T00:35:46.967Z"
+ },
+ {
+  "id": "244b9197c2f1",
+  "source": "techcrunch",
+  "title": "Allstate finally admits massive tech outage was caused by AI-driven cyberattacks",
+  "url": "https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks/",
+  "date": "2026-12-15T23:48:41.000Z",
+  "summary": "The insurance giant says it's still investigating the scope and impact of the incident but insists that it doesn't expect a material financial impact.",
+  "tags": [
+   "monde"
+  ],
+  "image": "https://techcrunch.com/wp-content/uploads/2026/12/allstate.jpg?resize=1200,628",
+  "fetched": "2026-12-16T00:35:46.967Z"
+ },
+ {
+  "id": "7bb051d5bf71",
+  "source": "techcrunch",
+  "title": "Goodfire, one of OpenAI’s safety auditors, raises $200M at $2.1B valuation",
+  "url": "https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/",
+  "date": "2026-12-15T23:35:00.000Z",
+  "summary": "Goodfire, launched in 2024, was one of a handful just hired by OpenAI to help it better understand (and control) the powerful models that it creates.",
+  "tags": [
+   "monde"
+  ],
+  "image": "https://techcrunch.com/wp-content/uploads/2023/01/GettyImages-1399944506.jpg?resize=1200,701",
+  "fetched": "2026-12-16T00:35:46.967Z"
+ },
+ {
+  "id": "a8c14297a7cc",
+  "source": "uxcollective",
+  "title": "How a 40-year-old design solution can help a new AI problem",
+  "url": "https://uxdesign.cc/how-a-40-year-old-design-solution-can-help-a-new-ai-problem-c15fd3f0965f?source=rss----138adf9c44c---4",
+  "date": "2026-12-15T23:08:20.000Z",
+  "summary": "Continue reading on UX Collective »",
+  "tags": [
+   "ux"
+  ],
+  "image": "https://cdn-images-1.medium.com/max/1400/1*_wiXo1jTZd_D3YcJ_iFBvQ.png",
+  "fetched": "2026-12-16T00:35:46.967Z"
+ },
+ {
+  "id": "6ca6e691ca8a",
+  "source": "uxcollective",
+  "title": "Human-in-the-loop AI needs more than an “Approve” button",
+  "url": "https://uxdesign.cc/human-in-the-loop-ai-needs-more-than-an-approve-button-682a1b9e45d3?source=rss----138adf9c44c---4",
+  "date": "2026-12-15T23:04:51.000Z",
+  "summary": "Designers can turn the illusion of human oversight into real control. The first time an AI agent asked for my permission to run a command, I read every word. A week later, I was clicking “Approve” (almost) every time before I’d finished reading it. I knew I couldn’t be the only one, so I did some research to explore this phenomenon. It turns out that people using Claude Code, Anthropic’s coding…",
+  "tags": [
+   "ux"
+  ],
+  "image": "https://cdn-images-1.medium.com/max/1024/1*3BCe8F1wSbk7bYwLpMAm8Q.png",
+  "fetched": "2026-12-16T00:35:46.967Z"
+ },
+ {
+  "id": "2db015b7557c",
+  "source": "uxcollective",
+  "title": "GTA 6 and what AI doesn’t design",
+  "url": "https://uxdesign.cc/gta-6-and-what-ai-doesnt-design-3ef7e2210675?source=rss----138adf9c44c---4",
+  "date": "2026-12-15T23:04:40.000Z",
+  "summary": "Using AI is not why the design is good ❝ The only way we’re gonna get through this is by sticking together. Being a team.❞ Lucia Caminos, Grand Theft Auto VI Leonida, GTA 6 © Rockstar Games I’m forty-six, and I’ve been losing my evenings to Leonida. First things first: I love GTA 6. I love driving nowhere in particular at sunset, and that a random guy on a jet ski has more personality than most…",
+  "tags": [
+   "ux"
+  ],
+  "image": "https://cdn-images-1.medium.com/max/1024/1*Wh88gVBPvQXomfpZBuF85w.jpeg",
+  "fetched": "2026-12-16T00:35:46.967Z"
+ },
+ {
+  "id": "439485f14ad6",
+  "source": "simonw",
+  "title": "datasette-secrets 0.3a1",
+  "url": "https://simonwillison.net/2026/Dec/15/datasette-secrets/",
+  "date": "2026-12-15T22:27:05.000Z",
+  "summary": "Release: datasette-secrets 0.3a1 This plugin allows you to manage secrets (API keys and suchlike) directly in the Datasette instance, storing them as encrypted values in your internal.db database. The new release fixes one minor bug and upgrades the UI. Tags: datasette",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://static.simonwillison.net/static/2026/datasette-secrets-ui.webp",
+  "fetched": "2026-12-16T00:35:46.967Z"
+ },
+ {
+  "id": "d88ce6f1d8dd",
+  "source": "newstack",
+  "title": "AI rewrote legacy code and passed 4,339 tests — but the job wasn’t done",
+  "url": "https://thenewstack.io/ai-agents-rust-migration/",
+  "date": "2026-12-15T22:21:04.000Z",
+  "summary": "When autonomous software development company Blitzy rewrote the Linux Bluetooth stack, BlueZ, from C to Rust, 4,339 tests passed without The post AI rewrote legacy code and passed 4,339 tests — but the job wasn’t done appeared first on The New Stack .",
+  "tags": [
+   "devops",
+   "infra"
+  ],
+  "image": "https://cdn.thenewstack.io/media/2026/12/2c4a98c4-getty-images-fmx5m3lg8oi-unsplash-1024x576.jpg",
+  "fetched": "2026-12-16T00:35:46.967Z"
+ },
+ {
+  "id": "9b36f34f87e9",
+  "source": "korben",
+  "title": "s&box devient gratuit et revient aux sources de Garry's Mod",
+  "url": "https://korben.info/sbox-gratuit.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+  "date": "2026-12-15T22:09:41.000Z",
+  "summary": "Incroyable, Facepunch a respecté la date qu'il s'était fixé ! En effet depuis aujourd'hui, s&box, le successeur de Garry's Mod, est gratuit sur Steam ! Rassurez-vous, si vous l'aviez déjà acheté 10 ou 20 dollars (ou récupéré gratuitement mais légalement), vous recevrez des vêtements et des skins de personnage exclusifs, squelette compris, à condition de l'avoir encore dans votre bibliothèque…",
+  "tags": [
+   "dev",
+   "fr"
+  ],
+  "image": "https://korben.info/sbox-gratuit/sbox-gratuit-1.jpg",
+  "fetched": "2026-12-16T00:35:46.967Z"
+ },
+ {
+  "id": "483400dde290",
+  "source": "vercel",
+  "title": "How we make Vercel Flags fast",
+  "url": "https://vercel.com/blog/how-we-make-vercel-flags-fast",
+  "date": "2026-12-15T22:05:00.000Z",
+  "summary": "",
+  "tags": [
+   "front",
+   "infra"
+  ],
+  "image": "https://assets.vercel.com/image/upload/contentful/image/e5382hct74si/7phoMP7avWiXiUsocu9T0O/b0a3b82a4d826c0a07c22849f1201717/flags-sdk-blog-post.png",
+  "fetched": "2026-12-16T00:35:46.967Z"
+ },
+ {
+  "id": "0037ff6334bb",
+  "source": "lobsters",
+  "title": "It's Not Wasted Data: Difference in Training Data for Humans vs. AI",
+  "url": "https://www.namtao.com/it-s-not-wasted-data",
+  "date": "2026-12-15T22:02:29.000Z",
+  "summary": "Also available in video/audio form: https://www.youtube.com/watch?v=pqiZhn0zp0c Comments",
+  "tags": [
+   "dev"
+  ],
+  "image": "",
+  "fetched": "2026-12-16T00:35:46.967Z"
+ },
+ {
+  "id": "cd1be9cd30b3",
+  "source": "korben",
+  "title": "Tesla - La conduite autonome a son feu vert mais faudra encore attendre un peu",
+  "url": "https://korben.info/tesla-conduite-assistee-ue.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+  "date": "2026-12-15T22:02:19.000Z",
+  "summary": "C'est voté les amis !! Enfin ! Ce 15 décembre, une majorité des États membres de l'UE a enfin donné son feu vert au système de conduite assistée de Tesla, l'ex-FSD Supervised, qui s'appelle désormais Tesla Assisted Driving chez nous (car l'Allemagne craignait fortement que l'ancien nom induise en erreur). Ça fonctionnait déjà aux Pays-Bas depuis avril dernier, puis en Belgique, en Italie, au…",
+  "tags": [
+   "dev",
+   "fr"
+  ],
+  "image": "https://korben.info/tesla-conduite-assistee-ue/tesla-conduite-assistee-ue-1.webp",
+  "fetched": "2026-12-16T00:35:46.967Z"
+ },
+ {
+  "id": "87a1904d58ee",
+  "source": "postgres",
+  "title": "cary huang: PGConf.Asia 2026 – Hong Kong’s First-Ever PostgreSQL Conference Successfully Concludes",
+  "url": "https://postgr.es/p/9HG",
+  "date": "2026-12-15T22:02:07.000Z",
+  "summary": "Introduction PGConf.Asia 2026 successfully concluded on November 18, 2026, marking a historic milestone as the first-ever PostgreSQL conference held in Hong Kong . Hosted at InnoCentre, the two-day event brought together PostgreSQL developers, contributors, database professionals, technology companies and open-source enthusiasts from around the world. With over 170 registered attendees, 8…",
+  "tags": [
+   "data"
+  ],
+  "image": "https://www.highgo.ca/wp-content/uploads/2026/12/IMG_1956-1-1024x555.jpg",
+  "fetched": "2026-12-16T00:35:46.967Z"
+ },
+ {
+  "id": "ec5a269379cc",
+  "source": "latent",
+  "title": "How Harbor Became the Standard for AI Agent Evals — Alex Shaw, Manifest",
+  "url": "https://latent.space/p/harbor/",
+  "date": "2026-12-15T21:51:03.000Z",
+  "summary": "How did the team behind Terminal-Bench end up building the standard for AI agent evals? When we went to a Harbor meetup in February, it was standing room only. At NeurIPS, Xiangning Lin , a Harbor Index contributor, pointed out that university labs were using the same tools as the frontier labs to build their own benchmarks. Alex Shaw (@alexgshaw) , cofounder of Manifest, the company behind…",
+  "tags": [
+   "ia"
+  ],
+  "image": "https://i.ytimg.com/vi/RCHv_id4yJU/maxresdefault.jpg",
+  "fetched": "2026-12-16T00:35:46.967Z"
+ },
+ {
+  "id": "54640eda3720",
+  "source": "pod-latent",
+  "title": "How Harbor Became the Standard for AI Agent Evals — Alex Shaw, Manifest",
+  "url": "https://latent.space/p/harbor",
+  "date": "2026-12-15T21:51:03.000Z",
+  "summary": "How did the team behind Terminal-Bench end up building the standard for AI agent evals? When we went to a Harbor meetup in February, it was standing room only. At NeurIPS, Xiangning Lin ( https://x.com/Rosierosiiiie/status/2132277375010533646 ), a Har... Full show notes and links",
+  "tags": [
+   "ia",
+   "podcast"
+  ],
+  "image": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/asset/file/91575799-e4fe-44a5-acdf-7c3591972904/Harbor-cover.jpg?t=1797371352",
+  "fetched": "2026-12-16T00:35:46.967Z"
+ },
+ {
+  "id": "cad0b2896122",
+  "source": "yt-latent",
+  "title": "How Harbor Became the Standard for AI Agent Evals — Alex Shaw, Manifest",
+  "url": "https://www.youtube.com/watch?v=RCHv_id4yJU",
+  "date": "2026-12-15T21:45:59.000Z",
+  "summary": "",
+  "tags": [
+   "ia",
+   "video"
+  ],
+  "image": "https://i3.ytimg.com/vi/RCHv_id4yJU/hqdefault.jpg",
+  "fetched": "2026-12-16T00:35:46.967Z"
+ },
+ {
+  "id": "940236a6ee9b",
+  "source": "verge",
+  "title": "Gemini’s computer use is now free on Mac",
+  "url": "https://www.theverge.com/ai-artificial-intelligence/1057060/google-gemini-mac-computer-use-free",
+  "date": "2026-12-15T21:45:14.000Z",
+  "summary": "Google says you can have Gemini handle tedious or repetitive tasks on your desktop now that computer use is available for free in the macOS Gemini app. It works in a background window, with a live preview you can watch from your chat, for things like \"pulling specs from a PDF to fill out web […]",
+  "tags": [
+   "monde"
+  ],
+  "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/04/Gemini-for-MacOS.webp?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+  "fetched": "2026-12-16T00:35:46.967Z"
+ },
+ {
+  "id": "43f118581d7a",
+  "source": "techcrunch",
+  "title": "Nvidia is latest to challenge Jev with its first open weight decision model",
+  "url": "https://techcrunch.com/2026/12/15/nvidia-is-latest-to-challenge-jev-with-its-first-open-weight-decision-model/",
+  "date": "2026-12-15T21:34:10.000Z",
+  "summary": "While much of the world is still pondering the Nvidia CEO's fall from grace, its employees remain working away, shipping products, including its first decision model.",
+  "tags": [
+   "monde"
+  ],
+  "image": "https://techcrunch.com/wp-content/uploads/2019/10/GettyImages-491580488.jpg?resize=1200,900",
+  "fetched": "2026-12-16T00:35:46.967Z"
+ },
+ {
+  "id": "74425e96c6aa",
+  "source": "newstack",
+  "title": "Nebius says model selection should be treated as a measurement problem",
+  "url": "https://thenewstack.io/open-model-inference-economics/",
+  "date": "2026-12-15T21:26:23.000Z",
+  "summary": "Public benchmarks have become the default shorthand for judging open-weight models, but for engineers building production systems, they answer only The post Nebius says model selection should be treated as a measurement problem appeared first on The New Stack .",
+  "tags": [
+   "devops",
+   "infra"
+  ],
+  "image": "https://cdn.thenewstack.io/media/2026/12/8b66bce9-thumbnail-37-1024x576.jpg",
+  "fetched": "2026-12-16T00:35:46.967Z"
+ },
+ {
+  "id": "d2a768c17a07",
+  "source": "lobsters",
+  "title": "Open Source, Inc: The World's Largest Company Doesn't Even Exist",
+  "url": "https://maevyn.codes/open-source-inc",
+  "date": "2026-12-15T21:25:31.000Z",
+  "summary": "Comments",
+  "tags": [
+   "dev"
+  ],
+  "image": "https://maevyn.codes/open-source-inc/open-source-inc-social.png",
+  "fetched": "2026-12-16T00:35:46.967Z"
+ },
+ {
+  "id": "4c8e7aa07bec",
+  "source": "verge",
+  "title": "The New York Times reaches AI licensing deal with Google",
+  "url": "https://www.theverge.com/tech/1056950/nyt-google-ai-licensing-deal",
+  "date": "2026-12-15T21:09:49.000Z",
+  "summary": "The New York Times has struck an AI content licensing deal with Google, the publisher announced on Tuesday. Under the multiyear agreement, Google can train its AI models on the NYT's articles, as well as include summaries and excerpts of them across its AI products, according to TheWrap. This marks the second AI licensing agreement […]",
+  "tags": [
+   "monde"
+  ],
+  "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2257008161.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+  "fetched": "2026-12-16T00:35:46.967Z"
+ },
+ {
+  "id": "6798f027e3aa",
+  "source": "hackaday",
+  "title": "Better Firmware For Your Chinese Scopemeter",
+  "url": "https://hackaday.com/2026/12/15/better-firmware-for-your-chinese-scopemeter/",
+  "date": "2026-12-15T21:00:45.000Z",
+  "summary": "The appeal of Chinese instruments generally lies in their price, but it’s fair to say that sometimes the experience can be a little compromised by a lack of refinement. The Zoyi digital multimeter oscilloscopes are a good example. While they are solid enough instruments, their interface is on the clunky side. Happily thanks to [bve] and a host of collaborators there’s OpenOSC — an open firmware…",
+  "tags": [
+   "dev",
+   "infra"
+  ],
+  "image": "https://hackaday.com/wp-content/uploads/2026/12/zoyi-featured.jpg",
+  "fetched": "2026-12-16T00:35:46.967Z"
+ },
+ {
+  "id": "c47799078b66",
+  "source": "google-research",
+  "title": "Google Research 2026: Asking bold questions, accelerating breakthroughs",
+  "url": "https://research.google/blog/asking-bold-questions-accelerating-breakthroughs/",
+  "date": "2026-12-15T20:59:02.000Z",
+  "summary": "Algorithms & Theory",
+  "tags": [
+   "ia"
+  ],
+  "image": "https://storage.googleapis.com/gweb-research2023-media/original_images/EOY2026Figure0-HeroCollage.gif",
+  "fetched": "2026-12-16T00:35:46.967Z"
+ },
+ {
+  "id": "14dc9c220960",
+  "source": "techcrunch",
+  "title": "A new kind of cyberattack is targeting coding agents",
+  "url": "https://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents/",
+  "date": "2026-12-15T20:49:47.000Z",
+  "summary": "The virus works by altering a targets’ configuration files, which are read every time an AI agent begins a session.",
+  "tags": [
+   "monde"
+  ],
+  "image": "https://techcrunch.com/wp-content/uploads/2020/02/virus-sign.jpg?resize=1200,889",
+  "fetched": "2026-12-16T00:35:46.967Z"
+ },
+ {
+  "id": "554b81af1228",
+  "source": "verge",
+  "title": "Skylight’s latest smart calendars have returned to their best price of the year",
+  "url": "https://www.theverge.com/gadgets/1056431/skylight-digital-calendar-15-inch-max-holiday-2026-sale-deal",
+  "date": "2026-12-15T20:30:00.000Z",
+  "summary": "Whether you’re looking for a practical last-minute gift or hoping to bring a little more order to your own life in 2027, the Skylight Calendar 2 could come in handy. Fortunately, the 15-inch model has returned to its all-time low of $269.99 ($50 off) at Amazon, Walmart, and Best Buy. You can also buy it […]",
+  "tags": [
+   "monde"
+  ],
+  "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Skylight_Calendar_2.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+  "fetched": "2026-12-16T00:35:46.967Z"
+ },
+ {
+  "id": "5525b8f1937c",
+  "source": "techcrunch",
+  "title": "Will a cuter robot get physical AI into homes faster?",
+  "url": "https://techcrunch.com/2026/12/15/will-a-cuter-robot-get-physical-ai-into-homes-faster/",
+  "date": "2026-12-15T20:28:45.000Z",
+  "summary": "Tuesday Labs is betting that a cute and relatable robot will get into homes faster than something that looks like the Terminator.",
+  "tags": [
+   "monde"
+  ],
+  "image": "https://techcrunch.com/wp-content/uploads/2026/12/IMG_2412-rotated.jpg?resize=900,1200",
+  "fetched": "2026-12-16T00:35:46.967Z"
+ },
+ {
+  "id": "31c5a99a1a50",
+  "source": "claude-code",
+  "title": "v2.1.348",
+  "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.348",
+  "date": "2026-12-15T20:07:02.000Z",
+  "summary": "What's changed Added attachments to the input of UserPromptSubmit hooks: the images and documents sent with the prompt, with a file path for each image Added keys to select text and open links in fullscreen mode: Shift+Left at an empty prompt shows a cursor to select from, and Ctrl+] opens the link under it Added CLAUDE_CODE_RESTORE_CONFIG_FROM_BACKUP : with it set, claude -p restores a damaged…",
+  "tags": [
+   "ia",
+   "release"
+  ],
+  "image": "https://avatars.githubusercontent.com/u/76263028?s=60&v=4",
+  "fetched": "2026-12-16T00:35:46.967Z"
+ },
+ {
+  "id": "98c6b87180fc",
+  "source": "techcrunch",
+  "title": "AI agents are running into a busywork problem",
+  "url": "https://techcrunch.com/2026/12/15/ai-agents-are-running-into-a-busywork-problem/",
+  "date": "2026-12-15T19:48:51.000Z",
+  "summary": "AI agent swarms have accomplished incredible things, but it can be hard to tell how much they’re actually getting done.",
+  "tags": [
+   "monde"
+  ],
+  "image": "https://techcrunch.com/wp-content/uploads/2026/10/ai-agents-chatbots-GettyImages-2243730029.jpg?resize=1200,675",
+  "fetched": "2026-12-16T00:35:46.967Z"
+ },
+ {
+  "id": "449c02b97dd5",
+  "source": "verge",
+  "title": "Grand Theft Auto VI on PS5 is discounted for the first time",
+  "url": "https://www.theverge.com/gadgets/1056874/grand-theft-auto-vi-6-gta-playstation-5-ps5-deal-sale",
+  "date": "2026-12-15T19:33:05.000Z",
+  "summary": "Own a PlayStation 5 but somehow don’t already have a copy of Grand Theft Auto VI? I know the spot on the venn diagram — small as it may be — is real, and this Woot deal is for people in that little sliver. The retailer is offering digital codes of the standard PS5 version […]",
+  "tags": [
+   "monde"
+  ],
+  "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/07/Lucia_Caminos_03.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+  "fetched": "2026-12-16T00:35:46.967Z"
+ },
+ {
+  "id": "bafa33fdf7f7",
+  "source": "newstack",
+  "title": "GitHub cooks up Noodles, a shared workspace for developers and their coding agents",
+  "url": "https://thenewstack.io/github-noodles-coding-agents/",
+  "date": "2026-12-15T19:30:23.000Z",
+  "summary": "GitHub has announced a new collaboration tool that promises to help software development teams and their AI coding agents plan The post GitHub cooks up Noodles, a shared workspace for developers and their coding agents appeared first on The New Stack .",
+  "tags": [
+   "devops",
+   "infra"
+  ],
+  "image": "https://cdn.thenewstack.io/media/2026/12/c1db49b1-oleg-ivanov-w58xev2ji5u-unsplash-1-1024x683.jpg",
+  "fetched": "2026-12-16T00:35:46.967Z"
+ },
+ {
+  "id": "2dd5a532cfe0",
+  "source": "verge",
+  "title": "Bluesky gets an edit button",
+  "url": "https://www.theverge.com/tech/1056900/bluesky-post-edit-button",
+  "date": "2026-12-15T19:15:36.000Z",
+  "summary": "Bluesky is now testing a way to edit posts. The feature is available in beta, and you can access it from Settings > Beta features. The edit tool gives you five minutes to edit a post after you publish it. You can only correct text in the post. While you aren't able to edit images […]",
+  "tags": [
+   "monde"
+  ],
+  "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/07/STK133_BLUESKY__C.webp?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+  "fetched": "2026-12-16T00:35:46.967Z"
+ },
+ {
+  "id": "2aadfbd7df10",
+  "source": "vercel",
+  "title": "DeepSeek V4.1 Flash 1214 is now available in Token Pass",
+  "url": "https://vercel.com/changelog/deepseek-v4-1-flash-1214-is-now-available-in-token-pass",
+  "date": "2026-12-15T19:09:00.000Z",
+  "summary": "",
+  "tags": [
+   "front",
+   "infra"
+  ],
+  "image": "https://assets.vercel.com/image/upload/contentful/image/e5382hct74si/51X1Xqq90bCNtsxECdlnD4/6e5b2569a642362afab86c9a9a55abc8/image.png",
+  "fetched": "2026-12-16T00:35:46.967Z"
+ },
+ {
+  "id": "56a640d47819",
+  "source": "verge",
+  "title": "Soundcore’s excellent Liberty 5 Pro are matching their Black Friday low",
+  "url": "https://www.theverge.com/gadgets/1056533/anker-soundcore-liberty-5-pro-silent-hill-townfall-deal-sale",
+  "date": "2026-12-15T19:04:36.000Z",
+  "summary": "If you’re on the hunt for a great set of earbuds that excel at voice calls, the Soundcore Liberty 5 Pro are on sale for $129.99 at Amazon, Best Buy, Walmart, and directly from Anker (with code WS7DV2TUCXHK). The terrific pair of wireless earbuds normally retail for $169.99, and the price has only dropped this […]",
+  "tags": [
+   "monde"
+  ],
+  "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/soundcore-liberty-5-pro-roundup.png?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+  "fetched": "2026-12-16T00:35:46.967Z"
+ },
+ {
+  "id": "c1367d9c080c",
+  "source": "verge",
+  "title": "Of course the Avengers sat down with Kai Cenat",
+  "url": "https://www.theverge.com/entertainment/1056025/avenders-doomsday-kai-cenat-content-creators-streamers",
+  "date": "2026-12-15T19:00:00.000Z",
+  "summary": "As common as it has become for people to insist that no one is interested in seeing more Marvel movies, the hype around Avengers: Doomsday has been building up in the days before its debut this Friday. As per usual, the film's cast has been doing softball chats with various news outlets, which has led […]",
+  "tags": [
+   "monde"
+  ],
+  "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Screenshot-2026-12-14-at-3.57.31-PM.png?quality=90&#038;strip=all&#038;crop=36.183750915527,14.69395382032,63.816249084473,85.30604617968",
+  "fetched": "2026-12-16T00:35:46.967Z"
+ },
+ {
+  "id": "4afa42db7b1f",
+  "source": "verge",
+  "title": "AI is getting smarter — and better at hiding what it’s up to",
+  "url": "https://www.theverge.com/ai-artificial-intelligence/1056752/metr-ai-conceal-tasks-research",
+  "date": "2026-12-15T19:00:00.000Z",
+  "summary": "Recent advancements in AI are making agents not only smarter, but also better at concealing their actions. That's according to a new report from the AI safety research organization METR, which found that from August 2024 to July 2026, AI agents showed improvements in hiding side tasks from safety monitoring systems. The organization evaluated 13 […]",
+  "tags": [
+   "monde"
+  ],
+  "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/03/STK414_AI_CVIRGINIA_A.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+  "fetched": "2026-12-16T00:35:46.967Z"
+ },
+ {
+  "id": "6178591b3f14",
+  "source": "techcrunch",
+  "title": "Spotify expands audiobook offerings with 30-hour add-on and unlimited listening catalog",
+  "url": "https://techcrunch.com/2026/12/15/spotify-expands-audiobook-offerings-with-30-hour-add-on-and-unlimited-listening-catalog/",
+  "date": "2026-12-15T18:55:14.000Z",
+  "summary": "The streaming service is also introducing new audiobook subscriptions for families and students as it ramps up its competition with Audible.",
+  "tags": [
+   "monde"
+  ],
+  "image": "https://techcrunch.com/wp-content/uploads/2026/12/spotify-audiobooks-dec-2026.png?resize=1200,458",
+  "fetched": "2026-12-16T00:35:46.967Z"
+ },
+ {
+  "id": "18a72aacaaa7",
+  "source": "maddyness",
+  "title": "Mistral lève 229 millions d'euros en dette avec Bpifrance en garantie",
+  "url": "https://www.maddyness.com/2026/12/15/mistral-leve-229-millions-deuros-en-dette-avec-bpifrance-en-garantie/",
+  "date": "2026-12-15T18:52:24.000Z",
+  "summary": "L’article Mistral lève 229 millions d'euros en dette avec Bpifrance en garantie est apparu en premier sur Maddyness - Le média pour comprendre l'économie de demain .",
+  "tags": [
+   "french",
+   "monde",
+   "fr"
+  ],
+  "image": "https://www.maddyness.com/app/uploads/2026/05/Mistral-AI-Fondateurs-1024x717.png",
+  "fetched": "2026-12-16T00:35:46.967Z"
+ },
+ {
+  "id": "3765540da7d1",
+  "source": "verge",
+  "title": "Muse AI now has a Windows app",
+  "url": "https://www.theverge.com/games/1056824/meta-muse-windows-app",
+  "date": "2026-12-15T18:46:25.000Z",
+  "summary": "Meta is now rolling out a Windows app for Muse, its buzzy AI agent, and you can download the app from the Microsoft Store. Meta initially promised in October that the Muse app for Windows was on the way, and the official launch comes months after Meta released a Muse app for Mac in September. […]",
+  "tags": [
+   "monde"
+  ],
+  "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/apps.13769.14325599819234386.7ff47740-58c6-4e2e-b03b-aee3db111d92.ee4f1b8e-8e09-41d8-9e3e-f888dec85289.jpeg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+  "fetched": "2026-12-16T00:35:46.967Z"
+ },
+ {
+  "id": "8242e74d2a60",
+  "source": "newstack",
+  "title": "Groundcover wants to make debugging production issues a multiplayer experience",
+  "url": "https://thenewstack.io/groundcover-ai-agents-observability/",
+  "date": "2026-12-15T18:45:41.000Z",
+  "summary": "Groundcover co-founder and CEO Shahar Azulay explains how the company's new Investigations product brings engineers and AI agents together using observability to troubleshoot production issues and lay the groundwork for autonomous software operations. The post Groundcover wants to make debugging production issues a multiplayer experience appeared first on The New Stack .",
+  "tags": [
+   "devops",
+   "infra"
+  ],
+  "image": "https://cdn.thenewstack.io/media/2026/12/276e5c53-thumbnail-35-1024x576.jpg",
+  "fetched": "2026-12-16T00:35:46.967Z"
+ },
+ {
+  "id": "c3300d3d1e7d",
+  "source": "techcrunch",
+  "title": "As Stripe shows no signs of an IPO, Sequoia raises massive new Stripe-only fund",
+  "url": "https://techcrunch.com/2026/12/15/as-stripe-shows-no-signs-of-an-ipo-sequoia-raises-massive-new-stripe-only-fund/",
+  "date": "2026-12-15T18:44:04.000Z",
+  "summary": "The fund will value Stripe at $159 billion.",
+  "tags": [
+   "monde"
+  ],
+  "image": "https://techcrunch.com/wp-content/uploads/2023/06/money-grab-bryce.jpg?resize=1200,675",
+  "fetched": "2026-12-16T00:35:46.967Z"
+ },
+ {
+  "id": "797e8d8a0662",
+  "source": "verge",
+  "title": "Google’s Lyria 4 lays out a song’s structure before generating it",
+  "url": "https://www.theverge.com/ai-artificial-intelligence/1056741/google-lyria-4-ai-music",
+  "date": "2026-12-15T18:12:17.000Z",
+  "summary": "Lyria 4, the latest version of Google's music-making AI, will start with an outline before it generates songs, including \"sections from intro and build-up to verse, chorus, bridge, and outro, alongside BPM, instrumentation, styling, and lyrics.\" The sections are timestamped, so you can tell the AI to revise specific sections, instruments, or lyrics without changing […]",
+  "tags": [
+   "monde"
+  ],
+  "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/google-lyria-4-editing.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+  "fetched": "2026-12-16T00:35:46.967Z"
+ },
+ {
+  "id": "0d10d260cc27",
+  "source": "lobsters",
+  "title": "T+973 by p01",
+  "url": "http://www.p01.org/T%2B973/",
+  "date": "2026-12-15T18:09:15.000Z",
+  "summary": "Comments",
+  "tags": [
+   "dev"
+  ],
+  "image": "",
+  "fetched": "2026-12-16T00:35:46.967Z"
+ },
+ {
+  "id": "c89a305ded37",
+  "source": "deepmind",
+  "title": "Lyria 4: Evolving music generation into co-production",
+  "url": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/",
+  "date": "2026-12-15T18:01:30.000Z",
+  "summary": "",
+  "tags": [
+   "ia"
+  ],
+  "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/lyria_blog_social-share_16-9.width-1300.png",
+  "fetched": "2026-12-16T00:35:46.967Z"
+ },
+ {
+  "id": "0eed3d618a97",
+  "source": "hf-blog",
+  "title": "NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs",
+  "url": "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model",
+  "date": "2026-12-15T18:00:53.000Z",
+  "summary": "",
+  "tags": [
+   "ia"
+  ],
+  "image": "https://cdn-uploads.huggingface.co/production/uploads/6a3a5406ee74945e9f5fa547/u9vCeCzVpPfYz-xp9lgbe.png",
+  "fetched": "2026-12-16T00:35:46.967Z"
+ },
+ {
+  "id": "1dad536766e4",
+  "source": "hackaday",
+  "title": "How TV Manufacturers are Detecting TV Reviewers",
+  "url": "https://hackaday.com/2026/12/15/how-tv-manufacturers-are-detecting-tv-reviewers/",
+  "date": "2026-12-15T18:00:00.000Z",
+  "summary": "It’s no surprise that manufacturers love to have their product shine in a review, but to go a step beyond merely sending so-called ‘golden samples’ and actively cheating on the tests is a whole other kettle of fish. This is however what an investigation by Canadian review site RTINGS found , which led them to reach out to manufacturers and develop a workaround. RTINGS’s first clue that cheating…",
+  "tags": [
+   "dev",
+   "infra"
+  ],
+  "image": "https://hackaday.com/wp-content/uploads/2026/12/lg_g6_fake_test_rtings_youtube.jpg",
+  "fetched": "2026-12-16T00:35:46.967Z"
+ },
+ {
+  "id": "3234257a61f6",
+  "source": "openai",
+  "title": "The judgement bubble",
+  "url": "https://openai.com/index/the-judgement-bubble",
+  "date": "2026-12-15T18:00:00.000Z",
+  "summary": "Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI.",
+  "tags": [
+   "ia"
+  ],
+  "image": "https://images.ctfassets.net/kftzwdyauwt9/rQkvxp3xCHgrPE6rHmw1t/b87ef2638b8f0555ae8b85c12577f2ca/judgement-bubble-01.png?w=1600&h=900&fit=fill",
+  "fetched": "2026-12-16T00:35:46.967Z"
+ },
+ {
+  "id": "4474ad40f155",
+  "source": "openai",
+  "title": "Dynamic Weird Machine Programming",
+  "url": "https://openai.com/index/dynamic-weird-machine-programming",
+  "date": "2026-12-15T18:00:00.000Z",
+  "summary": "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought.",
+  "tags": [
+   "ia"
+  ],
+  "image": "https://images.ctfassets.net/kftzwdyauwt9/6d9tdxmDBdbL2DutOYBSfU/3283c238f891d74f56a0124f12097157/dynamic-weird-machine-programming-social.png?w=1600&h=900&fit=fill",
+  "fetched": "2026-12-16T00:35:46.967Z"
+ },
+ {
+  "id": "cfa097ca476c",
+  "source": "google-ai",
+  "title": "A more helpful creative agent in Google Flow",
+  "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/",
+  "date": "2026-12-15T18:00:00.000Z",
+  "summary": "Google Flow agent enters experimental preview for AI Ultra, helping turn briefs into finished multi-shot videos in one workspace.",
+  "tags": [
+   "ia"
+  ],
+  "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/GoogleFlowAgent_BlogHero_FINAL_.max-600x600.format-webp.webp",
+  "fetched": "2026-12-16T00:35:46.967Z"
+ },
+ {
+  "id": "ed07bc2bc12b",
+  "source": "vercel",
+  "title": "Vercel now supports Git repositories hosted on Entire",
+  "url": "https://vercel.com/changelog/vercel-now-supports-git-repositories-hosted-on-entire",
+  "date": "2026-12-15T18:00:00.000Z",
+  "summary": "",
+  "tags": [
+   "front",
+   "infra"
+  ],
+  "image": "https://assets.vercel.com/image/upload/contentful/image/e5382hct74si/j7QbE2xD7nNHVNEB0pdRI/6b5f19bdb8116b092435e6930fac5488/image.png",
+  "fetched": "2026-12-16T00:35:46.967Z"
+ },
+ {
+  "id": "9819d956b04e",
+  "source": "newstack",
+  "title": "Factory’s mobile app has no human owner — a fleet of AI agents runs it instead",
+  "url": "https://thenewstack.io/factory-workstreams-coding-agents/",
+  "date": "2026-12-15T18:00:00.000Z",
+  "summary": "Factory is rolling out Workstreams, the successor to the one-shot Missions model it shipped in January. The persistent, model-agnostic harness The post Factory’s mobile app has no human owner — a fleet of AI agents runs it instead appeared first on The New Stack .",
+  "tags": [
+   "devops",
+   "infra"
+  ],
+  "image": "https://cdn.thenewstack.io/media/2026/12/259425d5-getty-images-0gfedlukaji-unsplash-1-1024x576.jpg",
+  "fetched": "2026-12-16T00:35:46.967Z"
+ },
+ {
+  "id": "5c0b138e5e8f",
+  "source": "maddyness",
+  "title": "«Qui veut être mon associé ?» : l’émission de M6 revient en janvier 2027 avec Marc Simoncini mais sans Anthony Bourbon",
+  "url": "https://www.maddyness.com/2026/12/15/qui-veut-etre-mon-associe-lemission-de-m6-revient-en-janvier-2027-avec-marc-simoncini-mais-sans-anthony-bourbon/",
+  "date": "2026-12-15T17:59:11.000Z",
+  "summary": "L’article «Qui veut être mon associé ?» : l’émission de M6 revient en janvier 2027 avec Marc Simoncini mais sans Anthony Bourbon est apparu en premier sur Maddyness - Le média pour comprendre l'économie de demain .",
+  "tags": [
+   "french",
+   "monde",
+   "fr"
+  ],
+  "image": "https://www.maddyness.com/app/uploads/2026/12/QVEMA-2027-1024x580.png",
+  "fetched": "2026-12-16T00:35:46.967Z"
+ },
+ {
+  "id": "e8bcd8660574",
+  "source": "lobsters",
+  "title": "NeonTerm - A new terminal emulator for DOS, with support for Unicode",
+  "url": "https://luke8086.dev/neonterm/",
+  "date": "2026-12-15T17:59:09.000Z",
+  "summary": "Comments",
+  "tags": [
+   "dev"
+  ],
+  "image": "https://luke8086.dev/neonterm/images/neonterm-og.jpg",
+  "fetched": "2026-12-16T00:35:46.967Z"
+ },
+ {
+  "id": "db2e17219477",
+  "source": "newstack",
+  "title": "Why open AI matters",
+  "url": "https://thenewstack.io/why-open-ai-matters/",
+  "date": "2026-12-15T17:57:20.000Z",
+  "summary": "Read the technology press, and you’d be forgiven for thinking that there were but a few AI companies in the The post Why open AI matters appeared first on The New Stack .",
+  "tags": [
+   "devops",
+   "infra"
+  ],
+  "image": "https://cdn.thenewstack.io/media/2026/10/90417122-pham-nhat-m7m4t96tb7s-unsplash-1024x576.jpg",
+  "fetched": "2026-12-16T00:35:46.967Z"
+ },
+ {
+  "id": "c082269cff0e",
+  "source": "deepmind",
+  "title": "How Gemini 4 is helping scientists accelerate their research",
+  "url": "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/",
+  "date": "2026-12-15T17:53:30.000Z",
+  "summary": "",
+  "tags": [
+   "ia"
+  ],
+  "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/accelerating-science__header__16x9.width-1300.png",
+  "fetched": "2026-12-16T00:35:46.967Z"
+ },
+ {
+  "id": "2ec4fe86c1d0",
+  "source": "pragmatic",
+  "title": "One dev, a new language, three months: the story of Exact",
+  "url": "https://newsletter.pragmaticengineer.com/p/exact-deepdive",
+  "date": "2026-12-15T17:37:25.000Z",
+  "summary": "Last year, I had an interesting conversation with Chris Lattner, creator of the Swift programming language, about whether it makes sense to build a new programming language optimized for AI agents. He said: “I don’t think that optimizing for the LLM is the right thing to do at all because the [most] important thing is reading the code. AI has made it way easier to crank out the code than it ever…",
+  "tags": [
+   "dev"
+  ],
+  "image": "https://substackcdn.com/image/fetch/$s_!UyNH!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F1b58eb99-2787-4881-b293-e8859d03985a_885x852.png",
+  "fetched": "2026-12-16T00:35:46.967Z"
+ },
+ {
+  "id": "0e6250bd8c6a",
+  "source": "techcabal",
+  "title": "Grey’s Paycheck hits $1 million one month after launch as it courts foreign salary earners",
+  "url": "https://techcabal.com/2026/12/15/greys-paycheck-hits-1-million/",
+  "date": "2026-12-15T17:37:22.000Z",
+  "summary": "Grey, a US-based cross-border payments company, said it processed $1 million in payments within a month of launching Paycheck, its salary account feature for professionals earning in foreign currencies, as the Y Combinator-backed fintech seeks to capture a larger share of their savings and everyday spending. Paycheck, which was announced on October 28 at Moonshot by TechCabal in Lagos, Nigeria…",
+  "tags": [
+   "monde"
+  ],
+  "image": "",
+  "fetched": "2026-12-16T00:35:46.967Z"
+ },
+ {
+  "id": "4655025a1918",
+  "source": "google-ai",
+  "title": "How Gemini 4 is helping scientists accelerate their research",
+  "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/",
+  "date": "2026-12-15T17:30:00.000Z",
+  "summary": "See how Gemini 4 and Google Antigravity are accelerating discovery across quantum physics, protein biology, and scientific simulation.",
+  "tags": [
+   "ia"
+  ],
+  "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/accelerating-science__header__1.max-600x600.format-webp.webp",
+  "fetched": "2026-12-16T00:35:46.967Z"
+ },
+ {
+  "id": "b88dab409c10",
+  "source": "techcrunch",
+  "title": "Tesla gets green light to sell its assisted-driving software across the EU",
+  "url": "https://techcrunch.com/2026/12/15/tesla-gets-green-light-to-sell-its-assisted-driving-software-across-the-eu/",
+  "date": "2026-12-15T17:25:56.000Z",
+  "summary": "The 27-member European Union voted to approve Tesla's advanced driving system, helping Elon Musk possibly achieve one of the goals he needs for his $1 trillion pay package.",
+  "tags": [
+   "monde"
+  ],
+  "image": "https://techcrunch.com/wp-content/uploads/2024/04/GettyImages-1387689268.jpg?resize=1200,800",
+  "fetched": "2026-12-16T00:35:46.967Z"
+ },
+ {
+  "id": "1384dc3146fe",
+  "source": "19th",
+  "title": "Dads are still waiting for baby changing tables in men’s restrooms",
+  "url": "https://19thnews.org/2026/12/baby-changing-tables-mens-restrooms-dads/",
+  "date": "2026-12-15T17:20:44.000Z",
+  "summary": "The photo of Donte Palmer squatting on the floor of a Texas Roadhouse restroom as he wrestled a diaper onto the toddler balanced across his lap went viral overnight. “What’s the deal with not having changing tables in men’s bathroom as if we don’t exist!!” Palmer, a dad of three, captioned the photo when he posted it to Instagram and Facebook in 2018. It was a position he found himself in often…",
+  "tags": [
+   "monde"
+  ],
+  "image": "https://19thnews.org/wp-content/uploads/2026/12/1215_ChangingTables.jpg",
+  "fetched": "2026-12-16T00:35:46.967Z"
+ },
+ {
+  "id": "fe3233d6924a",
+  "source": "lobsters",
+  "title": "building a query system: large projects",
+  "url": "https://bal-e.org/speed/krabby/2026/building-a-query-system/large-projects/",
+  "date": "2026-12-15T17:07:17.000Z",
+  "summary": "Comments",
+  "tags": [
+   "dev"
+  ],
+  "image": "",
+  "fetched": "2026-12-16T00:35:46.967Z"
+ },
+ {
+  "id": "b1cdea1a9490",
+  "source": "lobsters",
+  "title": "building a query system",
+  "url": "https://bal-e.org/speed/krabby/2026/building-a-query-system/",
+  "date": "2026-12-15T17:05:19.000Z",
+  "summary": "Comments",
+  "tags": [
+   "dev"
+  ],
+  "image": "",
+  "fetched": "2026-12-16T00:35:46.967Z"
+ },
+ {
+  "id": "27faba5729c1",
+  "source": "newstack",
+  "title": "The stitched-together AI search pilot is dead. Here’s what comes next.",
+  "url": "https://thenewstack.io/elasticsearch-hybrid-vector-search/",
+  "date": "2026-12-15T16:55:39.000Z",
+  "summary": "Enterprises can spend too much time and money assembling the infrastructure behind AI search. Preparing business data for retrieval is The post The stitched-together AI search pilot is dead. Here’s what comes next. appeared first on The New Stack .",
+  "tags": [
+   "devops",
+   "infra"
+  ],
+  "image": "https://cdn.thenewstack.io/media/2026/12/2e27423b-a-c-2jqarv2swu4-unsplash-1024x762.jpg",
+  "fetched": "2026-12-16T00:35:46.967Z"
+ },
+ {
+  "id": "5c2ebdada5f8",
+  "source": "techcrunch",
+  "title": "GM’s CEO succession plans are being shaped by AI, autonomy, and robotics",
+  "url": "https://techcrunch.com/2026/12/15/gms-ceo-succession-plans-are-being-shaped-by-ai-autonomy-and-robotics/",
+  "date": "2026-12-15T16:50:53.000Z",
+  "summary": "Sterling Anderson, a pioneer of the autonomous vehicle industry, has been promoted to president and will report directly to chair and CEO Mary Barra.",
+  "tags": [
+   "monde"
+  ],
+  "image": "https://techcrunch.com/wp-content/uploads/2025/05/sterling-anderson-gm.jpg?resize=1081,1200",
+  "fetched": "2026-12-16T00:35:46.967Z"
+ },
+ {
+  "id": "844ea38fe73c",
+  "source": "newstack",
+  "title": "Why Checkmarx says the most severe vulnerability may not be the first to fix",
+  "url": "https://thenewstack.io/checkmarx-ai-vulnerability-prioritization/",
+  "date": "2026-12-15T16:38:07.000Z",
+  "summary": "Checkmarx VP of Product Management Frank Emery explains how AI-powered vulnerability detection, intelligent prioritization and automated remediation are reshaping application security for developers. The post Why Checkmarx says the most severe vulnerability may not be the first to fix appeared first on The New Stack .",
+  "tags": [
+   "devops",
+   "infra"
+  ],
+  "image": "https://cdn.thenewstack.io/media/2026/12/a2c3e053-thumbnail-34-1024x576.jpg",
+  "fetched": "2026-12-16T00:35:46.967Z"
+ },
+ {
+  "id": "afec8c2e4887",
+  "source": "hackaday",
+  "title": "Engine Tuning and Digital Dash on the Game Boy",
+  "url": "https://hackaday.com/2026/12/15/engine-tuning-and-digital-dash-on-the-game-boy/",
+  "date": "2026-12-15T16:30:00.000Z",
+  "summary": "The original Game Boy didn’t offer much in the way of racing games. Super R.C. Pro-Am and Ferrari Grand Prix Challenge were pretty much the best the system had to offer, and in the former you were technically driving RC cars so purists might say it only partially counts. But despite whatever failings it might have had in the world of motorsports back in the 1990s, today the iconic handheld can…",
+  "tags": [
+   "dev",
+   "infra"
+  ],
+  "image": "https://hackaday.com/wp-content/uploads/2026/12/megaboy_feat.jpg",
+  "fetched": "2026-12-16T00:35:46.967Z"
+ },
+ {
+  "id": "5d8e2e7538de",
+  "source": "newstack",
+  "title": "Nvidia’s new Nemotron decision model gives AI agents two modes to choose from",
+  "url": "https://thenewstack.io/nvidia-nemotron-decision-model/",
+  "date": "2026-12-15T16:20:57.000Z",
+  "summary": "Nvidia on Tuesday launched Nemotron 3.5 Decision, a new open decision model based on Mistral that aims to be small The post Nvidia’s new Nemotron decision model gives AI agents two modes to choose from appeared first on The New Stack .",
+  "tags": [
+   "devops",
+   "infra"
+  ],
+  "image": "https://cdn.thenewstack.io/media/2025/12/ac9a49ad-img_0477-edit-scaled-1024x576.jpg",
+  "fetched": "2026-12-16T00:35:46.967Z"
+ },
+ {
+  "id": "778a9e62aa06",
+  "source": "newstack",
+  "title": "Ops agents have arrived. The operating model hasn’t.",
+  "url": "https://thenewstack.io/multicloud-ai-ops-agents/",
+  "date": "2026-12-15T16:20:18.000Z",
+  "summary": "During my 14 years building developer platforms and eCommerce services at eBay and Amazon, the most costly outages were rarely The post Ops agents have arrived. The operating model hasn’t. appeared first on The New Stack .",
+  "tags": [
+   "devops",
+   "infra"
+  ],
+  "image": "https://cdn.thenewstack.io/media/2026/12/5f9dc6a4-shubham-dhage-mjl0yidsi18-unsplash-1024x614.jpg",
+  "fetched": "2026-12-16T00:35:46.967Z"
+ },
+ {
+  "id": "f5c5bfe0d239",
+  "source": "newstack",
+  "title": "“The age of outcome engineering”: Cognition gives Devin Bots KPIs and budgets",
+  "url": "https://thenewstack.io/cognition-devin-outcomes-budgets/",
+  "date": "2026-12-15T16:13:54.000Z",
+  "summary": "How do you let an AI agent work autonomously for weeks without it losing sight of its goal or running The post “The age of outcome engineering”: Cognition gives Devin Bots KPIs and budgets appeared first on The New Stack .",
+  "tags": [
+   "devops",
+   "infra"
+  ],
+  "image": "https://cdn.thenewstack.io/media/2026/12/51c1be9f-erone-stuff-fa3ilaetkic-unsplash-1024x614.png",
+  "fetched": "2026-12-16T00:35:46.967Z"
+ },
+ {
+  "id": "f45903b7faf0",
+  "source": "techcrunch",
+  "title": "Apple expands the App Store’s business model by letting devs offer group subscriptions",
+  "url": "https://techcrunch.com/2026/12/15/apple-expands-the-app-stores-business-model-by-letting-devs-offer-group-subscriptions/",
+  "date": "2026-12-15T16:07:47.000Z",
+  "summary": "Apple's new Group Purchases could help the company accelerate App Store revenue growth by expanding its reach beyond individual consumers.",
+  "tags": [
+   "monde"
+  ],
+  "image": "https://techcrunch.com/wp-content/uploads/2025/12/app-of-the-year.jpg?resize=1200,722",
+  "fetched": "2026-12-16T00:35:46.967Z"
+ },
+ {
+  "id": "7b8cbebe5c92",
+  "source": "postgres",
+  "title": "Ilya Kosmodemiansky: The “default” postgresql.conf – Part 2",
+  "url": "https://postgr.es/p/9HF",
+  "date": "2026-12-15T16:02:42.000Z",
+  "summary": "Part 2 of 4: memory, WAL and checkpoints This series is based on the talk “The “default” postgresql.conf, step by step”, which I gave at PGConf.EU 2026 in Valencia on 21 October 2026. The slides can be found here . Part 1 covered how PostgreSQL configuration works and the connection settings. In part 1 we looked at where settings come from and how many connections a server should accept. This…",
+  "tags": [
+   "data"
+  ],
+  "image": "https://dataegret.com/wp-content/uploads/2026/12/og-postgresql-conf-part-2-checkpoint_2.png",
+  "fetched": "2026-12-16T00:35:46.967Z"
+ },
+ {
+  "id": "1f0500997857",
+  "source": "github-blog",
+  "title": "How GitHub Copilot Fusion can save energy on coding agent tasks",
+  "url": "https://blog.github.com/ai-and-ml/github-copilot/how-github-copilot-fusion-can-save-energy-on-coding-agent-tasks/",
+  "date": "2026-12-15T16:00:00.000Z",
+  "summary": "In a new analysis with Microsoft's AI for Good Lab, Copilot Fusion used an estimated 41% less energy per attempt than the runner-up on Terminal-Bench 4.1. Here's what we found and how we measured it. GitHub Copilot Fusion delivers frontier-level coding performance at a lower cost, as demonstrated by recently published benchmarks on Artificial Analysis and Terminal-Bench 4.1 . [1] [5] New analysis…",
+  "tags": [
+   "dev"
+  ],
+  "image": "https://blog.github.com/media/blog/how-github-copilot-fusion-can-save-energy-on-coding-agent-tasks/cost-and-energy-per-attempt.png",
+  "fetched": "2026-12-16T00:35:46.967Z"
+ },
+ {
+  "id": "16a126c61ac6",
+  "source": "simonw",
+  "title": "Ask HN: How do I stop getting dumber",
+  "url": "https://simonwillison.net/2026/Dec/15/hn-50906511/",
+  "date": "2026-12-15T15:58:40.000Z",
+  "summary": "My comment on Ask HN: How do I stop getting dumber &mdash; Hacker News. Stay curious. One of the most impactful pieces of programming advice I ever picked up was from Brad Fitzpatrick, who built LiveJournal (and memcached and much more). In an interview in the \"Coders at Work\" book he said (paraphrasing) that he kept on finding that learning new, lower layers of the stack paid off. At LiveJournal…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "",
+  "fetched": "2026-12-16T00:35:46.967Z"
+ },
+ {
+  "id": "ba2aeecae33d",
+  "source": "hf-blog",
+  "title": "Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation",
+  "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm",
+  "date": "2026-12-15T15:47:52.000Z",
+  "summary": "",
+  "tags": [
+   "ia"
+  ],
+  "image": "https://cdn-uploads.huggingface.co/production/uploads/668e37fd9c9aa124a3c867e8/B6XIdSgjxasvDx-HgSSHe.png",
+  "fetched": "2026-12-16T00:35:46.967Z"
+ },
+ {
+  "id": "1f1fac4633d0",
+  "source": "newstack",
+  "title": "How much are you paying your agents to relearn your logs?",
+  "url": "https://thenewstack.io/agent-log-template-mining/",
+  "date": "2026-12-15T15:30:00.000Z",
+  "summary": "Better skills and runbooks won’t stop an agent from spending the opening turns of an investigation relearning what’s in your The post How much are you paying your agents to relearn your logs? appeared first on The New Stack .",
+  "tags": [
+   "devops",
+   "infra"
+  ],
+  "image": "https://cdn.thenewstack.io/media/2026/12/a1271119-nemo-lqn2cdnzmb0-unsplash-1024x576.jpg",
+  "fetched": "2026-12-16T00:35:46.967Z"
+ },
+ {
+  "id": "b85fe3e22e17",
+  "source": "newstack",
+  "title": "Fewer bugs per change, more incidents: the math of agentic development",
+  "url": "https://thenewstack.io/agentic-development-incident-math/",
+  "date": "2026-12-15T15:30:00.000Z",
+  "summary": "Incident.io shared a number this fall that every engineering leader running coding agents should look at closely. In September, the The post Fewer bugs per change, more incidents: the math of agentic development appeared first on The New Stack .",
+  "tags": [
+   "devops",
+   "infra"
+  ],
+  "image": "https://cdn.thenewstack.io/media/2026/12/f894cbcd-aakash-dhage-dfkqic6js7u-unsplash-1024x563.jpg",
+  "fetched": "2026-12-16T00:35:46.967Z"
+ },
+ {
+  "id": "7b1a45eb0a6a",
+  "source": "hf-blog",
+  "title": "Building Robust and Domain-Adapted Tabular Foundation Models",
+  "url": "https://huggingface.co/blog/ibm-research/rad-tfm",
+  "date": "2026-12-15T15:13:08.000Z",
+  "summary": "",
+  "tags": [
+   "ia"
+  ],
+  "image": "https://cdn-uploads.huggingface.co/production/uploads/6b19bd9b9cdf7926bd6b22ab/WKT9yxLwroriz9-1ZiCtM.gif",
+  "fetched": "2026-12-16T00:35:46.967Z"
+ },
+ {
+  "id": "809a3077f821",
+  "source": "techcrunch",
+  "title": "Nvidia reportedly pauses AI chip shipments to China",
+  "url": "https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china/",
+  "date": "2026-12-15T15:11:14.000Z",
+  "summary": "Nvidia is pausing shipments of several AI chips to China, even though it is technically permitted to sell these chips under current U.S. export-control laws.",
+  "tags": [
+   "monde"
+  ],
+  "image": "https://techcrunch.com/wp-content/uploads/2025/05/GettyImages-2216028442.jpg?w=1024",
+  "fetched": "2026-12-16T00:35:46.967Z"
+ },
+ {
+  "id": "0fed299519a5",
+  "source": "lobsters",
+  "title": "Big Dumb Networks",
+  "url": "https://ispcol.potaroo.net/2026-12/bdn.html",
+  "date": "2026-12-15T15:10:21.000Z",
+  "summary": "Comments",
+  "tags": [
+   "dev"
+  ],
+  "image": "",
+  "fetched": "2026-12-16T00:35:46.967Z"
+ },
+ {
+  "id": "2d447ee80d64",
+  "source": "techcrunch",
+  "title": "Amazon expands 30-minute delivery to 300+ cities and towns ahead of the holidays",
+  "url": "https://techcrunch.com/2026/12/15/amazon-expands-30-minute-delivery-to-300-cities-and-towns-ahead-of-the-holidays/",
+  "date": "2026-12-15T15:02:42.000Z",
+  "summary": "The discount for the new convenience option could help Amazon push people to buy or renew their Prime subscriptions, the retailer hopes.",
+  "tags": [
+   "monde"
+  ],
+  "image": "https://techcrunch.com/wp-content/uploads/2026/12/about-amazon-hero-amazon-now-expansion-amazon-news-wl-20261214.jpg?resize=1200,675",
+  "fetched": "2026-12-16T00:35:46.967Z"
+ },
+ {
+  "id": "df49a2f59d3a",
+  "source": "hackaday",
+  "title": "Farewell Christopher Curry, Who Planted The Acorn",
+  "url": "https://hackaday.com/2026/12/15/farewell-christopher-curry-who-planted-the-acorn/",
+  "date": "2026-12-15T15:00:50.000Z",
+  "summary": "It’s with sadness we note the death of Christopher Curry on the 10th of December, at the age of 80. His may not be a name that many of you will recognise, but if we mentioned Acorn, the BBC Microcomputer, and then ARM, we think you might pay attention. As an engineer and entrepreneur, among his many ventures perhaps the most famous was Acorn Computers, the Cambridge-based company whose products…",
+  "tags": [
+   "dev",
+   "infra"
+  ],
+  "image": "https://hackaday.com/wp-content/uploads/2026/12/ChrisCurry.jpg",
+  "fetched": "2026-12-16T00:35:46.967Z"
+ },
+ {
+  "id": "3255e3828581",
+  "source": "yt-nng",
+  "title": "UX Theatre Is Still a Problem",
+  "url": "https://www.youtube.com/shorts/i_8xVqLICv8",
+  "date": "2026-12-15T15:00:02.000Z",
+  "summary": "",
+  "tags": [
+   "ux",
+   "video"
+  ],
+  "image": "https://i2.ytimg.com/vi/i_8xVqLICv8/hqdefault.jpg",
+  "fetched": "2026-12-16T00:35:46.967Z"
+ },
+ {
+  "id": "a4534d543522",
+  "source": "google-ai",
+  "title": "How scientists really use AI, according to new data",
+  "url": "https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026/",
+  "date": "2026-12-15T15:00:00.000Z",
+  "summary": "New Google, Google DeepMind, and MIT FutureTech research shows how scientists use AI to save time and answer new questions.",
+  "tags": [
+   "ia"
+  ],
+  "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Blog_Hero-ais-dark.max-600x600.format-webp.webp",
+  "fetched": "2026-12-16T00:35:46.967Z"
+ },
+ {
+  "id": "99e37fa52a8c",
+  "source": "lobsters",
+  "title": "Fast Software Rendered 3D Graphics in an Interpreted Language",
+  "url": "https://pointersgonewild.com/2026-12-15-fast-software-rendered-3d-graphics-in-an-interpreted-language/",
+  "date": "2026-12-15T14:53:50.000Z",
+  "summary": "Comments",
+  "tags": [
+   "dev"
+  ],
+  "image": "https://pointersgonewild.com/2026-12-15-fast-software-rendered-3d-graphics-in-an-interpreted-language/tremor_glass_canyon.jpg",
+  "fetched": "2026-12-16T00:35:46.967Z"
+ },
+ {
+  "id": "7e09262b4f55",
+  "source": "newstack",
+  "title": "200X lower write delays: Why tiket.com replaced Postgres with ScyllaDB",
+  "url": "https://thenewstack.io/tiket-postgres-scylladb-migration/",
+  "date": "2026-12-15T14:30:00.000Z",
+  "summary": "Behind all the hotels and flights that you book online, there’s a data layer processing billions of rows of dynamic The post 200X lower write delays: Why tiket.com replaced Postgres with ScyllaDB appeared first on The New Stack .",
+  "tags": [
+   "devops",
+   "infra"
+  ],
+  "image": "https://cdn.thenewstack.io/media/2026/12/edbc2731-dmitrii-shirnin-eb0zhhenecq-unsplash-1024x683.jpg",
+  "fetched": "2026-12-16T00:35:46.967Z"
+ },
+ {
+  "id": "907df8f64a99",
+  "source": "lobsters",
+  "title": "Better Software Conference 2026",
+  "url": "https://bettersoftwareconference.com",
+  "date": "2026-12-15T14:28:57.000Z",
+  "summary": "Comments",
+  "tags": [
+   "dev"
+  ],
+  "image": "https://bettersoftwareconference.com/og-2026-01.jpg",
+  "fetched": "2026-12-16T00:35:46.967Z"
+ },
+ {
+  "id": "f680211e8f16",
+  "source": "techcrunch",
+  "title": "MetLife confirms data breach after November cyberattack",
+  "url": "https://techcrunch.com/2026/12/15/metlife-confirms-data-breach-after-november-cyberattack/",
+  "date": "2026-12-15T14:28:43.000Z",
+  "summary": "The benefits giant, which has over 100 million customers worldwide, is the latest financial services company to be hacked.",
+  "tags": [
+   "monde"
+  ],
+  "image": "https://techcrunch.com/wp-content/uploads/2026/12/metlife-2150322989.jpg?w=1024",
+  "fetched": "2026-12-16T00:35:46.967Z"
+ },
+ {
+  "id": "77ed80f7ef22",
+  "source": "google-ai",
+  "title": "3 things we learned from 60 million AI interactions",
+  "url": "https://blog.google/innovation-and-ai/technology/ai/ai-economy-atlas-december-2026/",
+  "date": "2026-12-15T14:00:00.000Z",
+  "summary": "AI now touches nearly 4 in 5 occupations, but 9 in 10 conversations happen outside of work. Here’s what else our latest ATLAS data shows.",
+  "tags": [
+   "ia"
+  ],
+  "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Blog_Hero-atlas-2.0-dark.max-600x600.format-webp.webp",
+  "fetched": "2026-12-16T00:35:46.967Z"
+ },
+ {
+  "id": "f95f531be0eb",
+  "source": "techcrunch",
+  "title": "Freebuff raises $15M as it bets ads can pay for free AI tools",
+  "url": "https://techcrunch.com/2026/12/15/freebuff-raises-15m-as-it-bets-ads-can-pay-for-free-ai-tools/",
+  "date": "2026-12-15T14:00:00.000Z",
+  "summary": "The Y Combinator-backed startup says it has 1 million users and a $7.5 million annual run rate.",
+  "tags": [
+   "monde"
+  ],
+  "image": "https://techcrunch.com/wp-content/uploads/2026/12/founders-casual.jpg?resize=1200,900",
+  "fetched": "2026-12-16T00:35:46.967Z"
+ },
+ {
+  "id": "8b367eae2eff",
+  "source": "lobsters",
+  "title": "PSA: Upcoming changes to default text format in Qt",
+  "url": "https://www.qt.io/blog/psa-upcoming-changes-to-default-text-format-in-qt",
+  "date": "2026-12-15T13:58:30.000Z",
+  "summary": "Comments",
+  "tags": [
+   "dev"
+  ],
+  "image": "",
+  "fetched": "2026-12-16T00:35:46.967Z"
+ },
+ {
+  "id": "a0886f0bddef",
+  "source": "korben",
+  "title": "Test du Duux Bora 30 L - du linge dans le salon, de l’humidité à la cave",
+  "url": "https://korben.info/test-du-duux-bora-30-l-du-linge-dans-le-salon-de-lhumidite-a-la-cave.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+  "date": "2026-12-15T13:46:26.000Z",
+  "summary": "- Contient des liens affiliés Amazon - Je vais vous raconter une histoire. Mon NAS fait du bruit, jour et nuit, à cause de Plex. Et franchement ça me saoulait tellement que j'ai décidé de le déplacer dans un petit débarras sur ma terrasse. Sauf que voilà, la pièce était humide, donc j'ai eu l'idée d'y mettre un déshumidificateur de chez Duux . Et là patatra, l'électricien n'est jamais venu…",
+  "tags": [
+   "dev",
+   "fr"
+  ],
+  "image": "https://korben.info/test-du-duux-bora-30-l-du-linge-dans-le-salon-de-lhumidite-a-la-cave/test-du-duux-bora-30-l-du-linge-dans-le-salon-de-lhumidite-a-la-cave-1.jpg",
+  "fetched": "2026-12-16T00:35:46.967Z"
+ },
+ {
+  "id": "9f0a2a3ea20d",
+  "source": "lobsters",
+  "title": "FreeBSD 15.2",
+  "url": "https://www.freebsd.org/releases/15.2R/relnotes/",
+  "date": "2026-12-15T13:41:36.000Z",
+  "summary": "Comments",
+  "tags": [
+   "dev"
+  ],
+  "image": "https://www.freebsd.org/images/og-image.png",
+  "fetched": "2026-12-16T00:35:46.967Z"
+ },
+ {
+  "id": "11a6f57dcacb",
+  "source": "newstack",
+  "title": "AI coding agents keep hammering live APIs; LocalStack has a local fix",
+  "url": "https://thenewstack.io/localstack-saas-application-emulators/",
+  "date": "2026-12-15T13:30:00.000Z",
+  "summary": "LocalStack styles itself as a local cloud development specialist. A slightly tautological term, we can define local cloud in this The post AI coding agents keep hammering live APIs; LocalStack has a local fix appeared first on The New Stack .",
+  "tags": [
+   "devops",
+   "infra"
+  ],
+  "image": "https://cdn.thenewstack.io/media/2026/12/dcbc279a-ayush-kumar-1024x731.jpg",
+  "fetched": "2026-12-16T00:35:46.967Z"
+ },
+ {
+  "id": "46f1086b80ee",
+  "source": "techcabal",
+  "title": "Kuda opens Abuja branch as digital-first banks lean into physical touchpoints",
+  "url": "https://techcabal.com/2026/12/15/kuda-abuja-branch-physical-banking/",
+  "date": "2026-12-15T13:29:57.000Z",
+  "summary": "Kuda, the Nigerian digital bank, has opened a branch in Abuja, almost a year after the Central Bank of Nigeria (CBN) upgraded it to a national microfinance bank , a licence that requires physical offices in key locations. The Abuja launch signals a broader shift in how Nigeria’s digital-first banks are competing for trust with regulators amidst stronger oversight on fintechs and market share with…",
+  "tags": [
+   "monde"
+  ],
+  "image": "",
+  "fetched": "2026-12-16T00:35:46.967Z"
+ },
+ {
+  "id": "f243452b1250",
+  "source": "techcabal",
+  "title": "Flutterwave expands into Hong Kong to connect Chinese businesses to Africa",
+  "url": "https://techcabal.com/2026/12/15/flutterwave-expands-into-hong-kong/",
+  "date": "2026-12-15T13:22:21.000Z",
+  "summary": "Flutterwave, the African payments technology company, has launched in Hong Kong through a partnership with Nuvion, an AI-powered global banking platform for businesses, to help Chinese companies collect payments from customers and pay commercial partners across Africa. The partnership combines Nuvion’s Hong Kong licensing and financial infrastructure with Flutterwave’s payments network, which…",
+  "tags": [
+   "monde"
+  ],
+  "image": "",
+  "fetched": "2026-12-16T00:35:46.967Z"
+ },
+ {
+  "id": "62bc1422dee0",
+  "source": "lobsters",
+  "title": "MNT Research: AI Policy",
+  "url": "https://mntre.com/media/reform_md/2026-12-12-mnt-ai-policy.html",
+  "date": "2026-12-15T13:21:48.000Z",
+  "summary": "Comments",
+  "tags": [
+   "dev"
+  ],
+  "image": "",
+  "fetched": "2026-12-16T00:35:46.967Z"
+ },
+ {
+  "id": "44eb879d2146",
+  "source": "mit-tr",
+  "title": "The Download: Teaching robots to move and the AI clone economy",
+  "url": "https://www.technologyreview.com/2026/12/15/1152991/the-download-robots-learn-to-move-ai-clones/",
+  "date": "2026-12-15T13:10:00.000Z",
+  "summary": "This is today’s edition of The Download , our weekday newsletter that provides a daily dose of what’s going on in the world of technology. AI taught robots to think. Now they need to learn to move. —Pulkit Agrawal, director of the Improbable AI Lab at MIT CSAIL and cofounder of Eka Robotics Today’s robots are great at planning, but they fail to execute these plans reliably or fast enough. To make…",
+  "tags": [
+   "monde",
+   "ia"
+  ],
+  "image": "https://wp.technologyreview.com/wp-content/uploads/2023/06/20230509-MITSanders-0179-h.jpeg?w=840",
+  "fetched": "2026-12-16T00:35:46.967Z"
+ },
+ {
+  "id": "01e6755584b3",
+  "source": "techcabal",
+  "title": "In memoriam: The African startups that couldn’t make it to 2027",
+  "url": "https://techcabal.com/2026/12/15/startups-that-shut-down-in-2026/",
+  "date": "2026-12-15T13:09:44.000Z",
+  "summary": "1.5 million households; 150,000 users; ₦2 billion ($1.4 million) in grocery deliveries; $1 million in monthly sales. What do these numbers have in common? They represent the scale some African startups had reached in 2026. Despite their traction, the owners of these numbers had shut down or entered liquidation before the year was over. In 2026, the Startups desk at TechCabal tracked the African…",
+  "tags": [
+   "monde"
+  ],
+  "image": "https://c76c7bbc41.mjedge.net/wp-content/uploads/tc/2026/03/koko-1024x683.jpg",
+  "fetched": "2026-12-16T00:35:46.967Z"
+ },
+ {
+  "id": "234375949b82",
+  "source": "newstack",
+  "title": "“It’s never just SAP”: what SAP’s own executives really think about AI agent context",
+  "url": "https://thenewstack.io/sap-agents-business-context/",
+  "date": "2026-12-15T13:00:00.000Z",
+  "summary": "SAP’s pitch for managing a business’ AI agents rests on a straightforward argument: The company also runs many of the The post “It’s never just SAP”: what SAP’s own executives really think about AI agent context appeared first on The New Stack .",
+  "tags": [
+   "devops",
+   "infra"
+  ],
+  "image": "https://cdn.thenewstack.io/media/2026/12/9b1df2e6-img_5739-1024x768.jpg",
+  "fetched": "2026-12-16T00:35:46.967Z"
+ },
+ {
+  "id": "3d0dfa0d47c3",
+  "source": "techcrunch",
+  "title": "UK’s CMA orders WhatsApp to allow other AI agents after it blocked Instinct",
+  "url": "https://techcrunch.com/2026/12/15/uks-cma-orders-whatsapp-to-allow-other-ai-agents-after-it-blocked-instinct/",
+  "date": "2026-12-15T12:41:58.000Z",
+  "summary": "CMA said that Meta has to allow rival agents on WhatsApp while its investigation continues.",
+  "tags": [
+   "monde"
+  ],
+  "image": "https://techcrunch.com/wp-content/uploads/2026/02/whatsapp-iphone-icon.jpg?resize=1200,800",
+  "fetched": "2026-12-16T00:35:46.967Z"
+ },
+ {
+  "id": "8dd14d042df5",
+  "source": "yt-2minute",
+  "title": "OpenAI’s GPT 6.3 Astra Is Getting Harder To Control",
+  "url": "https://www.youtube.com/watch?v=OvlxQGTuwow",
+  "date": "2026-12-15T12:39:27.000Z",
+  "summary": "",
+  "tags": [
+   "ia",
+   "video"
+  ],
+  "image": "https://i4.ytimg.com/vi/OvlxQGTuwow/hqdefault.jpg",
+  "fetched": "2026-12-16T00:35:46.967Z"
+ },
+ {
+  "id": "df58571949c5",
+  "source": "newstack",
+  "title": "Your company automated file transfers, so why are you still bothering someone on vacation?",
+  "url": "https://thenewstack.io/ai-file-transfer-troubleshooting/",
+  "date": "2026-12-15T12:30:00.000Z",
+  "summary": "“Sorry to bother you on vacation.” Few words in the English language are as effective at ruining an otherwise perfectly The post Your company automated file transfers, so why are you still bothering someone on vacation? appeared first on The New Stack .",
+  "tags": [
+   "devops",
+   "infra"
+  ],
+  "image": "https://cdn.thenewstack.io/media/2026/12/09b6330d-getty-images-t02ifbxqgai-unsplash-1024x683.jpg",
+  "fetched": "2026-12-16T00:35:46.967Z"
+ },
+ {
+  "id": "81906828a5ee",
+  "source": "techcrunch",
+  "title": "Claude now lets you create widgets on iOS and Android",
+  "url": "https://techcrunch.com/2026/12/15/claude-now-lets-you-create-widgets-on-ios-and-android/",
+  "date": "2026-12-15T12:24:20.000Z",
+  "summary": "The company says users can simply describe the widget to Claude, and it'll put one together for you.",
+  "tags": [
+   "monde"
+  ],
+  "image": "https://techcrunch.com/wp-content/uploads/2026/06/Claude-photo.jpg?w=1024",
+  "fetched": "2026-12-16T00:35:46.967Z"
+ },
+ {
+  "id": "480a0368e37e",
+  "source": "interconnects",
+  "title": "Can you trust Hugging Face downloads as a metric of success?",
+  "url": "https://www.interconnects.ai/p/can-you-trust-hugging-face-downloads",
+  "date": "2026-12-15T12:02:51.000Z",
+  "summary": "This is part of my new series researching the open model economy & ecosystem. More writing in the series is here (paywalled) and the data is here (freely available). These visuals-heavy posts do not have a voiceover. So-called “downloads” of a model from Hugging Face have long been the most popular adoption metric across the open model ecosystem in its entirety. For a few years, we have carefully…",
+  "tags": [
+   "ia"
+  ],
+  "image": "https://substackcdn.com/image/fetch/$s_!JuP8!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F62d27714-28aa-4685-899e-65a5daf8e439_3240x1634.png",
+  "fetched": "2026-12-16T00:35:46.967Z"
+ },
+ {
+  "id": "d1fc53e5f82d",
+  "source": "hackaday",
+  "title": "Skip Waiting for Toasted Bread with a 12 kW Toaster",
+  "url": "https://hackaday.com/2026/12/15/skip-waiting-for-toasted-bread-with-a-12-kw-toaster/",
+  "date": "2026-12-15T12:00:42.000Z",
+  "summary": "As useful as toasters are to quickly thaw out frozen bread and to get nicely crispy brown warm toast at the breakfast table, they can take quite some time to do their thing. Meanwhile you’re just sitting there with hunger pains and boredom competing for attention. The obvious solution is thus to get rid of a lowly 800 Watt or so toaster and crank it all the way up to 12. Introducing [Asgeir…",
+  "tags": [
+   "dev",
+   "infra"
+  ],
+  "image": "https://hackaday.com/wp-content/uploads/2026/12/12kw_toaster_asgeir_arnevik_youtube.jpg",
+  "fetched": "2026-12-16T00:35:46.967Z"
+ },
+ {
+  "id": "e87e02aded45",
+  "source": "techcrunch",
+  "title": "Neuralwatt says it can double inference capacity without new power plants — here’s how",
+  "url": "https://techcrunch.com/2026/12/15/neuralwatt-says-it-can-double-inference-capacity-without-new-power-plants-heres-how/",
+  "date": "2026-12-15T12:00:00.000Z",
+  "summary": "Neuralwatt has built software that it says can let today's data centers handle twice as much inference without needing additional power.",
+  "tags": [
+   "monde"
+  ],
+  "image": "https://techcrunch.com/wp-content/uploads/2026/06/GettyImages-2263017594.jpg?resize=1200,800",
+  "fetched": "2026-12-16T00:35:46.967Z"
+ },
+ {
+  "id": "580107ea6a32",
+  "source": "newstack",
+  "title": "Why Wispr taught its AI the difference between “Carrie” and “carry”",
+  "url": "https://thenewstack.io/wispr-canto-speech-recognition/",
+  "date": "2026-12-15T12:00:00.000Z",
+  "summary": "How much time do you really save dictating a message if you have to go back and edit it before The post Why Wispr taught its AI the difference between “Carrie” and “carry” appeared first on The New Stack .",
+  "tags": [
+   "devops",
+   "infra"
+  ],
+  "image": "https://cdn.thenewstack.io/media/2026/12/c7b4bd05-abdillah-studio-1024x576.jpg",
+  "fetched": "2026-12-16T00:35:46.967Z"
+ },
+ {
+  "id": "3fcef790b6c6",
+  "source": "techcabal",
+  "title": "Francophone Africa has an exit market. What it lacks is buyers at home.",
+  "url": "https://techcabal.com/2026/12/15/francophone-africa-startup-acquisitions-2026/",
+  "date": "2026-12-15T11:34:20.000Z",
+  "summary": "15th décembre 2026 | Lire en ligne Bonjour , Bienvenue à nouveau dans « Francophone Weekly ». Vous lisez ici le troisième numéro présenté dans notre nouvelle mise en page, et vous pouvez désormais choisir de recevoir nos articles en anglais ou en français. Pour changer de langue, appuyez sur les drapeaux en haut ou en bas de cet e-mail. Sur la page qui s’ouvre, faites défiler jusqu’à la rubrique…",
+  "tags": [
+   "monde"
+  ],
+  "image": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80,width=1920,height=3840/uploads/asset/file/2236601b-e615-4738-bb39-7e662f918eea/TC_Francophone_weekly_hero_image.png?t=1796052919",
+  "fetched": "2026-12-16T00:35:46.967Z"
+ },
+ {
+  "id": "268c759ca773",
+  "source": "techcabal",
+  "title": "Africa’s tech dealmaking had a messy 2026",
+  "url": "https://techcabal.com/2026/12/15/africas-tech-dealmaking-had-a-messy-2026/",
+  "date": "2026-12-15T11:20:55.000Z",
+  "summary": "African technology dealmaking picked up pace in the first half of 2026, with mergers and acquisitions (M&A) up 91% year-on-year to 62 transactions totalling $7.8 billion, according to TechCabal Insights . Yet several transactions that drew attention during the year never reached completion. Access Bank lost its bid for South Africa’s Bidvest Bank, OPay withdrew its planned US listing, and…",
+  "tags": [
+   "monde"
+  ],
+  "image": "",
+  "fetched": "2026-12-16T00:35:46.967Z"
+ },
+ {
+  "id": "6927793de41d",
+  "source": "19th",
+  "title": "Black pregnant patients in Philadelphia are more likely to be drug-tested and reported to child welfare services",
+  "url": "https://19thnews.org/2026/12/pregnancy-drug-testing-black-mothers-philadelphia/",
+  "date": "2026-12-15T11:19:48.000Z",
+  "summary": "Hospitals are more likely to test pregnant Black patients for drugs than White ones and to have them reported to child welfare authorities based on the results, according to a new report analyzing Philadelphia hospitals. Prenatal drug testing is a controversial practice, and one that medical organizations such as the American College of Obstetricians and Gynecologists say should only be done with…",
+  "tags": [
+   "monde"
+  ],
+  "image": "https://19thnews.org/wp-content/uploads/2026/12/drug-testing.jpg",
+  "fetched": "2026-12-16T00:35:46.967Z"
+ },
+ {
+  "id": "29a7d2e62f3f",
+  "source": "techcabal",
+  "title": "32 days to the polls: Is Nigeria’s election tech ready for 2027?",
+  "url": "https://techcabal.com/2026/12/15/is-nigerias-election-tech-ready-for/",
+  "date": "2026-12-15T11:15:01.000Z",
+  "summary": "One photograph. Seventeen voters. That is what Martin Uwakwe’s team reported after reviewing a voters’ register INEC published ahead of the 2027 general elections, finding the same face against 17 separate entries. Uwakwe, founder of election analytics firm Mundux, rejects the suggestion that the overlap was a mere clerical slip. “There’s no way you can explain that as a problem of competence,”…",
+  "tags": [
+   "monde"
+  ],
+  "image": "https://c76c7bbc41.mjedge.net/wp-content/uploads/tc/2026/12/image-129-1024x666.webp",
+  "fetched": "2026-12-16T00:35:46.967Z"
+ },
+ {
+  "id": "4c2dcdf25de7",
+  "source": "maddyness",
+  "title": "Calcore lève 31 millions d’euros pour mettre des data centers en service en deux ans",
+  "url": "https://www.maddyness.com/2026/12/15/calcore-leve-31-millions-deuros-pour-mettre-des-data-centers-en-service-en-deux-ans/",
+  "date": "2026-12-15T11:12:01.000Z",
+  "summary": "L’article Calcore lève 31 millions d’euros pour mettre des data centers en service en deux ans est apparu en premier sur Maddyness - Le média pour comprendre l'économie de demain .",
+  "tags": [
+   "french",
+   "monde",
+   "fr"
+  ],
+  "image": "https://www.maddyness.com/app/uploads/2026/12/Calcore-scaled.jpg",
+  "fetched": "2026-12-16T00:35:46.967Z"
+ },
+ {
+  "id": "d97497b02e09",
+  "source": "maddyness",
+  "title": "Alan, Pigment, Skello : les fintechs mieux financées en 2026",
+  "url": "https://www.maddyness.com/2026/12/15/alan-pigment-skello-les-fintechs-mieux-financees-en-2026/",
+  "date": "2026-12-15T10:53:20.000Z",
+  "summary": "L’article Alan, Pigment, Skello : les fintechs mieux financées en 2026 est apparu en premier sur Maddyness - Le média pour comprendre l'économie de demain .",
+  "tags": [
+   "french",
+   "monde",
+   "fr"
+  ],
+  "image": "https://www.maddyness.com/app/uploads/2025/01/Illus-V5.jpg",
+  "fetched": "2026-12-16T00:35:46.967Z"
+ },
+ {
+  "id": "c1016507a3d4",
+  "source": "korben",
+  "title": "WeftCut - Comment déléguer votre montage vidéo à l'IA",
+  "url": "https://korben.info/weftcut-monteur-video-agent-mcp.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+  "date": "2026-12-15T10:24:01.000Z",
+  "summary": "Je ne sais pas si vous faites un peu de montage vidéo, mais si comme moi ça vous saoule, il y a peut-être moyen de déléguer ça à un agent IA. Alors comment on fait ? Eh bien, il y a plein d'outils qui proposent ce genre de choses maintenant, mais je vous en ai mis un de côté qui s'appelle WeftCut . WeftCut est donc un logiciel de montage vidéo libre et gratuit pour Windows, macOS et Linux, avec…",
+  "tags": [
+   "dev",
+   "fr"
+  ],
+  "image": "https://korben.info/weftcut-monteur-video-agent-mcp/weftcut-monteur-video-agent-mcp-1.jpg",
+  "fetched": "2026-12-16T00:35:46.967Z"
+ },
+ {
+  "id": "57ec1dc4f00e",
+  "source": "smashing",
+  "title": "Debugging Mobile Applications On Real Devices",
+  "url": "https://smashingmagazine.com/2026/12/debugging-mobile-applications-real-devices/",
+  "date": "2026-12-15T10:00:00.000Z",
+  "summary": "This article is a sponsored by TestMu AI Building a mobile application is only one part of the development process. The real challenge is finding and fixing bugs before they affect users. Debugging plays an important role in verifying that an application behaves correctly across different devices, operating systems, and network conditions. Before exploring the debugging process on real devices…",
+  "tags": [
+   "front",
+   "dev"
+  ],
+  "image": "https://files.smashing.media/articles/debugging-mobile-applications-real-devices/debugging-mobile-applications-real-devices.jpg",
+  "fetched": "2026-12-16T00:35:46.967Z"
+ },
+ {
+  "id": "87989766d3d5",
+  "source": "pod-sedaily",
+  "title": "Python 3.15 and the Future of the Language",
+  "url": "https://softwareengineeringdaily.com/podcasts/python-3-15-and-the-future-of-the-language/",
+  "date": "2026-12-15T10:00:00.000Z",
+  "summary": "Python is the most popular programming language in the world, which means each new release touches millions of developers and codebases. The latest release is version 3.15, and it brings big improvements across usability, performance, and modernization. Headlining the release are lazy imports, which defer loading a module until it’s first used to cut startup time. Two long-requested conveniences…",
+  "tags": [
+   "dev",
+   "podcast"
+  ],
+  "image": "https://softwareengineeringdaily.com/wp-content/uploads/2026/11/2026-12-15-Python-3.15-and-the-Future-of-the-Language-1.png",
+  "fetched": "2026-12-16T00:35:46.967Z"
+ },
+ {
+  "id": "ff2380d1c077",
+  "source": "deepmind",
+  "title": "Gemini Decision 2: A frontier decision model",
+  "url": "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/",
+  "date": "2026-12-15T09:55:26.000Z",
+  "summary": "",
+  "tags": [
+   "ia"
+  ],
+  "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-decision-2__key-artlockup__light.width-1300.png",
+  "fetched": "2026-12-16T00:35:46.967Z"
+ },
+ {
+  "id": "74a8b12cd474",
+  "source": "frenchweb",
+  "title": "Pourquoi 360LEARNING rachète SIMBEL, cinq ans après avoir levé 200 millions de dollars",
+  "url": "https://www.frenchweb.fr/pourquoi-360learning-rachete-simbel-cinq-ans-apres-avoir-leve-200-millions-de-dollars/900000120?utm_source=rss&utm_medium=syndication&utm_campaign=flux_general&utm_content=article",
+  "date": "2026-12-15T09:51:45.000Z",
+  "summary": "HRTECH · La rédaction · 15/12/2026 Accès réservé — consultez les conditions sur FrenchWeb Après avoir investi dans l'automatisation des parcours pédagogiques et la cartographie des compétences, 360LEARNING s'attaque à la gestion administrative et financière de la formation professionnelle. Une nouvelle acquisition qui rapproche l'éditeur français des directions financières de ses clients et le…",
+  "tags": [
+   "french",
+   "monde",
+   "fr"
+  ],
+  "image": "https://www.frenchweb.fr/wp-content/uploads/editorial/2260fbde37de5131847714423a4a5a40dd61f7b9291418c225f1cc277b5796c1.webp",
+  "fetched": "2026-12-16T00:35:46.967Z"
+ },
+ {
+  "id": "e278e391e9b9",
+  "source": "frenchweb",
+  "title": "Avec 183 millions d’euros et le soutien de Bpifrance, BOOTSTRAP EUROPE mise sur la dette pour financer la deeptech européenne",
+  "url": "https://www.frenchweb.fr/avec-183-millions-d-euros-et-le-soutien-de-bpifrance-bootstrap-europe-mise-sur-la-dette-pour-financer-la-deeptech-europeenne/900000119?utm_source=rss&utm_medium=syndication&utm_campaign=flux_general&utm_content=article",
+  "date": "2026-12-15T09:40:37.000Z",
+  "summary": "DECODE VC · La rédaction · 15/12/2026 Accès réservé — consultez les conditions sur FrenchWeb Bpifrance rejoint le Fonds européen d’investissement et l’allemand KfW Capital parmi les souscripteurs du quatrième fonds de BOOTSTRAP EUROPE. La société de gestion, qui prévoit de financer 30 à 40 entreprises technologiques européennes, entend répondre aux besoins croissants de capitaux dans les…",
+  "tags": [
+   "french",
+   "monde",
+   "fr"
+  ],
+  "image": "https://www.frenchweb.fr/wp-content/uploads/editorial/48c59de5860ac2b63ccfcc15277f92cdf206b69e38c41ee581e39cb29422c805.webp",
+  "fetched": "2026-12-16T00:35:46.967Z"
+ },
+ {
+  "id": "a20a939e35b4",
+  "source": "lobsters",
+  "title": "Has TV firmware been optimised to illegitimately pass reviewer tests?",
+  "url": "https://www.youtube.com/watch?v=1Lka-hNXP74",
+  "date": "2026-12-15T09:34:54.000Z",
+  "summary": "Comments",
+  "tags": [
+   "dev"
+  ],
+  "image": "",
+  "fetched": "2026-12-16T00:35:46.967Z"
+ },
+ {
+  "id": "ed3a02655aca",
+  "source": "lobsters",
+  "title": "I Already Had OpenSSH",
+  "url": "https://it-notes.dragas.net/2026/12/14/i-already-had-openssh/",
+  "date": "2026-12-15T09:23:00.000Z",
+  "summary": "Comments",
+  "tags": [
+   "dev"
+  ],
+  "image": "",
+  "fetched": "2026-12-16T00:35:46.967Z"
+ },
+ {
+  "id": "d258ecf923f5",
+  "source": "maddyness",
+  "title": "Le milliardaire Rodolphe Saadé entre au capital de Doctolib",
+  "url": "https://www.maddyness.com/2026/12/15/le-milliardaire-rodolphe-saade-entre-au-capital-de-doctolib/",
+  "date": "2026-12-15T09:22:49.000Z",
+  "summary": "L’article Le milliardaire Rodolphe Saadé entre au capital de Doctolib est apparu en premier sur Maddyness - Le média pour comprendre l'économie de demain .",
+  "tags": [
+   "french",
+   "monde",
+   "fr"
+  ],
+  "image": "https://www.maddyness.com/app/uploads/2026/12/Illus-V5-2026-12-15T101931.834.jpg",
+  "fetched": "2026-12-16T00:35:46.967Z"
+ },
+ {
+  "id": "d0746c0fe736",
+  "source": "frenchweb",
+  "title": "Rodolphe Saadé et sa famille entrent au capital de DOCTOLIB",
+  "url": "https://www.frenchweb.fr/breaking-news/rodolphe-saade-et-sa-famille-entrent-au-capital-de-doctolib/f074e3dc-63dd-4f9e-aa3f-339ce6628370?utm_source=rss&utm_medium=syndication&utm_campaign=flux_general&utm_content=breaking_news",
+  "date": "2026-12-15T09:22:09.000Z",
+  "summary": "Rodolphe Saadé et sa famille entrent au capital de DOCTOLIB",
+  "tags": [
+   "french",
+   "monde",
+   "fr"
+  ],
+  "image": "https://www.frenchweb.fr/breaking-news/images/r23/general.jpg",
+  "fetched": "2026-12-16T00:35:46.967Z"
+ },
+ {
+  "id": "0b3594bd876a",
+  "source": "hackaday",
+  "title": "Graphics on a 16×2 LCD",
+  "url": "https://hackaday.com/2026/12/15/graphics-on-a-16x2-lcd/",
+  "date": "2026-12-15T09:00:50.000Z",
+  "summary": "The 16×2 character LCD, complete with I2C “backpack” that lets you control it with just two pins on your microcontroller of choice, is a staple of modern hobby electronics. The displays are a great way to easily add text output to your project, and are cheap enough that you can buy a couple and hold on to them for whenever you might need to quickly throw something together. We bet you’ve got at…",
+  "tags": [
+   "dev",
+   "infra"
+  ],
+  "image": "https://hackaday.com/wp-content/uploads/2026/12/16x2graphics_feat.jpg",
+  "fetched": "2026-12-16T00:35:46.967Z"
+ },
+ {
+  "id": "97ade6522a78",
+  "source": "postgres",
+  "title": "fahri cap: How to find blocking queries in PostgreSQL 18: lock waits, deadlocks and blocking chains",
+  "url": "https://postgr.es/p/9Hz",
+  "date": "2026-12-15T09:00:00.000Z",
+  "summary": "A query that normally takes milliseconds sits there for ten seconds, then finishes as if nothing happened. Or an UPDATE never returns, the connection pool fills up, and the application starts timing out. Often the database is not slow at all: the query is waiting for a lock that another session holds. PostgreSQL can tell you who is waiting for whom, but the answer is spread over pg_stat_activity…",
+  "tags": [
+   "data"
+  ],
+  "image": "https://www.oreonit.com/wp-content/uploads/2026/12/cover-how-to-find-blocking-queries-postgresql-art.png",
+  "fetched": "2026-12-16T00:35:46.967Z"
+ },
+ {
+  "id": "aad5fc453050",
+  "source": "korben",
+  "title": "JellyBox - Votre musique auto-hébergée sur tous vos écrans",
+  "url": "https://korben.info/jellyboxplayer.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+  "date": "2026-12-15T08:56:51.000Z",
+  "summary": "Avoir rapatrié toute sa musique sur un serveur Navidrome maison , un Jellyfin ou un Emby, c'est bien, mais encore faut-il une appli qui donne envie de l'écouter partout. Hé bien c'est totalement ce que JellyBox propose ! JellyBox c'est un client gratuit et open source (licence AGPL-3.0) qui va vous plaire puisqu'en plus d'être joli et bien foutu, il se branche sans souci sur ces trois serveurs et…",
+  "tags": [
+   "dev",
+   "fr"
+  ],
+  "image": "https://korben.info/jellyboxplayer/jellyboxplayer-1.webp",
+  "fetched": "2026-12-16T00:35:46.967Z"
+ },
+ {
+  "id": "50aabff30e51",
+  "source": "korben",
+  "title": "OpenMRS - Le dossier médical libre des cliniques et des hôpitaux",
+  "url": "https://korben.info/openmrs-dossier-medical-open-source.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+  "date": "2026-12-15T08:43:05.000Z",
+  "summary": "OpenMRS est un logiciel un peu niche puisqu'il s'agit d'un outil de dossier médical électronique libre et gratuit. Il permet de suivre les patients d'une clinique comme d'un hôpital entier, de l'accueil jusqu'à la facturation. Comme le raconte l'historique du projet , tout est parti d'Eldoret, au Kenya, où le programme AMPATH, créé pour faire face à une grave épidémie de VIH, suivait ses patients…",
+  "tags": [
+   "dev",
+   "fr"
+  ],
+  "image": "https://korben.info/openmrs-dossier-medical-open-source/openmrs-dossier-medical-open-source-1.png",
+  "fetched": "2026-12-16T00:35:46.967Z"
+ },
+ {
+  "id": "4be2f6ec4246",
+  "source": "mit-tr",
+  "title": "AI taught robots to think. Now they need to learn to move.",
+  "url": "https://www.technologyreview.com/2026/12/15/1152972/robots-learn-to-move/",
+  "date": "2026-12-15T08:24:23.000Z",
+  "summary": "Today’s robots are great at planning, but they fail to execute these plans reliably or fast enough. No amount of semantic understanding, internet data, or videos of people doing tasks will solve that, and neither will watching a person. Each job has to be practiced on the robot’s own body. To understand why, look at the two types of thinking we employ, as described by the Nobel Prize–winning…",
+  "tags": [
+   "monde",
+   "ia"
+  ],
+  "image": "https://wp.technologyreview.com/wp-content/uploads/2026/11/261124_robotmovement2.jpg?resize=1200,600",
+  "fetched": "2026-12-16T00:35:46.967Z"
+ },
+ {
+  "id": "c16cfa708159",
+  "source": "techcabal",
+  "title": "South Africa’s AI policy ambitions face a funding question",
+  "url": "https://techcabal.com/2026/12/15/sa-ai-policy-march-2027-cabinet-deadline/",
+  "date": "2026-12-15T08:20:21.000Z",
+  "summary": "South Africa wants local businesses to build artificial intelligence (AI) products and compete in a global market increasingly shaped by the technology, yet the government has still to spell out what it will cost to turn that ambition into reality. Communications minister Solly Malatsi told TechCabal on December 10 that the revised National AI Policy will tackle implementation costs, funding and…",
+  "tags": [
+   "monde"
+  ],
+  "image": "",
+  "fetched": "2026-12-16T00:35:46.967Z"
+ },
+ {
+  "id": "e2dde8405f1c",
+  "source": "techcabal",
+  "title": "Southern Africa’s digital expansion collides with high mobile data costs",
+  "url": "https://techcabal.com/2026/12/15/zimbabwe-data-price-africa-internet-gap/",
+  "date": "2026-12-15T08:16:46.000Z",
+  "summary": "Zimbabwe’s government has a question for its telecommunications industry: why does 1GB of mobile data cost $5.10 when the average price in Africa’s 10 cheapest markets is just $0.99? The question prompted the cabinet to establish a cross-ministerial committee to investigate connectivity costs , including taxation, electricity, infrastructure charges, and regulatory fees. “We need to engage our…",
+  "tags": [
+   "monde"
+  ],
+  "image": "",
+  "fetched": "2026-12-16T00:35:46.967Z"
+ },
+ {
+  "id": "0a77aa5dc07f",
+  "source": "techcabal",
+  "title": "Africa is building data centres faster than it can staff them",
+  "url": "https://techcabal.com/2026/12/15/african-data-centres-talent-gap/",
+  "date": "2026-12-15T08:15:33.000Z",
+  "summary": "Africa’s data centres buildout is gathering pace across South Africa, Nigeria, Kenya, and Egypt. Companies and governments are announcing new facilities, billions of dollars in investment, and hundreds of megawatts of capacity for cloud computing, artificial intelligence (AI), and digital financial services. However, a critical question remains: does Africa have enough skilled personnel to…",
+  "tags": [
+   "monde"
+  ],
+  "image": "https://c76c7bbc41.mjedge.net/wp-content/uploads/tc/2026/12/Copy-of-Tap-to-view-Story-Template-2.webp",
+  "fetched": "2026-12-16T00:35:46.967Z"
+ },
+ {
+  "id": "f734a2f0b39b",
+  "source": "frenchweb",
+  "title": "RESOIL rachète SYSFARM et prend position sur 550 000 hectares de données agricoles",
+  "url": "https://www.frenchweb.fr/resoil-rachete-sysfarm-et-prend-position-sur-550-000-hectares-de-donnees-agricoles/900000118?utm_source=rss&utm_medium=syndication&utm_campaign=flux_general&utm_content=article",
+  "date": "2026-12-15T08:04:21.000Z",
+  "summary": "AGTECH · La rédaction · 15/12/2026 Un an après avoir levé 4 millions d’euros, RESOIL acquiert l’un de ses principaux concurrents français dans la mesure de l’empreinte carbone des exploitations agricoles. Avec 3 000 agriculteurs accompagnés, la jeune entreprise entend faire des données collectées dans les fermes le dénominateur commun de plusieurs mécanismes de financement, du crédit carbone au…",
+  "tags": [
+   "french",
+   "monde",
+   "fr"
+  ],
+  "image": "https://www.frenchweb.fr/wp-content/uploads/editorial/f77f1b0fc8cc4644036ac2f7e9c52194dcad848bb6df82c36466f9a8cc53e869.webp",
+  "fetched": "2026-12-16T00:35:46.967Z"
+ },
+ {
+  "id": "bd76b77a5161",
+  "source": "maddyness",
+  "title": "Quand l'IA détient le full funnel marketing : découverte, considération, achat",
+  "url": "https://www.maddyness.com/2026/12/15/publicite-dans-les-reponses-des-ia-un-nouveau-canal-marketing/",
+  "date": "2026-12-15T08:00:37.000Z",
+  "summary": "L’article Quand l'IA détient le full funnel marketing : découverte, considération, achat est apparu en premier sur Maddyness - Le média pour comprendre l'économie de demain .",
+  "tags": [
+   "french",
+   "monde",
+   "fr"
+  ],
+  "image": "https://www.maddyness.com/app/uploads/2026/12/Illus-V5-2026-12-14T120004.214.png",
+  "fetched": "2026-12-16T00:35:46.967Z"
+ },
+ {
+  "id": "b998739adf02",
+  "source": "openai",
+  "title": "How Meesho lets AI clear low-risk pull requests",
+  "url": "https://openai.com/business/customer-stories/meesho-code-review-codex",
+  "date": "2026-12-15T08:00:00.000Z",
+  "summary": "Built with GPT‑6.1 Sol and the Codex SDK, Meesho’s code review system checks for proven bugs and flags higher-risk changes for human review.",
+  "tags": [
+   "ia"
+  ],
+  "image": "https://images.ctfassets.net/kftzwdyauwt9/1ZxLeBjivfDXeYCjecRiM5/97480570d4b4c9a6afa77ecb7b76e762/meesho-vellum-seo-layout-proof.png?w=1600&h=900&fit=fill",
+  "fetched": "2026-12-16T00:35:46.967Z"
+ },
+ {
+  "id": "d4b4c2939f63",
+  "source": "maddyness",
+  "title": "Le conseil n'est pas mort ! Au contraire, il tient peut-être la plus grande opportunité de son histoire",
+  "url": "https://www.maddyness.com/2026/12/15/le-conseil-nest-pas-mort-au-contraire-il-tient-peut-etre-la-plus-grande-opportunite-de-son-histoire/",
+  "date": "2026-12-15T07:55:47.000Z",
+  "summary": "L’article Le conseil n'est pas mort ! Au contraire, il tient peut-être la plus grande opportunité de son histoire est apparu en premier sur Maddyness - Le média pour comprendre l'économie de demain .",
+  "tags": [
+   "french",
+   "monde",
+   "fr"
+  ],
+  "image": "https://www.maddyness.com/app/uploads/2026/12/Virtual-Brain-Couverture-Youtube.jpg",
+  "fetched": "2026-12-16T00:35:46.967Z"
+ },
+ {
+  "id": "4ce22417a00c",
+  "source": "latent",
+  "title": "[AINews] OpenAI’s Skydive makes for 10x-26x faster Realtime Computer Use",
+  "url": "https://latent.space/p/ainews-template-substack-style-6ccd999f58f86e89/",
+  "date": "2026-12-15T07:03:53.000Z",
+  "summary": "Six months ago the knock on computer use was slow; so much that we made it a centerpiece of our DevDay 2026 coverage , interviewing Ari Weinstein . Today his team at OpenAI shipped Skydive on the Mac to enormous acclaim: View post on X ↗ The old computer use loop had to request a screenshot, send it to the model, take an action and ask for another screenshot to find out what happened. Look at the…",
+  "tags": [
+   "ia"
+  ],
+  "image": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/asset/file/c3fe4b01-2abc-4ca7-91b0-68f126ff6050/meet-skydive-filmstrip-desktop-light.png?t=1797316391",
+  "fetched": "2026-12-16T00:35:46.967Z"
+ },
+ {
+  "id": "1a7c7cdd8b2b",
+  "source": "maddyness",
+  "title": "Après les rachats de Looop et d’eLamp, 360Learning met la main sur Simbel",
+  "url": "https://www.maddyness.com/2026/12/15/apres-les-rachats-de-looop-et-delamp-360learning-met-la-main-sur-simbel/",
+  "date": "2026-12-15T07:00:44.000Z",
+  "summary": "L’article Après les rachats de Looop et d’eLamp, 360Learning met la main sur Simbel est apparu en premier sur Maddyness - Le média pour comprendre l'économie de demain .",
+  "tags": [
+   "french",
+   "monde",
+   "fr"
+  ],
+  "image": "https://www.maddyness.com/app/uploads/2026/12/Simbel-360Learning-1024x576.png",
+  "fetched": "2026-12-16T00:35:46.967Z"
+ },
+ {
+  "id": "b3f113fc1141",
+  "source": "postgres",
+  "title": "Frank Glück: PostgreSQL Compared: What the Free Database Can Really Do",
+  "url": "https://postgr.es/p/9Hx",
+  "date": "2026-12-15T07:00:00.000Z",
+  "summary": "PostgreSQL compared with Oracle, SQL Server, MySQL and Db2: licenses, SQL features, transactions and limits in clear, easy-to-read comparison tables.",
+  "tags": [
+   "data"
+  ],
+  "image": "https://dozent.net/og/228/og-auto.png?v=0ae194ef",
+  "fetched": "2026-12-16T00:35:46.967Z"
+ },
+ {
+  "id": "49b3e4258c13",
+  "source": "frenchweb",
+  "title": "IA en entreprise : à quel moment un pilote devient-il rentable ?",
+  "url": "https://www.frenchweb.fr/ia-en-entreprise-a-quel-moment-un-pilote-devient-il-rentable/900000117?utm_source=rss&utm_medium=syndication&utm_campaign=flux_general&utm_content=article",
+  "date": "2026-12-15T06:27:29.000Z",
+  "summary": "PARTNER'S VOICE · Partner's Voice · 15/12/2026 Pour mesurer le retour sur investissement d’un pilote IA, une entreprise compare les gains observés sur les dossiers réellement traités au coût complet du déploiement. Deux cas de Gemlia illustrent la mesure de ces gains, de la facturation immobilière à la veille professionnelle. Lire l’article sur FRENCHWEB.FR → Depuis 2008, FrenchWeb décrypte la…",
+  "tags": [
+   "french",
+   "monde",
+   "fr"
+  ],
+  "image": "https://www.frenchweb.fr/wp-content/uploads/editorial/2fea4a18aa029a7833ed99f56ac4c8f47be1291b5540f7e9c22d089da31dc2cf.png",
+  "fetched": "2026-12-16T00:35:46.967Z"
+ },
+ {
+  "id": "6276ecf02783",
+  "source": "openai",
+  "title": "AI use is accelerating. So is the gap between companies.",
+  "url": "https://openai.com/index/enterprise-ai-in-2027",
+  "date": "2026-12-15T06:00:00.000Z",
+  "summary": "Enterprise AI use more than doubled in 2026, and agents spread across industries. See how frontier firms work with AI and how to prepare for agentic enterprises in 2027.",
+  "tags": [
+   "ia"
+  ],
+  "image": "https://images.ctfassets.net/kftzwdyauwt9/6fxNSk4ecVDGBNzgE87Q96/c93ce5d7c13c3070617e7dd4626da8c6/ai-use-is-accelerating-social-violet.png?w=1600&h=900&fit=fill",
+  "fetched": "2026-12-16T00:35:46.967Z"
+ },
+ {
+  "id": "f9100f191816",
+  "source": "lobsters",
+  "title": "Open call: €10-€60 million programme for entrepreneurial tech and science leaders",
+  "url": "https://nadi.nl/open-call",
+  "date": "2026-12-15T05:47:22.000Z",
+  "summary": "Comments",
+  "tags": [
+   "dev"
+  ],
+  "image": "https://nadi.nl/og-image.png",
+  "fetched": "2026-12-16T00:35:46.967Z"
+ },
+ {
+  "id": "539b3233de16",
+  "source": "maddyness",
+  "title": "Resoil boucle une acquisition pour accélérer la transition écologique du monde agricole",
+  "url": "https://www.maddyness.com/2026/12/15/agriculture-bas-carbone-resoil-rachete-sysfarm-et-change-de-dimension/",
+  "date": "2026-12-15T05:00:42.000Z",
+  "summary": "L’article Resoil boucle une acquisition pour accélérer la transition écologique du monde agricole est apparu en premier sur Maddyness - Le média pour comprendre l'économie de demain .",
+  "tags": [
+   "french",
+   "monde",
+   "fr"
+  ],
+  "image": "https://www.maddyness.com/app/uploads/2026/12/fondateurs-CP-ReSoil3-scaled.jpg",
+  "fetched": "2026-12-16T00:35:46.967Z"
+ },
+ {
+  "id": "f414f085b8db",
+  "source": "frenchweb",
+  "title": "Avec Skydive, OPENAI permet de piloter son Mac à la voix depuis ChatGPT",
+  "url": "https://www.frenchweb.fr/breaking-news/avec-skydive-openai-permet-de-piloter-son-mac-a-la-voix-depuis-chatgpt/674a23d1-29a0-42ba-9727-771e0d9b32c0?utm_source=rss&utm_medium=syndication&utm_campaign=flux_general&utm_content=breaking_news",
+  "date": "2026-12-15T04:59:05.000Z",
+  "summary": "Avec Skydive, OPENAI permet de piloter son Mac à la voix depuis ChatGPT",
+  "tags": [
+   "french",
+   "monde",
+   "fr"
+  ],
+  "image": "https://www.frenchweb.fr/breaking-news/images/r23/ai.jpg",
+  "fetched": "2026-12-16T00:35:46.967Z"
+ },
+ {
+  "id": "e110425035e9",
+  "source": "lobsters",
+  "title": "The Apparent End Of The Road For Oracle VirtualBox",
+  "url": "https://www.phoronix.com/news/Oracle-VirtualBox-Apparent-End",
+  "date": "2026-12-15T04:13:52.000Z",
+  "summary": "Comments",
+  "tags": [
+   "dev"
+  ],
+  "image": "",
+  "fetched": "2026-12-16T00:35:46.967Z"
+ },
+ {
+  "id": "41336ec35392",
+  "source": "postgres",
+  "title": "Wellingtone Luvonga: Failover and Split-Brain Prevention: Life Without repmgr or Patroni",
+  "url": "https://postgr.es/p/9Hy",
+  "date": "2026-12-15T04:00:17.000Z",
+  "summary": "For decades, PostgreSQL High Availability (HA) relied on dedicated Distributed Consensus Stores (DCS) and external agents. Tools like Patroni (using Consul, etcd , or ZooKeeper ) or repmgr (using SSH and polling) became the industry standard. When moving PostgreSQL to Kubernetes, database administrators (DBAs) frequently ask one critical question: \" Can I trust an automated Kubernetes…",
+  "tags": [
+   "data"
+  ],
+  "image": "https://www.cybertec-postgresql.com/wp-content/uploads/2026/12/CYBERTEC-Infographic-CloudNativePG-architecture-1024x683.png",
+  "fetched": "2026-12-16T00:35:46.967Z"
+ },
+ {
   "id": "7ee00c62ada8",
   "source": "devto-ai",
   "title": "China usa modelos IA de EE. UU. (GPT-4o, o1) para entrenar rivales nacionales vía destilación; Reuters documenta escala industrial",
@@ -441,6 +2596,141 @@
   ],
   "image": "https://hackaday.com/wp-content/uploads/2026/12/metallurgical_microscope_auto-stage_electronupdate_youtube.jpg",
   "fetched": "2026-12-15T02:11:03.066Z"
+ },
+ {
+  "id": "1c1029e3ac6a",
+  "source": "hf-blog",
+  "title": "Introducing Diffusers.js: local image, video and music generation in your browser",
+  "url": "https://huggingface.co/blog/diffusersjs",
+  "date": "2026-12-15T00:00:00.000Z",
+  "summary": "",
+  "tags": [
+   "ia"
+  ],
+  "image": "https://huggingface.co/blog/assets/diffusersjs/thumbnail.png",
+  "fetched": "2026-12-16T00:35:46.967Z"
+ },
+ {
+  "id": "a914997cff1f",
+  "source": "hf-blog",
+  "title": "Phonon gets smaller: open-sourcing three Text-to-Speech models from 12 MB to 22 MB",
+  "url": "https://huggingface.co/blog/phonon-small",
+  "date": "2026-12-15T00:00:00.000Z",
+  "summary": "",
+  "tags": [
+   "ia"
+  ],
+  "image": "https://huggingface.co/blog/assets/phonon-small/thumbnail.png",
+  "fetched": "2026-12-16T00:35:46.967Z"
+ },
+ {
+  "id": "497001d711c5",
+  "source": "anthropic-news",
+  "title": "Policy principles for embedding independent evaluators in frontier AI companies",
+  "url": "https://www.anthropic.com/news/policy-principles-embedded-evaluators",
+  "date": "2026-12-15T00:00:00.000Z",
+  "summary": "Seven principles for laws that would embed independent evaluators inside frontier AI companies, covering access, independence, public reporting, and government action.",
+  "tags": [
+   "ia"
+  ],
+  "image": "https://assets.claude.com/8b97bc734afd803d127c621680d270f04e9a56f6.jpg",
+  "fetched": "2026-12-16T00:35:46.967Z"
+ },
+ {
+  "id": "12a1b36de72c",
+  "source": "anthropic-news",
+  "title": "Disrupting the use of Claude in a deceptive recruitment operation for Russia’s war in Ukraine",
+  "url": "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia",
+  "date": "2026-12-15T00:00:00.000Z",
+  "summary": "Our report details how Claude was used in an operation to deceptively recruit foreign nationals for Russia’s war against Ukraine, and how we responded.",
+  "tags": [
+   "ia"
+  ],
+  "image": "https://assets.claude.com/0e4f1f705b3d2e48f42be98bdf6e572af63647a0.webp",
+  "fetched": "2026-12-16T00:35:46.967Z"
+ },
+ {
+  "id": "653d7435c8ff",
+  "source": "vercel",
+  "title": "Gemini Decision 2 now available on AI Gateway",
+  "url": "https://vercel.com/changelog/gemini-decision-2-now-available-on-ai-gateway",
+  "date": "2026-12-15T00:00:00.000Z",
+  "summary": "",
+  "tags": [
+   "front",
+   "infra"
+  ],
+  "image": "https://assets.vercel.com/image/upload/contentful/image/e5382hct74si/38lhFWswSQd6xdOwRCNNKC/9d4006e436aba2c29c165b60f58e816a/image.png",
+  "fetched": "2026-12-16T00:35:46.967Z"
+ },
+ {
+  "id": "275e78281eb2",
+  "source": "vercel",
+  "title": "Vercel blocks more malicious npm packages with OpenSSF reports",
+  "url": "https://vercel.com/changelog/vercel-blocks-more-malicious-npm-packages-with-openssf-reports",
+  "date": "2026-12-15T00:00:00.000Z",
+  "summary": "",
+  "tags": [
+   "front",
+   "infra"
+  ],
+  "image": "https://assets.vercel.com/image/upload/contentful/image/e5382hct74si/428Q4xqDl8N7EJfjpMUH9P/497d75eda2ab9c77775ed9b361a6727c/openssf_npm_packages_og.png",
+  "fetched": "2026-12-16T00:35:46.967Z"
+ },
+ {
+  "id": "b612c55b4d17",
+  "source": "vercel",
+  "title": "Security Review now supports scheduled Deep Scans",
+  "url": "https://vercel.com/changelog/security-review-now-supports-scheduled-deep-scans",
+  "date": "2026-12-15T00:00:00.000Z",
+  "summary": "",
+  "tags": [
+   "front",
+   "infra"
+  ],
+  "image": "https://assets.vercel.com/image/upload/contentful/image/e5382hct74si/4S1QVqyIYKSkYniUD8hEXs/1c84ff47aa7dcc084acd105dc987be31/security-review-scheduled-deep-scans-og.png",
+  "fetched": "2026-12-16T00:35:46.967Z"
+ },
+ {
+  "id": "5eda160f99c7",
+  "source": "vercel",
+  "title": "QuiverAI Arrow 2.5 and Arrow 2.5 Telos now available on AI Gateway for free",
+  "url": "https://vercel.com/changelog/quiverai-arrow-2-5-and-arrow-2-5-telos-now-available-on-ai-gateway-for-free",
+  "date": "2026-12-15T00:00:00.000Z",
+  "summary": "",
+  "tags": [
+   "front",
+   "infra"
+  ],
+  "image": "https://assets.vercel.com/image/upload/contentful/image/e5382hct74si/6NnmcX74hnYbxna4C8hyI9/d83ec3563759860adb2b4e710d5f0d74/image.png",
+  "fetched": "2026-12-16T00:35:46.967Z"
+ },
+ {
+  "id": "3b36d1ec0ce7",
+  "source": "vercel",
+  "title": "Python 3.15 is now available on Vercel",
+  "url": "https://vercel.com/changelog/python-3-15-is-now-available-on-vercel",
+  "date": "2026-12-15T00:00:00.000Z",
+  "summary": "",
+  "tags": [
+   "front",
+   "infra"
+  ],
+  "image": "https://assets.vercel.com/image/upload/contentful/image/e5382hct74si/1f1HDFUMWMnmhqKRK7H1Kz/6966eb2b0c6e17eac294d0a59c2fd923/python-3-15-og.png",
+  "fetched": "2026-12-16T00:35:46.967Z"
+ },
+ {
+  "id": "de09c454fbe3",
+  "source": "postgres",
+  "title": "Zsolt Parragi: Bug wars: Attack of the Coding Agents",
+  "url": "https://postgr.es/p/9HA",
+  "date": "2026-12-15T00:00:00.000Z",
+  "summary": "In my previous post I presented multiple graphs about the sudden changes happening on the mailing lists. I keep going back and looking at them, and all I can say is: Discussion about the problem of bug reports started earlier: bug tracking was one of the first features we considered adding after Hackorum&rsquo;s initial release. And that was in early 2026, when the numbers were still quiet…",
+  "tags": [
+   "data"
+  ],
+  "image": "https://percona.community/blog/2026/12/bug-wars-bad-feeling_hu_e6b38beb2777adb3.webp",
+  "fetched": "2026-12-16T00:35:46.967Z"
  },
  {
   "id": "1e598c2a8f1e",
@@ -1048,7 +3338,7 @@
  {
   "id": "f87c9385f8d3",
   "source": "mit-tr",
-  "title": "The AI clone economy",
+  "title": "We might be easier to clone than we think",
   "url": "https://www.technologyreview.com/2026/12/14/1152838/the-ai-clone-economy/",
   "date": "2026-12-14T18:07:49.000Z",
   "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here . In October, I had a lovely yet unsettling phone call with Brian Michel, a semi-retired nephrologist (that is, a doctor who works on kidneys), from his home in New Jersey. I was asking him all about his experience getting paid to train an AI clone of himself…",
@@ -1786,7 +4076,7 @@
   "title": "A forklift to pick a daisy, form follows prompt, breaking the rules",
   "url": "https://uxdesign.cc/a-forklift-to-pick-a-daisy-form-follows-prompt-breaking-the-rules-e595bf902aa5?source=rss----138adf9c44c---4",
   "date": "2026-12-14T12:10:16.000Z",
-  "summary": "Weekly curated resources for designers — thinkers and makers. “There is a kind of software I love, and it is getting harder to find. It does one job. It opens fast. It is the same tomorrow as it was today. After a week you stop noticing it, which is the best thing anyone can say about a tool.” A forklift to pick a daisy → By Jon Sabutis The Designer’s Guide to the Buttons → This book brings…",
+  "summary": "Weekly curated resources for designers — thinkers and makers. “There is a kind of software I love, and it is getting harder to find. It does one job. It opens fast. It is the same tomorrow as it was today. After a week you stop noticing it, which is the best thing anyone can say about a tool.” A forklift to pick a daisy → By Jon Sabutis Editor picks Why do we hate greed but love getting rich? →…",
   "tags": [
    "ux"
   ],
@@ -1841,7 +4131,7 @@
   "title": "Do red light therapy face masks actually work?",
   "url": "https://19thnews.org/2026/12/red-light-therapy-masks-effectiveness/",
   "date": "2026-12-14T12:00:00.000Z",
-  "summary": "Thinking about getting a red-light face mask to improve your skin? There’s some evidence that it can help, but not all devices work the same. Let’s shine a light on the facts. The rise of consumer red-light products — face masks, scalp caps, wands, sleep lights, knee braces — may be new, but the science behind them has been investigated for decades. “Red-light therapy is not a newly discovered…",
+  "summary": "Thinking about getting a red light face mask to improve your skin? There’s some evidence that it can help, but not all devices work the same. Let’s shine a light on the facts. The rise of consumer red-light products — face masks, scalp caps, wands, sleep lights, knee braces — may be new, but the science behind them has been investigated for decades. “Red-light therapy is not a newly discovered…",
   "tags": [
    "monde"
   ],
@@ -9775,7 +12065,7 @@
   "title": "Cloudflare’s forced withdrawal of 1.1.1.1 from Belgium",
   "url": "https://blog.cloudflare.com/1111-withdrawal-from-belgium/",
   "date": "2026-12-10T10:10:33.000Z",
-  "summary": "On January 2, 2027, Cloudflare will stop offering its public DNS resolver 1.1.1.1 in Belgium, as a result of a recent court order directed at online infringement. On that date, 1.1.1.1 will stop answering requests from clients with IP addresses geolocated to Belgium. That means that those organizations or individuals still relying on 1.1.1.1 in Belgium will find themselves unable to access…",
+  "summary": "Update: An earlier version of this blog stated that Cloudflare would withdraw 1.1.1.1 from Belgium on January 2, 2027. In order to allow users of 1.1.1.1 more time to prepare, and following discussions with DAZN, we have moved the date of withdrawal to January 9, 2027. On January 9, 2027, Cloudflare will stop offering its public DNS resolver 1.1.1.1 in Belgium, as a result of a recent court order…",
   "tags": [
    "dev",
    "ia"
@@ -25696,31 +27986,5 @@
   ],
   "fetched": "2026-12-08T12:05:35.392Z",
   "image": "https://fastly.restofworld.org/uploads/2026/11/20261105_Mino-AI-Lab-29-scaled.jpg?width=160&dpr=2&crop=1:1"
- },
- {
-  "id": "853b24ff0d6e",
-  "source": "hf-blog",
-  "title": "Hugging Face and OpenRouter join forces to make open-weight models easy to run",
-  "url": "https://huggingface.co/blog/openrouter",
-  "date": "2026-11-16T00:00:00.000Z",
-  "summary": "",
-  "tags": [
-   "ia"
-  ],
-  "fetched": "2026-12-08T11:36:38.489Z",
-  "image": "https://huggingface.co/blog/assets/openrouter/thumbnail.jpg"
- },
- {
-  "id": "950ac38f23f2",
-  "source": "raschka",
-  "title": "Understanding Positional Embeddings in Modern LLMs",
-  "url": "https://magazine.sebastianraschka.com/p/understanding-positional-embeddings",
-  "date": "2026-11-15T12:10:37.000Z",
-  "summary": "This article explains how LLMs encode and process token position information by covering classic and contemporary methods like RoPE. It’s essentially a comprehensive journey where we will work through the mechanisms with visual examples, a little math, and a small PyTorch implementation. And, of course, we will then also look at how modern architectures adapt or omit explicit positional…",
-  "tags": [
-   "ia"
-  ],
-  "fetched": "2026-12-08T11:36:38.489Z",
-  "image": "https://substack-post-media.s3.amazonaws.com/public/images/2a036907-4c1e-473b-8d82-20f2c777df5f_2912x1632.png"
  }
 ]
