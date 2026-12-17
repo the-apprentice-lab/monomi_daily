@@ -1,5 +1,214 @@
 [
  {
+  "id": "b8f4e2c235bd",
+  "source": "devto-ai",
+  "title": "Why does my LangGraph agent keep looping? 6 checks before you change the prompt",
+  "url": "https://dev.to/enigma_spark_8fb2db6af263/why-does-my-langgraph-agent-keep-looping-6-checks-before-you-change-the-prompt-602",
+  "date": "2026-12-17T02:25:49.000Z",
+  "summary": "An agent that calls the same tool again and again is one of the most common problems when you move from a simple chain to an agent. Before rewriting the prompt, check these six things. 1. Is there a real exit condition? Look at your conditional edge. Write down exactly which state sends the graph to END . If the answer is \"when the model decides it is done\", add a fallback you control as well. 2…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fxll8h6fpwxbachi4xza0.png",
+  "fetched": "2026-12-17T02:36:38.093Z"
+ },
+ {
+  "id": "9f91a25239e1",
+  "source": "devto-ai",
+  "title": "Turning AI Disclaimers into Risk Parameters: Semantic Parsing for Adaptive Risk Control",
+  "url": "https://dev.to/kestrelquant/turning-ai-disclaimers-into-risk-parameters-semantic-parsing-for-adaptive-risk-control-4f6p",
+  "date": "2026-12-17T02:24:37.000Z",
+  "summary": "Turning AI Disclaimers into Risk Parameters: Semantic Parsing for Adaptive Risk Control It’s 1:00 AM, and the crypto market is experiencing a sudden, violent liquidity flush. Your AI trading advisor processes the market data and returns a final signal: PROCEED for a short position. A naive algorithmic system would immediately execute the trade at full predefined size. But if you look closely at…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fzeyzgzf8lqia2mhog1p1.png",
+  "fetched": "2026-12-17T02:36:38.093Z"
+ },
+ {
+  "id": "d00259dbcd08",
+  "source": "devto-ai",
+  "title": "AI Agent Security Essentials: Certification with Credly badge",
+  "url": "https://dev.to/tigeraio/ai-agent-security-essentials-certification-with-credly-badge-4dhg",
+  "date": "2026-12-17T02:24:03.000Z",
+  "summary": "AI Agent Security Essentials is a free course on securing AI agents. It's for beginners, it's self-paced, there's no code in it, and passing it earns a certificate and a Credly badge. We, at Tigera, built this course because we couldn't find anything like it. 👉 Enroll free on Tigera Academy Why this course exists AI agents don't just answer questions anymore. They call tools, change data and act…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto%2Cformat=auto/https%3A%2F%2Facademy.tigera.io%2Fasset-v1%3Atigera%2BAISEC101%2B2026_AI%2Btype%40asset%2Bblock%40credly-badge-ai-agent-security-essentials-shield.png",
+  "fetched": "2026-12-17T02:36:38.093Z"
+ },
+ {
+  "id": "39e3d5d604b0",
+  "source": "latent",
+  "title": "🔬 A GPU for Biology — Adrian Veres & Sam Sinai, Dyno Therapeutics",
+  "url": "https://latent.space/p/dyno/",
+  "date": "2026-12-17T02:22:56.000Z",
+  "summary": "What’s the most valuable thing an AI model can do for a biologist? Sam Sinai has a pretty good answer. Save them an experiment. Sam and Adrian Veres were roommates long before they were cofounders. At Dyno Therapeutics, they’ve spent years on a deceptively simple question. If you know which cells need a genetic medicine, how do you get it to them? Adrian compares their lab to a GPU. The…",
+  "tags": [
+   "ia"
+  ],
+  "image": "https://i.ytimg.com/vi/2AP6Cdi0Csk/maxresdefault.jpg",
+  "fetched": "2026-12-17T02:36:38.093Z"
+ },
+ {
+  "id": "eb17e396c005",
+  "source": "pod-latent",
+  "title": "🔬 A GPU for Biology — Adrian Veres & Sam Sinai, Dyno Therapeutics",
+  "url": "https://latent.space/p/dyno",
+  "date": "2026-12-17T02:22:56.000Z",
+  "summary": "What’s the most valuable thing an AI model can do for a biologist? Sam Sinai has a pretty good answer. Save them an experiment. Sam and Adrian Veres were roommates long before they were cofounders. At Dyno Therapeutics, they’ve spent years on a decept... Full show notes and links",
+  "tags": [
+   "ia",
+   "podcast"
+  ],
+  "image": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/asset/file/e4e9fd26-2454-4429-9276-84bb0a4474cd/cover.jpg?t=1797473034",
+  "fetched": "2026-12-17T02:36:38.093Z"
+ },
+ {
+  "id": "567c81aca81f",
+  "source": "devto-ai",
+  "title": "Zero-Reshoot Video Localization: Swapping SKUs & Talent in Reference Clips Without Breaking Occlusion",
+  "url": "https://dev.to/leopixtv/zero-reshoot-video-localization-swapping-skus-talent-in-reference-clips-without-breaking-582k",
+  "date": "2026-12-17T02:20:21.000Z",
+  "summary": "When a single 6-second product clip outperforms the rest of an ad account, re-shooting it for 5 new colorways or 3 regional markets is pure operational friction. Reference-guided Subject Replacement keeps original hand kinematics, camera movement, and daylight shadows locked while swapping only the product or presenter: Three input checks keep swaps artifact-free: match rough prop…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto%2Cformat=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fgiarldx5ire1nspzfnu1.png",
+  "fetched": "2026-12-17T02:36:38.093Z"
+ },
+ {
+  "id": "4eeb3cf68873",
+  "source": "devto-ai",
+  "title": "Directing Native Audio in Google Veo 3.1: Pairing Visible Micro-Physics With Room Tone & Foley",
+  "url": "https://dev.to/leopixtv/directing-native-audio-in-google-veo-31-pairing-visible-micro-physics-with-room-tone-foley-4m0a",
+  "date": "2026-12-17T02:20:20.000Z",
+  "summary": "When prompting native audio-video models like Google Veo 3.1 , vague cues like \"cinematic sound\" produce generic stock music. Pairing every audio element directly with visible micro-physics inside the frame produces far cleaner results: Room tone : Tie sunlit window foliage to soft wind rustling + quiet ambient street hum. Foley : Tie ceramic tableware or fabric awning motion to crisp localized…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto%2Cformat=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fo8ufi4chlvptxg2ny4k8.png",
+  "fetched": "2026-12-17T02:36:38.093Z"
+ },
+ {
+  "id": "a3827cfb91f1",
+  "source": "devto-ai",
+  "title": "¿Las suscripciones de IA son deducibles? Lista de fin de año para freelancers (EE. UU. y Canadá, dic 2026)",
+  "url": "https://dev.to/rankedbytask/las-suscripciones-de-ia-son-deducibles-lista-de-fin-de-ano-para-freelancers-ee-uu-y-canada-4802",
+  "date": "2026-12-17T02:19:51.000Z",
+  "summary": "Información general, no es asesoría fiscal. Las reglas dependen de tu situación. Antes de reclamar algo, consúltalo con un profesional de impuestos o con el IRS o la CRA. Quedan dos semanas para cerrar el año y, si trabajas como freelancer, seguramente pagas al menos un plan de IA. ¿Es deducible? Leímos las páginas oficiales del IRS y de la CRA el 16 de diciembre de 2026 para ver qué dicen de…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fks0qm3dhuolaq7evmxe6.png",
+  "fetched": "2026-12-17T02:36:38.093Z"
+ },
+ {
+  "id": "65c0f550429c",
+  "source": "devto-ai",
+  "title": "Are AI subscriptions tax-deductible? A year-end checklist for freelancers (US & Canada, Dec 2026)",
+  "url": "https://dev.to/rankedbytask/are-ai-subscriptions-tax-deductible-a-year-end-checklist-for-freelancers-us-canada-dec-2026-3bkj",
+  "date": "2026-12-17T02:19:45.000Z",
+  "summary": "General information, not tax advice. The rules depend on your situation. Before you claim anything, check with a tax professional or with the IRS or the CRA. It's the last two weeks of the year, and if you freelance you probably pay for at least one AI plan. So: is it deductible? We read the official IRS and CRA pages on December 16, 2026 to find out what they actually say. Short version: none of…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F71onbtoejkg4dda6lfum.png",
+  "fetched": "2026-12-17T02:36:38.093Z"
+ },
+ {
+  "id": "864b1fd0f2c0",
+  "source": "devto-ai",
+  "title": "Part 10: Splitter and aggregator: large documents and batches",
+  "url": "https://dev.to/thasha/part-10-splitter-and-aggregator-large-documents-and-batches-4nbi",
+  "date": "2026-12-17T02:18:45.000Z",
+  "summary": "Part 10 · Claude Architect Field Notes A 300-page contract doesn't fit in one call, and it shouldn't. Even when a model can take the whole thing, one call over a whole contract gives you one answer you can't check piece by piece. Integration solved this shape long ago: split the big message into parts, process each, and put the results back together. This note re-reads those two patterns, the…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto%2Cformat=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F7bwv69f60o5lyqhfftyn.png",
+  "fetched": "2026-12-17T02:36:38.093Z"
+ },
+ {
+  "id": "4eacfe07aacd",
+  "source": "devto-ai",
+  "title": "WebMCP: Stop Making Agents Guess Buttons — Shopify Ran Checkout 2.7x Faster and 58% Cheaper",
+  "url": "https://dev.to/yehechuhai/webmcp-stop-making-agents-guess-buttons-shopify-ran-checkout-27x-faster-and-58-cheaper-3npj",
+  "date": "2026-12-17T02:17:54.000Z",
+  "summary": "Browser agents are impressive until you watch one work. It takes a screenshot, guesses which element is the checkout button, clicks, waits, re-reads the page, and guesses again. Every step is an interpretation, and every interpretation can be wrong. WebMCP is a proposed browser API that flips that arrangement. Instead of forcing an agent to infer what your page does from pixels and DOM structure…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fs64plr5akf253n8flr61.png",
+  "fetched": "2026-12-17T02:36:38.093Z"
+ },
+ {
+  "id": "2780d2b37efb",
+  "source": "devto-ai",
+  "title": "Cutting the dead air: how our clip pacing works, and the guardrails that keep it honest",
+  "url": "https://dev.to/neo_xia_3f4c019330af5fb9d/cutting-the-dead-air-how-our-clip-pacing-works-and-the-guardrails-that-keep-it-honest-2img",
+  "date": "2026-12-17T02:14:39.000Z",
+  "summary": "FreeClipping ( https://freeclipping.ai/ ) turns a long spoken recording into 3–5 captioned vertical clips. Selection — where a clip starts and ends — is only half the job. A clip can contain the right words and still feel sluggish, because real recordings breathe: pauses between sentences, ums, dead air after a thought lands. Our December update added a pacing step between selection and render…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fatt5sbm8arfitud50q53.png",
+  "fetched": "2026-12-17T02:36:38.093Z"
+ },
+ {
+  "id": "72c20878c34a",
+  "source": "devto-ai",
+  "title": "OpenAI Batch API status_code: 0 (With error: null) — How to Catch Silent Drops, Missing custom_id Rows & Export retry.jsonl",
+  "url": "https://dev.to/snapkitlab/openai-batch-api-statuscode-0-with-error-null-how-to-catch-silent-drops-missing-customid-kkl",
+  "date": "2026-12-17T02:13:57.000Z",
+  "summary": "If you run production workloads on the OpenAI Batch API , you have probably seen this baffling failure mode: the dashboard shows your job as completed , yet dozens of rows in output.jsonl look like this: { \"id\" : \"batch_req_99x\" , \"custom_id\" : \"doc-4082\" , \"response\" : { \"status_code\" : 0 , \"request_id\" : \"\" , \"body\" : null } , \"error\" : null } Notice the trap: error is null , even though…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto%2Cformat=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fqdmjmpxyaykcdgo8c4st.png",
+  "fetched": "2026-12-17T02:36:38.093Z"
+ },
+ {
+  "id": "b0a60d1b1166",
+  "source": "devto-ai",
+  "title": "오늘의 한국 AI 순위 (2026-12-17): 공인 벤치마크 1위 16개, 다운로드 1위 POCKET-Darwin-180B-GGUF",
+  "url": "https://dev.to/vidraft_lab/oneulyi-hangug-ai-sunwi-2026-12-17-gongin-bencimakeu-1wi-16gae-daunrodeu-1wi-pocket-darwin-180b-gguf-28ka",
+  "date": "2026-12-17T02:11:43.000Z",
+  "summary": "한눈에 보기 (2026-12-17 기준) 허깅페이스 공인 벤치마크 70개 가운데 순위가 실린 보드는 66개, 등재 결과는 1718건입니다. 한국 모델이 1위인 보드는 16개입니다. 그중 비드래프트 모델이 16개 보드에서 1위입니다. 한국 오픈 LLM 다운로드 1위는 POCKET-Darwin-180B-GGUF 입니다. 최근 30일 384,738 회입니다. 한국 상위 30위 안에 비드래프트 계열 모델이 3개 있습니다. 어제와 달라진 점 등재 결과가 1717건에서 1718건이 됐습니다. 공인 벤치마크: 한국 모델이 1위인 보드 보드 분야 1위 모델 점수 다음 모델 다음 점수 ifstruct-v1.0 에이전트 Darwin-180B-RSI 98.95 Agents-A1 93.25…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto%2Cformat=auto/https%3A%2F%2Fhuggingface.co%2Fdatasets%2FVIDraft%2Fpress-assets%2Fresolve%2Fmain%2Fbench_daily%2F2026-12-17%2Fa.png",
+  "fetched": "2026-12-17T02:36:38.093Z"
+ },
+ {
+  "id": "7dc2278134ac",
+  "source": "yt-latent",
+  "title": "🔬 A GPU for Biology — Adrian Veres & Sam Sinai, Dyno Therapeutics",
+  "url": "https://www.youtube.com/watch?v=2AP6Cdi0Csk",
+  "date": "2026-12-17T02:10:23.000Z",
+  "summary": "",
+  "tags": [
+   "ia",
+   "video"
+  ],
+  "image": "https://i3.ytimg.com/vi/2AP6Cdi0Csk/hqdefault.jpg",
+  "fetched": "2026-12-17T02:36:38.093Z"
+ },
+ {
   "id": "3476cf8c47f2",
   "source": "devto-ai",
   "title": "Designing Multi-Model Video Workflows: Lessons in UX from Flow AI Video Studio",
@@ -257,7 +466,8 @@
   "tags": [
    "dev"
   ],
-  "fetched": "2026-12-17T02:10:56.494Z"
+  "fetched": "2026-12-17T02:10:56.494Z",
+  "image": "https://www.php.net/images/meta-image.png"
  },
  {
   "id": "3d0c313841b4",
@@ -297,7 +507,8 @@
   "tags": [
    "dev"
   ],
-  "fetched": "2026-12-17T02:10:56.494Z"
+  "fetched": "2026-12-17T02:10:56.494Z",
+  "image": ""
  },
  {
   "id": "c4b45c593dc2",
@@ -324,7 +535,8 @@
    "dev",
    "ia"
   ],
-  "fetched": "2026-12-17T02:10:56.494Z"
+  "fetched": "2026-12-17T02:10:56.494Z",
+  "image": "https://wisdomtable.ai/og-image-v2.png"
  },
  {
   "id": "fb6377a6e7ae",
@@ -350,7 +562,8 @@
   "tags": [
    "dev"
   ],
-  "fetched": "2026-12-17T02:10:56.494Z"
+  "fetched": "2026-12-17T02:10:56.494Z",
+  "image": "https://seclists.org/images/oss-sec-img.png"
  },
  {
   "id": "cfaa00f41a26",
@@ -509,7 +722,8 @@
   "tags": [
    "dev"
   ],
-  "fetched": "2026-12-17T02:10:56.494Z"
+  "fetched": "2026-12-17T02:10:56.494Z",
+  "image": ""
  },
  {
   "id": "357438669c2c",
@@ -818,12 +1032,13 @@
   "title": "Muse Ember 1.1",
   "url": "https://dev.meta.ai/models/muse-ember",
   "date": "2026-12-16T20:31:53.000Z",
-  "summary": "Article URL: https://dev.meta.ai/models/muse-ember Comments URL: https://news.ycombinator.com/item?id=50925648 Points: 126 # Comments: 52",
+  "summary": "Article URL: https://dev.meta.ai/models/muse-ember Comments URL: https://news.ycombinator.com/item?id=50925648 Points: 127 # Comments: 53",
   "tags": [
    "dev",
    "ia"
   ],
-  "fetched": "2026-12-17T02:10:56.494Z"
+  "fetched": "2026-12-17T02:10:56.494Z",
+  "image": "https://scontent-sea5-1.xx.fbcdn.net/v/t39.2365-6/895292251_1469043251991755_4974222624759695634_n.png?_nc_cat=104&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=aa6a2f&_nc_ohc=CDmr2utynl8Q7kNvwG9i93j&_nc_oc=Adq2Sj4z-2c5jDPGD8Xq5kaNmAqe3rX4TuIEwxmwAkxPvCiAMQeWgrTazqion6xlWLY&_nc_zt=14&_nc_ht=scontent-sea5-1.xx&edm=ADsB9xMEAAAA&_nc_gid=MZhAG23LjkFrcdTbhc2d0A&oh=00_AQXShtmHY38S_9eTdvwHTW4qu1y-ztsbgLlZMm3TmwfS5w&oe=6B292458"
  },
  {
   "id": "3743f355c678",
@@ -835,7 +1050,7 @@
   "tags": [
    "monde"
   ],
-  "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/baseues_5200f9.png?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+  "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Baseus-PicoGo-AR11-45W-10000mAh-Portable-Charger-Press-Image.jpg.webp?quality=90&#038;strip=all&#038;crop=0,0,100,100",
   "fetched": "2026-12-16T21:51:26.765Z"
  },
  {
@@ -870,7 +1085,7 @@
   "title": "Gemini Live 1 and Gemini Live Duplex 1",
   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
   "date": "2026-12-16T20:07:25.000Z",
-  "summary": "Article URL: https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/ Comments URL: https://news.ycombinator.com/item?id=50925298 Points: 232 # Comments: 96",
+  "summary": "Article URL: https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/ Comments URL: https://news.ycombinator.com/item?id=50925298 Points: 234 # Comments: 96",
   "tags": [
    "dev",
    "ia"
@@ -950,12 +1165,13 @@
   "title": "Upcoming Critical PHP Security Release",
   "url": "https://www.php.net/archive/2026.php",
   "date": "2026-12-16T19:56:01.000Z",
-  "summary": "Article URL: https://www.php.net/archive/2026.php Comments URL: https://news.ycombinator.com/item?id=50925121 Points: 118 # Comments: 74",
+  "summary": "Article URL: https://www.php.net/archive/2026.php Comments URL: https://news.ycombinator.com/item?id=50925121 Points: 128 # Comments: 77",
   "tags": [
    "dev",
    "ia"
   ],
-  "fetched": "2026-12-17T02:10:56.494Z"
+  "fetched": "2026-12-17T02:10:56.494Z",
+  "image": "https://www.php.net/images/meta-image.png"
  },
  {
   "id": "0ec7b7a90b01",
@@ -963,12 +1179,13 @@
   "title": "Xorg-Server 26.1.0",
   "url": "https://lists.x.org/archives/xorg-announce/2026-December/003775.html",
   "date": "2026-12-16T19:55:58.000Z",
-  "summary": "Article URL: https://lists.x.org/archives/xorg-announce/2026-December/003775.html Comments URL: https://news.ycombinator.com/item?id=50925118 Points: 142 # Comments: 51",
+  "summary": "Article URL: https://lists.x.org/archives/xorg-announce/2026-December/003775.html Comments URL: https://news.ycombinator.com/item?id=50925118 Points: 142 # Comments: 52",
   "tags": [
    "dev",
    "ia"
   ],
-  "fetched": "2026-12-17T02:10:56.494Z"
+  "fetched": "2026-12-17T02:10:56.494Z",
+  "image": ""
  },
  {
   "id": "683d59e7721d",
@@ -1029,7 +1246,7 @@
   "title": "Tapping Don't Allow did not stop an app from accessing camera in iOS",
   "url": "https://dbg.re/posts/cve-2026-86990-cmcapture-camera-permission-bypass/",
   "date": "2026-12-16T19:19:40.000Z",
-  "summary": "Article URL: https://dbg.re/posts/cve-2026-86990-cmcapture-camera-permission-bypass/ Comments URL: https://news.ycombinator.com/item?id=50924548 Points: 332 # Comments: 94",
+  "summary": "Article URL: https://dbg.re/posts/cve-2026-86990-cmcapture-camera-permission-bypass/ Comments URL: https://news.ycombinator.com/item?id=50924548 Points: 340 # Comments: 98",
   "tags": [
    "dev",
    "ia"
@@ -1043,12 +1260,13 @@
   "title": "Further theorems beyond the 41 dropped by Alpöge–Anon–Claude",
   "url": "https://math.mit.edu/~drew/alpoge-anon-claude/further/index.html",
   "date": "2026-12-16T19:15:05.000Z",
-  "summary": "Article URL: https://math.mit.edu/~drew/alpoge-anon-claude/further/index.html Comments URL: https://news.ycombinator.com/item?id=50924467 Points: 132 # Comments: 90",
+  "summary": "Article URL: https://math.mit.edu/~drew/alpoge-anon-claude/further/index.html Comments URL: https://news.ycombinator.com/item?id=50924467 Points: 132 # Comments: 91",
   "tags": [
    "dev",
    "ia"
   ],
-  "fetched": "2026-12-17T02:10:56.494Z"
+  "fetched": "2026-12-17T02:10:56.494Z",
+  "image": ""
  },
  {
   "id": "c819d0ec6775",
@@ -1069,7 +1287,7 @@
   "title": "The end of Anna's Archive",
   "url": "https://annas-archive.gl/",
   "date": "2026-12-16T18:58:40.000Z",
-  "summary": "Article URL: https://annas-archive.gl/ Comments URL: https://news.ycombinator.com/item?id=50924202 Points: 2384 # Comments: 572",
+  "summary": "Article URL: https://annas-archive.gl/ Comments URL: https://news.ycombinator.com/item?id=50924202 Points: 2411 # Comments: 581",
   "tags": [
    "dev",
    "ia"
@@ -1111,7 +1329,7 @@
   "title": "Redis confirms breach: 8.4 MB of backups from 26 customer databases taken",
   "url": "https://redis.io/blog/security-incident-redis-development-systems-122026/",
   "date": "2026-12-16T18:45:47.000Z",
-  "summary": "Article URL: https://redis.io/blog/security-incident-redis-development-systems-122026/ Comments URL: https://news.ycombinator.com/item?id=50923985 Points: 268 # Comments: 74",
+  "summary": "Article URL: https://redis.io/blog/security-incident-redis-development-systems-122026/ Comments URL: https://news.ycombinator.com/item?id=50923985 Points: 273 # Comments: 74",
   "tags": [
    "dev",
    "ia"
@@ -1232,12 +1450,13 @@
   "title": "SDR32 – A Modern RTL-SDR Alternative",
   "url": "https://hackaday.io/project/207324-sdr32-a-modern-rtl-sdr-alternative",
   "date": "2026-12-16T17:54:12.000Z",
-  "summary": "Article URL: https://hackaday.io/project/207324-sdr32-a-modern-rtl-sdr-alternative Comments URL: https://news.ycombinator.com/item?id=50923155 Points: 130 # Comments: 35",
+  "summary": "Article URL: https://hackaday.io/project/207324-sdr32-a-modern-rtl-sdr-alternative Comments URL: https://news.ycombinator.com/item?id=50923155 Points: 132 # Comments: 35",
   "tags": [
    "dev",
    "ia"
   ],
-  "fetched": "2026-12-17T02:10:56.494Z"
+  "fetched": "2026-12-17T02:10:56.494Z",
+  "image": "https://cdn.hackaday.io/images/resize/600x600/5932171794220833174.jpg"
  },
  {
   "id": "871b7f4e7768",
@@ -1464,7 +1683,7 @@
   "title": "AI undermines decades of research on effective problem solving",
   "url": "https://www.fast.ai/posts/2026-12-09-problem-finding/",
   "date": "2026-12-16T16:23:17.000Z",
-  "summary": "Article URL: https://www.fast.ai/posts/2026-12-09-problem-finding/ Comments URL: https://news.ycombinator.com/item?id=50921804 Points: 378 # Comments: 167",
+  "summary": "Article URL: https://www.fast.ai/posts/2026-12-09-problem-finding/ Comments URL: https://news.ycombinator.com/item?id=50921804 Points: 383 # Comments: 171",
   "tags": [
    "dev",
    "ia"
@@ -1478,7 +1697,7 @@
   "title": "Allstate has been attacked almost continuously by AI tools",
   "url": "https://www.allstate.com/serviceupdate",
   "date": "2026-12-16T16:22:03.000Z",
-  "summary": "Article URL: https://www.allstate.com/serviceupdate Comments URL: https://news.ycombinator.com/item?id=50921788 Points: 424 # Comments: 327",
+  "summary": "Article URL: https://www.allstate.com/serviceupdate Comments URL: https://news.ycombinator.com/item?id=50921788 Points: 428 # Comments: 329",
   "tags": [
    "dev",
    "ia"
@@ -1574,12 +1793,13 @@
   "title": "What's using all my System Data on iOS?",
   "url": "https://sebastian.io/blog/tracking-ios-storage-system-data",
   "date": "2026-12-16T16:00:10.000Z",
-  "summary": "Article URL: https://sebastian.io/blog/tracking-ios-storage-system-data Comments URL: https://news.ycombinator.com/item?id=50921498 Points: 111 # Comments: 37",
+  "summary": "Article URL: https://sebastian.io/blog/tracking-ios-storage-system-data Comments URL: https://news.ycombinator.com/item?id=50921498 Points: 114 # Comments: 37",
   "tags": [
    "dev",
    "ia"
   ],
-  "fetched": "2026-12-17T02:10:56.494Z"
+  "fetched": "2026-12-17T02:10:56.494Z",
+  "image": ""
  },
  {
   "id": "418de61b1f0c",
@@ -1695,7 +1915,7 @@
   "title": "Opensky – Open-source alternative to OpenAI Skydive",
   "url": "https://github.com/saadkamal/opensky",
   "date": "2026-12-16T15:19:06.000Z",
-  "summary": "Article URL: https://github.com/saadkamal/opensky Comments URL: https://news.ycombinator.com/item?id=50920909 Points: 434 # Comments: 114",
+  "summary": "Article URL: https://github.com/saadkamal/opensky Comments URL: https://news.ycombinator.com/item?id=50920909 Points: 439 # Comments: 115",
   "tags": [
    "dev",
    "ia"
@@ -1834,7 +2054,7 @@
   "title": "Micron and Apple expand partnership with American-made memory",
   "url": "https://www.apple.com/newsroom/2026/12/micron-and-apple-expand-partnership-with-american-made-memory/",
   "date": "2026-12-16T14:29:14.000Z",
-  "summary": "Article URL: https://www.apple.com/newsroom/2026/12/micron-and-apple-expand-partnership-with-american-made-memory/ Comments URL: https://news.ycombinator.com/item?id=50920167 Points: 433 # Comments: 196",
+  "summary": "Article URL: https://www.apple.com/newsroom/2026/12/micron-and-apple-expand-partnership-with-american-made-memory/ Comments URL: https://news.ycombinator.com/item?id=50920167 Points: 434 # Comments: 197",
   "tags": [
    "dev",
    "ia"
@@ -3437,6 +3657,20 @@
   ],
   "image": "https://assets.vercel.com/image/upload/contentful/image/e5382hct74si/69YLGxKpc3pTIH8tHrLFgo/51d3f9dc460bf3e7b1c4fdd7a4d757f1/image__104_.png",
   "fetched": "2026-12-17T02:10:56.494Z"
+ },
+ {
+  "id": "bb94de0eda02",
+  "source": "vercel",
+  "title": "Gemini Live 1 and Gemini Live Duplex 1 now available on AI Gateway",
+  "url": "https://vercel.com/changelog/gemini-live-1-and-gemini-live-duplex-1-now-available-on-ai-gateway",
+  "date": "2026-12-16T00:00:00.000Z",
+  "summary": "",
+  "tags": [
+   "front",
+   "infra"
+  ],
+  "image": "https://assets.vercel.com/image/upload/contentful/image/e5382hct74si/38lhFWswSQd6xdOwRCNNKC/9d4006e436aba2c29c165b60f58e816a/image.png",
+  "fetched": "2026-12-17T02:36:38.093Z"
  },
  {
   "id": "003613e8777d",
