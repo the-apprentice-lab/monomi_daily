@@ -1,0 +1,154 @@
+{
+  "date": "2026-12-17",
+  "intro": "Claude Code 2.1.349 ajoute les événements MCP, Google réserve Gemini Titanium aux partenaires approuvés, et AppLovin propose 1,5 milliard de dollars pour Criteo.",
+  "themes": [
+    "Outils",
+    "Sécurité",
+    "Agents",
+    "Infra",
+    "French Tech"
+  ],
+  "sections": [
+    {
+      "title": "Claude Code 2.1.349 : abonnement aux événements MCP et sous-agents plus nombreux",
+      "theme": "Outils",
+      "text": "La version 2.1.349 de Claude Code permet de s'abonner aux événements envoyés par les serveurs MCP. La fonction est en bêta optionnelle sur les offres Pro, Max et Ultra. La version ajoute aussi un plugin intégré qui cherche dans la documentation de l'API Claude pendant le développement, et une variable CLAUDE_CODE_WEB_SEARCH_MODEL pour choisir le modèle qui fait les recherches web.\n\nLa limite par défaut de sous-agents simultanés passe de 20 à 64, ou 32 si la machine a 4 Go de mémoire ou moins. Elle se règle avec CLAUDE_CODE_MAX_CONCURRENT_SUBAGENTS.\n\nCôté sandbox, une commande vers un site non autorisé échoue tout de suite, puis une carte demande l'autorisation après le tour. Les fichiers de démarrage du shell tournent maintenant dans un dossier vide, donc les alias propres au projet ne se chargent plus. Les versions 2.1.350 et 2.1.351 ne contiennent que des corrections de bugs et de fiabilité.",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.349",
+      "points": [
+        "Événements MCP en bêta",
+        "Sous-agents : 20 à 64 par défaut",
+        "Sandbox : alias de projet non chargés"
+      ],
+      "say": "Claude Code 2.1.349 permet de s'abonner aux événements des serveurs MCP, en bêta. La limite de sous-agents simultanés passe de 20 à 64, et le sandbox ne charge plus les alias propres au projet.",
+      "schema": {
+        "title": "Réaction du sandbox à un site non autorisé",
+        "mermaid": "flowchart TD\n  A[Commande vers un site] --> B{Site autorisé ?}\n  B -->|Oui| C[Commande exécutée]\n  B -->|Non| D[Échec immédiat]\n  D --> E[Carte de demande après le tour]\n  E --> F[Autorisation de session ou permanente]\n  F --> G[Claude réessaie]"
+      }
+    },
+    {
+      "title": "Gemini Titanium : le modèle cyber de Google, réservé à des partenaires approuvés",
+      "theme": "Sécurité",
+      "text": "Google DeepMind présente Gemini Titanium, un modèle dédié à la défense informatique. Il n'est pas ouvert à tous. L'accès passe par le palier Fairwind Beacon du Fairwind Program, pensé pour les opérateurs d'infrastructures critiques, les gouvernements alliés et les fournisseurs de red team autorisés. Le tarif annoncé est de 6 dollars par million de tokens en entrée et 30 dollars en sortie.\n\nGoogle annonce 92,2 % de réussite sur SEC-bench Pro et 63,5 % sur ExploitBench PLUS. Selon la société, Chrome aurait trouvé 140 vulnérabilités inconnues avec le modèle. Ces chiffres viennent de Google et de ses partenaires, sans vérification indépendante dans l'article.\n\nTechCrunch présente Titanium comme le premier modèle de pointe dédié à la cyber chez Google. Le site The New Stack titre que cinq chercheurs ou groupes ont signalé plus de 100 failles zero-day en 48 heures d'accès anticipé, mais je n'ai pas pu ouvrir cet article.",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+      "points": [
+        "Accès via Fairwind Beacon",
+        "6 $ / 30 $ par million de tokens",
+        "Chiffres fournis par Google"
+      ],
+      "say": "Google présente Gemini Titanium, un modèle de défense informatique réservé à des partenaires approuvés. Les résultats annoncés viennent de Google et de ses partenaires.",
+      "schema": {
+        "title": "Qui accède à quoi chez Google",
+        "mermaid": "flowchart TD\n  A[Fairwind Program] --> B[Palier standard]\n  A --> C[Palier Fairwind Beacon]\n  B --> D[Modèles Gemini avec garde-fous]\n  C --> E[Gemini Titanium]\n  E --> F[API pour certains partenaires]"
+      }
+    },
+    {
+      "title": "Agent Plugins 1.1 : des hooks portables entre clients d'agents",
+      "theme": "Agents",
+      "text": "Vercel publie Agent Plugins 1.1. La version apporte des hooks portables : des gestionnaires qui s'exécutent à des moments précis du travail d'un agent. Un plugin peut les regrouper avec ses skills et ses configurations de serveurs MCP. Les hooks se déclarent dans un fichier hooks.json à la racine du package.\n\nPour fonctionner d'un client à l'autre, la version introduit des profils d'outils portables, par exemple file.modify. Un hook peut par exemple lancer un linter après une modification de fichier et renvoyer les erreurs à l'agent. Il peut aussi ajouter du contexte au démarrage d'une session, ou autoriser ou refuser un appel d'outil.\n\nLe nombre de clients compatibles est passé de 5 à 14 depuis août. Google DeepMind rejoint le comité technique et son client Antigravity prend en charge les hooks dès le lancement.",
+      "url": "https://vercel.com/changelog/agent-plugins-1-1-brings-portable-hooks-to-agents",
+      "points": [
+        "Hooks décrits dans hooks.json",
+        "Profils d'outils portables",
+        "14 clients compatibles"
+      ],
+      "say": "Agent Plugins 1.1 apporte des hooks portables entre clients d'agents. Le nombre de clients compatibles est passé de 5 à 14 depuis août."
+    },
+    {
+      "title": "Workers Cloudflare : appeler AWS ou OpenAI sans jamais voir de secret",
+      "theme": "Infra",
+      "text": "Cloudflare lance en bêta ouverte deux bindings OIDC pour les Workers. Le premier, federated_credentials, expose une méthode fetch. Le runtime signe le jeton, valable cinq minutes, l'échange auprès du fournisseur et signe la requête. Le Worker ne voit ni le jeton ni les identifiants temporaires. AWS, Google Cloud, Anthropic et OpenAI sont pris en charge nativement.\n\nLe second, oidc_tokens, renvoie un jeton brut avec getToken, pour des fournisseurs personnalisés. Le jeton entre alors en mémoire du Worker. Cloudflare conseille de le confiner dans un Worker passerelle appelé par service binding.\n\nChaque binding a son propre émetteur, ce qui permet à une politique cloud d'accepter l'un sans l'autre. Les previews n'héritent pas des bindings de production.",
+      "url": "https://blog.cloudflare.com/oidc-workers-bindings/",
+      "points": [
+        "Plus de clé API statique",
+        "Jeton de cinq minutes",
+        "Émetteur distinct par binding"
+      ],
+      "say": "Cloudflare propose des bindings OIDC pour les Workers. Avec federated_credentials, le Worker appelle AWS ou OpenAI sans jamais voir de jeton ni de clé.",
+      "schema": {
+        "title": "Appel AWS avec federated_credentials",
+        "mermaid": "sequenceDiagram\n  participant W as Worker\n  participant R as Runtime Cloudflare\n  participant A as AWS\n  W->>R: env.BINDING.fetch()\n  R->>R: Signe un JWT de 5 min\n  R->>A: Échange du JWT\n  A-->>R: Identifiants temporaires\n  R->>A: Requête signée SigV4\n  A-->>W: Réponse"
+      }
+    },
+    {
+      "title": "Vercel corrige le noyau Linux : cache de build monté en quelques millisecondes",
+      "theme": "Infra",
+      "text": "Depuis Linux 6.15, le pilote loop vide les données non écrites à chaque rattachement d'un fichier, même quand ce n'est pas nécessaire. Sur les machines de build de Vercel, l'image du cache venait d'être téléchargée et restait surtout en mémoire. Le montage attendait donc l'écriture disque, et plus l'image était grosse, plus l'attente durait.\n\nVercel a rétabli le comportement d'avant 6.15 : le pilote ne vide le fichier à la configuration que si le périphérique utilise l'entrée-sortie directe. Sur un gros site de documentation Next.js, le montage passe de 8,6 secondes à 8 millisecondes. L'initialisation du build gagne 2,3 secondes en moyenne et 14 secondes au 99e centile.\n\nLe correctif tourne chez Vercel depuis le 3 décembre. Jens Axboe l'a intégré le 9 décembre à l'arbre block pour Linux 7.5, avec une demande de backport vers les noyaux stables.",
+      "url": "https://vercel.com/blog/patching-the-linux-kernel-for-99-faster-build-cache-initialization",
+      "points": [
+        "Régression du pilote loop depuis 6.15",
+        "Montage : 8,6 s à 8 ms",
+        "Intégré pour Linux 7.5"
+      ],
+      "say": "Vercel a corrigé un défaut du pilote loop apparu avec Linux 6.15. Le montage du cache de build d'un gros site Next.js passe de 8,6 secondes à 8 millisecondes."
+    },
+    {
+      "title": "French Tech : AppLovin veut racheter Criteo, Sandflow lance Dust 9B",
+      "theme": "French Tech",
+      "text": "AppLovin fait une offre ferme de 27,50 dollars par action en numéraire pour Criteo, soit environ 1,5 milliard de dollars ou 1,27 milliard d'euros. La prime est de 44,1 % par rapport au cours du 2 juillet, avant les premières rumeurs de vente. L'opération doit passer par la consultation du CSE, un accord définitif, un vote des actionnaires et les autorités de régulation. La clôture pourrait avoir lieu mi-2027. Maddyness traite aussi le sujet.\n\nÀ Lyon, Sandflow a présenté Dust 9B, son premier modèle de fondation pour la 3D. Il génère des objets en écrivant du code Python dans Sand3D, le langage de la startup. Il fait 9 milliards de paramètres et ses poids sont ouverts. Selon Sandflow, il se classe troisième sur 13 modèles dans 3DCodeBench, à un point de Claude Opus 5.5.\n\nFrenchWeb publie aussi une analyse sur OVHcloud, avec une marge d'EBITDA ajustée de 42 % et une grève qui s'étend à trois datacenters.",
+      "url": "https://www.frenchweb.fr/breaking-news/criteo-fait-l-objet-d-une-offre-de-rachat-de-1-27-milliard-d-euros-par-applovin/e508e0e0-3279-4255-ab95-65ea9fc5ef97",
+      "points": [
+        "Criteo : 27,50 $ par action",
+        "Clôture possible mi-2027",
+        "Dust 9B : 9 milliards de paramètres"
+      ],
+      "say": "AppLovin propose 27,50 dollars par action pour Criteo, soit environ 1,5 milliard de dollars. À Lyon, Sandflow lance Dust 9B, un modèle 3D à poids ouverts."
+    }
+  ],
+  "items": [
+    {
+      "title": "v2.1.349",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.349",
+      "why": "Les événements MCP et la nouvelle limite de 64 sous-agents changent la façon de piloter vos agents ; vérifiez aussi vos alias de projet dans le sandbox."
+    },
+    {
+      "title": "Advancing frontier cyber defense with Gemini Titanium",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+      "why": "Un modèle cyber à 6 $ et 30 $ le million de tokens, mais sans accès pour vous tant que vous n'êtes pas partenaire approuvé."
+    },
+    {
+      "title": "Google gave researchers 48 hours with Gemini Titanium, they found more than 100 zero-days",
+      "url": "https://thenewstack.io/gemini-titanium-cybersecurity-model/",
+      "why": "Même sujet vu par The New Stack, non ouvert faute d'accès à la page ; le titre annonce plus de 100 zero-days en 48 heures."
+    },
+    {
+      "title": "Agent Plugins 1.1 brings portable hooks to agents",
+      "url": "https://vercel.com/changelog/agent-plugins-1-1-brings-portable-hooks-to-agents",
+      "why": "Un même plugin avec hooks, skills et MCP peut servir plusieurs clients d'agents."
+    },
+    {
+      "title": "You can't leak an OIDC token your Worker never sees: OIDC bindings for Workers",
+      "url": "https://blog.cloudflare.com/oidc-workers-bindings/",
+      "why": "Permet de retirer les clés API statiques de vos Workers qui appellent AWS, Google Cloud, Anthropic ou OpenAI."
+    },
+    {
+      "title": "Patching the Linux kernel for 99% faster build cache initialization",
+      "url": "https://vercel.com/blog/patching-the-linux-kernel-for-99-faster-build-cache-initialization",
+      "why": "Explique une régression du pilote loop depuis Linux 6.15 qui peut toucher vos propres machines de build."
+    },
+    {
+      "title": "Anthropic wants AI agents to control physical hardware, interest was 46 times higher than expected",
+      "url": "https://thenewstack.io/anthropic-arm-hardware-standard/",
+      "why": "Titre seul, page non ouverte : Anthropic annonce Arm comme co-développeur du Model Hardware Standard, à suivre si vous touchez aux agents et au matériel."
+    },
+    {
+      "title": "Google's Gemini Live Duplex 1 can listen, watch, and talk at the same time",
+      "url": "https://thenewstack.io/gemini-live-duplex-voice/",
+      "why": "Google lance Gemini Live 1 et Gemini Live Duplex 1 pour la voix en temps réel ; page non ouverte, à regarder si vous construisez des interfaces vocales."
+    },
+    {
+      "title": "CRITEO fait l'objet d'une offre de rachat de 1,27 milliard d'euros par APPLOVIN",
+      "url": "https://www.frenchweb.fr/breaking-news/criteo-fait-l-objet-d-une-offre-de-rachat-de-1-27-milliard-d-euros-par-applovin/e508e0e0-3279-4255-ab95-65ea9fc5ef97",
+      "why": "Un ancien fleuron de la French Tech passerait sous contrôle américain, avec une clôture visée mi-2027."
+    },
+    {
+      "title": "Sandflow lance Dust 9B, son modèle de fondation pour la 3D",
+      "url": "https://www.maddyness.com/2026/12/16/sandflow-dust-9b-modele-3d/",
+      "why": "Un modèle à poids ouverts qui génère de la 3D par du code Python, utilisable en local."
+    },
+    {
+      "title": "OVHCLOUD, 42 % de marge d'EBITDA ajusté et une grève qui s'étend à trois datacenters",
+      "url": "https://www.frenchweb.fr/ovhcloud-42-de-marge-d-ebitda-ajuste-et-une-greve-qui-s-etend-a-trois-datacenters/900000123",
+      "why": "Titre seul, page non ouverte : le fournisseur cloud français annonce sa marge et subit une grève, utile si vous l'utilisez en hébergement."
+    }
+  ]
+}
