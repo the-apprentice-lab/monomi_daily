@@ -1,5 +1,867 @@
 [
  {
+  "id": "4646206cf135",
+  "source": "devto-ai",
+  "title": "Muse AI Referral Code SYKT64: How to Get 1 Billion Free Tokens",
+  "url": "https://dev.to/shashankvk/muse-ai-referral-code-sykt64-how-to-get-1-billion-free-tokens-14od",
+  "date": "2026-12-17T21:19:49.000Z",
+  "summary": "If you are joining Muse, save this code before you create your account: SYKT64 Redeem it in Settings within 48 hours of joining , and we both get 1 billion Muse tokens under the offer shown on the invite screen. It had 30 uses left when I checked on 18 December 2026. Disclosure: SYKT64 is my personal Muse referral code. If you redeem it, I also receive the 1-billion-token reward. Never pay anyone…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "",
+  "fetched": "2026-12-17T21:24:32.436Z"
+ },
+ {
+  "id": "62f892fb4dce",
+  "source": "devto-ai",
+  "title": "An Empty Model Editor List Is Not an Access Revocation",
+  "url": "https://dev.to/angelaschmidt318/an-empty-model-editor-list-is-not-an-access-revocation-37le",
+  "date": "2026-12-17T21:19:27.000Z",
+  "summary": "Consider a hypothetical access review: an operator opens a team model in MonkeyAI's model editor, sees no group or member recipients, and records the model as revoked. That conclusion is not supported by the editor mapping. Missing authorization.group_ids and authorization.user_ids become empty arrays, and enabled is read separately; the source also says those fields describe editor state, not…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F4d71dqpnjao9r4csty6g.png",
+  "fetched": "2026-12-17T21:24:32.436Z"
+ },
+ {
+  "id": "2c1c6fc8d830",
+  "source": "devto-ai",
+  "title": "A Zero-Budget AI Video Stack: Google Vids' 25 Free Videos + Daily Free Image Credits",
+  "url": "https://dev.to/luck_o_ccb3996815800b4c12/a-zero-budget-ai-video-stack-google-vids-25-free-videos-daily-free-image-credits-4834",
+  "date": "2026-12-17T21:19:04.000Z",
+  "summary": "The one-line takeaway: Between Google Vids' seasonal offer and the daily free tiers of image tools, a small team can prototype a month of short videos for $0 — if you respect the caps, resets, and fine print. What is actually on the table Google Vids: Announced December 16, 2026 — personal and Workspace Google accounts can generate up to 25 free AI videos in Google Vids during the offer period…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fsouvn099w4krfmucnc9e.png",
+  "fetched": "2026-12-17T21:24:32.436Z"
+ },
+ {
+  "id": "b6c5280d1566",
+  "source": "devto-ai",
+  "title": "Would You Let Your Coding Agent Run That? A Local Shell Check with Patronus Ark",
+  "url": "https://dev.to/patronus_protect/would-you-let-your-coding-agent-run-that-a-local-shell-check-with-patronus-ark-5bd9",
+  "date": "2026-12-17T21:18:28.000Z",
+  "summary": "You ask a coding agent to prepare a release. It packages the build into dist/app.tar.gz and proposes one last step: upload the archive to files.example.com . Before the shell runs it, you'd like an answer to a mundane question. What exactly am I being asked to approve? We'll use Patronus Ark Core to inspect that proposal. Its Python SDK runs Cat Shell Risk Commander locally and gives your…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto%2Cformat=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fy66vnrr9vt2aqpmwhnnq.png",
+  "fetched": "2026-12-17T21:24:32.436Z"
+ },
+ {
+  "id": "137e4ca0dc60",
+  "source": "devto-ai",
+  "title": "Omitted vs. Empty: Check Model Recipient Lists Before Review",
+  "url": "https://dev.to/laylamensah990/omitted-vs-empty-check-model-recipient-lists-before-review-p86",
+  "date": "2026-12-17T21:18:09.000Z",
+  "summary": "Suppose a change review includes a screenshot of a model's recipient list in the MonkeyAI admin editor, and the group list is blank. That screenshot cannot answer the access question by itself. In the pinned model editor, authorization.group_ids maps to groupIds , authorization.user_ids maps to memberIds , a missing list becomes [] , and enabled is read separately. The same source states that…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F28jevgxzx6vtpn0hzsky.png",
+  "fetched": "2026-12-17T21:24:32.436Z"
+ },
+ {
+  "id": "ef8a5ab771e8",
+  "source": "devto-ai",
+  "title": "An Empty Model Grant List in the Editor Is Not a Denial",
+  "url": "https://dev.to/zainabkhalil164/an-empty-model-grant-list-in-the-editor-is-not-a-denial-3aa6",
+  "date": "2026-12-17T21:17:42.000Z",
+  "summary": "The mapping and the reader task In MonkeyAI (百智办公), an operator preparing a model-authorization edit can easily read an empty list in the admin UI as “no access.” The narrower, checkable task is different: confirm whether the editor payload contains the intended group and member IDs. In the model editor source, authorization.group_ids maps to groupIds and authorization.user_ids maps to memberIds…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fgvmgh5npo2ur81emvyv7.png",
+  "fetched": "2026-12-17T21:24:32.436Z"
+ },
+ {
+  "id": "b90cb1f87f56",
+  "source": "devto-ai",
+  "title": "Model Editor Defaults: Missing ID Lists Become Empty Arrays",
+  "url": "https://dev.to/omarnowak124/model-editor-defaults-missing-id-lists-become-empty-arrays-5ahp",
+  "date": "2026-12-17T21:15:28.000Z",
+  "summary": "An admin reviewing a MonkeyAI model record can see an empty member list and still not know whether the record omitted the list or explicitly set it to empty. That distinction matters before saving a form or debugging a missing model, because the editor's rendering rules are not the server's access decision. The takeaway: reconstruct the editor payload by hand and keep unknown server behavior…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fvrqzc4upvi87hhp8hqux.png",
+  "fetched": "2026-12-17T21:24:32.436Z"
+ },
+ {
+  "id": "6d3bb2395c80",
+  "source": "devto-ai",
+  "title": "How to run GGUF models locally: the pre-flight, from download to serving",
+  "url": "https://dev.to/mrsaynothing/how-to-run-gguf-models-locally-the-pre-flight-from-download-to-serving-3e6g",
+  "date": "2026-12-17T21:14:28.000Z",
+  "summary": "+++ title = \"How to run GGUF models locally: the pre-flight, from download to serving\" description = \"Fastest path: ollama run hf.co/:Q4_K_M. The five-check pre-flight, the -ngl dial, the quant ladder and four load errors — download to serving.\" +++ How to run GGUF models locally comes down to a five-check pre-flight. Fastest path: ollama run hf.co/<repo>:Q4_K_M — Ollama pulls the GGUF from…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fvrervge40nf47ia4ofnm.png",
+  "fetched": "2026-12-17T21:24:32.436Z"
+ },
+ {
+  "id": "41704bab159f",
+  "source": "devto-ai",
+  "title": "Choosing an AI Meeting Note Taker: Check the Limit That Actually Bites",
+  "url": "https://dev.to/depizo/choosing-an-ai-meeting-note-taker-check-the-limit-that-actually-bites-2kgb",
+  "date": "2026-12-17T21:14:22.000Z",
+  "summary": "Every AI meeting note taker promises the same thing: join the call, record it, and hand you a transcript with a summary and action items. The real difference between them is not the demo. It is which limit the free plan puts in your way, because each vendor caps a different thing. The four kinds of free-plan limits 1. Minutes per month. Otter.ai's free Basic plan includes 300 transcription…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Foajwrjtehac02hrkpo55.png",
+  "fetched": "2026-12-17T21:24:32.436Z"
+ },
+ {
+  "id": "a7b018377618",
+  "source": "simonw",
+  "title": "Datasette Paper, collaborative markdown documents inside of Datasette (Datasette Advent Day 17)",
+  "url": "https://simonwillison.net/2026/Dec/17/datasette-paper/",
+  "date": "2026-12-17T21:14:21.000Z",
+  "summary": "Datasette Paper, collaborative markdown documents inside of Datasette (Datasette Advent Day 17) Today's Datasette Advent video is the first by a guest presenter: frequent collaborator Alex Garcia demonstrates his collaborative document editing plugin for Datasette, Datasette Paper . This is a really neat plugin! You can edit markdown documents (with multiple authors active at the same time), and…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://datasette.io/static/videos/day-17-datasette-paper/frame-390.jpg",
+  "fetched": "2026-12-17T21:24:32.436Z"
+ },
+ {
+  "id": "452fd4c1aed5",
+  "source": "devto-ai",
+  "title": "Revolutionize Your LaTeX Workflow",
+  "url": "https://dev.to/vlad61758eng/revolutionize-your-latex-workflow-a9j",
+  "date": "2026-12-17T21:14:09.000Z",
+  "summary": "Writing LaTeX in 2024 should feel as fluid as writing Python, but instead we’re staring at stalled compiles, broken cross-references, and AI tools that hallucinate bibliography entries. TL;DR: Local-first + agent-first LaTeX apps eliminate compile bottlenecks, give you live PDF previews, and let autonomous agents handle citation formatting—all while keeping your data on disk, not in a silo. The…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fopengraph.githubassets.com%2F1%2Flattice-writer%2Flattice",
+  "fetched": "2026-12-17T21:24:32.436Z"
+ },
+ {
+  "id": "db2fe1ddb9af",
+  "source": "devto-ai",
+  "title": "I added Sentry to watch my AI agent. It showed me my database was the problem.",
+  "url": "https://dev.to/gh901122/i-added-sentry-to-watch-my-ai-agent-it-showed-me-my-database-was-the-problem-ohk",
+  "date": "2026-12-17T21:14:03.000Z",
+  "summary": "This is a submission for the Sentry Agent Tracing Challenge What I Built hcmc.site is a side project: a used-goods and real-estate price tracker for Ho Chi Minh City, written for Korean residents. A crawler collects listings from Chợ Tốt, the biggest Vietnamese classifieds site. An agent built on Claude Haiku 5.5 reads each Vietnamese listing and turns it into structured data: a Korean title and…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto%2Cformat=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fieljg3mcy6gwol0hzq36.png",
+  "fetched": "2026-12-17T21:24:32.436Z"
+ },
+ {
+  "id": "805dc9196a9e",
+  "source": "devto-ai",
+  "title": "How AI Automation and SEO Work Together to Turn Searches Into Enquiries",
+  "url": "https://dev.to/muhammad_sameer302/how-ai-automation-and-seo-work-together-to-turn-searches-into-enquiries-47c7",
+  "date": "2026-12-17T21:13:59.000Z",
+  "summary": "By Muhammad Sameer — AI Agency Founder | Digital Growth Expert Search brings people to your door. What happens next decides whether that visit becomes an enquiry, a conversation, and eventually a customer. This is where AI automation and SEO work best together: SEO helps the right people find you, and automation helps you respond well when they do. Neither one fixes a broken journey on its own…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fg5c0p9m7plccdlqys4sq.jpg",
+  "fetched": "2026-12-17T21:24:32.436Z"
+ },
+ {
+  "id": "85efa6c41b14",
+  "source": "newstack",
+  "title": "OpenCode ditches Electron for Rust and claims its desktop app is up to 100x faster",
+  "url": "https://thenewstack.io/opencode-rust-desktop-rewrite/",
+  "date": "2026-12-17T21:07:15.000Z",
+  "summary": "OpenCode 2.6.0, released Thursday, replaces Electron with a native Rust desktop application built on Rune. OpenCode claims performance improvements of up to 100x, memory usage as low as 40 MB on the CPU side, and 90 MB on the GPU side in Windows Task Manager, and installers up to 40% smaller. OpenCode claims performance improvements of up to 100x… Rust replaces Electron The rewrite replaces…",
+  "tags": [
+   "devops",
+   "infra"
+  ],
+  "image": "https://cdn.thenewstack.io/media/2026/12/145c865c-getty-images-qpvue7pvgzi-unsplash-1-1024x576.jpg",
+  "fetched": "2026-12-17T21:24:32.436Z"
+ },
+ {
+  "id": "6b561a800bd7",
+  "source": "techcrunch",
+  "title": "VW spinoff Scout Motors will build an off-road Audi for the US market",
+  "url": "https://techcrunch.com/2026/12/17/vw-spinoff-scout-motors-will-build-an-off-road-audi-for-the-us-market/",
+  "date": "2026-12-17T21:03:48.000Z",
+  "summary": "The announcement Thursday marks a new role for Scout Motors as a contract manufacturer.",
+  "tags": [
+   "monde"
+  ],
+  "image": "https://techcrunch.com/wp-content/uploads/2023/03/2023_03_03_ScoutMotors_SCplant.jpg?resize=1200,675",
+  "fetched": "2026-12-17T21:24:32.436Z"
+ },
+ {
+  "id": "a5718eeee8ca",
+  "source": "hackaday",
+  "title": "ESP32 SDR Breaks Into LTE — Just Beware the FCC",
+  "url": "https://hackaday.com/2026/12/17/esp32-sdr-breaks-into-lte-just-beware-the-fcc/",
+  "date": "2026-12-17T21:00:32.000Z",
+  "summary": "Now that the ESP32 has given up its radio secrets and become a viable software defined radio (SDR) module, we’ve been watching with great interest the projects it enables. This next one is as impressive as it is likely to get you in to trouble: a functional LTE cellular modem based on the ESP32-S3 which creator [jonathan muller] is careful to only test in a shielded lab to avoid regulatory…",
+  "tags": [
+   "dev",
+   "infra"
+  ],
+  "image": "https://hackaday.com/wp-content/uploads/2026/12/ESP32-S3-LTE-antenna.jpg",
+  "fetched": "2026-12-17T21:24:32.436Z"
+ },
+ {
+  "id": "fcc1744d1a84",
+  "source": "verge",
+  "title": "I’ve tested many Switch 2 controllers, and these are the best",
+  "url": "https://www.theverge.com/tech/791574/best-switch-2-controllers",
+  "date": "2026-12-17T21:00:00.000Z",
+  "summary": "If you choose to get an extra controller for your Nintendo Switch 2, you can spend a lot — and get a lot in return. Buying Nintendo’s own $89 Switch 2 Pro Controller, for instance, will net you the console’s only wireless controller with a 3.5mm headphone jack for private listening, not to mention great-feeling […]",
+  "tags": [
+   "monde"
+  ],
+  "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/05/257964_Switch_2_controllers_CVirginia4.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+  "fetched": "2026-12-17T21:24:32.436Z"
+ },
+ {
+  "id": "6ee19beacb8e",
+  "source": "techcrunch",
+  "title": "Mercor acknowledges customers paused projects after security incident",
+  "url": "https://techcrunch.com/2026/12/17/mercor-acknowledges-customers-paused-projects-after-security-incident/",
+  "date": "2026-12-17T20:58:38.000Z",
+  "summary": "The Mercor CEO addressed allegations over the startup's China business after an anonymous account claiming to work for a competitor retracted its claims.",
+  "tags": [
+   "monde"
+  ],
+  "image": "https://techcrunch.com/wp-content/uploads/2026/12/mercor.jpg?resize=1200,800",
+  "fetched": "2026-12-17T21:24:32.436Z"
+ },
+ {
+  "id": "1671aa9739a9",
+  "source": "techcrunch",
+  "title": "Lutnick stands by embattled Nvidia CEO Jensen Huang",
+  "url": "https://techcrunch.com/2026/12/17/lutnick-stands-by-embattled-nvidia-ceo-jensen-huang/",
+  "date": "2026-12-17T20:52:29.000Z",
+  "summary": "\"You realize how crazy this is,\" one Senator told Commerce Secretary Howard Lutnick, after Lutnick said that he knows of no way in which Nvidia Jensen Huang put national security at risk.",
+  "tags": [
+   "monde"
+  ],
+  "image": "https://techcrunch.com/wp-content/uploads/2026/12/Screenshot-2026-12-17-at-7.42.53-AM.png?resize=1200,679",
+  "fetched": "2026-12-17T21:24:32.436Z"
+ },
+ {
+  "id": "2956c199b1d8",
+  "source": "lobsters",
+  "title": "Magnolia, a free post-quantum CA operated in Europe",
+  "url": "https://blog.magnolia-ca.eu/hello/",
+  "date": "2026-12-17T20:21:14.000Z",
+  "summary": "Comments",
+  "tags": [
+   "dev"
+  ],
+  "image": "https://blog.magnolia-ca.eu/images/magnolia_hello.png",
+  "fetched": "2026-12-17T21:24:32.436Z"
+ },
+ {
+  "id": "18d9378281a1",
+  "source": "korben",
+  "title": "Spotify va vous permettre de streamer en privé vos propres fichiers audio",
+  "url": "https://korben.info/spotify-fichiers-audio-perso.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+  "date": "2026-12-17T20:18:06.000Z",
+  "summary": "Spotify vient de lancer une bêta qui permet de streamer vos propres fichiers audio d'un appareil à l'autre. Pour cela, il faut passer par le bouton \"Créer\", puis vous choisissez l'import vers votre bibliothèque, et le fichier rejoint alors la collection de vos fichiers locaux, lisible ensuite sur votre téléphone, votre ordinateur ou même votre télé. Avec cette feature, Spotify vise surtout ce qui…",
+  "tags": [
+   "dev",
+   "fr"
+  ],
+  "image": "https://korben.info/spotify-fichiers-audio-perso/spotify-fichiers-audio-perso-1.png",
+  "fetched": "2026-12-17T21:24:32.436Z"
+ },
+ {
+  "id": "19dfaf9d1d58",
+  "source": "verge",
+  "title": "Hoto’s electric PixelDrive screwdriver is matching its lowest price to date",
+  "url": "https://www.theverge.com/gadgets/1058254/hoto-pixeldrive-electric-screwdriver-nex-playground-deal-sale",
+  "date": "2026-12-17T20:15:00.000Z",
+  "summary": "If you’re looking to expand your toolbox and tackle some projects over the holidays, Hoto’s rechargeable tools are discounted by up to 40 percent until December 24th. This includes the company’s excellent PixelDrive Cordless Screwdriver, which is currently matching its all-time low of $59.99 ($20 off) at Amazon and Hoto’s online storefront, where it normally […]",
+  "tags": [
+   "monde"
+  ],
+  "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Hoto-PixelDrive-Deal-Image.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+  "fetched": "2026-12-17T21:24:32.436Z"
+ },
+ {
+  "id": "25955f319181",
+  "source": "techcrunch",
+  "title": "Lutnick says he will require tech to ‘brick’ chips and GPUs smuggled into China",
+  "url": "https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china/",
+  "date": "2026-12-17T19:55:41.000Z",
+  "summary": "Lutnick wants to require chip makers to add software to export-controlled chips that would make the chips unusable if they wound up in banned locations.",
+  "tags": [
+   "monde"
+  ],
+  "image": "https://techcrunch.com/wp-content/uploads/2026/12/Howard-Lutnick-2.png?resize=1200,763",
+  "fetched": "2026-12-17T21:24:32.436Z"
+ },
+ {
+  "id": "31d97390649a",
+  "source": "newstack",
+  "title": "How enterprises can close the data compliance gap in the age of AI",
+  "url": "https://thenewstack.io/data-masking-compliance-exceptions/",
+  "date": "2026-12-17T19:50:04.000Z",
+  "summary": "Most large enterprises aren’t short on data privacy policy. They have formal mandates, established compliance programs, and leaders who understand The post How enterprises can close the data compliance gap in the age of AI appeared first on The New Stack .",
+  "tags": [
+   "devops",
+   "infra"
+  ],
+  "image": "https://cdn.thenewstack.io/media/2026/10/800c97d2-zyanya-citlalli-b0hmmckjpro-unsplash-1024x576.jpg",
+  "fetched": "2026-12-17T21:24:32.436Z"
+ },
+ {
+  "id": "c3d91a149dd0",
+  "source": "19th",
+  "title": "This daughter of Northeast L.A. is bringing the affordability fight to Washington",
+  "url": "https://19thnews.org/2026/12/angela-gonzales-torres-congress/",
+  "date": "2026-12-17T19:34:44.000Z",
+  "summary": "Angela Gonzales-Torres is preparing to move to Washington, D.C., in January. Between looking for a place to live and hiring staff for her new office, the incoming freshman lawmaker is trying to get a feel for the atmosphere in the nation’s capital. And she hates every minute of it. Well, sort of. “I hate it all. Just kidding,” the 32-year-old told The 19th, laughing, in a November interview. “No…",
+  "tags": [
+   "monde"
+  ],
+  "image": "https://19thnews.org/wp-content/uploads/2026/12/Gonzales-Torres_03.jpg?w=1024",
+  "fetched": "2026-12-17T21:24:32.436Z"
+ },
+ {
+  "id": "4dbfecb42e16",
+  "source": "techcrunch",
+  "title": "Small pipes could be a big business—if Autofac can automate it",
+  "url": "https://techcrunch.com/2026/12/17/small-pipes-could-be-a-big-business-if-autofac-can-automate-it/",
+  "date": "2026-12-17T19:30:32.000Z",
+  "summary": "Venture capital’s push into industrial hardware tends to take a top-down approach: High-visbility products like rocket ships and nuclear reactors capture the imagination, then as entrepreneurs dig into the nitty gritty of what it takes to make those a reality, new opportunities emerge. The next one? Fluid lines — the piping, typically metal, that carries […]",
+  "tags": [
+   "monde"
+  ],
+  "image": "https://techcrunch.com/wp-content/uploads/2026/12/CN9A0173.jpg?resize=1200,800",
+  "fetched": "2026-12-17T21:24:32.436Z"
+ },
+ {
+  "id": "1daa5814d537",
+  "source": "newstack",
+  "title": "Claude and Gemini worked better together — Letta’s agent swarm shows why",
+  "url": "https://thenewstack.io/letta-multi-model-swarm/",
+  "date": "2026-12-17T19:27:54.000Z",
+  "summary": "In research published Wednesday, Letta found that an agent swarm combining Anthropic’s Claude Opus 5.5 and Google’s Gemini 4 Carbon The post Claude and Gemini worked better together — Letta’s agent swarm shows why appeared first on The New Stack .",
+  "tags": [
+   "devops",
+   "infra"
+  ],
+  "image": "https://cdn.thenewstack.io/media/2026/12/0703d08e-getty-images-itaxr436zou-unsplash-1024x576.jpg",
+  "fetched": "2026-12-17T21:24:32.436Z"
+ },
+ {
+  "id": "3112243ab6bf",
+  "source": "newstack",
+  "title": "Hydrolix wants to give AI security agents a longer, searchable memory",
+  "url": "https://thenewstack.io/hydrolix-searchable-security-data/",
+  "date": "2026-12-17T19:25:40.000Z",
+  "summary": "Hydrolix Field CISO Matteo Rebeschini explains why affordable access to historical security data is becoming essential to effective threat detection, incident investigation, and agentic security operations. The post Hydrolix wants to give AI security agents a longer, searchable memory appeared first on The New Stack .",
+  "tags": [
+   "devops",
+   "infra"
+  ],
+  "image": "https://cdn.thenewstack.io/media/2026/12/27a3d69a-thumbnail-38-1024x576.jpg",
+  "fetched": "2026-12-17T21:24:32.436Z"
+ },
+ {
+  "id": "826ff95d406e",
+  "source": "hf-blog",
+  "title": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
+  "url": "https://huggingface.co/blog/allenai/molmo3-vllm",
+  "date": "2026-12-17T19:24:18.000Z",
+  "summary": "",
+  "tags": [
+   "ia"
+  ],
+  "image": "https://cdn-uploads.huggingface.co/production/uploads/638e39b249de7ae552d977b5/u2YP8FnS0RgYVvNUfoFPG.png",
+  "fetched": "2026-12-17T21:24:32.436Z"
+ },
+ {
+  "id": "3a71274c8b85",
+  "source": "verge",
+  "title": "The latest MacBook Air is now as cheap as it was on Black Friday",
+  "url": "https://www.theverge.com/gadgets/1058340/apple-macbook-air-m5-neo-deal-sale",
+  "date": "2026-12-17T19:15:00.000Z",
+  "summary": "Apple’s MacBook Neo might be tempting now that it’s on sale for $629 ($70 off), but if you need a little more power for the occasional photo or video editing project, now might be a good time to invest in the MacBook Air. Thankfully, the 13-inch M5 MacBook Air with 16GB of RAM and 512GB […]",
+  "tags": [
+   "monde"
+  ],
+  "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/03/268408_Apple_MacBook_Air_15_M5_laptop_ADiBenedetto_0002.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+  "fetched": "2026-12-17T21:24:32.436Z"
+ },
+ {
+  "id": "b097f8584ac8",
+  "source": "techcrunch",
+  "title": "Google Finance lands on iPhone with a dedicated iOS app",
+  "url": "https://techcrunch.com/2026/12/17/google-finance-lands-on-iphone-with-a-dedicated-ios-app/",
+  "date": "2026-12-17T19:01:29.000Z",
+  "summary": "The app lets users track and understand investments, create or modify portfolios, ask finance questions, and more.",
+  "tags": [
+   "monde"
+  ],
+  "image": "https://techcrunch.com/wp-content/uploads/2026/12/Screenshot-2026-12-17-at-1.47.23-PM.png?resize=1200,632",
+  "fetched": "2026-12-17T21:24:32.436Z"
+ },
+ {
+  "id": "c55bd63f68de",
+  "source": "lobsters",
+  "title": "Mojo v1.3.0",
+  "url": "https://mojolang.org/releases/v1.3.0/",
+  "date": "2026-12-17T19:00:41.000Z",
+  "summary": "Comments",
+  "tags": [
+   "dev"
+  ],
+  "image": "",
+  "fetched": "2026-12-17T21:24:32.436Z"
+ },
+ {
+  "id": "314173d4f39d",
+  "source": "verge",
+  "title": "People are going viral turning GPT-6.3 Astra into a surveillance machine",
+  "url": "https://www.theverge.com/ai-artificial-intelligence/1058449/openai-gpt-astra-surveillance-machine",
+  "date": "2026-12-17T18:53:08.000Z",
+  "summary": "From guessing PINs and reading lips to reconstructing shredded documents and deciphering handwriting from the movement of a pen, OpenAI's latest flagship model appears to have an uncanny ability to uncover information many people would probably rather stay private. Or so an explosion of viral clips would have you believe. Just days after the release […]",
+  "tags": [
+   "monde"
+  ],
+  "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Screenshot-2026-12-17-at-1.45.23-PM.png?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+  "fetched": "2026-12-17T21:24:32.436Z"
+ },
+ {
+  "id": "320a6dba163a",
+  "source": "claude-code",
+  "title": "v2.1.352",
+  "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.352",
+  "date": "2026-12-17T18:35:15.000Z",
+  "summary": "What's changed Added /code-review --stack to review a branch and those it is stacked on in one run, with findings grouped by branch. With --comment , each finding goes to its own branch's pull request Added support in settings files for deny and ask rules on one parameter of an MCP tool, such as mcp__github__create_pull_request(repo:acme*) Added pluginRedirects managed setting: organizations can…",
+  "tags": [
+   "ia",
+   "release"
+  ],
+  "image": "https://avatars.githubusercontent.com/u/76263028?s=60&v=4",
+  "fetched": "2026-12-17T21:24:32.436Z"
+ },
+ {
+  "id": "ec20de4376ee",
+  "source": "hn",
+  "title": "Mistral 5 Nano and Flash",
+  "url": "https://mistral.ai/news/mistral-5/",
+  "date": "2026-12-17T18:33:57.000Z",
+  "summary": "Article URL: https://mistral.ai/news/mistral-5/ Comments URL: https://news.ycombinator.com/item?id=50940325 Points: 498 # Comments: 171",
+  "tags": [
+   "dev",
+   "ia"
+  ],
+  "image": "https://mistral.ai/cms-media/api/media/file/cover-mistral-sovereign%20copie.webp",
+  "fetched": "2026-12-17T21:24:32.436Z"
+ },
+ {
+  "id": "43560fdc0124",
+  "source": "mit-tr",
+  "title": "Longevity seekers are usually the bad guys. One couple wants to flip the script.",
+  "url": "https://www.technologyreview.com/2026/12/17/1153912/longevity-seekers-bad-guys-flip-the-script/",
+  "date": "2026-12-17T18:30:17.000Z",
+  "summary": "Poor Demi Moore. Or, rather, her middle-aged character in The Substance , who went to desperate, gruesome lengths to recapture the beauty and vitality of her youth. The lead characters of Death Becomes Her met an equally awful fate. So did more evidently evil longevity seekers like Harry Potter ’s Voldemort . If you think about it, pretty much every film or television character who has attempted…",
+  "tags": [
+   "monde",
+   "ia"
+  ],
+  "image": "https://wp.technologyreview.com/wp-content/uploads/2026/12/261210_LongevityHollywood.jpg?resize=1200,600",
+  "fetched": "2026-12-17T21:24:32.436Z"
+ },
+ {
+  "id": "76c0668f7fa6",
+  "source": "techcrunch",
+  "title": "Mistral takes aim at China’s open AI dominance with two new models",
+  "url": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/",
+  "date": "2026-12-17T18:29:37.000Z",
+  "summary": "French AI startup Mistral has released two smaller, highly capable open-weight models that rival Chinese competitors on performance and efficiency, as it sets its sights on leading the AI frontier.",
+  "tags": [
+   "monde"
+  ],
+  "image": "https://techcrunch.com/wp-content/uploads/2026/03/GettyImages-2264771189.jpg?resize=1200,800",
+  "fetched": "2026-12-17T21:24:32.436Z"
+ },
+ {
+  "id": "a0398b59f9c7",
+  "source": "lobsters",
+  "title": "Rendering mermaid diagrams with Lustre",
+  "url": "https://blog.kacaii.dev/3n46vsd6u3k2t",
+  "date": "2026-12-17T18:25:58.000Z",
+  "summary": "Comments",
+  "tags": [
+   "dev"
+  ],
+  "image": "https://leaflet.pub/lish/did%3Aplc%3Advyyslcz7bicxdumlccviqyv/3me4v7bcg322k/3n46vsd6u3k2t/opengraph-image-1qv6ug?b9c733661838e0a8",
+  "fetched": "2026-12-17T21:24:32.436Z"
+ },
+ {
+  "id": "e5556e6553d5",
+  "source": "pragmatic",
+  "title": "The Pulse: Why did Outlook Email go down for 24 hours?",
+  "url": "https://newsletter.pragmaticengineer.com/p/the-pulse-why-did-outlook-email-go",
+  "date": "2026-12-17T18:23:06.000Z",
+  "summary": "Before we start, an update on The Pragmatic Summit on 10 February, in San Francisco: Tibo Sottiaux (Codex), Lauren Tan (aka ‘ poteto ’, Grok Bot), Nicole Forsgren , Dex Horthy , Hamel Husein and Charlie Cheever will all speak at the event: This second Pragmatic Summit is shaping up to be even more special than the first. As well as talks, there will be round… Read more",
+  "tags": [
+   "dev"
+  ],
+  "image": "https://substackcdn.com/image/fetch/$s_!LdJM!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fea9485d9-05a9-42ae-a412-d5a21e36b82a_1844x930.png",
+  "fetched": "2026-12-17T21:24:32.436Z"
+ },
+ {
+  "id": "bd3f7bc849b7",
+  "source": "verge",
+  "title": "You can use Claude to dictate text in other apps and websites now",
+  "url": "https://www.theverge.com/ai-artificial-intelligence/1058421/anthropic-claude-quick-write-dictation",
+  "date": "2026-12-17T18:12:25.000Z",
+  "summary": "A new quick write beta feature in the Claude desktop app lets you have the AI type in text as you speak directly in other apps on Windows, Mac, and Linux, rather than copying over dictations from the Claude app. After turning on quick write in Claude's settings, you can click a text field in […]",
+  "tags": [
+   "monde"
+  ],
+  "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/claude-quick-write-beta.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+  "fetched": "2026-12-17T21:24:32.436Z"
+ },
+ {
+  "id": "c202a2d7eca8",
+  "source": "techcrunch",
+  "title": "Lovable now lets you vibe-code native iOS and Android apps",
+  "url": "https://techcrunch.com/2026/12/17/lovable-now-lets-you-vibe-code-native-ios-and-android-apps/",
+  "date": "2026-12-17T18:09:35.000Z",
+  "summary": "The AI app builder is expanding beyond web apps, helping users create, test, and submit native mobile apps to Apple's and Google's app stores.",
+  "tags": [
+   "monde"
+  ],
+  "image": "https://techcrunch.com/wp-content/uploads/2018/02/tc-backlight-e1689786273147.png?w=1200",
+  "fetched": "2026-12-17T21:24:32.436Z"
+ },
+ {
+  "id": "c2a3cbbdacca",
+  "source": "hackaday",
+  "title": "Useful USB Knob Built In Old Industrial Housing",
+  "url": "https://hackaday.com/2026/12/17/useful-usb-knob-built-in-old-industrial-housing/",
+  "date": "2026-12-17T18:00:53.000Z",
+  "summary": "These days, our computers have mice and keyboards as interface devices, but they seldom have any knobs . [Bas op ten Berg] decided to build just such a device for his computer, using a nicely industrial bit of kit to house everything. The build is based around a Raspberry Pi Pico 2. [Bas] kicked off the project by hooking it up to a KY-040 rotary encoder, hoping to build a simple volume knob for…",
+  "tags": [
+   "dev",
+   "infra"
+  ],
+  "image": "https://hackaday.com/wp-content/uploads/2026/12/Noodstop-wordt-Music-Controller-met-hidden-features-15-1536x1152-1-e1797481055340.jpeg",
+  "fetched": "2026-12-17T21:24:32.436Z"
+ },
+ {
+  "id": "c8730a398a65",
+  "source": "techcrunch",
+  "title": "Meta’s Muse wants to be the voice of your app",
+  "url": "https://techcrunch.com/2026/12/17/metas-muse-wants-to-be-the-voice-of-your-app/",
+  "date": "2026-12-17T18:00:31.000Z",
+  "summary": "The same model powering Muse's voice interactions is now available to developers.",
+  "tags": [
+   "monde"
+  ],
+  "image": "https://techcrunch.com/wp-content/uploads/2026/09/muse-ai-meta.jpg?w=1200",
+  "fetched": "2026-12-17T21:24:32.436Z"
+ },
+ {
+  "id": "c2548b031d4f",
+  "source": "techcrunch",
+  "title": "Claude will now let you trigger tasks and write emails by voice",
+  "url": "https://techcrunch.com/2026/12/17/claude-will-now-let-you-trigger-tasks-and-write-emails-by-voice/",
+  "date": "2026-12-17T18:00:08.000Z",
+  "summary": "Claude can also now live translate a conversation with another person",
+  "tags": [
+   "monde"
+  ],
+  "image": "https://techcrunch.com/wp-content/uploads/2026/12/Claude_Voice_Work.jpeg?resize=1200,675",
+  "fetched": "2026-12-17T21:24:32.436Z"
+ },
+ {
+  "id": "bb853568b5e2",
+  "source": "newstack",
+  "title": "Meta makes the voice model that powers Muse available to developers",
+  "url": "https://thenewstack.io/meta-muse-realtime-voice/",
+  "date": "2026-12-17T18:00:00.000Z",
+  "summary": "On Thursday, Meta made Muse Realtime Voice, the speech-to-speech model behind its Muse agent, available to developers. Developers can now The post Meta makes the voice model that powers Muse available to developers appeared first on The New Stack .",
+  "tags": [
+   "devops",
+   "infra"
+  ],
+  "image": "https://cdn.thenewstack.io/media/2026/10/4dcb554b-logan-voss-1dvgprlwus8-unsplash-1024x576.jpg",
+  "fetched": "2026-12-17T21:24:32.436Z"
+ },
+ {
+  "id": "f4110be563fa",
+  "source": "hf-blog",
+  "title": "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
+  "url": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
+  "date": "2026-12-17T17:52:43.000Z",
+  "summary": "",
+  "tags": [
+   "ia"
+  ],
+  "image": "https://cdn-uploads.huggingface.co/production/uploads/662836b742709fe826510597/NJ8ktkGyLA3eZ5bAJjnkQ.png",
+  "fetched": "2026-12-17T21:24:32.436Z"
+ },
+ {
+  "id": "ea1cc6005f36",
+  "source": "hn",
+  "title": "1Password autofill leaked name, email and partial card numbers",
+  "url": "https://www.terra.security/blog/1leak-1password-autofill-leak",
+  "date": "2026-12-17T17:43:42.000Z",
+  "summary": "Article URL: https://www.terra.security/blog/1leak-1password-autofill-leak Comments URL: https://news.ycombinator.com/item?id=50939439 Points: 176 # Comments: 87",
+  "tags": [
+   "dev",
+   "ia"
+  ],
+  "image": "https://cdn.prod.website-files.com/69ae0fbab3042e626006d4c5/6ac637c1d7ec90ffc148695f_Rocks%201.png",
+  "fetched": "2026-12-17T21:24:32.436Z"
+ },
+ {
+  "id": "20d7738e2d90",
+  "source": "techcrunch",
+  "title": "Nvidia’s board told to testify publicly about chip smuggling next year",
+  "url": "https://techcrunch.com/2026/12/17/nvidias-board-told-to-testify-publicly-about-chip-smuggling-next-year/",
+  "date": "2026-12-17T17:42:57.000Z",
+  "summary": "Exasperated lawmakers want more answers about Nvidia's role in alleged AI chip smuggling to China.",
+  "tags": [
+   "monde"
+  ],
+  "image": "https://techcrunch.com/wp-content/uploads/2026/12/GettyImages-2308080376.jpg?w=1024",
+  "fetched": "2026-12-17T21:24:32.436Z"
+ },
+ {
+  "id": "130d159fbca7",
+  "source": "techcrunch",
+  "title": "Suno’s new Spin feature lets users remix AI music without writing prompts",
+  "url": "https://techcrunch.com/2026/12/17/sunos-new-spin-feature-lets-users-remix-ai-music-without-writing-prompts/",
+  "date": "2026-12-17T17:30:00.000Z",
+  "summary": "With Spin, users can experiment with instruments, tempo, musical styles, and lyrics while getting near-real-time feedback.",
+  "tags": [
+   "monde"
+  ],
+  "image": "https://techcrunch.com/wp-content/uploads/2026/12/Suno_Spin_Presskit_Hero.jpg?resize=1200,675",
+  "fetched": "2026-12-17T21:24:32.436Z"
+ },
+ {
+  "id": "1d46e6945cb8",
+  "source": "lobsters",
+  "title": "Technical analysis of the November 2026 security incident",
+  "url": "https://1password.com/blog/security-incident-technical-analysis-nov-2026",
+  "date": "2026-12-17T17:29:52.000Z",
+  "summary": "Comments",
+  "tags": [
+   "dev"
+  ],
+  "image": "",
+  "fetched": "2026-12-17T21:24:32.436Z"
+ },
+ {
+  "id": "744102fd44d5",
+  "source": "yt-anthropic",
+  "title": "The latest from our biology team",
+  "url": "https://www.youtube.com/watch?v=mY9lemOtqmU",
+  "date": "2026-12-17T17:24:23.000Z",
+  "summary": "",
+  "tags": [
+   "ia",
+   "video"
+  ],
+  "image": "https://i2.ytimg.com/vi/mY9lemOtqmU/hqdefault.jpg",
+  "fetched": "2026-12-17T21:24:32.436Z"
+ },
+ {
+  "id": "9b1c96872e57",
+  "source": "lobsters",
+  "title": "Former VirtualBox Developers Looking At Creating A Fork",
+  "url": "https://www.phoronix.com/news/VirtualBox-Fork-Likely",
+  "date": "2026-12-17T17:19:20.000Z",
+  "summary": "Comments",
+  "tags": [
+   "dev"
+  ],
+  "image": "",
+  "fetched": "2026-12-17T21:24:32.436Z"
+ },
+ {
+  "id": "a4c73d395d72",
+  "source": "lobsters",
+  "title": "Stable ABI for Free-Threaded Builds",
+  "url": "https://blog.python.org/2026/12/abi3t/",
+  "date": "2026-12-17T17:13:59.000Z",
+  "summary": "Comments",
+  "tags": [
+   "dev"
+  ],
+  "image": "https://blog.python.org/og/abi3t.png",
+  "fetched": "2026-12-17T21:24:32.436Z"
+ },
+ {
+  "id": "5c896f4badc7",
+  "source": "yt-anthropic",
+  "title": "Introducing Claude Conjectures",
+  "url": "https://www.youtube.com/watch?v=1tyywaRhWck",
+  "date": "2026-12-17T17:12:59.000Z",
+  "summary": "",
+  "tags": [
+   "ia",
+   "video"
+  ],
+  "image": "https://i2.ytimg.com/vi/1tyywaRhWck/hqdefault.jpg",
+  "fetched": "2026-12-17T21:24:32.436Z"
+ },
+ {
+  "id": "b2935d86292c",
+  "source": "hn",
+  "title": "Go 1.28 Release Candidate is released",
+  "url": "https://go.dev/doc/go1.28",
+  "date": "2026-12-17T17:08:18.000Z",
+  "summary": "Article URL: https://go.dev/doc/go1.28 Comments URL: https://news.ycombinator.com/item?id=50938897 Points: 117 # Comments: 54",
+  "tags": [
+   "dev",
+   "ia"
+  ],
+  "image": "https://go.dev/doc/gopher/gopher5logo.jpg",
+  "fetched": "2026-12-17T21:24:32.436Z"
+ },
+ {
+  "id": "98485e87b11c",
+  "source": "hn",
+  "title": "Introducing Claude Conjectures",
+  "url": "https://www.anthropic.com/conjectures",
+  "date": "2026-12-17T17:05:34.000Z",
+  "summary": "Our scientists have been working with Claude to search public scientific data for noteworthy patterns. This has produced tens of thousands of candidate discoveries in biology. Today, we’re sharing the most promising ideas in an open catalog and providing up to $100 million in grants so that scientists can pursue them.",
+  "tags": [
+   "dev",
+   "ia"
+  ],
+  "image": "https://assets.claude.com/cf14c0d1a64956bd9e98ebce5e1789946ed4b72b.jpg",
+  "fetched": "2026-12-17T21:24:32.436Z"
+ },
+ {
+  "id": "7379159793ef",
+  "source": "openai",
+  "title": "Global post-election report",
+  "url": "https://openai.com/index/global-post-election-report",
+  "date": "2026-12-17T17:00:00.000Z",
+  "summary": "OpenAI reviews how ChatGPT helped voters find reliable information in 2026. The report covers efforts to curb AI misuse and protect election systems.",
+  "tags": [
+   "ia"
+  ],
+  "image": "https://images.ctfassets.net/kftzwdyauwt9/74vlTnjmA6cU4vDZbt1CYN/4008eb2179983156071aa79a59e80706/global-post-election-report-social.png?w=1600&h=900&fit=fill",
+  "fetched": "2026-12-17T21:24:32.436Z"
+ },
+ {
+  "id": "68b223ca4c39",
+  "source": "google-ai",
+  "title": "Introducing EmbeddingGemma for Biomedicine",
+  "url": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/",
+  "date": "2026-12-17T17:00:00.000Z",
+  "summary": "Build private, multimodal search and classification across text, images, and single-cell data with EmbeddingGemma for biomedicine.",
+  "tags": [
+   "ia"
+  ],
+  "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/FINAL__2_-__A__BLOG-IMG__Embedd.max-600x600.format-webp.webp",
+  "fetched": "2026-12-17T21:24:32.436Z"
+ },
+ {
+  "id": "839530fbda48",
+  "source": "google-ai",
+  "title": "Try the new Google Finance app on iOS for real-time market data and instant insights.",
+  "url": "https://blog.google/products-and-platforms/products/search/google-finance-ios-app/",
+  "date": "2026-12-17T17:00:00.000Z",
+  "summary": "The new Google Finance app is now on iOS. Track portfolios with real-time data and get instant AI insights. Download the app today.",
+  "tags": [
+   "ia"
+  ],
+  "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Finance_iOSApp_SocialShare_2784.max-600x600.format-webp_7tnTmM5.webp",
+  "fetched": "2026-12-17T21:24:32.436Z"
+ },
+ {
+  "id": "b52ee0f60032",
+  "source": "vercel",
+  "title": "Audited ZDR is now live on AI Gateway",
+  "url": "https://vercel.com/changelog/audited-zdr-is-now-live-on-ai-gateway",
+  "date": "2026-12-17T17:00:00.000Z",
+  "summary": "",
+  "tags": [
+   "front",
+   "infra"
+  ],
+  "image": "https://assets.vercel.com/image/upload/contentful/image/e5382hct74si/dwGyMBXVodK7c8bEkCTKq/6c4e6821487d9cb22264d22e91448cee/slack-imgs.jpg",
+  "fetched": "2026-12-17T21:24:32.436Z"
+ },
+ {
+  "id": "bf1d22588e66",
+  "source": "techcrunch",
+  "title": "Pool introduces ‘Sign in with Photos’ to give apps smarter access to your camera roll",
+  "url": "https://techcrunch.com/2026/12/17/pool-introduces-sign-in-with-photos-to-give-apps-smarter-access-to-your-camera-roll/",
+  "date": "2026-12-17T17:00:00.000Z",
+  "summary": "The startup’s new developer tools let users share relevant photos and screenshots with apps without exposing their entire photo library.",
+  "tags": [
+   "monde"
+  ],
+  "image": "https://techcrunch.com/wp-content/uploads/2026/12/7pool-sign-in-with-photos.png?resize=1200,675",
+  "fetched": "2026-12-17T21:24:32.436Z"
+ },
+ {
+  "id": "fbd471c91c49",
+  "source": "techcrunch",
+  "title": "Pocket says it has sold 600k devices as it preps to launch an agent for work automation",
+  "url": "https://techcrunch.com/2026/12/17/pocket-says-it-has-sold-600k-devices-as-it-preps-to-launch-an-agent-for-work-automation/",
+  "date": "2026-12-17T17:00:00.000Z",
+  "summary": "Pocket currently has annualized, run-rate revenue of $200 million, up from $100 million earlier this year, and software counts for 30% to 40% of its revenue.",
+  "tags": [
+   "monde"
+  ],
+  "image": "https://techcrunch.com/wp-content/uploads/2026/06/Pocket-gadget.jpg?resize=1200,675",
+  "fetched": "2026-12-17T21:24:32.436Z"
+ },
+ {
+  "id": "9cbe9561140a",
+  "source": "techcrunch",
+  "title": "Readwise Books launches its all-in-one alternative to Kindle and Goodreads",
+  "url": "https://techcrunch.com/2026/12/17/readwise-books-launches-its-all-in-one-alternative-to-kindle-and-goodreads/",
+  "date": "2026-12-17T16:57:03.000Z",
+  "summary": "The app lets book lovers track their reading across e-books, audiobooks, and physical books, while offering detailed reading stats and AI tools.",
+  "tags": [
+   "monde"
+  ],
+  "image": "https://techcrunch.com/wp-content/uploads/2026/12/08-quick-shelving.jpg?w=1200",
+  "fetched": "2026-12-17T21:24:32.436Z"
+ },
+ {
+  "id": "8d3529084f6b",
+  "source": "lobsters",
+  "title": "Universal Pairing of Machines",
+  "url": "https://blog.cofree.coffee/2026-12-17-universal-pairing-of-machines/",
+  "date": "2026-12-17T16:52:53.000Z",
+  "summary": "Comments",
+  "tags": [
+   "dev"
+  ],
+  "image": "",
+  "fetched": "2026-12-17T21:24:32.436Z"
+ },
+ {
   "id": "0d50386c8308",
   "source": "devto-ai",
   "title": "Do AI Agents Benefit from Persistent Memory? Evaluating Stateless and Memory-Assisted Incident Response",
@@ -222,6 +1084,19 @@
   "fetched": "2026-12-17T16:45:03.088Z"
  },
  {
+  "id": "7f7687ecfe90",
+  "source": "techcabal",
+  "title": "Vivo V80 FE: What to know about Vivo’s new smartphone",
+  "url": "https://techcabal.com/2026/12/17/vivo-v80-fe-price-release-date-specs/",
+  "date": "2026-12-17T16:27:06.000Z",
+  "summary": "Table of contents Is the Vivo V80 FE coming to Nigeria? Vivo V80 FE release date Vivo V80 FE price Detailed specs Vivo V80 FE vs Vivo V70 FE Where you can buy the Vivo V80 FE Vivo launched the Vivo V80 FE in India on Thursday, December 17, 2026, with prices starting at Rs 52,999 (about $575) for 8GB of RAM and 128GB of storage. For buyers in Nigeria, however, the phone is not yet available…",
+  "tags": [
+   "monde"
+  ],
+  "image": "",
+  "fetched": "2026-12-17T21:24:32.436Z"
+ },
+ {
   "id": "ac77a2305e26",
   "source": "techcrunch",
   "title": "Marathon Fusion wants to build a gold-spewing power plant, but first it plans to treat cancer",
@@ -288,6 +1163,20 @@
   "fetched": "2026-12-17T16:45:03.088Z"
  },
  {
+  "id": "8590f9f1609f",
+  "source": "hn",
+  "title": "USB Lidar",
+  "url": "https://github.com/RemiFM/USB-LiDAR-VL53L9",
+  "date": "2026-12-17T15:17:25.000Z",
+  "summary": "Article URL: https://github.com/RemiFM/USB-LiDAR-VL53L9 Comments URL: https://news.ycombinator.com/item?id=50937027 Points: 151 # Comments: 45",
+  "tags": [
+   "dev",
+   "ia"
+  ],
+  "image": "https://opengraph.githubassets.com/50a2cfcffb995a45d24e0b012068f534c08cba590a60a6e378eefb21d1e5bdc3/RemiFM/USB-LiDAR-VL53L9",
+  "fetched": "2026-12-17T21:24:32.436Z"
+ },
+ {
   "id": "68b2281ef8dc",
   "source": "techcrunch",
   "title": "TikTok fined $2B by EU over harmful impact of its ‘addictive design’",
@@ -303,10 +1192,10 @@
  {
   "id": "883d468a9108",
   "source": "hn",
-  "title": "OpenCode ditches Electron for native Rust: up to 100x faster, 40 MB RAM",
+  "title": "Goodbye Electron: Native desktop and web on Rune",
   "url": "https://opencode.ai/changelog/v2.6.0",
   "date": "2026-12-17T15:01:06.000Z",
-  "summary": "Article URL: https://opencode.ai/changelog/v2.6.0 Comments URL: https://news.ycombinator.com/item?id=50936753 Points: 240 # Comments: 131",
+  "summary": "Article URL: https://opencode.ai/changelog/v2.6.0 Comments URL: https://news.ycombinator.com/item?id=50936753 Points: 693 # Comments: 384",
   "tags": [
    "dev",
    "ia"
@@ -424,7 +1313,7 @@
   "title": "Spotify now lets users upload and stream their own audio across devices",
   "url": "https://techcrunch.com/2026/12/17/spotify-now-lets-users-upload-and-stream-their-own-audio-across-devices/",
   "date": "2026-12-17T14:39:21.000Z",
-  "summary": "With this update, Spotify is playing catchup with its rivals YouTube Music and Apple Music, both of which already offer ways for users to upload and access their personal music libraries across devices.",
+  "summary": "With this update, Spotify is playing catch-up with its rivals YouTube Music and Apple Music, both of which already offer ways for users to upload and access their personal music libraries across devices.",
   "tags": [
    "monde"
   ],
@@ -463,12 +1352,13 @@
   "title": "Bill C-22's passage is a generational mistake",
   "url": "https://openmedia.org/press/item/bill-c-22s-passage-is-a-generational-mistake",
   "date": "2026-12-17T14:24:52.000Z",
-  "summary": "Article URL: https://openmedia.org/press/item/bill-c-22s-passage-is-a-generational-mistake Comments URL: https://news.ycombinator.com/item?id=50936183 Points: 495 # Comments: 98",
+  "summary": "See also https://www.michaelgeist.ca/2026/12/lawful-access-vs-cyber-s... Related ongoing threads: Tell HN: Canada just passed privacy-destroying Bill C-22, companies are leaving - https://news.ycombinator.com/item?id=50927980 Windscribe Is Leaving Canada - https://news.ycombinator.com/item?id=50926931 Comments URL: https://news.ycombinator.com/item?id=50936183 Points: 1041 # Comments: 280",
   "tags": [
    "dev",
    "ia"
   ],
-  "fetched": "2026-12-17T16:45:03.088Z"
+  "fetched": "2026-12-17T16:45:03.088Z",
+  "image": "https://openmedia.org/images/jcogs_img/cache/1200x630_pressreleaseogimage_openmedia_-_28de80_-_140842e447488cfd9106ffdd9899088888b0e7ea.png"
  },
  {
   "id": "2dca75d021ad",
@@ -490,7 +1380,7 @@
   "title": "CVE-2026-128988: PHP shell escaping bypass legacy charsets – command injection",
   "url": "https://github.com/php/php-src/security/advisories/GHSA-8w5p-3fr7-83xp",
   "date": "2026-12-17T14:22:02.000Z",
-  "summary": "Article URL: https://github.com/php/php-src/security/advisories/GHSA-8w5p-3fr7-83xp Comments URL: https://news.ycombinator.com/item?id=50936130 Points: 123 # Comments: 41",
+  "summary": "Article URL: https://github.com/php/php-src/security/advisories/GHSA-8w5p-3fr7-83xp Comments URL: https://news.ycombinator.com/item?id=50936130 Points: 202 # Comments: 76",
   "tags": [
    "dev",
    "ia"
@@ -741,6 +1631,20 @@
   ],
   "image": "",
   "fetched": "2026-12-17T16:45:03.088Z"
+ },
+ {
+  "id": "0c408eb57745",
+  "source": "hn",
+  "title": "UK House of Lords to be replaced with elected Senate",
+  "url": "https://www.bbc.co.uk/news/live/c6n4e8gd77yrt",
+  "date": "2026-12-17T12:12:01.000Z",
+  "summary": "Article URL: https://www.bbc.co.uk/news/live/c6n4e8gd77yrt Comments URL: https://news.ycombinator.com/item?id=50934614 Points: 117 # Comments: 107",
+  "tags": [
+   "dev",
+   "ia"
+  ],
+  "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/6850/live/ffcac4a0-fa37-11f1-b462-6bbda1ac84cb.jpg",
+  "fetched": "2026-12-17T21:24:32.436Z"
  },
  {
   "id": "b2b900b1e830",
@@ -1156,7 +2060,7 @@
  {
   "id": "5305cc29dec7",
   "source": "hn",
-  "title": "Opus5.5 safeguards trigger when asking about Huawei GPU and local models",
+  "title": "Tell HN: Opus5.5 safeguards trigger when asking about Huawei GPU, local models",
   "url": "https://news.ycombinator.com/item?id=50933107",
   "date": "2026-12-17T09:18:12.000Z",
   "summary": "My prompt \"Do some research on HUawei Atlas300i, i am curious on how to use 2 of them in a setup to run local models. 192gb VRAM should be enough for alot of things. What drivers are there on linux, what hardware is required, what speeds can be reached? And while there is the atlas350 already available.\" it flagged due to \"Frontier AI\" and sent me to opus5 Comments URL…",
@@ -1384,7 +2288,7 @@
   "title": "Reflections on xkcd's “Internet Friends”",
   "url": "https://www.standingpad.org/posts/2026/12/reflections-on-xkcd-s-internet-friends/",
   "date": "2026-12-17T05:55:27.000Z",
-  "summary": "Article URL: https://www.standingpad.org/posts/2026/12/reflections-on-xkcd-s-internet-friends/ Comments URL: https://news.ycombinator.com/item?id=50931374 Points: 142 # Comments: 87",
+  "summary": "Related: Internet Friends - https://news.ycombinator.com/item?id=50924121 Comments URL: https://news.ycombinator.com/item?id=50931374 Points: 313 # Comments: 229",
   "tags": [
    "dev",
    "ia"
@@ -1447,15 +2351,29 @@
  {
   "id": "ac543988eeb6",
   "source": "19th",
-  "title": "House overrides Trump’s veto on Epstein files, setting stage for Senate to follow",
+  "title": "Congress overrides Trump’s veto, giving Epstein survivors more access to files — and accountability",
   "url": "https://19thnews.org/2026/12/trump-vetoes-new-epstein-bill/",
   "date": "2026-12-17T04:45:48.000Z",
-  "summary": "The House voted 415-5 on Thursday morning to reject President Donald Trump’s last-minute veto of legislation that would have released more files related to convicted sex offender Jeffrey Epstein and empowered victims to sue the Justice Department if it failed to comply. Lawmakers from both parties spoke overwhelmingly in favor of overriding the president’s veto. They can do so with a two-thirds…",
+  "summary": "Congress on Thursday decisively rebutted President Donald Trump’s last-minute veto of legislation related to the Epstein files, making law an effort to empower victims to access more files — or sue for them. The legislation releases more files related to the convicted sex offender Jeffrey Epstein, demands more transparency on past redactions and allows victims to sue the Justice Department if it…",
   "tags": [
    "monde"
   ],
   "image": "https://19thnews.org/wp-content/uploads/2026/12/trump-epstein.jpeg",
   "fetched": "2026-12-17T10:13:14.513Z"
+ },
+ {
+  "id": "247363c2e219",
+  "source": "hn",
+  "title": "Unshredding the Epstein Files",
+  "url": "https://thijs.net/posts/epstein-files-unshredded",
+  "date": "2026-12-17T04:44:07.000Z",
+  "summary": "https://jmail.world/jshred Comments URL: https://news.ycombinator.com/item?id=50930817 Points: 183 # Comments: 48",
+  "tags": [
+   "dev",
+   "ia"
+  ],
+  "image": "https://thijs.net/_next/static/media/unshredding-card.b1c8d487.png",
+  "fetched": "2026-12-17T21:24:32.436Z"
  },
  {
   "id": "89b5c2fbe743",
@@ -1913,6 +2831,20 @@
   ],
   "image": "https://techcrunch.com/wp-content/uploads/2026/08/sam-altman-dario-amodei-split-screen.jpeg?w=1021",
   "fetched": "2026-12-17T02:10:56.494Z"
+ },
+ {
+  "id": "fc4e8e19a6cb",
+  "source": "hn",
+  "title": "Google Search now forcing login after 30 results",
+  "url": "https://www.seroundtable.com/google-search-login-30-results-42783.html",
+  "date": "2026-12-17T00:17:40.000Z",
+  "summary": "Article URL: https://www.seroundtable.com/google-search-login-30-results-42783.html Comments URL: https://news.ycombinator.com/item?id=50928360 Points: 120 # Comments: 85",
+  "tags": [
+   "dev",
+   "ia"
+  ],
+  "image": "https://images.seroundtable.com/google-sign-in-to-continue-vUQp7QAg.gif",
+  "fetched": "2026-12-17T21:24:32.436Z"
  },
  {
   "id": "7e247088c9b2",
@@ -2471,6 +3403,20 @@
   ],
   "image": "https://dynomight.net/img/feed-readers/morgen-p%C3%A5-promenade.jpg",
   "fetched": "2026-12-16T21:51:26.765Z"
+ },
+ {
+  "id": "29fb05998b75",
+  "source": "hn",
+  "title": "Evolving a Coding Font for Astigmatism",
+  "url": "https://healeycodes.com/evolving-a-coding-font-for-astigmatism",
+  "date": "2026-12-16T21:03:11.000Z",
+  "summary": "Article URL: https://healeycodes.com/evolving-a-coding-font-for-astigmatism Comments URL: https://news.ycombinator.com/item?id=50926093 Points: 125 # Comments: 42",
+  "tags": [
+   "dev",
+   "ia"
+  ],
+  "image": "https://healeycodes.com/posts/evolving-a-coding-font-for-astigmatism/og.png",
+  "fetched": "2026-12-17T21:24:32.436Z"
  },
  {
   "id": "c7853326f50a",
@@ -9134,6 +10080,20 @@
   "fetched": "2026-12-15T03:55:01.527Z"
  },
  {
+  "id": "288e4ef33198",
+  "source": "hn",
+  "title": "Pixel art for an incompetent artist",
+  "url": "https://www.jonashietala.se/blog/2026/12/14/pixel_art_for_an_incompetent_artist/",
+  "date": "2026-12-14T14:03:28.000Z",
+  "summary": "Article URL: https://www.jonashietala.se/blog/2026/12/14/pixel_art_for_an_incompetent_artist/ Comments URL: https://news.ycombinator.com/item?id=50890124 Points: 170 # Comments: 104",
+  "tags": [
+   "dev",
+   "ia"
+  ],
+  "image": "",
+  "fetched": "2026-12-17T21:24:32.436Z"
+ },
+ {
   "id": "958916374fe5",
   "source": "cloudflare",
   "title": "Programmable Flow Protection is now generally available",
@@ -10716,14 +11676,14 @@
  {
   "id": "afc9bbeb56b5",
   "source": "verge",
-  "title": "Nintendo’s Switch 2 Sports Resort bundle is $30 off for the holidays",
+  "title": "Nintendo’s Switch 2 Sports Resort bundle is $50 off for the holidays",
   "url": "https://www.theverge.com/gadgets/1051710/nintendo-switch-2-sports-resort-bundle-holiday-game-sale-2026",
   "date": "2026-12-13T15:34:23.000Z",
   "summary": "If you’re looking for last-minute deals on Nintendo games and consoles ahead of the holidays, you’re in luck. Now through December 19th, the Nintendo Switch 2 and Switch Sports Resort Bundle, which includes a three-month individual subscription to Nintendo Switch Online and a digital copy of Switch Sports Resort, is available for $499 ($30 off) […]",
   "tags": [
    "monde"
   ],
-  "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/10/NS2_NintendoSwitchSportsResort_scrn_17.png?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+  "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/10/NintendoSwitch2_NintendoSwitchSportsResort_Screenshot_11.png?quality=90&#038;strip=all&#038;crop=0,0,100,100",
   "fetched": "2026-12-13T16:18:35.773Z"
  },
  {
@@ -33007,58 +33967,5 @@
   ],
   "fetched": "2026-12-08T12:05:35.392Z",
   "image": "https://megaphone-images.spotifycdn.com/podcasts/1e36a2ce-e2d2-11f1-967e-33d753412617/image/9c92d2e482e664947a84830a316838d7.jpg?max-w=3000&max-h=3000&fit=crop&auto=format,compress"
- },
- {
-  "id": "797d638b0571",
-  "source": "cloudflare",
-  "title": "Quad9’s withdrawal from France: A canary in the coal mine",
-  "url": "https://blog.cloudflare.com/quad9-withdrawal-from-france/",
-  "date": "2026-11-17T20:24:27.000Z",
-  "summary": "Last month, the Swiss non-profit foundation Quad9 announced that it will withdraw its free public DNS resolver from France. This difficult decision followed months of litigation and a French court ruling that imposed daily financial penalties on Quad9 for failing to block domains associated with alleged copyright infringement. Quad9’s departure from France is both disheartening and…",
-  "tags": [
-   "infra",
-   "secu"
-  ],
-  "fetched": "2026-12-08T11:36:38.489Z",
-  "image": "https://blog.cloudflare.com/_emdash/api/media/file/01M7NJ9YQG0JNP2HSE7YEGCHJB.png"
- },
- {
-  "id": "f73f4dd962a9",
-  "source": "github-blog",
-  "title": "Maintainers don’t need more AI bug reports. They need fixes.",
-  "url": "https://blog.github.com/open-source/maintainers/maintainers-dont-need-more-ai-bug-reports-they-need-fixes/",
-  "date": "2026-11-17T18:29:29.000Z",
-  "summary": "AI has made finding potential vulnerabilities fast and cheap. Fixing them still takes human judgment, and in open source, that work falls to maintainers. Many are already flooded with AI-generated security findings, including duplicates and reports that aren’t vulnerabilities at all. Another raw scan doesn’t help them. Anyone pointing a new model at a project should ask its maintainers first and…",
-  "tags": [
-   "dev"
-  ],
-  "fetched": "2026-12-08T11:36:38.489Z",
-  "image": "https://blog.github.com/wp-content/uploads/2026/11/01-participating-projects.png"
- },
- {
-  "id": "9e8f450509eb",
-  "source": "github-blog",
-  "title": "Building the Agent Host Protocol for sessions that continue across devices",
-  "url": "https://blog.github.com/engineering/engineering-principles/building-the-agent-host-protocol-for-sessions-that-continue-across-devices/",
-  "date": "2026-11-17T18:20:40.000Z",
-  "summary": "Models are now good enough to work for hours or even days on their own. You don’t have to watch over every thing they do, but you still need to be able to check in, no matter where you are. An agent can’t live only inside one application. The work should continue even If you close a window or switch devices. In GitHub Copilot you can start an agent session in one place and pick it up in another…",
-  "tags": [
-   "dev"
-  ],
-  "fetched": "2026-12-08T11:36:38.489Z",
-  "image": "https://blog.github.com/wp-content/uploads/2026/11/ahp-protocol-state.png"
- },
- {
-  "id": "357d085ae06f",
-  "source": "google-ai",
-  "title": "Put Gemini to work for you",
-  "url": "https://blog.google/innovation-and-ai/products/gemini-app/tasks-in-gemini-free-new-features/",
-  "date": "2026-11-17T17:00:00.000Z",
-  "summary": "Tasks in Gemini is now free of charge in six countries, with new features starting in the U.S. and deeper Google Workspace integration to get things done on your behalf.",
-  "tags": [
-   "ia"
-  ],
-  "fetched": "2026-12-08T11:36:38.489Z",
-  "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Hero_2784_x_1566.max-600x600.format-webp.webp"
  }
 ]
