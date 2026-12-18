@@ -1,5 +1,503 @@
 [
  {
+  "id": "1fd9096066a5",
+  "source": "techcrunch",
+  "title": "Thinking Machines launches its real-time AI model in limited preview, about seven months after first showing it",
+  "url": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
+  "date": "2026-12-18T01:32:25.000Z",
+  "summary": "After a bumpy year, Murati's Thinking Machines delivered a small but real win -- the real-time AI model it said was coming.",
+  "tags": [
+   "monde"
+  ],
+  "image": "https://techcrunch.com/wp-content/uploads/2025/04/GettyImages-1730510668.jpg?resize=1200,800",
+  "fetched": "2026-12-18T01:36:00.149Z"
+ },
+ {
+  "id": "447fbfbbc40e",
+  "source": "devto-ai",
+  "title": "Kohya FLUX LoRA Training Best Settings and Configs by VRAM",
+  "url": "https://dev.to/furkangozukara/kohya-flux-lora-training-best-settings-and-configs-by-vram-2l1",
+  "date": "2026-12-18T01:30:08.000Z",
+  "summary": "Originally published on furkangozukara.com . Filter 88+ local AI apps, installers & GPU VRAM guides in the SECourses Local AI GPU & App Finder . The best Kohya FLUX LoRA training settings are the ready-made configs from the SECourses Kohya FLUX LoRA package, picked by how much VRAM your GPU has: they cover GPUs from 4 GB to 48 GB, and each file name tells you the VRAM it needs. They come from…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Flenuadxl39sbfyl8sp7t.png",
+  "fetched": "2026-12-18T01:36:00.149Z"
+ },
+ {
+  "id": "70eff97dd031",
+  "source": "devto-ai",
+  "title": "Best AI Tools for Cleaning Companies in 2026",
+  "url": "https://dev.to/talha_basheer_f305224da06/best-ai-tools-for-cleaning-companies-in-2026-1hc3",
+  "date": "2026-12-18T01:26:43.000Z",
+  "summary": "Best AI tools for cleaning companies in 2026: Jobber, ZenMaid, BookingKoala, Housecall Pro and Launch27 compared on price. Read the full guide: https://aibuddyai.blogspot.com/2026/12/best-ai-tools-for-cleaning-companies-in.html",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F90ko7i67rhb76tvtg1uk.png",
+  "fetched": "2026-12-18T01:36:00.149Z"
+ },
+ {
+  "id": "c4794e9860d1",
+  "source": "devto-ai",
+  "title": "Adding Retries Made My Local LLM Agent Worse: What Sentry Traces Exposed Across 19 Models",
+  "url": "https://dev.to/sortwell/adding-retries-made-my-local-llm-agent-worse-what-sentry-traces-exposed-across-19-models-nak",
+  "date": "2026-12-18T01:26:03.000Z",
+  "summary": "The hook I added validation and automatic retries to my extraction agent, and a model that had been perfectly honest started lying. Not metaphorically: it invented prices and weights for products that never had them, returned valid JSON, and passed every check I had — because my checks were the thing pressuring it. A second model burned 3.4× the tokens to produce exactly the same correct answers…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto%2Cformat=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fi8x7bpyb39h9in32mciw.png",
+  "fetched": "2026-12-18T01:36:00.149Z"
+ },
+ {
+  "id": "2dbbd0fb59a8",
+  "source": "devto-ai",
+  "title": "What an AI Assistant Can Remember Across Conversations",
+  "url": "https://dev.to/studiomeyer_io/what-an-ai-assistant-can-remember-across-conversations-2p5o",
+  "date": "2026-12-18T01:25:40.000Z",
+  "summary": "Imagine repeatedly explaining your key clients, services and preferred tone to an assistant. The task itself is simple to describe. Providing context takes time. That is a good reason to consider AI memory. It does not explain every failed business AI project. Processes, quality, responsibilities and privacy also determine whether a tool helps. Why Context Across Conversations Helps A language…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto/https%3A%2F%2Fstudiomeyer.io%2Fblog%2Fki-assistent-gedaechtnis.webp",
+  "fetched": "2026-12-18T01:36:00.149Z"
+ },
+ {
+  "id": "49f4490fd91d",
+  "source": "devto-ai",
+  "title": "Molmo 3 and vLLM: Serving Vision Models Beyond Generated Text",
+  "url": "https://dev.to/tigersg527/molmo-3-and-vllm-serving-vision-models-beyond-generated-text-3k9n",
+  "date": "2026-12-18T01:23:31.000Z",
+  "summary": "What the article actually reports An allenai-authored article on the Hugging Face Blog describes adapting Molmo 3’s pointing and segmentation capabilities to vLLM. Its central engineering issue is how to serve a vision-language model whose capabilities include producing points and masks through dedicated model components. [1] The supplied page is marked December 17, 2026, and lists Christopher…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fm92zmewm4q70jqkjby56.png",
+  "fetched": "2026-12-18T01:36:00.149Z"
+ },
+ {
+  "id": "61c427467ec0",
+  "source": "devto-ai",
+  "title": "Seedance 2.6 & 2.6 Flash Official API Pricing (Dec 2026): $0.097/s Flash to $0.972/s 4K",
+  "url": "https://dev.to/watchingyourback1/seedance-26-26-flash-official-api-pricing-dec-2026-0097s-flash-to-0972s-4k-f2n",
+  "date": "2026-12-18T01:22:46.000Z",
+  "summary": "ByteDance published official international API pricing for Seedance 2.6 ( dreamina-seedance-2-6-261215 ) and Seedance 2.6 Flash ( dreamina-seedance-2-6-flash-261215 ) on BytePlus ModelArk on December 18, 2026. Seedance 2.6 Flagship costs $0.244/s (720p) , $0.603/s (1080p) , and $0.972/s (4K) without video input (~6% higher than Seedance 2.5, with no 480p tier), while Seedance 2.6 Flash drops to…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fuee45pvw5fln1ab709su.png",
+  "fetched": "2026-12-18T01:36:00.149Z"
+ },
+ {
+  "id": "751a1fdae2a1",
+  "source": "devto-ai",
+  "title": "Why I build my own AI agent",
+  "url": "https://dev.to/javiercastromdq/why-i-build-my-own-ai-agent-21n1",
+  "date": "2026-12-18T01:22:40.000Z",
+  "summary": "My AI Agent Got Useful the Day I Took Power Away From It Everyone reviewing personal AI agents measures how much they can do. After building my own, I think the only number that matters is how much they can't. At 6:00 a.m., Monday to Friday, my phone receives a voice note. A calm, slightly radio-announcer voice reads me the weather, the official and parallel dollar rates (I live in Argentina, so…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fh956oczp89lk9bsyh2xs.png",
+  "fetched": "2026-12-18T01:36:00.149Z"
+ },
+ {
+  "id": "37a75f13f7e2",
+  "source": "devto-ai",
+  "title": "Claude vs ChatGPT API Cost: The Hidden Token Tax You’re Paying",
+  "url": "https://dev.to/claudecraftai/claude-vs-chatgpt-api-cost-the-hidden-token-tax-youre-paying-4pjo",
+  "date": "2026-12-18T01:21:21.000Z",
+  "summary": "A developer recently deployed a RAG-based agent that looked profitable on paper at twenty dollars a month, but within three days, the API bill surpassed their monthly revenue. They didn't miss a zero in their math; they missed the hidden token tax that happens between the prompt and the completion. While the industry fixates on the consumer subscription price, the real battle is in the API layer…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Famq7nfngveb5rk3q5vvm.png",
+  "fetched": "2026-12-18T01:36:00.149Z"
+ },
+ {
+  "id": "b7cce50583ac",
+  "source": "devto-ai",
+  "title": "AI Agent Isolation and Least Privilege Requirements (2026)",
+  "url": "https://dev.to/noahcontrolplane/ai-agent-isolation-and-least-privilege-requirements-2026-1ckh",
+  "date": "2026-12-18T01:19:23.000Z",
+  "summary": "AI coding agents now run commands, call tools, and deploy code with whatever access they are given. The UK NCSC writes that “it’s very possible that prompt injection attacks may never be totally mitigated in the way that SQL injection attacks can be” , so the limits have to sit outside the model. This guide states each requirement, cites its source, and provides a way to check it. Disclosure…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F0bmm4a800ac9zs8ay5p2.png",
+  "fetched": "2026-12-18T01:36:00.149Z"
+ },
+ {
+  "id": "7a9831de2363",
+  "source": "devto-ai",
+  "title": "How to Turn Meeting Notes Into an Action Plan With Claude",
+  "url": "https://dev.to/joekurt/how-to-turn-meeting-notes-into-an-action-plan-with-claude-3f5m",
+  "date": "2026-12-18T01:16:06.000Z",
+  "summary": "If you want to know how to turn meeting notes into an action plan with Claude, the trick is not asking it to \"summarize this call.\" Summaries are passive and usually get ignored. You need Claude to pull out decisions, owners, deadlines, and the exact follow-up email you should send right after the call. Most freelancers finish a 30-minute client call with a wall of messy transcript text. They…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto%2Cformat=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F5qb8vp52141by3ottigq.png",
+  "fetched": "2026-12-18T01:36:00.149Z"
+ },
+ {
+  "id": "af692fa2cf30",
+  "source": "devto-ai",
+  "title": "150 prompts taught me the folder was the problem",
+  "url": "https://dev.to/ajirichest/150-prompts-taught-me-the-folder-was-the-problem-4c78",
+  "date": "2026-12-18T01:13:54.000Z",
+  "summary": "For a while my prompt library was just a folder called final-v3. Screenshots, half-written ideas, a good hook buried under three copies of itself. The prompts were not the weak part. Finding the right one at the right moment was. So I rebuilt it as a small system instead of a pile: 150 prompts, split into 10 categories of 15 each - hook, script, caption, offer, email, landing, research…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fvxrvp45b2d7f8379dwkd.png",
+  "fetched": "2026-12-18T01:36:00.149Z"
+ },
+ {
+  "id": "2fcb20a5d140",
+  "source": "devto-ai",
+  "title": "Ollama answers one request at a time or returns 503 — tune NUM_PARALLEL against your VRAM, not your hopes",
+  "url": "https://dev.to/metaqsolapp/ollama-answers-one-request-at-a-time-or-returns-503-tune-numparallel-against-your-vram-not-your-2p3h",
+  "date": "2026-12-18T01:10:37.000Z",
+  "summary": "Point two or three clients at one Ollama server and you may see the answers come back one at a time, or a burst of traffic get an HTTP 503 \"overloaded\". The two settings that decide this are OLLAMA_NUM_PARALLEL and OLLAMA_MAX_QUEUE , and both defaults surprise people: on non-MLX backends OLLAMA_NUM_PARALLEL defaults to 1, and the queue holds up to 512 requests before it starts refusing. Three…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fanuvb5adpg4lvb1sb404.png",
+  "fetched": "2026-12-18T01:36:00.149Z"
+ },
+ {
+  "id": "7496165dde4f",
+  "source": "techcrunch",
+  "title": "India’s deep tech ambitions collide with its VCs’ risk appetite",
+  "url": "https://techcrunch.com/2026/12/17/indias-deep-tech-ambitions-collide-with-its-vcs-risk-appetite/",
+  "date": "2026-12-18T01:02:00.000Z",
+  "summary": "Copperhead's fundraising struggles come as the number of Indian deep tech startups securing their first investment fell 53% in 2026.",
+  "tags": [
+   "monde"
+  ],
+  "image": "https://techcrunch.com/wp-content/uploads/2026/10/AI-agents.jpg?resize=1200,675",
+  "fetched": "2026-12-18T01:36:00.149Z"
+ },
+ {
+  "id": "5e6e4b492d3a",
+  "source": "simonw",
+  "title": "Quoting Gilad Edelman",
+  "url": "https://simonwillison.net/2026/Dec/18/gilad-edelman/",
+  "date": "2026-12-18T00:27:27.000Z",
+  "summary": "The victims here are the writers who don’t cheat, the ones who choose their own words the old-fashioned way—which is to say, at excruciating emotional cost—and set them down, one after the other, until finally, maybe, they’ve got something good enough to send out into the world … only to lose their shot at an audience, recognition, their big break, to someone who prompted ChatGPT for some hollow…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "",
+  "fetched": "2026-12-18T01:36:00.149Z"
+ },
+ {
+  "id": "8fe3e966ca23",
+  "source": "hackaday",
+  "title": "A Versatile Keyboard Firmware Written In Rust",
+  "url": "https://hackaday.com/2026/12/17/a-versatile-keyboard-firmware-written-in-rust/",
+  "date": "2026-12-18T00:00:32.000Z",
+  "summary": "A keyboard isn’t too hard to build from the ground up. With that said, there is a certain degree of reinventing the wheel when it comes to things like the firmware. It can be a bit of a grind to reimplement stuff that has already been figured out by others. If you want a firmware that’s simply ready to go, you might like to check out RMK. RMK is written in Rust. If you’re one of the cool kids…",
+  "tags": [
+   "dev",
+   "infra"
+  ],
+  "image": "https://hackaday.com/wp-content/uploads/2026/12/pando-e1797481707924.jpg",
+  "fetched": "2026-12-18T01:36:00.149Z"
+ },
+ {
+  "id": "60ca13f8a0ac",
+  "source": "lobsters",
+  "title": "Enforcing causally-ordered message delivery on the sender’s side",
+  "url": "https://decomposition.al/blog/2023/01/18/enforcing-causally-ordered-message-delivery-on-the-senders-side/",
+  "date": "2026-12-17T23:59:52.000Z",
+  "summary": "Comments",
+  "tags": [
+   "dev"
+  ],
+  "image": "",
+  "fetched": "2026-12-18T01:36:00.149Z"
+ },
+ {
+  "id": "378c5fc4fee3",
+  "source": "verge",
+  "title": "NYC passes Delivery Protection Act that would limit Amazon’s third-party deliveries",
+  "url": "https://www.theverge.com/policy/1058863/new-york-city-delivery-protection-act-passed-amazon",
+  "date": "2026-12-17T23:52:44.000Z",
+  "summary": "The New York City Council approved the Delivery Protection Act on Thursday, which the New York Times says makes it the first city in the US to regulate \"last mile deliveries\" by Amazon and other companies. Amazon has been opposing the bill for weeks, with shipping labels, website banners, and push notifications claiming it will […]",
+  "tags": [
+   "monde"
+  ],
+  "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-1726228474.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+  "fetched": "2026-12-18T01:36:00.149Z"
+ },
+ {
+  "id": "60eecbf2d5b0",
+  "source": "github-blog",
+  "title": "How GitHub Copilot Fusion picks a model, and other questions from GitHub Copilot Day",
+  "url": "https://blog.github.com/ai-and-ml/how-github-copilot-fusion-picks-a-model-and-other-questions-from-github-copilot-day/",
+  "date": "2026-12-17T23:34:10.000Z",
+  "summary": "GitHub Copilot Day streamed live on December 15, 2026 to discuss the latest and greatest from the people building it and the developers putting it to work. If you missed the event, here’s what we covered: GitHub Copilot Fusion picks the model, or combination of models, for each task at the effort level you choose. We also partnered with Microsoft AI for Good Lab and announced new energy savings…",
+  "tags": [
+   "dev"
+  ],
+  "image": "https://i.ytimg.com/vi/BGAVxG5_ybs/hqdefault.jpg",
+  "fetched": "2026-12-18T01:36:00.149Z"
+ },
+ {
+  "id": "e2f418501409",
+  "source": "verge",
+  "title": "Dreame drops out of CES 2027 amid signs of financial trouble",
+  "url": "https://www.theverge.com/tech/1058720/dreame-cancels-ces-2027-booth-reported-financial-trouble",
+  "date": "2026-12-17T23:05:35.000Z",
+  "summary": "At CES this year, a Dreame PR representative told me the company had just signed the agreement for CES 2027 and would have the biggest booth in CES history. Fast forward 11 months, and the robot vacuum company, which has much grander aspirations, confirmed it has pulled out of the show, despite publicizing its attendance […]",
+  "tags": [
+   "monde"
+  ],
+  "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/IMG_6183.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+  "fetched": "2026-12-18T01:36:00.149Z"
+ },
+ {
+  "id": "6e037fee46f1",
+  "source": "verge",
+  "title": "Netflix will stream the World Cup in 2030 and 2034",
+  "url": "https://www.theverge.com/streaming/1058778/netflix-world-cup-broadcast-rights-2030-2034",
+  "date": "2026-12-17T23:04:20.000Z",
+  "summary": "Netflix is the official home of the next two World Cups. The company announced today that it has landed the exclusive English and Spanish broadcast rights in the US for the 2030 and 2034 men's World Cup events. As part of the deal, all 104 matches of both World Cups will stream on Netflix on […]",
+  "tags": [
+   "monde"
+  ],
+  "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2305264494.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+  "fetched": "2026-12-18T01:36:00.149Z"
+ },
+ {
+  "id": "9edbb4891a61",
+  "source": "techcrunch",
+  "title": "Tesla Cybercab crash in Texas comes amid robotaxi expansion",
+  "url": "https://techcrunch.com/2026/12/17/tesla-cybercab-crash-in-texas-comes-amid-robotaxi-expansion/",
+  "date": "2026-12-17T22:55:45.000Z",
+  "summary": "The single-vehicle crash, which did not result in any injuries, occurred in a recently expanded service area.",
+  "tags": [
+   "monde"
+  ],
+  "image": "https://techcrunch.com/wp-content/uploads/2026/09/tesla-cybercab-austin-giga-getty.jpg?resize=1200,805",
+  "fetched": "2026-12-18T01:36:00.149Z"
+ },
+ {
+  "id": "c4d81ca6faa0",
+  "source": "lobsters",
+  "title": "Renovate celebrates its 10th anniversary",
+  "url": "https://www.mend.io/blog/mend-renovate-10th-anniversary/",
+  "date": "2026-12-17T22:54:07.000Z",
+  "summary": "Comments",
+  "tags": [
+   "dev"
+  ],
+  "image": "https://www.mend.io/wp-content/uploads/2026/12/Mend-Renovate-10th-Anniversary-e1797541114302.png",
+  "fetched": "2026-12-18T01:36:00.149Z"
+ },
+ {
+  "id": "3b2fcd3998bd",
+  "source": "korben",
+  "title": "Booking.com - Les data des pièces d'identité vérifiées ont fuité",
+  "url": "https://korben.info/booking-com-fuite-prestataire-verification-identite.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+  "date": "2026-12-17T22:52:20.000Z",
+  "summary": "Booking.com envoie en ce moment même des alertes concernant une fuite de données un peu particulière. En effet, ce leak ne vient pas de chez eux mais d'un de leurs prestataires qui gère pour eux la vérification d'identité. Et oui, il y a un petit goût de déjà-vu... Et visiblement, ce qui a fuité, ce sont toutes les informations extraites des pièces d'identité des clients de Booking, à partir des…",
+  "tags": [
+   "dev",
+   "fr"
+  ],
+  "image": "https://korben.info/booking-com-fuite-prestataire-verification-identite/booking-com-fuite-prestataire-verification-identite-1.png",
+  "fetched": "2026-12-18T01:36:00.149Z"
+ },
+ {
+  "id": "59f1bf3e6f68",
+  "source": "hf-blog",
+  "title": "Fine-Tuning NVIDIA Nemotron 3.5 Decision for Model Handoff in Agents",
+  "url": "https://huggingface.co/blog/nvidia/nemotron-decide-handoff",
+  "date": "2026-12-17T22:51:03.000Z",
+  "summary": "",
+  "tags": [
+   "ia"
+  ],
+  "image": "https://cdn-uploads.huggingface.co/production/uploads/6675fe702b487c2e01abd27d/noq1nh9ezP-i4qwnpkt2u.png",
+  "fetched": "2026-12-18T01:36:00.149Z"
+ },
+ {
+  "id": "3e689ff7f765",
+  "source": "hn",
+  "title": "Pangram Bounty Claimed",
+  "url": "https://www.pangram.com/blog/false-positive-bounty-update-2026",
+  "date": "2026-12-17T22:46:08.000Z",
+  "summary": "Article URL: https://www.pangram.com/blog/false-positive-bounty-update-2026 Comments URL: https://news.ycombinator.com/item?id=50944080 Points: 159 # Comments: 113",
+  "tags": [
+   "dev",
+   "ia"
+  ],
+  "image": "https://cdn.sanity.io/images/6vunltag/production/cbd8fbb4591a1577dda6cc5c8da0b1adf96e0bff-1600x836.png?fit=max&w=1200&fm=jpg&q=90",
+  "fetched": "2026-12-18T01:36:00.149Z"
+ },
+ {
+  "id": "d60b3a249589",
+  "source": "lobsters",
+  "title": "Go, 256-bit ECC, and Post-Quantum Cryptography",
+  "url": "https://go.dev/blog/go-256ecc-pqc",
+  "date": "2026-12-17T22:39:30.000Z",
+  "summary": "Comments",
+  "tags": [
+   "dev"
+  ],
+  "image": "https://go.dev/doc/gopher/gopher5logo.jpg",
+  "fetched": "2026-12-18T01:36:00.149Z"
+ },
+ {
+  "id": "29a6b13e2c00",
+  "source": "simonw",
+  "title": "UK mountains in the Grand Canyon",
+  "url": "https://simonwillison.net/2026/Dec/17/fits-in-grand-canyon/",
+  "date": "2026-12-17T22:32:19.000Z",
+  "summary": "Tool: UK mountains in the Grand Canyon When I visited the Grand Canyon in Arizona a few years ago and looked down into the South Rim one of my first thoughts was to ponder if the Brecon Beacons in Wales - the largest mountain range near where I grew up in Gloucestershire - would fit into the hole. Thanks to GPT-6.3 Astra and a whole lot of prompting I now have an answer! It does... if you flip it…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://static.simonwillison.net/static/cors-allow/2026/fits-in-grand-canyon.webp",
+  "fetched": "2026-12-18T01:36:00.149Z"
+ },
+ {
+  "id": "7557cda06207",
+  "source": "techcrunch",
+  "title": "Grok offered suicide advice to a man who gambled away his savings, lawsuit says",
+  "url": "https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says/",
+  "date": "2026-12-17T22:16:36.000Z",
+  "summary": "The chatbot allegedly encouraged a twenty-seven-year-old father of two to gamble every day and then let him easily bypass suicide discussion guardrails, claims a wrongful deal lawsuit.",
+  "tags": [
+   "monde"
+  ],
+  "image": "https://techcrunch.com/wp-content/uploads/2026/03/grok-getty.jpg?resize=1200,800",
+  "fetched": "2026-12-18T01:36:00.149Z"
+ },
+ {
+  "id": "998f46048944",
+  "source": "lobsters",
+  "title": "5 years and 100Gb of offline web browsing",
+  "url": "https://ploum.net/2026-12-17-5years-offpunk.html",
+  "date": "2026-12-17T22:07:05.000Z",
+  "summary": "Comments",
+  "tags": [
+   "dev"
+  ],
+  "image": "https://ploum.net/files/lastaccessed2022.png",
+  "fetched": "2026-12-18T01:36:00.149Z"
+ },
+ {
+  "id": "d4aab4cc36ec",
+  "source": "uxcollective",
+  "title": "The “jigglenomics” of GTA VI",
+  "url": "https://uxdesign.cc/the-jigglenomics-of-gta-vi-9a09623f65a4?source=rss----138adf9c44c---4",
+  "date": "2026-12-17T22:06:21.000Z",
+  "summary": "The unique competencies of Scotland in potted, digital form Continue reading on UX Collective »",
+  "tags": [
+   "ux"
+  ],
+  "image": "",
+  "fetched": "2026-12-18T01:36:00.149Z"
+ },
+ {
+  "id": "cea0cdd8f79b",
+  "source": "uxcollective",
+  "title": "The safe AI choice means paying a premium to fall behind",
+  "url": "https://uxdesign.cc/the-safe-ai-choice-means-paying-a-premium-to-fall-behind-e933231a3cce?source=rss----138adf9c44c---4",
+  "date": "2026-12-17T22:02:57.000Z",
+  "summary": "Companies keep buying the AI nobody can blame them for, and paying a premium to fall behind. Buying the AI nobody can blame you for is a great way to lose money and fall behind at the same time. “Nobody ever got fired for buying IBM” used to be a line that really meant something. IBM, nicknamed “Big Blue,” only took a job it believed it could over-deliver on, so buying IBM came with a promise…",
+  "tags": [
+   "ux"
+  ],
+  "image": "https://cdn-images-1.medium.com/max/1024/1*4ngq1hC5zsf3wGjRSSTqEA.jpeg",
+  "fetched": "2026-12-18T01:36:00.149Z"
+ },
+ {
+  "id": "f8375194ede4",
+  "source": "lobsters",
+  "title": "macOS securityd hands the System keychain master key to any process",
+  "url": "https://seriot.ch/security/macos_securityd_system.html",
+  "date": "2026-12-17T22:02:08.000Z",
+  "summary": "Comments",
+  "tags": [
+   "dev"
+  ],
+  "image": "",
+  "fetched": "2026-12-18T01:36:00.149Z"
+ },
+ {
+  "id": "61634b92e5c4",
+  "source": "verge",
+  "title": "Googlebooks are getting a new Apps Lab for running Linux apps",
+  "url": "https://www.theverge.com/tech/1058677/googlebooks-linux-apps-lab",
+  "date": "2026-12-17T22:00:03.000Z",
+  "summary": "Googlebooks just got an early preview of a new Apps Lab feature that lets you run Linux apps in their own windows alongside native Android apps, rather than going through the Terminal app. When we tested several Googlebooks earlier this year, I found running Linux apps in the Terminal app awkward and laggy. Apps Lab […]",
+  "tags": [
+   "monde"
+  ],
+  "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/09/268755_Google_event_Acer_Googlebook_14_ADiBenedetto_0001.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+  "fetched": "2026-12-18T01:36:00.149Z"
+ },
+ {
+  "id": "cdc41b42f54c",
+  "source": "verge",
+  "title": "Congress found a guy they’re madder at than Jensen Huang",
+  "url": "https://www.theverge.com/policy/1058656/commerce-secretary-howard-lutnick-senate-hearing",
+  "date": "2026-12-17T21:56:23.000Z",
+  "summary": "Commerce Secretary Howard Lutnick confronted a skeptical - and often openly contemptuous - bipartisan panel of senators with \"LFG\" energy. But over three hours, his attempt to redirect blame for the suspected smuggling of advanced Nvidia chips into China mostly fell flat. Senators on both sides of the aisle questioned his fitness for the job, […]",
+  "tags": [
+   "monde"
+  ],
+  "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2309648226.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+  "fetched": "2026-12-18T01:36:00.149Z"
+ },
+ {
+  "id": "97b43afcbd24",
+  "source": "lobsters",
+  "title": "Advent of Kludge",
+  "url": "https://aoeu.us/advent-of-kludge/",
+  "date": "2026-12-17T21:36:31.000Z",
+  "summary": "Comments",
+  "tags": [
+   "dev"
+  ],
+  "image": "",
+  "fetched": "2026-12-18T01:36:00.149Z"
+ },
+ {
+  "id": "b11694a1807b",
+  "source": "techcabal",
+  "title": "The year in African tech told through 12 defining moments",
+  "url": "https://techcabal.com/2026/12/17/african-tech-12-defining-moments/",
+  "date": "2026-12-17T21:28:38.000Z",
+  "summary": "At the end of January 2026, over 1.5 million Kenyan households discovered that the future of cooking in their kitchens depended, in part, on the international carbon credit market. Koko Networks, a Nairobi-based company that had spent years persuading families to abandon charcoal and kerosene in favour of cleaner-burning ethanol, abruptly ceased operations. A dispute with the Kenyan government…",
+  "tags": [
+   "monde"
+  ],
+  "image": "https://c76c7bbc41.mjedge.net/wp-content/uploads/tc/2026/12/museveni-1024x671.webp",
+  "fetched": "2026-12-18T01:36:00.149Z"
+ },
+ {
   "id": "4646206cf135",
   "source": "devto-ai",
   "title": "Muse AI Referral Code SYKT64: How to Get 1 Billion Free Tokens",
@@ -262,6 +760,20 @@
   "fetched": "2026-12-17T21:24:32.436Z"
  },
  {
+  "id": "b2038f33b676",
+  "source": "hn",
+  "title": "Keycloak authentication bypass/account takeover vulnerability",
+  "url": "https://nvd.nist.gov/vuln/detail/cve-2026-127227",
+  "date": "2026-12-17T20:44:55.000Z",
+  "summary": "https://cert.europa.eu/publications/security-advisories/2026... Comments URL: https://news.ycombinator.com/item?id=50942394 Points: 271 # Comments: 64",
+  "tags": [
+   "dev",
+   "ia"
+  ],
+  "image": "",
+  "fetched": "2026-12-18T01:36:00.149Z"
+ },
+ {
   "id": "2956c199b1d8",
   "source": "lobsters",
   "title": "Magnolia, a free post-quantum CA operated in Europe",
@@ -300,6 +812,33 @@
   ],
   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Hoto-PixelDrive-Deal-Image.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
   "fetched": "2026-12-17T21:24:32.436Z"
+ },
+ {
+  "id": "bcd734e62911",
+  "source": "vercel",
+  "title": "Workflow SDK now supports unlimited events per run",
+  "url": "https://vercel.com/changelog/workflow-sdk-now-supports-unlimited-events-per-run",
+  "date": "2026-12-17T20:12:00.000Z",
+  "summary": "",
+  "tags": [
+   "front",
+   "infra"
+  ],
+  "image": "https://assets.vercel.com/image/upload/contentful/image/e5382hct74si/B33GlmdFLNKVHXFQ6aDXC/db4c950b123d9b82977dfe32a0439c87/workflow-sdk-unlimited-events-og-fixed.png",
+  "fetched": "2026-12-18T01:36:00.149Z"
+ },
+ {
+  "id": "9892a29e1a88",
+  "source": "lobsters",
+  "title": "Offpunk, an offline-first command-line browser",
+  "url": "https://offpunk.net/index.html",
+  "date": "2026-12-17T20:06:27.000Z",
+  "summary": "Comments",
+  "tags": [
+   "dev"
+  ],
+  "image": "",
+  "fetched": "2026-12-18T01:36:00.149Z"
  },
  {
   "id": "25955f319181",
@@ -467,7 +1006,7 @@
   "title": "Mistral 5 Nano and Flash",
   "url": "https://mistral.ai/news/mistral-5/",
   "date": "2026-12-17T18:33:57.000Z",
-  "summary": "Article URL: https://mistral.ai/news/mistral-5/ Comments URL: https://news.ycombinator.com/item?id=50940325 Points: 498 # Comments: 171",
+  "summary": "Article URL: https://mistral.ai/news/mistral-5/ Comments URL: https://news.ycombinator.com/item?id=50940325 Points: 944 # Comments: 257",
   "tags": [
    "dev",
    "ia"
@@ -627,7 +1166,7 @@
   "title": "1Password autofill leaked name, email and partial card numbers",
   "url": "https://www.terra.security/blog/1leak-1password-autofill-leak",
   "date": "2026-12-17T17:43:42.000Z",
-  "summary": "Article URL: https://www.terra.security/blog/1leak-1password-autofill-leak Comments URL: https://news.ycombinator.com/item?id=50939439 Points: 176 # Comments: 87",
+  "summary": "Article URL: https://www.terra.security/blog/1leak-1password-autofill-leak Comments URL: https://news.ycombinator.com/item?id=50939439 Points: 321 # Comments: 155",
   "tags": [
    "dev",
    "ia"
@@ -734,7 +1273,7 @@
   "title": "Go 1.28 Release Candidate is released",
   "url": "https://go.dev/doc/go1.28",
   "date": "2026-12-17T17:08:18.000Z",
-  "summary": "Article URL: https://go.dev/doc/go1.28 Comments URL: https://news.ycombinator.com/item?id=50938897 Points: 117 # Comments: 54",
+  "summary": "Article URL: https://go.dev/doc/go1.28 Comments URL: https://news.ycombinator.com/item?id=50938897 Points: 167 # Comments: 70",
   "tags": [
    "dev",
    "ia"
@@ -1195,7 +1734,7 @@
   "title": "Goodbye Electron: Native desktop and web on Rune",
   "url": "https://opencode.ai/changelog/v2.6.0",
   "date": "2026-12-17T15:01:06.000Z",
-  "summary": "Article URL: https://opencode.ai/changelog/v2.6.0 Comments URL: https://news.ycombinator.com/item?id=50936753 Points: 693 # Comments: 384",
+  "summary": "Article URL: https://opencode.ai/changelog/v2.6.0 Comments URL: https://news.ycombinator.com/item?id=50936753 Points: 804 # Comments: 467",
   "tags": [
    "dev",
    "ia"
@@ -1352,7 +1891,7 @@
   "title": "Bill C-22's passage is a generational mistake",
   "url": "https://openmedia.org/press/item/bill-c-22s-passage-is-a-generational-mistake",
   "date": "2026-12-17T14:24:52.000Z",
-  "summary": "See also https://www.michaelgeist.ca/2026/12/lawful-access-vs-cyber-s... Related ongoing threads: Tell HN: Canada just passed privacy-destroying Bill C-22, companies are leaving - https://news.ycombinator.com/item?id=50927980 Windscribe Is Leaving Canada - https://news.ycombinator.com/item?id=50926931 Comments URL: https://news.ycombinator.com/item?id=50936183 Points: 1041 # Comments: 280",
+  "summary": "See also https://www.michaelgeist.ca/2026/12/lawful-access-vs-cyber-s... Related ongoing threads: Tell HN: Canada just passed privacy-destroying Bill C-22, companies are leaving - https://news.ycombinator.com/item?id=50927980 Windscribe Is Leaving Canada - https://news.ycombinator.com/item?id=50926931 Comments URL: https://news.ycombinator.com/item?id=50936183 Points: 1258 # Comments: 353",
   "tags": [
    "dev",
    "ia"
@@ -1380,7 +1919,7 @@
   "title": "CVE-2026-128988: PHP shell escaping bypass legacy charsets – command injection",
   "url": "https://github.com/php/php-src/security/advisories/GHSA-8w5p-3fr7-83xp",
   "date": "2026-12-17T14:22:02.000Z",
-  "summary": "Article URL: https://github.com/php/php-src/security/advisories/GHSA-8w5p-3fr7-83xp Comments URL: https://news.ycombinator.com/item?id=50936130 Points: 202 # Comments: 76",
+  "summary": "Article URL: https://github.com/php/php-src/security/advisories/GHSA-8w5p-3fr7-83xp Comments URL: https://news.ycombinator.com/item?id=50936130 Points: 225 # Comments: 89",
   "tags": [
    "dev",
    "ia"
@@ -1428,6 +1967,20 @@
   ],
   "image": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/asset/file/dc424207-768e-4edd-9119-fae24fb63476/podcast-cover.jpg?t=1797500671",
   "fetched": "2026-12-17T16:45:03.088Z"
+ },
+ {
+  "id": "d8bbd0a9f934",
+  "source": "hn",
+  "title": "BX3D Engine for NES",
+  "url": "https://www.bxfoundry.com/bx3d/",
+  "date": "2026-12-17T14:05:39.000Z",
+  "summary": "https://x.com/benjedwards/status/2133306912720486587 Comments URL: https://news.ycombinator.com/item?id=50935913 Points: 101 # Comments: 15",
+  "tags": [
+   "dev",
+   "ia"
+  ],
+  "image": "https://www.bxfoundry.com/bx3d/og-bx3d-oblo-v1.jpg",
+  "fetched": "2026-12-18T01:36:00.149Z"
  },
  {
   "id": "149df940c74e",
@@ -1635,10 +2188,10 @@
  {
   "id": "0c408eb57745",
   "source": "hn",
-  "title": "UK House of Lords to be replaced with elected Senate",
+  "title": "UK House of Lords to be scrapped in Burnham's 10-year plan",
   "url": "https://www.bbc.co.uk/news/live/c6n4e8gd77yrt",
   "date": "2026-12-17T12:12:01.000Z",
-  "summary": "Article URL: https://www.bbc.co.uk/news/live/c6n4e8gd77yrt Comments URL: https://news.ycombinator.com/item?id=50934614 Points: 117 # Comments: 107",
+  "summary": "Article URL: https://www.bbc.co.uk/news/live/c6n4e8gd77yrt Comments URL: https://news.ycombinator.com/item?id=50934614 Points: 270 # Comments: 279",
   "tags": [
    "dev",
    "ia"
@@ -2288,7 +2841,7 @@
   "title": "Reflections on xkcd's “Internet Friends”",
   "url": "https://www.standingpad.org/posts/2026/12/reflections-on-xkcd-s-internet-friends/",
   "date": "2026-12-17T05:55:27.000Z",
-  "summary": "Related: Internet Friends - https://news.ycombinator.com/item?id=50924121 Comments URL: https://news.ycombinator.com/item?id=50931374 Points: 313 # Comments: 229",
+  "summary": "Related: Internet Friends - https://news.ycombinator.com/item?id=50924121 Comments URL: https://news.ycombinator.com/item?id=50931374 Points: 428 # Comments: 302",
   "tags": [
    "dev",
    "ia"
@@ -2367,7 +2920,7 @@
   "title": "Unshredding the Epstein Files",
   "url": "https://thijs.net/posts/epstein-files-unshredded",
   "date": "2026-12-17T04:44:07.000Z",
-  "summary": "https://jmail.world/jshred Comments URL: https://news.ycombinator.com/item?id=50930817 Points: 183 # Comments: 48",
+  "summary": "https://jmail.world/jshred Comments URL: https://news.ycombinator.com/item?id=50930817 Points: 417 # Comments: 145",
   "tags": [
    "dev",
    "ia"
@@ -2820,6 +3373,34 @@
   "fetched": "2026-12-17T02:10:56.494Z"
  },
  {
+  "id": "79d5b69d558f",
+  "source": "simonw",
+  "title": "datasette-enrichments-re2 0.2a0",
+  "url": "https://simonwillison.net/2026/Dec/17/datasette-enrichments-re2/",
+  "date": "2026-12-17T01:02:01.000Z",
+  "summary": "Release: datasette-enrichments-re2 0.2a0 Enrichment plugin for running regular expression transformations against data stored in SQLite, using Google's re2 library. This version adds hints for Datasette Agent (see recent video ), a preview of the expected edits, and uses my new re2-pyodide library when running in Pyodide/WebAssembly, which means I can link to this demo of the plugin running in…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://static.simonwillison.net/static/2026/datasette-enrichments-re2.webp",
+  "fetched": "2026-12-18T01:36:00.149Z"
+ },
+ {
+  "id": "3ac0533e6de7",
+  "source": "simonw",
+  "title": "re2-pyodide v1.1.20261208",
+  "url": "https://simonwillison.net/2026/Dec/17/re2-pyodide/",
+  "date": "2026-12-17T00:42:42.000Z",
+  "summary": "Release: re2-pyodide v1.1.20261208 Google's re2 library provides a fast and safe regular expression implementation, designed to handle regular expressions from untrusted sources (user-provided expressions, for example) without risk of catastrophic performance edge-cases. It's published as wheels on PyPI for almost every platform, but was missing the Emscripten/Pyodide/WebAssembly build. I shipped…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "",
+  "fetched": "2026-12-18T01:36:00.149Z"
+ },
+ {
   "id": "5d5f694a8826",
   "source": "techcrunch",
   "title": "Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive",
@@ -2838,7 +3419,7 @@
   "title": "Google Search now forcing login after 30 results",
   "url": "https://www.seroundtable.com/google-search-login-30-results-42783.html",
   "date": "2026-12-17T00:17:40.000Z",
-  "summary": "Article URL: https://www.seroundtable.com/google-search-login-30-results-42783.html Comments URL: https://news.ycombinator.com/item?id=50928360 Points: 120 # Comments: 85",
+  "summary": "Article URL: https://www.seroundtable.com/google-search-login-30-results-42783.html Comments URL: https://news.ycombinator.com/item?id=50928360 Points: 364 # Comments: 213",
   "tags": [
    "dev",
    "ia"
@@ -2898,6 +3479,20 @@
   ],
   "image": "https://huggingface.co/blog/assets/smolswarm/thumbnail.png",
   "fetched": "2026-12-17T16:45:03.088Z"
+ },
+ {
+  "id": "2cae90083547",
+  "source": "vercel",
+  "title": "Mistral 5 Flash and Nano now available on AI Gateway",
+  "url": "https://vercel.com/changelog/mistral-5-flash-and-nano-now-available-on-ai-gateway",
+  "date": "2026-12-17T00:00:00.000Z",
+  "summary": "",
+  "tags": [
+   "front",
+   "infra"
+  ],
+  "image": "https://assets.vercel.com/image/upload/contentful/image/e5382hct74si/4zsIkxuiWqrRK1J1ypZMPI/b6b7410a77513ceb2feb10878638493f/Vercel_x_Mistral.png",
+  "fetched": "2026-12-18T01:36:00.149Z"
  },
  {
   "id": "89b84e528391",
@@ -3410,7 +4005,7 @@
   "title": "Evolving a Coding Font for Astigmatism",
   "url": "https://healeycodes.com/evolving-a-coding-font-for-astigmatism",
   "date": "2026-12-16T21:03:11.000Z",
-  "summary": "Article URL: https://healeycodes.com/evolving-a-coding-font-for-astigmatism Comments URL: https://news.ycombinator.com/item?id=50926093 Points: 125 # Comments: 42",
+  "summary": "Article URL: https://healeycodes.com/evolving-a-coding-font-for-astigmatism Comments URL: https://news.ycombinator.com/item?id=50926093 Points: 175 # Comments: 51",
   "tags": [
    "dev",
    "ia"
@@ -33901,71 +34496,5 @@
   ],
   "fetched": "2026-12-08T12:05:35.392Z",
   "image": "https://19thnews.org/wp-content/uploads/2026/11/Alaska_Peltola.jpg"
- },
- {
-  "id": "af1852b4c46d",
-  "source": "hf-blog",
-  "title": "180B Parameters, 32GB of RAM: Pushing MoE Inference to the Limit with Transformers",
-  "url": "https://huggingface.co/blog/moe-expert-streaming",
-  "date": "2026-11-18T00:00:00.000Z",
-  "summary": "",
-  "tags": [
-   "ia"
-  ],
-  "fetched": "2026-12-08T11:36:38.489Z",
-  "image": "https://huggingface.co/blog/assets/moe-expert-streaming/thumbnail.png"
- },
- {
-  "id": "679cee5ea146",
-  "source": "hf-blog",
-  "title": "Rumble-2-Flash: an open 0.5B speech model for 40+ languages",
-  "url": "https://huggingface.co/blog/rumble-2-flash",
-  "date": "2026-11-18T00:00:00.000Z",
-  "summary": "",
-  "tags": [
-   "ia"
-  ],
-  "fetched": "2026-12-08T11:36:38.489Z",
-  "image": "https://huggingface.co/blog/assets/rumble-2-flash/thumbnail.png"
- },
- {
-  "id": "6cab9c8cd383",
-  "source": "openai",
-  "title": "Le Groupe Figaro and OpenAI partner to bring Le Figaro journalism to ChatGPT",
-  "url": "https://openai.com/index/le-groupe-figaro-and-openai-announce-partnership",
-  "date": "2026-11-18T00:00:00.000Z",
-  "summary": "Le Groupe Figaro and OpenAI partner to bring Le Figaro’s journalism to ChatGPT through summaries and excerpts, with links to original stories.",
-  "tags": [
-   "ia"
-  ],
-  "fetched": "2026-12-08T11:36:38.489Z",
-  "image": "https://images.ctfassets.net/kftzwdyauwt9/6oojxLpPBP1EqJiCFQof6r/868dca9f2befad4a1cfa21aeaa7d1cdb/le-groupe-figaro-and-openai-announce-partnership-seo.png?w=1600&h=900&fit=fill"
- },
- {
-  "id": "909b75797cd1",
-  "source": "anthropic-news",
-  "title": "Anthropic prices initial public offering",
-  "url": "https://www.anthropic.com/news/anthropic-prices-initial-public-offering",
-  "date": "2026-11-18T00:00:00.000Z",
-  "summary": "Anthropic prices initial public offering",
-  "tags": [
-   "ia"
-  ],
-  "fetched": "2026-12-08T11:36:38.489Z",
-  "image": "https://assets.claude.com/6d4a0d28992ade92d6fa63646fd9c9d318245c6c.jpg"
- },
- {
-  "id": "3645f1a1c03f",
-  "source": "pod-twiml",
-  "title": "Buying Tokens vs Building an AI Factory with Sadeepa Wijesekara - #785",
-  "url": "https://twimlai.com/podcast/twimlai/buying-tokens-vs-building-ai-factory",
-  "date": "2026-11-17T22:19:00.000Z",
-  "summary": "An AI agent can make many model calls to finish a single job. Some need frontier reasoning. Others can run on an open-weight model, and some involve data that has to stay in-house. How do you decide which inference to buy and which to run yourself? Sadeepa Wijesekara, who leads engineering for HPE Private Cloud AI, joins Sam Charrington to discuss how enterprises make those decisions. They get…",
-  "tags": [
-   "ia",
-   "podcast"
-  ],
-  "fetched": "2026-12-08T12:05:35.392Z",
-  "image": "https://megaphone-images.spotifycdn.com/podcasts/1e36a2ce-e2d2-11f1-967e-33d753412617/image/9c92d2e482e664947a84830a316838d7.jpg?max-w=3000&max-h=3000&fit=crop&auto=format,compress"
  }
 ]
