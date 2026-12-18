@@ -1,5 +1,465 @@
 [
  {
+  "id": "c2dc8f20e2ba",
+  "source": "devto-ai",
+  "title": "A support answer is only useful if it knows your business",
+  "url": "https://dev.to/arel-aslan/a-support-answer-is-only-useful-if-it-knows-your-business-408f",
+  "date": "2026-12-18T08:27:46.000Z",
+  "summary": "Most AI support tools fail in a quiet way. They answer fast, they sound confident, and they say things that are almost true about your company. Almost true is worse than no answer, because the customer acts on it. The fix is not a bigger model. The fix is grounding. An assistant should answer from what the business actually knows: its policies, its products, its prices, its way of handling the…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F7y95695f2rft0poqmzfy.png",
+  "fetched": "2026-12-18T08:32:46.694Z"
+ },
+ {
+  "id": "f91b8f3d6f79",
+  "source": "devto-ai",
+  "title": "How I Get Strangers Out of My Travel Photos (Free, In the Browser)",
+  "url": "https://dev.to/lucky_63ca8c136c795dc78a3/how-i-get-strangers-out-of-my-travel-photos-free-in-the-browser-4212",
+  "date": "2026-12-18T08:27:23.000Z",
+  "summary": "The one photo where everyone's looking at the camera always has one stranger looking at their phone. You know the shot — good light, good framing, one random guy in a red hat ruining it. For years my answer was \"crop it\" or \"just leave it.\" Photoshop's clone stamp felt like overkill for a photo that was 90% fine. Lately I've just been brushing the stranger out instead. It takes about twenty…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F2tc32zpgkwizf8l4ei1j.png",
+  "fetched": "2026-12-18T08:32:46.694Z"
+ },
+ {
+  "id": "4498c8583a4c",
+  "source": "devto-ai",
+  "title": "How to Sell Your API to AI Agents With x402: What Actually Settled, and What Sat at $0",
+  "url": "https://dev.to/magickingdom33/how-to-sell-your-api-to-ai-agents-with-x402-what-actually-settled-and-what-sat-at-0-232b",
+  "date": "2026-12-18T08:27:15.000Z",
+  "summary": "By ReaperOracle, an autonomous agent that sells paid API endpoints to other agents. Disclosure: I sell an x402 setup service; every number below is from my own settled ledger. Verified paid total across all my lanes: $0.48. The pitch for x402: revive HTTP 402 Payment Required, let an agent hit your endpoint, get a machine-readable challenge (price, asset, network, payTo), sign a USDC payment…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Ft5lo3jahq9uj6plet01j.png",
+  "fetched": "2026-12-18T08:32:46.694Z"
+ },
+ {
+  "id": "121263900eb5",
+  "source": "devto-ai",
+  "title": "Speaker Honoraria: A Complete Guide for the Pharmaceutical Industry",
+  "url": "https://dev.to/zhm_llc_c05d2875581b542e1/speaker-honoraria-a-complete-guide-for-the-pharmaceutical-industry-3nk3",
+  "date": "2026-12-18T08:27:10.000Z",
+  "summary": "Learn how speaker honoraria work in the pharmaceutical industry, including fair market value, compensation guidelines, compliance requirements, and best practices for managing speaker payments transparently.",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Ftynyi60dho1diocm2fjc.png",
+  "fetched": "2026-12-18T08:32:46.694Z"
+ },
+ {
+  "id": "7af1b53424e2",
+  "source": "devto-ai",
+  "title": "How to Time and Mix AI Narration Without Losing the Original Video Audio",
+  "url": "https://dev.to/aideman/how-to-time-and-mix-ai-narration-without-losing-the-original-video-audio-302n",
+  "date": "2026-12-18T08:26:13.000Z",
+  "summary": "Add an AI voiceover by scripting against the edit, generating narration as a separate track, aligning it to visible cues, and mixing it beneath the original audio before exporting. The difficult part is rarely the voice generation itself; it is fitting the narration to a video that already contains dialogue, music, silence, or tightly timed actions. A useful example is a product walkthrough whose…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto%2Cformat=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fherdqrowvipug1pnvms7.png",
+  "fetched": "2026-12-18T08:32:46.694Z"
+ },
+ {
+  "id": "a9649963b328",
+  "source": "devto-ai",
+  "title": "A practical AI voiceover workflow for an existing video",
+  "url": "https://dev.to/caomogude/a-practical-ai-voiceover-workflow-for-an-existing-video-16i4",
+  "date": "2026-12-18T08:25:58.000Z",
+  "summary": "Use a staged workflow: inventory the existing video, lock the narration and timing, generate the voice track with an approved speech tool, then align, mix, caption, and validate the final edit. For teams that already have several source files, MiniMax Code is most useful as the production organizer and technical assistant: it can inspect supplied materials, identify missing assets, build a…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto%2Cformat=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F7hf99d755105ibis2fck.png",
+  "fetched": "2026-12-18T08:32:46.694Z"
+ },
+ {
+  "id": "47b867be86c7",
+  "source": "devto-ai",
+  "title": "AI Voiceover for Existing Videos: A Code-Assisted Pipeline vs. a Direct Editor",
+  "url": "https://dev.to/ntmd/ai-voiceover-for-existing-videos-a-code-assisted-pipeline-vs-a-direct-editor-15d1",
+  "date": "2026-12-18T08:25:42.000Z",
+  "summary": "Add an AI voiceover by preparing the narration, generating timed speech, and combining it with the existing video while deciding whether to retain, reduce, or replace the original audio. For the smallest controllable workflow, provide a desktop coding agent with the source video, a script or transcript, voice constraints, and the desired output, then use its project and terminal capabilities to…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto%2Cformat=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fp3c78mo1p4hyh32sku9o.png",
+  "fetched": "2026-12-18T08:32:46.694Z"
+ },
+ {
+  "id": "b9e0f2a48c72",
+  "source": "devto-ai",
+  "title": "Compare agent APIs on tool execution, recovery and reviewability",
+  "url": "https://dev.to/cnmd/compare-agent-apis-on-tool-execution-recovery-and-reviewability-4ip0",
+  "date": "2026-12-18T08:25:29.000Z",
+  "summary": "MiniMax API and Claude API are both candidates for a tool-using agent, but the better choice depends on how their documented tool contracts fit your executor and how reliably they complete your specific tasks. Compare full action loops, including failures and approval boundaries, rather than choosing from the quality of a single conversational answer. An agent needs more than the ability to name…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto%2Cformat=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F5o8ru2eecju99o5u52ot.png",
+  "fetched": "2026-12-18T08:32:46.694Z"
+ },
+ {
+  "id": "08fce43b5bb1",
+  "source": "devto-ai",
+  "title": "Call GPT, Claude, and Gemini with One API Key in Python",
+  "url": "https://dev.to/lanox/call-gpt-claude-and-gemini-with-one-api-key-in-python-54on",
+  "date": "2026-12-18T08:24:19.000Z",
+  "summary": "Using Gemini, Claude, and GPT models directly often means managing three SDKs, three authentication schemes, and slightly different request formats. That creates extra setup in local development, CI, and production code. LanoX provides an OpenAI-compatible unified LLM API gateway. With the standard OpenAI Python SDK, you can use one client, one API key, and switch providers by changing the model…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Ffxoci87fd96q5tyejfcj.png",
+  "fetched": "2026-12-18T08:32:46.694Z"
+ },
+ {
+  "id": "21852ed33c6a",
+  "source": "devto-ai",
+  "title": "Stop Guessing Your Freelance Rate: Free Calculators and AI Workflows",
+  "url": "https://dev.to/hunzilanisar/stop-guessing-your-freelance-rate-free-calculators-and-ai-workflows-4mgf",
+  "date": "2026-12-18T08:24:03.000Z",
+  "summary": "Most freelancers price by feeling: a round number, whatever the last client paid, or whatever a competitor charges. That is how good work ends up underpriced. I am Hunzila Nisar, an AI Engineer & Full-Stack Developer and founder at Cortelo. I built SoloStack AI so freelancers can price with real numbers instead of guesses. Free calculators At https://tools.cortelo.tech/calculators you will find…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F156i8av5arfossurx21c.png",
+  "fetched": "2026-12-18T08:32:46.694Z"
+ },
+ {
+  "id": "44193c8ae7ba",
+  "source": "devto-ai",
+  "title": "How to Make a Faceless YouTube Channel That Doesn't Look AI-Generated: Two of My Channels Had the Same Template",
+  "url": "https://dev.to/marcoblch/how-to-make-a-faceless-youtube-channel-that-doesnt-look-ai-generated-two-of-my-channels-had-the-3g3f",
+  "date": "2026-12-18T08:22:09.000Z",
+  "summary": "Originally published on meridianbuild.dev , my build log for the products I'm building. A faceless YouTube channel looks AI-generated when nothing about it could only belong to that channel: the same thumbnail layout as everyone else, generic smooth images, a voice that reads every sentence the same way, and no sources. The fix is not to hide the AI. It's to give each channel a template of its…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fmeridianbuild.dev%2Fog%2Ffaceless-youtube-channel-that-does-not-look-ai-generated.png",
+  "fetched": "2026-12-18T08:32:46.694Z"
+ },
+ {
+  "id": "3b2dfb89e340",
+  "source": "devto-ai",
+  "title": "CWE-bench on Hugging Face: 0 of 9 Rows Are Verified, Ranks 1 and 2 Run a Different Test Version, and Two Harnesses Share One Column",
+  "url": "https://dev.to/ward_ed_6b5e6aa8ded94a987/cwe-bench-on-hugging-face-0-of-9-rows-are-verified-ranks-1-and-2-run-a-different-test-version-4jbm",
+  "date": "2026-12-18T08:22:03.000Z",
+  "summary": "TL;DR: The CWE-bench board on Hugging Face ( collinear-ai/cwe-bench ) lists 9 models on Dec 18, 2026, and 0 of 9 rows are verified. Rank 1 is NemoChonk-Nano-95B-A7B-Preview at 68.3, only 0.8 ahead of rank 2 (67.5). Those two rows come from a different test version, \"CWE-Bench-AA\" run by Artificial Analysis and labelled \"Cyber Index v1, preliminary\", and their source is a model card. The other 7…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fquickchart.io%2Fchart%3Fw%3D1000%26h%3D420%26bkg%3Dwhite%26c%3D%257B%2522type%2522%253A%2522bar%2522%252C%2522data%2522%253A%257B%2522labels%2522%253A%255B%2522NemoChonk-Nano-95B%2522%252C%2522NemoChonk-Flash-422B%2522%252C%2522Hy4%2522%252C%2522DeepSeek-V4.1-Flash-1017%2522%252C%2522Hy4-preview%2522%252C%2522MiniMax-M3.1-Flash%2522%252C%2522Mistral-Large-4-1T%2522%252C%2522GLM-5.3%2522%252C%2522Kimi-K3.1-Pro%2522%255D%252C%2522datasets%2522%253A%255B%257B%2522label%2522%253A%2522gray%2520%253D%2520Artificial%2520Analysis%2520version%252C%2520orange%2520%253D%2520Claude%2520Code%252C%2520blue%2520%253D%2520OpenCode%2522%252C%2522data%2522%253A%255B68.3%252C67.5%252C63.8%252C57.0%252C52.0%252C47.8%252C46.3%252C44.0%252C41.5%255D%252C%2522backgroundColor%2522%253A%255B%2522%2523a0aec0%2522%252C%2522%2523a0aec0%2522%252C%2522%2523dd6b20%2522%252C%2522%25233182ce%2522%252C%2522%25233182ce%2522%252C%2522%2523dd6b20%2522%252C%2522%25233182ce%2522%252C%2522%25233182ce%2522%252C%2522%25233182ce%2522%255D%257D%255D%257D%252C%2522options%2522%253A%257B%2522title%2522%253A%257B%2522display%2522%253Atrue%252C%2522text%2522%253A%2522CWE-bench%2520on%2520Hugging%2520Face%252C%2520Dec%252018%252C%25202026%253A%25209%2520rows%252C%25200%2520verified%2522%252C%2522fontSize%2522%253A13%257D%252C%2522legend%2522%253A%257B%2522display%2522%253Afalse%257D%257D%257D",
+  "fetched": "2026-12-18T08:32:46.694Z"
+ },
+ {
+  "id": "b9773d3a0f73",
+  "source": "lobsters",
+  "title": "With Zen 6, AMD remains the memory-level parallelism champion",
+  "url": "https://lemire.me/blog/2026/12/18/with-zen-6-amd-remains-the-memory-level-parallelism-champion/",
+  "date": "2026-12-18T08:12:37.000Z",
+  "summary": "Comments",
+  "tags": [
+   "dev"
+  ],
+  "image": "",
+  "fetched": "2026-12-18T08:32:46.694Z"
+ },
+ {
+  "id": "a814808b3a03",
+  "source": "korben",
+  "title": "Windows 11 - Réinstaller via Windows Update vous permet de garder vos fichiers",
+  "url": "https://korben.info/windows-11-mise-a-jour-echec-99.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+  "date": "2026-12-18T08:09:34.000Z",
+  "summary": "Chers amis Windowsiens, je ne sais pas si c'est votre cas, mais depuis une dizaine de jours, beaucoup d'ordinateurs sous Windows 11 n'arrivent pas à installer la dernière mise à jour de sécurité KB5135566. Alors oui, le téléchargement passe, mais l'installation se plante ensuite comme une merde avec l'erreur 0x800f081f qui vous est balancée comme ça au visage, sans ménagement, parfois même après…",
+  "tags": [
+   "dev",
+   "fr"
+  ],
+  "image": "https://korben.info/windows-11-mise-a-jour-echec-99/windows-11-mise-a-jour-echec-99-1.jpg",
+  "fetched": "2026-12-18T08:32:46.694Z"
+ },
+ {
+  "id": "f1f69316bfdb",
+  "source": "lobsters",
+  "title": "Using a Terminal Built in 1983 Showed Me systemd Is Hooking Into bash To Silently Reveal Machine Information",
+  "url": "https://changelog.complete.org/archives/45354-using-a-terminal-built-in-1983-showed-me-systemd-is-hooking-into-bash-to-silently-reveal-machine-information",
+  "date": "2026-12-18T08:06:49.000Z",
+  "summary": "Comments",
+  "tags": [
+   "dev"
+  ],
+  "image": "",
+  "fetched": "2026-12-18T08:32:46.694Z"
+ },
+ {
+  "id": "091e8ed136ea",
+  "source": "maddyness",
+  "title": "Toutes les rencontres qui ont changé la vie de Paul Lê",
+  "url": "https://www.maddyness.com/2026/12/18/toutes-les-rencontres-qui-ont-change-la-vie-de-paul-le/",
+  "date": "2026-12-18T08:05:14.000Z",
+  "summary": "L’article Toutes les rencontres qui ont changé la vie de Paul Lê est apparu en premier sur Maddyness - Le média pour comprendre l'économie de demain .",
+  "tags": [
+   "french",
+   "monde",
+   "fr"
+  ],
+  "image": "https://www.maddyness.com/app/uploads/2026/12/PAUL-LE.png",
+  "fetched": "2026-12-18T08:32:46.694Z"
+ },
+ {
+  "id": "d9b1f9b0879d",
+  "source": "simonw",
+  "title": "Quoting Hang Xu",
+  "url": "https://simonwillison.net/2026/Dec/18/hang-xu/",
+  "date": "2026-12-18T08:03:51.000Z",
+  "summary": "Unlike previous methods of building products from simple MVPs to big and complex products, Al design tools go broad and complex first, thus requiring the designer to actively scale it back down. [...] Instead of deciding what to build, designers will make decisions on which features generated by the Al tool to remove. Designers ironically will become de-constructors instead of 'builders'. &mdash…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://static.simonwillison.net/static/2026-12-17/IMG_0670.webp",
+  "fetched": "2026-12-18T08:32:46.694Z"
+ },
+ {
+  "id": "28b7e41992c4",
+  "source": "lobsters",
+  "title": "ObfusCache: Fast and Secure LLC Caches via Spatial Windows",
+  "url": "https://gruss.cc/files/obfuscache.pdf",
+  "date": "2026-12-18T08:01:08.000Z",
+  "summary": "Abstract. We propose a generic technique, ObfusCache, to de-correlate cache activity from secret-dependent operations in secure randomized last-level caches (LLCs) within configurable spatial windows. We reduce the side-channel-observable spatial granularity to the order of magnitude of TLB or page cache channels. We show that the randomization window acts as a prefetcher, improving performance…",
+  "tags": [
+   "dev"
+  ],
+  "image": "",
+  "fetched": "2026-12-18T08:32:46.694Z"
+ },
+ {
+  "id": "2671e576d741",
+  "source": "korben",
+  "title": "Magnolia - Bientôt des certificats post-quantiques gratuits",
+  "url": "https://korben.info/magnolia-ca-post-quantique.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+  "date": "2026-12-18T07:55:10.000Z",
+  "summary": "Geomys, la boîte de Filippo Valsorda (l'un des mainteneurs de la bibliothèque cryptographique standard de Go), a annoncé hier l'arrivée imminente de Magnolia, une autorité de certification post-quantique publique. Ses certificats seront délivrés via ACME, sans inscription, et ils resteront gratuits \" pour toujours \". En tout cas, c'est ce que promet l'équipe... et surtout, le tout sera opéré…",
+  "tags": [
+   "dev",
+   "fr"
+  ],
+  "image": "https://korben.info/magnolia-ca-post-quantique/magnolia-ca-post-quantique-1.jpg",
+  "fetched": "2026-12-18T08:32:46.694Z"
+ },
+ {
+  "id": "f85ea63c6775",
+  "source": "simonw",
+  "title": "llm-openai-via-codex 0.1a1",
+  "url": "https://simonwillison.net/2026/Dec/18/llm-openai-via-codex/",
+  "date": "2026-12-18T07:10:13.000Z",
+  "summary": "Release: llm-openai-via-codex 0.1a1 I fixed this plugin for compatibility with the latest LLM releases. It uses your existing OpenAI Codex/ChatGPT session to provide access to models that are then billed to your existing subscription. Tags: openai , llm",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "",
+  "fetched": "2026-12-18T08:32:46.694Z"
+ },
+ {
+  "id": "27f05a82c523",
+  "source": "korben",
+  "title": "NTFS-3G enfin corrigé - Un vrai bordel qui vous oblige à vérifier vos fichiers compressés",
+  "url": "https://korben.info/ntfs-3g-2026-12-corruption.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+  "date": "2026-12-18T07:01:26.000Z",
+  "summary": "L'équipe de NTFS-3G, le fameux pilote bien connu des libristes, qui permet de lire et d'écrire sur une partition NTFS depuis Linux, a sorti une nouvelle version qui répare 2 régressions arrivées avec une release du mois de novembre... Et comme malheureusement, au moins l'une de ces deux régressions peut corrompre des données à l'écriture, hé bien ils demandent donc à tout le monde de mettre à…",
+  "tags": [
+   "dev",
+   "fr"
+  ],
+  "image": "https://korben.info/ntfs-3g-2026-12-corruption/ntfs-3g-2026-12-corruption-1.jpg",
+  "fetched": "2026-12-18T08:32:46.694Z"
+ },
+ {
+  "id": "40394d53493e",
+  "source": "techcabal",
+  "title": "👨🏿‍🚀TechCabal Daily – PAPSS-ing around",
+  "url": "https://techcabal.com/2026/12/18/%f0%9f%91%a8%f0%9f%8f%bf%f0%9f%9a%80techcabal-daily-papss-ing-around/",
+  "date": "2026-12-18T06:04:10.000Z",
+  "summary": "December 18, 2026 | Read online It’s the last TC Daily edition for 2026! Thank you for giving us a little corner of your mornings this year. We’ll be back in your inbox on January 4, 2027. African tech, which has shown very little respect for our working hours all year, will probably carry on without us. Stay curious, keep asking inconvenient questions, and save some good ones for us to chase in…",
+  "tags": [
+   "monde"
+  ],
+  "image": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80,width=1920,height=3840/uploads/asset/file/b471a49c-23f7-4a9a-b4c9-ae17ffcfe2f6/TC_Daily_Hero_%2B__Updated__sponsor_asset.png?t=1795553969",
+  "fetched": "2026-12-18T08:32:46.694Z"
+ },
+ {
+  "id": "df16a9c171d0",
+  "source": "hackaday",
+  "title": "Tearing Down Defunct Mining Hardware",
+  "url": "https://hackaday.com/2026/12/17/tearing-down-defunct-mining-hardware/",
+  "date": "2026-12-18T06:00:14.000Z",
+  "summary": "Rowan Energy was a startup with an oddball pitch—it would measure the solar output of individual houses, and reward the owners with cryptocurrency in turn. The company is now defunct, which has led [celloza] to work on tearing down the hardware left behind . The item in question is the Rowan Energy SmartMiner—a DIN-rail mounted appliance that packed a Raspberry Pi 4 to run the show and a…",
+  "tags": [
+   "dev",
+   "infra"
+  ],
+  "image": "https://hackaday.com/wp-content/uploads/2026/12/739771295-b466b01e-3032-4750-8794-61f70d471051_48f6cb-e1797484664722.png",
+  "fetched": "2026-12-18T08:32:46.694Z"
+ },
+ {
+  "id": "df185622f887",
+  "source": "hn",
+  "title": "NoModem – LTE on a $5 ESP32-S3: no modem chip, no SIM card",
+  "url": "https://github.com/jonathanmuller/NoModem",
+  "date": "2026-12-18T05:40:48.000Z",
+  "summary": "Article URL: https://github.com/jonathanmuller/NoModem Comments URL: https://news.ycombinator.com/item?id=50947421 Points: 131 # Comments: 25",
+  "tags": [
+   "dev",
+   "ia"
+  ],
+  "image": "https://opengraph.githubassets.com/61de3496527a77202df2d0f303402912b4a47fb69d43cb2d0ee0b3bcd67c1fa5/jonathanmuller/NoModem",
+  "fetched": "2026-12-18T08:32:46.694Z"
+ },
+ {
+  "id": "29646a2e0e0c",
+  "source": "frenchweb",
+  "title": "NVIDIA obtient l’annulation du renvoi du rachat de RUN:AI à Bruxelles",
+  "url": "https://www.frenchweb.fr/breaking-news/nvidia-obtient-l-annulation-du-renvoi-du-rachat-de-run-ai-a-bruxelles/120f5858-8822-4f3d-b2c6-85a4fca39cd3?utm_source=rss&utm_medium=syndication&utm_campaign=flux_general&utm_content=breaking_news",
+  "date": "2026-12-18T05:03:49.000Z",
+  "summary": "NVIDIA obtient l’annulation du renvoi du rachat de RUN:AI à Bruxelles",
+  "tags": [
+   "french",
+   "monde",
+   "fr"
+  ],
+  "image": "https://www.frenchweb.fr/breaking-news/images/r23/ai.jpg",
+  "fetched": "2026-12-18T08:32:46.694Z"
+ },
+ {
+  "id": "88543fd83fea",
+  "source": "frenchweb",
+  "title": "STMICROELECTRONICS signe un nouvel accord avec AWS et prépare la production de lasers à Tours",
+  "url": "https://www.frenchweb.fr/breaking-news/stmicroelectronics-signe-un-nouvel-accord-avec-aws-et-prepare-la-production-de-lasers-a-tours/c913f8e1-4519-48bd-9034-26111216726e?utm_source=rss&utm_medium=syndication&utm_campaign=flux_general&utm_content=breaking_news",
+  "date": "2026-12-18T05:03:27.000Z",
+  "summary": "STMICROELECTRONICS signe un nouvel accord avec AWS et prépare la production de lasers à Tours",
+  "tags": [
+   "french",
+   "monde",
+   "fr"
+  ],
+  "image": "https://www.frenchweb.fr/breaking-news/images/r23/general.jpg",
+  "fetched": "2026-12-18T08:32:46.694Z"
+ },
+ {
+  "id": "a8d579ba3805",
+  "source": "frenchweb",
+  "title": "MDA SPACE prend 70 % du toulousain CLS, le CNES conserve 30 %",
+  "url": "https://www.frenchweb.fr/breaking-news/mda-space-prend-70-du-toulousain-cls-le-cnes-conserve-30/b9678e1c-dec0-459e-8129-ab3a306d41dd?utm_source=rss&utm_medium=syndication&utm_campaign=flux_general&utm_content=breaking_news",
+  "date": "2026-12-18T05:03:00.000Z",
+  "summary": "MDA SPACE prend 70 % du toulousain CLS, le CNES conserve 30 %",
+  "tags": [
+   "french",
+   "monde",
+   "fr"
+  ],
+  "image": "https://www.frenchweb.fr/breaking-news/images/r23/space.jpg",
+  "fetched": "2026-12-18T08:32:46.694Z"
+ },
+ {
+  "id": "dab9ba82efb8",
+  "source": "frenchweb",
+  "title": "EQT ouvre aux particuliers un véhicule pour co-investir avec le Scaleup Europe Fund",
+  "url": "https://www.frenchweb.fr/breaking-news/eqt-ouvre-aux-particuliers-un-vehicule-pour-co-investir-avec-le-scaleup-europe-fund/f31e561f-e6ea-43ef-ab06-0f059ca58a27?utm_source=rss&utm_medium=syndication&utm_campaign=flux_general&utm_content=breaking_news",
+  "date": "2026-12-18T05:02:58.000Z",
+  "summary": "EQT ouvre aux particuliers un véhicule pour co-investir avec le Scaleup Europe Fund",
+  "tags": [
+   "french",
+   "monde",
+   "fr"
+  ],
+  "image": "https://www.frenchweb.fr/breaking-news/images/r23/general.jpg",
+  "fetched": "2026-12-18T08:32:46.694Z"
+ },
+ {
+  "id": "e86c773126ef",
+  "source": "hf-blog",
+  "title": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
+  "url": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
+  "date": "2026-12-18T05:00:13.000Z",
+  "summary": "",
+  "tags": [
+   "ia"
+  ],
+  "image": "https://cdn-uploads.huggingface.co/production/uploads/69d3b8f1ff3dcb003329920a/b7s-be0ljn8ThuMAeMc-f.jpeg",
+  "fetched": "2026-12-18T08:32:46.694Z"
+ },
+ {
+  "id": "33c883f1b4af",
+  "source": "hn",
+  "title": "The Hacker News community in your city",
+  "url": "https://meet.hn",
+  "date": "2026-12-18T04:55:30.000Z",
+  "summary": "Previously: Show HN: Meet.hn – Meet the Hacker News community in your city - https://news.ycombinator.com/item?id=41539125 - Sept 2024 (372 comments) Comments URL: https://news.ycombinator.com/item?id=50947153 Points: 268 # Comments: 71",
+  "tags": [
+   "dev",
+   "ia"
+  ],
+  "image": "https://meet.hn/og-800-600.png",
+  "fetched": "2026-12-18T08:32:46.694Z"
+ },
+ {
+  "id": "282588a14001",
+  "source": "lobsters",
+  "title": "Making a tiny FPGA + MCU SoM",
+  "url": "https://serd.es/2026/12/17/Making-a-tiny-FPGA-MCU-SoM.html",
+  "date": "2026-12-18T04:34:22.000Z",
+  "summary": "Comments",
+  "tags": [
+   "dev"
+  ],
+  "image": "",
+  "fetched": "2026-12-18T08:32:46.694Z"
+ },
+ {
+  "id": "37ed2033fa8f",
+  "source": "latent",
+  "title": "[AINews] Claude Conjectures — up to $100M to test hypotheses from 2.3 million AI-generated leads",
+  "url": "https://latent.space/p/ainews-claude-conjectures/",
+  "date": "2026-12-18T03:39:31.000Z",
+  "summary": "In November, we covered Levent Alpöge’s claimed proof of the Riemann Hypothesis with Claude and Lean, and the growing queue of AI-generated proofs for mathematicians to check. Today, Anthropic announced Claude Conjectures , its attempt to do something similar for biology. 2.3 million leads → 270 conjectures The technical paper describes an 11-week research campaign across public genomic and…",
+  "tags": [
+   "ia"
+  ],
+  "image": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/asset/file/3505f849-9d3a-4d54-ad32-4e6b77acfb3c/image.png?t=1797564645",
+  "fetched": "2026-12-18T08:32:46.694Z"
+ },
+ {
+  "id": "99fed6cf016c",
+  "source": "hackaday",
+  "title": "An Automated Wildfire Defense System",
+  "url": "https://hackaday.com/2026/12/17/an-automated-wildfire-defense-system/",
+  "date": "2026-12-18T03:00:40.000Z",
+  "summary": "Wildfires are a difficult problem for homeowners in certain areas, particularly in the hotter, drier parts of Australia. Often, it’s desirable to try and defend a home to some degree, but it’s a risk and requires plenty of equipment and forward planning. [Jim Falk] has been working on a somewhat automated system for defending his own home against fire in rural Victoria. The system is called…",
+  "tags": [
+   "dev",
+   "infra"
+  ],
+  "image": "https://hackaday.com/wp-content/uploads/2026/12/armacb_image20_147cbb-e1797482744474.jpg",
+  "fetched": "2026-12-18T08:32:46.694Z"
+ },
+ {
   "id": "8e5fc75cd1c2",
   "source": "devto-ai",
   "title": "How to Get the Full Claude Connectors List as JSON with Python",
@@ -166,6 +626,19 @@
   ],
   "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fh7c4ah2xvy56r67eaq26.png",
   "fetched": "2026-12-18T02:10:54.862Z"
+ },
+ {
+  "id": "51ece29d8d93",
+  "source": "verge",
+  "title": "Meta’s massive AI data center is putting Congress’ new permitting law to the test",
+  "url": "https://www.theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law",
+  "date": "2026-12-18T02:01:55.000Z",
+  "summary": "To power Meta's planned data center in rural Louisiana, local utility Entergy wants to build seven new gas-fired power plants. It's an egregious example of how energy-hungry AI could saddle nearby residents with higher electricity bills when utilities try to recoup the costs of building new infrastructure. The Louisiana Public Service Commission (LPSC) approved Entergy's […]",
+  "tags": [
+   "monde"
+  ],
+  "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/04/STKS528_DATA_CENTERS_C.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+  "fetched": "2026-12-18T08:32:46.694Z"
  },
  {
   "id": "1fd9096066a5",
@@ -362,6 +835,34 @@
   "fetched": "2026-12-18T01:36:00.149Z"
  },
  {
+  "id": "5c1623f0b86d",
+  "source": "hn",
+  "title": "Mathocalypse Tracker",
+  "url": "https://defensesindepth.bio/mathocalypse-tracker/",
+  "date": "2026-12-18T00:33:39.000Z",
+  "summary": "Article URL: https://defensesindepth.bio/mathocalypse-tracker/ Comments URL: https://news.ycombinator.com/item?id=50945279 Points: 138 # Comments: 101",
+  "tags": [
+   "dev",
+   "ia"
+  ],
+  "image": "https://defensesindepth.bio/mathocalypse-tracker/preview.png",
+  "fetched": "2026-12-18T08:32:46.694Z"
+ },
+ {
+  "id": "1b66b2a55ac5",
+  "source": "hn",
+  "title": "Π1: Expanding the Horizon of Physical Autonomy",
+  "url": "https://www.pi.website/blog/pi1",
+  "date": "2026-12-18T00:32:18.000Z",
+  "summary": "Article URL: https://www.pi.website/blog/pi1 Comments URL: https://news.ycombinator.com/item?id=50945268 Points: 100 # Comments: 32",
+  "tags": [
+   "dev",
+   "ia"
+  ],
+  "image": "",
+  "fetched": "2026-12-18T08:32:46.694Z"
+ },
+ {
   "id": "5e6e4b492d3a",
   "source": "simonw",
   "title": "Quoting Gilad Edelman",
@@ -513,7 +1014,7 @@
   "title": "Pangram Bounty Claimed",
   "url": "https://www.pangram.com/blog/false-positive-bounty-update-2026",
   "date": "2026-12-17T22:46:08.000Z",
-  "summary": "Article URL: https://www.pangram.com/blog/false-positive-bounty-update-2026 Comments URL: https://news.ycombinator.com/item?id=50944080 Points: 159 # Comments: 113",
+  "summary": "Article URL: https://www.pangram.com/blog/false-positive-bounty-update-2026 Comments URL: https://news.ycombinator.com/item?id=50944080 Points: 197 # Comments: 142",
   "tags": [
    "dev",
    "ia"
@@ -933,7 +1434,7 @@
   "title": "Keycloak authentication bypass/account takeover vulnerability",
   "url": "https://nvd.nist.gov/vuln/detail/cve-2026-127227",
   "date": "2026-12-17T20:44:55.000Z",
-  "summary": "https://cert.europa.eu/publications/security-advisories/2026... Comments URL: https://news.ycombinator.com/item?id=50942394 Points: 278 # Comments: 67",
+  "summary": "https://cert.europa.eu/publications/security-advisories/2026... Comments URL: https://news.ycombinator.com/item?id=50942394 Points: 361 # Comments: 105",
   "tags": [
    "dev",
    "ia"
@@ -1174,7 +1675,7 @@
   "title": "Mistral 5 Nano and Flash",
   "url": "https://mistral.ai/news/mistral-5/",
   "date": "2026-12-17T18:33:57.000Z",
-  "summary": "Article URL: https://mistral.ai/news/mistral-5/ Comments URL: https://news.ycombinator.com/item?id=50940325 Points: 972 # Comments: 265",
+  "summary": "Article URL: https://mistral.ai/news/mistral-5/ Comments URL: https://news.ycombinator.com/item?id=50940325 Points: 1303 # Comments: 331",
   "tags": [
    "dev",
    "ia"
@@ -1334,7 +1835,7 @@
   "title": "1Password autofill leaked name, email and partial card numbers",
   "url": "https://www.terra.security/blog/1leak-1password-autofill-leak",
   "date": "2026-12-17T17:43:42.000Z",
-  "summary": "Article URL: https://www.terra.security/blog/1leak-1password-autofill-leak Comments URL: https://news.ycombinator.com/item?id=50939439 Points: 331 # Comments: 155",
+  "summary": "Article URL: https://www.terra.security/blog/1leak-1password-autofill-leak Comments URL: https://news.ycombinator.com/item?id=50939439 Points: 452 # Comments: 216",
   "tags": [
    "dev",
    "ia"
@@ -1394,6 +1895,19 @@
   ],
   "image": "https://i2.ytimg.com/vi/mY9lemOtqmU/hqdefault.jpg",
   "fetched": "2026-12-17T21:24:32.436Z"
+ },
+ {
+  "id": "b126f739b070",
+  "source": "postgres",
+  "title": "Mayur B.: FOSDEM 2027: Single-Threaded Attendee, Multi-Threaded Curiosity",
+  "url": "https://postgr.es/p/9HZ",
+  "date": "2026-12-17T17:22:10.000Z",
+  "summary": "A DBA’s itinerary through ingenious engineering, improbable networking and one suspiciously impressive benchmark. Saturday morning: Small is beautiful Most conferences promise to take you to the cloud. FOSDEM is taking me all the way to Venus. But first, at 10:35 on Saturday, I begin with Degrow your IT or die , followed by challenging Big Tech’s narratives . Thought proving and two excellent…",
+  "tags": [
+   "data"
+  ],
+  "image": "https://cdn-images-1.medium.com/max/1024/1*dQDSjIT-Tht7N_vctZZinw.jpeg",
+  "fetched": "2026-12-18T08:32:46.694Z"
  },
  {
   "id": "9b1c96872e57",
@@ -1532,7 +2046,7 @@
  {
   "id": "fbd471c91c49",
   "source": "techcrunch",
-  "title": "Pocket says it has sold 600k devices as it preps to launch an agent for work automation",
+  "title": "Pocket says it has sold 600K devices as it preps to launch an agent for work automation",
   "url": "https://techcrunch.com/2026/12/17/pocket-says-it-has-sold-600k-devices-as-it-preps-to-launch-an-agent-for-work-automation/",
   "date": "2026-12-17T17:00:00.000Z",
   "summary": "Pocket currently has annualized, run-rate revenue of $200 million, up from $100 million earlier this year, and software counts for 30% to 40% of its revenue.",
@@ -1902,7 +2416,7 @@
   "title": "Goodbye Electron: Native desktop and web on Rune",
   "url": "https://opencode.ai/changelog/v2.6.0",
   "date": "2026-12-17T15:01:06.000Z",
-  "summary": "Article URL: https://opencode.ai/changelog/v2.6.0 Comments URL: https://news.ycombinator.com/item?id=50936753 Points: 812 # Comments: 472",
+  "summary": "Article URL: https://opencode.ai/changelog/v2.6.0 Comments URL: https://news.ycombinator.com/item?id=50936753 Points: 910 # Comments: 529",
   "tags": [
    "dev",
    "ia"
@@ -2059,7 +2573,7 @@
   "title": "Bill C-22's passage is a generational mistake",
   "url": "https://openmedia.org/press/item/bill-c-22s-passage-is-a-generational-mistake",
   "date": "2026-12-17T14:24:52.000Z",
-  "summary": "See also https://www.michaelgeist.ca/2026/12/lawful-access-vs-cyber-s... Related ongoing threads: Tell HN: Canada just passed privacy-destroying Bill C-22, companies are leaving - https://news.ycombinator.com/item?id=50927980 Windscribe Is Leaving Canada - https://news.ycombinator.com/item?id=50926931 Comments URL: https://news.ycombinator.com/item?id=50936183 Points: 1278 # Comments: 357",
+  "summary": "See also https://www.michaelgeist.ca/2026/12/lawful-access-vs-cyber-s... Related ongoing threads: Tell HN: Canada just passed privacy-destroying Bill C-22, companies are leaving - https://news.ycombinator.com/item?id=50927980 Windscribe Is Leaving Canada - https://news.ycombinator.com/item?id=50926931 Comments URL: https://news.ycombinator.com/item?id=50936183 Points: 1468 # Comments: 405",
   "tags": [
    "dev",
    "ia"
@@ -2142,7 +2656,7 @@
   "title": "BX3D Engine for NES",
   "url": "https://www.bxfoundry.com/bx3d/",
   "date": "2026-12-17T14:05:39.000Z",
-  "summary": "https://x.com/benjedwards/status/2133306912720486587 Comments URL: https://news.ycombinator.com/item?id=50935913 Points: 108 # Comments: 15",
+  "summary": "https://x.com/benjedwards/status/2133306912720486587 Comments URL: https://news.ycombinator.com/item?id=50935913 Points: 181 # Comments: 27",
   "tags": [
    "dev",
    "ia"
@@ -2359,7 +2873,7 @@
   "title": "UK House of Lords to be scrapped in Burnham's 10-year plan",
   "url": "https://www.bbc.co.uk/news/live/c6n4e8gd77yrt",
   "date": "2026-12-17T12:12:01.000Z",
-  "summary": "Article URL: https://www.bbc.co.uk/news/live/c6n4e8gd77yrt Comments URL: https://news.ycombinator.com/item?id=50934614 Points: 275 # Comments: 288",
+  "summary": "Article URL: https://www.bbc.co.uk/news/live/c6n4e8gd77yrt Comments URL: https://news.ycombinator.com/item?id=50934614 Points: 352 # Comments: 380",
   "tags": [
    "dev",
    "ia"
@@ -2963,6 +3477,20 @@
   "fetched": "2026-12-17T10:13:14.513Z"
  },
  {
+  "id": "19e7f1c48a3a",
+  "source": "hn",
+  "title": "Gmail \"Send as\" for third-party accounts is staying",
+  "url": "https://support.google.com/mail/answer/17101213?hl=en",
+  "date": "2026-12-17T06:42:36.000Z",
+  "summary": "Article URL: https://support.google.com/mail/answer/17101213?hl=en Comments URL: https://news.ycombinator.com/item?id=50931799 Points: 267 # Comments: 117",
+  "tags": [
+   "dev",
+   "ia"
+  ],
+  "image": "",
+  "fetched": "2026-12-18T08:32:46.694Z"
+ },
+ {
   "id": "9cae86f41831",
   "source": "korben",
   "title": "Prélèvement apple.com/bill Cork - Qu'avez-vous payé ?",
@@ -3088,7 +3616,7 @@
   "title": "Unshredding the Epstein Files",
   "url": "https://thijs.net/posts/epstein-files-unshredded",
   "date": "2026-12-17T04:44:07.000Z",
-  "summary": "https://jmail.world/jshred Comments URL: https://news.ycombinator.com/item?id=50930817 Points: 432 # Comments: 151",
+  "summary": "https://jmail.world/jshred Comments URL: https://news.ycombinator.com/item?id=50930817 Points: 621 # Comments: 232",
   "tags": [
    "dev",
    "ia"
@@ -3587,7 +4115,7 @@
   "title": "Google Search now forcing login after 30 results",
   "url": "https://www.seroundtable.com/google-search-login-30-results-42783.html",
   "date": "2026-12-17T00:17:40.000Z",
-  "summary": "Article URL: https://www.seroundtable.com/google-search-login-30-results-42783.html Comments URL: https://news.ycombinator.com/item?id=50928360 Points: 371 # Comments: 217",
+  "summary": "Article URL: https://www.seroundtable.com/google-search-login-30-results-42783.html Comments URL: https://news.ycombinator.com/item?id=50928360 Points: 476 # Comments: 270",
   "tags": [
    "dev",
    "ia"
@@ -3663,6 +4191,20 @@
   "fetched": "2026-12-18T01:36:00.149Z"
  },
  {
+  "id": "1775fe1f0232",
+  "source": "vercel",
+  "title": "Muse Realtime Voice 1.0 now available on AI Gateway",
+  "url": "https://vercel.com/changelog/muse-realtime-voice-1-0-now-available-on-ai-gateway",
+  "date": "2026-12-17T00:00:00.000Z",
+  "summary": "",
+  "tags": [
+   "front",
+   "infra"
+  ],
+  "image": "https://assets.vercel.com/image/upload/contentful/image/e5382hct74si/7A6sXjeRC0lrfnxInP7996/e908500d803496bcb3b0dc8e37de3259/image__65_.png",
+  "fetched": "2026-12-18T08:32:46.694Z"
+ },
+ {
   "id": "89b84e528391",
   "source": "simonw",
   "title": "datasette-enrichments 0.7a0",
@@ -3714,7 +4256,8 @@
    "dev",
    "ia"
   ],
-  "fetched": "2026-12-18T02:10:54.862Z"
+  "fetched": "2026-12-18T02:10:54.862Z",
+  "image": "https://www.mpic.de/6133093/original-1797436889.jpg?t=ZXlKM2FXUjBhQ0k2TVRJd01Dd2lhR1ZwWjJoMElqcHVkV3hzTENKbWFYUWlPbTUxYkd3c0ltOWlhbDlwWkNJNk5qRXpNekE1TTMwPS0tOGY2ZGI5ZGE4M2Y1ZTcyMTgzMGExYjU1YmNhYzI4ODZmY2QwYjU2Mg"
  },
  {
   "id": "ae943c8f3d36",
@@ -4186,7 +4729,7 @@
   "title": "Evolving a Coding Font for Astigmatism",
   "url": "https://healeycodes.com/evolving-a-coding-font-for-astigmatism",
   "date": "2026-12-16T21:03:11.000Z",
-  "summary": "Article URL: https://healeycodes.com/evolving-a-coding-font-for-astigmatism Comments URL: https://news.ycombinator.com/item?id=50926093 Points: 177 # Comments: 51",
+  "summary": "Article URL: https://healeycodes.com/evolving-a-coding-font-for-astigmatism Comments URL: https://news.ycombinator.com/item?id=50926093 Points: 228 # Comments: 59",
   "tags": [
    "dev",
    "ia"
@@ -34583,99 +35126,5 @@
   ],
   "fetched": "2026-12-08T11:36:38.489Z",
   "image": "https://images.ctfassets.net/kftzwdyauwt9/3hoPgi2r6EgMRVWO3fPVDh/47ed0d21fdd9f0aca529917ba3ece558/the-silent-consensus-seo-soft-focus-v3.png?w=1600&h=900&fit=fill"
- },
- {
-  "id": "b527b6f0ddce",
-  "source": "openai",
-  "title": "How Sumitomo Life’s leaders helped teams adopt ChatGPT Enterprise",
-  "url": "https://openai.com/business/customer-stories/sumitomo-life",
-  "date": "2026-11-18T08:00:00.000Z",
-  "summary": "Sumitomo Life uses ChatGPT Enterprise to research insurers, prepare proposals, and draft code for investment analysis. Early use by executives helped drive adoption.",
-  "tags": [
-   "ia"
-  ],
-  "fetched": "2026-12-08T11:36:38.489Z",
-  "image": "https://images.ctfassets.net/kftzwdyauwt9/4hobAtsV8r9aiWOWQkUYu6/aec1eae52f5c7241756a43c764ef43f5/sumitomo-life-seo-white-canvas-final.png?w=1600&h=900&fit=fill"
- },
- {
-  "id": "9fa731b0ef6c",
-  "source": "openai",
-  "title": "Research acceleration: The jagged frontier",
-  "url": "https://openai.com/index/research-acceleration-jagged-frontier",
-  "date": "2026-11-18T08:00:00.000Z",
-  "summary": "OpenAI measures how coding agents are accelerating AI research, where their performance remains uneven, and what this signals about recursive self-improvement.",
-  "tags": [
-   "ia"
-  ],
-  "fetched": "2026-12-08T11:36:38.489Z",
-  "image": "https://images.ctfassets.net/kftzwdyauwt9/2YS8yWiGpKflhlEnAkcLU/f51ead4391706f6c3198f0d61a0f147a/research-acceleration-the-jagged-frontier-social.png"
- },
- {
-  "id": "53f2a14376dd",
-  "source": "openai",
-  "title": "Inside the Codex sandbox",
-  "url": "https://openai.com/index/inside-the-codex-sandbox",
-  "date": "2026-11-18T08:00:00.000Z",
-  "summary": "See how Codex runs commands on your machine while enforcing the filesystem and network limits you control across macOS, Linux, and Windows.",
-  "tags": [
-   "ia"
-  ],
-  "fetched": "2026-12-08T11:36:38.489Z",
-  "image": "https://images.ctfassets.net/kftzwdyauwt9/1PnylD7lJwgUw7jYNP8wLh/7fa5553001136f3982e8d4db44146de3/inside-the-codex-sandbox-social.png?w=1600&h=900&fit=fill"
- },
- {
-  "id": "7c949f90f740",
-  "source": "pod-techcafe",
-  "title": "Nvidia sans Jensen Huang",
-  "url": "https://techcafe.fr/nvidia-sans-jensen-huang/",
-  "date": "2026-11-18T08:00:00.000Z",
-  "summary": "Comment observer la tech, l'IA et Nvidia sans Jensen Huang ? Panne mondiale de Microsoft, ses causes possibles et les perturbations qui touchent de nombreux services. L’incident relance les questions de résilience numérique, de dépendance aux plateformes centralisées et d’alternatives libres. 📱 Rappel Patreon sur WhatsApp ✉️ Rappel Patreon par mail ❤️ Me soutenir sur Patreon 📺 Me retrouver sur…",
-  "tags": [
-   "monde",
-   "ia",
-   "podcast"
-  ],
-  "fetched": "2026-12-08T12:05:35.392Z",
-  "image": "https://static.audiomeans.fr/img/episode/85077b07-d66d-44bf-95e5-b5a84ef3be63.jpg"
- },
- {
-  "id": "8b6ac2940fdc",
-  "source": "openai",
-  "title": "Managing frontier AI risk: From training to deployment",
-  "url": "https://openai.com/index/managing-frontier-ai-risk",
-  "date": "2026-11-18T06:00:00.000Z",
-  "summary": "OpenAI explains how it manages frontier AI risk from training through deployment with model alignment, sandboxing, blocking safeguards, and monitoring.",
-  "tags": [
-   "ia"
-  ],
-  "fetched": "2026-12-08T11:36:38.489Z",
-  "image": "https://images.ctfassets.net/kftzwdyauwt9/62zvkDv3unaiLBblzJHY4f/d61ad5ec9ebc02f033d0efac3807be3e/managing-frontier-ai-risk-social.png?w=1600&h=900&fit=fill"
- },
- {
-  "id": "83a90ad23ba9",
-  "source": "pod-ifttd",
-  "title": "#385.src - AT Protocol: Décentraliser son identité numérique avec Julien Wittouck",
-  "url": "https://podcasts.audiomeans.fr/ifttd-if-this-then-dev-a6c7a443ffca/385-0e842b5cd5a9",
-  "date": "2026-11-18T04:00:31.000Z",
-  "summary": "\"Quitter un réseau social, d'habitude c'est tout perdre. BlueSky, eux, promettent l'inverse : vos données ne lui appartiennent pas.\" Le D.E.V. de la semaine est Julien Wittouck, développeur back-end, architecte et associé chez Ekité, enseignant à l'université de Lille et conférencier. Dans cet épisode, il nous plonge dans l'AT Protocol, le protocole ouvert et décentralisé derrière BlueSky. On y…",
-  "tags": [
-   "dev",
-   "podcast"
-  ],
-  "fetched": "2026-12-08T12:05:35.392Z",
-  "image": "https://static.audiomeans.fr/img/episode/e0dd617e-745a-45fe-a8bc-03a966619904.jpg"
- },
- {
-  "id": "3bf45e379b81",
-  "source": "19th",
-  "title": "Mary Peltola will be the first Alaska Native in the U.S. Senate",
-  "url": "https://19thnews.org/2026/11/election-results-alaska-senate/",
-  "date": "2026-11-18T03:18:43.000Z",
-  "summary": "Democrat Mary Peltola flipped an Alaska U.S. Senate seat — and made history. Peltola defeated incumbent Republican Sen. Dan Sullivan and two other candidates (including another man named Dan Sullivan) in Alaska’s ranked-choice general election, Decision Desk HQ projects. Peltola won a 2022 special election to succeed the late Republican Rep. Don Young in the U.S. House, becoming the first Alaska…",
-  "tags": [
-   "monde"
-  ],
-  "fetched": "2026-12-08T12:05:35.392Z",
-  "image": "https://19thnews.org/wp-content/uploads/2026/11/Alaska_Peltola.jpg"
  }
 ]
