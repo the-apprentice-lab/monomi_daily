@@ -1,0 +1,158 @@
+{
+  "date": "2026-12-18",
+  "intro": "Claude Code passe en 2.1.352, GitHub détaille comment Copilot Fusion choisit ses modèles, et Vercel ajoute un niveau de rétention zéro audité à AI Gateway.",
+  "themes": [
+    "Outils",
+    "Agents",
+    "Voix",
+    "Infra",
+    "Front",
+    "French Tech"
+  ],
+  "sections": [
+    {
+      "title": "Claude Code 2.1.352 : revue de branches empilées et règles par paramètre MCP",
+      "theme": "Outils",
+      "text": "La version 2.1.352 de Claude Code ajoute l'option --stack à /code-review. Elle revoit une branche et celles sur lesquelles elle est empilée en une seule exécution, avec les constats regroupés par branche. Avec --comment, chaque constat est publié sur la pull request de sa branche.\n\nLes fichiers de configuration acceptent maintenant des règles deny et ask portées sur un paramètre d'un outil MCP, par exemple mcp__github__create_pull_request(repo:acme*). Un nouveau réglage géré, pluginRedirects, permet aux organisations de rediriger un plugin vers une copie validée dans leur marketplace.\n\nUn point de vigilance pour les proxys : pour les sessions Pro, Max et Ultra, certaines requêtes passent par des chemins sous /v1/messages/. Les règles de proxy doivent couvrir ce préfixe, et à partir du 5 janvier 2027 cela concerne tous les abonnements payants derrière un proxy ou une CA personnalisée.",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.352",
+      "points": [
+        "/code-review --stack pour les branches",
+        "Règles deny/ask par paramètre MCP",
+        "Proxy : préfixe /v1/messages"
+      ],
+      "say": "Claude Code 2.1.352 peut revoir une pile de branches en une fois et accepte des règles deny et ask par paramètre MCP. Si vous passez par un proxy, vérifiez le préfixe /v1/messages avant le 5 janvier.",
+      "schema": {
+        "title": "Revue d'une pile de branches",
+        "mermaid": "flowchart TD\n  A[Branche B empilée sur A] --> B[/code-review --stack/]\n  B --> C[Revue de A et B en une exécution]\n  C --> D[Constats groupés par branche]\n  D --> E{Option --comment ?}\n  E -->|Oui| F[Constat publié sur la PR de sa branche]\n  E -->|Non| G[Rapport dans le terminal]"
+      }
+    },
+    {
+      "title": "Comment GitHub Copilot Fusion choisit le modèle qui répond",
+      "theme": "Agents",
+      "text": "GitHub a détaillé le fonctionnement de Copilot Fusion lors de sa journée Copilot du 15 décembre. Pour chaque requête, Fusion évalue ce qu'il faut : raisonnement, génération de code, débogage ou usage d'outils. Il retient l'approche la plus efficace qui atteint le seuil de qualité lié au niveau d'effort choisi, après avoir vérifié la disponibilité de chaque modèle.\n\nTrois schémas existent. Dans le cas le plus courant, un seul modèle répond. En cascade, un modèle efficace rédige une ébauche et un modèle juge l'accepte ou la transmet à un modèle plus puissant. En critique, un modèle rédige, plusieurs autres relisent en parallèle, puis le premier révise.\n\nFusion ne choisit que parmi les modèles inclus dans le forfait et autorisés par l'organisation. Pour voir quels modèles ont traité une réponse, on survole le niveau d'effort affiché sous elle.",
+      "url": "https://blog.github.com/ai-and-ml/how-github-copilot-fusion-picks-a-model-and-other-questions-from-github-copilot-day/",
+      "points": [
+        "Choix selon tâche et effort",
+        "Single, cascade ou critique",
+        "Seulement les modèles du forfait"
+      ],
+      "say": "Copilot Fusion choisit un modèle ou une combinaison selon la tâche et le niveau d'effort. Il peut répondre seul, en cascade ou avec une relecture par plusieurs modèles.",
+      "schema": {
+        "title": "Les trois schémas d'exécution de Fusion",
+        "mermaid": "flowchart TD\n  A[Requête et niveau d'effort] --> B[Analyse de la tâche]\n  B --> C{Schéma retenu}\n  C -->|Single| D[Un modèle répond]\n  C -->|Cascade| E[Ébauche par un modèle efficace]\n  E --> F[Un juge accepte ou transmet]\n  C -->|Critique| G[Rédaction puis relecture parallèle]"
+      }
+    },
+    {
+      "title": "Voix en temps réel : Thinking Machines et Meta ouvrent leurs modèles",
+      "theme": "Voix",
+      "text": "Thinking Machines Lab, l'entreprise de Mira Murati, lance en préversion limitée Inkling Interaction, un modèle temps réel pour la voix, la vidéo et le partage d'écran. Il écoute et parle en même temps, et décide quand intervenir. Il compte environ 410 milliards de paramètres.\n\nSelon les tests de l'entreprise, il devance de peu Gemini 4 Live sur un indice parole-à-parole, 86,9 contre 86,6, mais commence à parler plus lentement, environ 0,55 seconde contre 0,41. La démo web gratuite est réservée aux États-Unis, limitée à six minutes par essai et 15 essais par jour. Les développeurs passent par une liste d'attente.\n\nDe son côté, Meta rend disponible aux développeurs Muse Realtime Voice, le modèle de parole à parole derrière son agent Muse. Le résumé de The New Stack ne donne pas plus de détails.",
+      "url": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
+      "points": [
+        "Inkling Interaction en préversion",
+        "86,9 contre 86,6 pour Gemini 4 Live",
+        "Muse Realtime Voice ouvert aux devs"
+      ],
+      "say": "Thinking Machines lance son modèle vocal temps réel en préversion limitée. Meta ouvre de son côté le modèle vocal de son agent Muse aux développeurs."
+    },
+    {
+      "title": "Vercel ajoute un niveau de rétention zéro audité à AI Gateway",
+      "theme": "Infra",
+      "text": "AI Gateway propose un nouveau niveau, Audited ZDR. Il route et bascule les requêtes uniquement vers des fournisseurs dont la rétention zéro de données a été vérifiée par un audit indépendant publié.\n\nDeux modes existent, à activer dans la section Restrictions des paramètres. Le mode standard inclut les fournisseurs audités, plus certains fournisseurs cloud et développeurs de modèles qui proposent une offre ZDR. Le mode strict ne garde que ceux qui ont un audit indépendant publié.\n\nBaseten et Modal sont les premiers fournisseurs audités, avec un audit répété chaque trimestre. Vercel ajoute des audits canari entre deux audits pour détecter un accès au contenu des prompts hors inférence.",
+      "url": "https://vercel.com/changelog/audited-zdr-is-now-live-on-ai-gateway",
+      "points": [
+        "Audit indépendant publié",
+        "Mode standard ou strict",
+        "Baseten et Modal en premier"
+      ],
+      "say": "Vercel ajoute à AI Gateway un niveau où seuls les fournisseurs audités sur la rétention zéro reçoivent vos requêtes. Baseten et Modal sont les premiers."
+    },
+    {
+      "title": "La dette d'accessibilité du vibe coding",
+      "theme": "Front",
+      "text": "Smashing Magazine soutient que le code d'interface généré par IA crée une dette d'accessibilité. Les modèles reproduisent les pratiques de dépôts publics et de tutoriels qui ont souvent traité l'accessibilité comme secondaire.\n\nL'exemple type est une div avec onclick : elle ressemble à un bouton mais n'accepte ni le focus clavier, ni Entrée ou Espace, et les lecteurs d'écran ne la reconnaissent pas comme un bouton. Un élément button natif règle ces points. L'article cite aussi les placeholders à la place des libellés, les modales qui piègent le focus et l'ARIA mal utilisé.\n\nLes pistes : écrire les exigences d'accessibilité dans les prompts et les règles du projet, puis contrôler avec eslint-plugin-jsx-a11y, des analyses automatiques, des tests au clavier et au lecteur d'écran. Les outils automatiques détecteraient au mieux 40 % des problèmes, selon certaines recherches citées.",
+      "url": "https://smashingmagazine.com/2026/12/accessibility-debt-vibe-coding/",
+      "points": [
+        "div onclick n'est pas un bouton",
+        "Exigences dans les prompts",
+        "Les outils couvrent 40 % au mieux"
+      ],
+      "say": "Smashing Magazine alerte sur l'accessibilité du code généré par IA. Les règles doivent être dans les prompts, puis vérifiées au clavier et au lecteur d'écran."
+    },
+    {
+      "title": "Capital-risque : des fonds français déploient des agents IA pour trier les dossiers",
+      "theme": "French Tech",
+      "text": "Selon un rapport d'Affinity auprès de 275 professionnels du capital-investissement, la part de ceux qui utilisent l'IA dans leurs décisions d'investissement est passée de 13 % à 28 % en un an.\n\nSopra Steria Ventures a construit 19 agents, du sourcing au suivi des participations. Le fonds annonce qu'un mémo passe de 30-50 heures à 2-3 heures. Ses agents de tri tolèrent 25 à 30 % d'erreurs, et un humain tranche en cas de doute. Elaia examine environ 5 000 opportunités par an pour une quinzaine d'investissements, et son premier filtre repose sur des règles simples plutôt que sur l'IA générative.\n\nAlexis Frentz, d'Elaia, craint qu'une IA raisonnant sur la médiane écarte les dossiers exceptionnels. Par ailleurs, la structure de lobbying Startups for Europe, née de la fusion d'Allied for Startups et d'European Startup Network, a été lancée pour peser à Bruxelles.",
+      "url": "https://www.maddyness.com/2026/12/17/capital-risque-ia-fonds-sopra-steria-ventures-elaia/",
+      "points": [
+        "Adoption de l'IA : 13 % à 28 %",
+        "19 agents chez Sopra Steria Ventures",
+        "Elaia : filtre à règles simples"
+      ],
+      "say": "Des fonds français utilisent des agents IA pour trier les dossiers, avec un humain pour les cas douteux. Une nouvelle structure, Startups for Europe, veut peser à Bruxelles."
+    },
+    {
+      "title": "OpenCode quitte Electron pour Rust, et un essaim Claude et Gemini fait mieux que chaque modèle seul",
+      "theme": "Agents",
+      "text": "OpenCode 2.6.0, sorti jeudi, remplace Electron par une application de bureau native en Rust. L'équipe annonce jusqu'à 100 fois plus de rapidité, ce sont ses chiffres, et une mémoire de 40 Mo côté CPU et 90 Mo côté GPU dans le gestionnaire de tâches de Windows.\n\nLetta a publié mercredi une étude où un essaim d'agents combinant Claude Opus 5.5 et Gemini 4 Carbon fonctionne mieux que chaque modèle seul, selon le titre de The New Stack. Le résumé du flux ne donne ni la méthode ni les chiffres.",
+      "url": "https://thenewstack.io/opencode-rust-desktop-rewrite/",
+      "points": [
+        "OpenCode 2.6.0 en Rust",
+        "Gain annoncé : jusqu'à 100 fois",
+        "Letta : essaim multi-modèles"
+      ],
+      "say": "OpenCode passe d'Electron à Rust et annonce de gros gains de vitesse. Letta publie une étude sur un essaim d'agents mêlant Claude et Gemini."
+    }
+  ],
+  "items": [
+    {
+      "title": "v2.1.352",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.352",
+      "why": "La revue de branches empilées et les règles par paramètre MCP changent votre usage de Claude Code ; vérifiez aussi vos règles de proxy."
+    },
+    {
+      "title": "How GitHub Copilot Fusion picks a model, and other questions from GitHub Copilot Day",
+      "url": "https://blog.github.com/ai-and-ml/how-github-copilot-fusion-picks-a-model-and-other-questions-from-github-copilot-day/",
+      "why": "Explique quand une cascade ou une relecture croisée de modèles remplace un modèle unique."
+    },
+    {
+      "title": "Thinking Machines launches its real-time AI model in limited preview",
+      "url": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
+      "why": "Un modèle voix et vidéo temps réel, accessible aux développeurs seulement via liste d'attente."
+    },
+    {
+      "title": "Meta makes the voice model that powers Muse available to developers",
+      "url": "https://thenewstack.io/meta-muse-realtime-voice/",
+      "why": "Une option de plus pour une interface vocale, à tester une fois les détails publiés."
+    },
+    {
+      "title": "Audited ZDR is now live on AI Gateway",
+      "url": "https://vercel.com/changelog/audited-zdr-is-now-live-on-ai-gateway",
+      "why": "Utile si vos prompts contiennent des données sensibles et que vous passez par AI Gateway."
+    },
+    {
+      "title": "The Accessibility Debt Of Vibe Coding",
+      "url": "https://smashingmagazine.com/2026/12/accessibility-debt-vibe-coding/",
+      "why": "Donne une liste de contrôles à ajouter aux règles de vos projets générés par IA."
+    },
+    {
+      "title": "Capital-risque : l'IA fait le tri, l'humain garde le pari",
+      "url": "https://www.maddyness.com/2026/12/17/capital-risque-ia-fonds-sopra-steria-ventures-elaia/",
+      "why": "Montre des usages concrets d'agents IA dans un métier non technique, avec leurs taux d'erreur."
+    },
+    {
+      "title": "Avec «Startups for Europe», la tech européenne veut unifier ses forces pour peser dans les débats à Bruxelles",
+      "url": "https://www.maddyness.com/2026/12/17/avec-startups-for-europe-la-tech-europeenne-veut-unifier-ses-forces-pour-peser-dans-les-debats-a-bruxelles/",
+      "why": "Une nouvelle voix de l'écosystème startup européen auprès de l'Union européenne."
+    },
+    {
+      "title": "OpenCode ditches Electron for Rust and claims its desktop app is up to 100x faster",
+      "url": "https://thenewstack.io/opencode-rust-desktop-rewrite/",
+      "why": "Un exemple de sortie d'Electron pour un outil de développement, avec des chiffres à vérifier."
+    },
+    {
+      "title": "Claude and Gemini worked better together, Letta's agent swarm shows why",
+      "url": "https://thenewstack.io/letta-multi-model-swarm/",
+      "why": "Piste à suivre si vous orchestrez plusieurs modèles dans un même agent."
+    }
+  ]
+}

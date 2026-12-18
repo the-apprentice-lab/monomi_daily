@@ -1,5 +1,173 @@
 [
  {
+  "id": "8e5fc75cd1c2",
+  "source": "devto-ai",
+  "title": "How to Get the Full Claude Connectors List as JSON with Python",
+  "url": "https://dev.to/tablewiseapps/how-to-get-the-full-claude-connectors-list-as-json-with-python-338f",
+  "date": "2026-12-18T02:09:00.000Z",
+  "summary": "Anthropic's marketplace for Claude lists more than 2,000 integrations: connectors, which are MCP servers, and plugins. To track what gets added, research the MCP ecosystem or see where your own tool would fit, you need that list as data, and the site shows a grid of cards. I build and maintain scrapers, including one for this marketplace on Apify (it comes up near the end, with a disclosure)…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Ffubst3dt25st5lnidptn.png",
+  "fetched": "2026-12-18T02:10:54.862Z"
+ },
+ {
+  "id": "ab3053532c51",
+  "source": "devto-ai",
+  "title": "The best of waterfall and agile: two ways we build with AI agents",
+  "url": "https://dev.to/masahirokurokawa/the-best-of-waterfall-and-agile-two-ways-we-build-with-ai-agents-42ad",
+  "date": "2026-12-18T02:08:17.000Z",
+  "summary": "For the last five weeks, AI agents have been building a screen-design tool in one repository under two different processes. One process starts with requirements and a complete design before any code is written. The other puts a simple screen in front of the human owner, collects fixes, and repeats. The first looks a lot like waterfall. The second looks a lot like agile. What they share is the…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fishglijuvtdqaepn2uue.png",
+  "fetched": "2026-12-18T02:10:54.862Z"
+ },
+ {
+  "id": "6d1d412c6177",
+  "source": "devto-ai",
+  "title": "Mapping US ZIP Codes to USDA Planting Zones and Realistic Yard Budgets",
+  "url": "https://dev.to/fenglq02/mapping-us-zip-codes-to-usda-planting-zones-and-realistic-yard-budgets-4l09",
+  "date": "2026-12-18T02:07:53.000Z",
+  "summary": "Most homeowners who want to refresh a front yard or backyard hit the same two walls before buying a single plant: they cannot picture what different styles will look like on their actual lot, and they have no idea what plants survive their local winter lows. When we built YardFern , an AI landscape design from a yard photo studio, our goal was to connect visual concept previews with practical…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Ftuqr0ckvty6rcwovqn3a.png",
+  "fetched": "2026-12-18T02:10:54.862Z"
+ },
+ {
+  "id": "c71221dc7cd4",
+  "source": "devto-ai",
+  "title": "Muse in Israel: new-user redeem checklist (checked 18 Dec 2026)",
+  "url": "https://dev.to/muse_share_li/muse-in-israel-new-user-redeem-checklist-checked-18-dec-2026-1h0i",
+  "date": "2026-12-18T02:07:27.000Z",
+  "summary": "7Y1M4P Disclosure: this is my own Muse invite code. I am sharing it here with a checklist for new users in Israel, where Muse has just opened, because most redeem problems come from timing and menu location — not from the code itself. Save the code before you join Copy 7Y1M4P first and keep it somewhere safe before creating your account. Opening an invite link does not redeem a code by itself…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F88jrhosyhcqnr1y6uc3b.png",
+  "fetched": "2026-12-18T02:10:54.862Z"
+ },
+ {
+  "id": "ddc7e05ece87",
+  "source": "devto-ai",
+  "title": "Best Social Media MCP Servers in 2026: Post From Claude, ChatGPT and Cursor",
+  "url": "https://dev.to/autoposterai/best-social-media-mcp-servers-in-2026-post-from-claude-chatgpt-and-cursor-42ij",
+  "date": "2026-12-18T02:07:09.000Z",
+  "summary": "An MCP server is what lets Claude, ChatGPT or Cursor actually post for you, instead of just writing the caption. You connect it once, and the agent can see your accounts, draft posts, attach media and put them on your calendar. We compared the hosted social media MCP servers that come up most often, using each vendor's own pages on December 12, 2026. Prices change, so check before you buy. We…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F9nacg3hzyjlg7r3mj9p7.png",
+  "fetched": "2026-12-18T02:10:54.862Z"
+ },
+ {
+  "id": "c2e83b1ea9ee",
+  "source": "devto-ai",
+  "title": "Marketing Attribution: Which Posts, Ads and Emails Made Sales",
+  "url": "https://dev.to/hermoso/marketing-attribution-which-posts-ads-and-emails-made-sales-m21",
+  "date": "2026-12-18T02:06:03.000Z",
+  "summary": "\"Which of our posts actually sold anything?\" is the question every small team gets asked and almost nobody can answer. The ad platforms each claim the sale. Google Analytics tells a third story. Starting today Hermoso answers it from the one source that cannot be argued with: your own payments . How it works Hermoso reads your Shopify orders and your Stripe payments, whichever you have connected…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fhermoso.ai%2Fassets%2Fblog%2Fwave3%2Fmarketing-attribution-posts-ads-emails-sales.jpg",
+  "fetched": "2026-12-18T02:10:54.862Z"
+ },
+ {
+  "id": "cb57020ad5e5",
+  "source": "devto-ai",
+  "title": "GLM-5.4 API Slow Response and Truncation Fix: How to Set reasoning_effort, max_tokens and Timeout",
+  "url": "https://dev.to/buluo/glm-54-api-slow-response-and-truncation-fix-how-to-set-reasoningeffort-maxtokens-and-timeout-549d",
+  "date": "2026-12-18T02:05:40.000Z",
+  "summary": "I sent GLM-5.4 an 8-hop table lookup at reasoning_effort low. It used 73 thinking tokens, produced fewer than 110 output tokens, and took 62.7 seconds . A harder 16-hop lookup at the same level finished in 3.57 seconds . That gap is the thread running through this post. GLM-5.4 is marketed on a jump from 32 to 42 on the Artificial Analysis Intelligence Index, measured at its highest reasoning…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto%2Cformat=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fwre1qusoa2g7z24ak7k7.png",
+  "fetched": "2026-12-18T02:10:54.862Z"
+ },
+ {
+  "id": "95bb54dd39a1",
+  "source": "devto-ai",
+  "title": "Perplexity Open-Sources Hydra 1 Flash, a 321B Research Model Built for Agent Teams",
+  "url": "https://dev.to/keng_qi_c56f8950968a7de78/perplexity-open-sources-hydra-1-flash-a-321b-research-model-built-for-agent-teams-4jk5",
+  "date": "2026-12-18T02:05:24.000Z",
+  "summary": "Perplexity released Hydra 1 Flash on December 16, 2026, an open-weight 321-billion-parameter model built for web research. The weights are on Hugging Face under the MIT license, and the release includes a Rust harness for running one agent or a team of peers that split the work. The release is worth a look for developers building research and verification pipelines: the weights, a command-line…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F44sruxxmpbs2x7lvm0p4.png",
+  "fetched": "2026-12-18T02:10:54.862Z"
+ },
+ {
+  "id": "9258ff124466",
+  "source": "devto-ai",
+  "title": "0 reviews, so here is exactly what our free AI-shopping checker does and does not prove",
+  "url": "https://dev.to/waveletbobo/0-reviews-so-here-is-exactly-what-our-free-ai-shopping-checker-does-and-does-not-prove-4l02",
+  "date": "2026-12-18T02:04:54.000Z",
+  "summary": "We built this checker ourselves. It currently has 0 reviews and 0 paying customers we can point to. So instead of asking you to trust it, here is the exact boundary of what it proves. What it does prove Crawler access, per agent. Whether named AI crawlers — GPTBot, ClaudeBot, PerplexityBot, and Google-Extended — are allowed or blocked in robots.txt, reported per agent rather than as one blanket…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fb0zq8wtmjry406sb2io8.png",
+  "fetched": "2026-12-18T02:10:54.862Z"
+ },
+ {
+  "id": "7f5301903be8",
+  "source": "devto-ai",
+  "title": "AI CLI 与云端智能体代理排错实战：HTTP 端口边界、两层自检与 Muse / Grok Bot 分流补全",
+  "url": "https://dev.to/dengyue_vpn/ai-cli-yu-yun-duan-zhi-neng-ti-dai-li-pai-cuo-shi-zhan-http-duan-kou-bian-jie-liang-ceng-zi-jian-yu-muse-grok-bot-fen-liu-bu-quan-2080",
+  "date": "2026-12-18T02:04:54.000Z",
+  "summary": "排查 AI 命令行工具与云端智能体连不上，重点是核对 HTTP 代理协议边界、用两层命令拆清端口与环境变量状态，再补齐新增智能体域名分流。 日常开发同时使用浏览器 AI 网页、终端编程 CLI（如 Claude Code、Codex CLI、Gemini CLI）以及新一代云端智能体（Meta Muse、xAI Grok Bot）时，常见困境是浏览器正常对话、终端却报超时或地区异常。若需要按操作系统快速生成终端环境变量与自检命令，可使用浏览器本地运行、免登录的在线 AI 终端代理配置生成器 （该网页工具在线免费使用，页面源码未开源）。本文从工程排错角度，拆解三类常见配置失配情况：协议不兼容、自检假通过与新智能体域名漏分流。 一、终端 CLI 常见卡点：以 Claude Code 为例看 HTTP 与 SOCKS 协议边界…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fjdh2imrklsboifl9ppns.png",
+  "fetched": "2026-12-18T02:10:54.862Z"
+ },
+ {
+  "id": "4cdad0392c27",
+  "source": "devto-ai",
+  "title": "Claude Code Memory Deep Dive (7): Managed CLAUDE.md Is Not a Security Control",
+  "url": "https://dev.to/_94be737e156beb4d74df2/claude-code-memory-deep-dive-7-managed-claudemd-is-not-a-security-control-4llo",
+  "date": "2026-12-18T02:04:20.000Z",
+  "summary": "Editor's note: This is an AI-assisted English adaptation. The deployment guidance follows the current Claude Code documentation. Source-code observations are identified separately and describe the historical snapshot reviewed for this series. An engineering organization wants every change to main to go through review and lint. A repository CLAUDE.md can tell Claude to run the checks and open a…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Ftn36i4sv197t9nj09dwm.png",
+  "fetched": "2026-12-18T02:10:54.862Z"
+ },
+ {
+  "id": "ff8df5b78748",
+  "source": "devto-ai",
+  "title": "How to Write the 25 Questions That Actually Test Your Chatbot",
+  "url": "https://dev.to/columbus0370/how-to-write-the-25-questions-that-actually-test-your-chatbot-15n3",
+  "date": "2026-12-18T02:04:19.000Z",
+  "summary": "Disclosure: This post contains affiliate links. If you sign up for a tool through a link below, I may earn a commission at no extra cost to you. A chatbot test is only as honest as its questions. Ask twenty-five polite questions copied from your own FAQ page and almost any bot looks competent. Ask the questions customers actually send at 11 p.m. — half-typed, missing context, mixing two topics at…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fh7c4ah2xvy56r67eaq26.png",
+  "fetched": "2026-12-18T02:10:54.862Z"
+ },
+ {
   "id": "1fd9096066a5",
   "source": "techcrunch",
   "title": "Thinking Machines launches its real-time AI model in limited preview, about seven months after first showing it",
@@ -765,7 +933,7 @@
   "title": "Keycloak authentication bypass/account takeover vulnerability",
   "url": "https://nvd.nist.gov/vuln/detail/cve-2026-127227",
   "date": "2026-12-17T20:44:55.000Z",
-  "summary": "https://cert.europa.eu/publications/security-advisories/2026... Comments URL: https://news.ycombinator.com/item?id=50942394 Points: 271 # Comments: 64",
+  "summary": "https://cert.europa.eu/publications/security-advisories/2026... Comments URL: https://news.ycombinator.com/item?id=50942394 Points: 278 # Comments: 67",
   "tags": [
    "dev",
    "ia"
@@ -1006,7 +1174,7 @@
   "title": "Mistral 5 Nano and Flash",
   "url": "https://mistral.ai/news/mistral-5/",
   "date": "2026-12-17T18:33:57.000Z",
-  "summary": "Article URL: https://mistral.ai/news/mistral-5/ Comments URL: https://news.ycombinator.com/item?id=50940325 Points: 944 # Comments: 257",
+  "summary": "Article URL: https://mistral.ai/news/mistral-5/ Comments URL: https://news.ycombinator.com/item?id=50940325 Points: 972 # Comments: 265",
   "tags": [
    "dev",
    "ia"
@@ -1166,7 +1334,7 @@
   "title": "1Password autofill leaked name, email and partial card numbers",
   "url": "https://www.terra.security/blog/1leak-1password-autofill-leak",
   "date": "2026-12-17T17:43:42.000Z",
-  "summary": "Article URL: https://www.terra.security/blog/1leak-1password-autofill-leak Comments URL: https://news.ycombinator.com/item?id=50939439 Points: 321 # Comments: 155",
+  "summary": "Article URL: https://www.terra.security/blog/1leak-1password-autofill-leak Comments URL: https://news.ycombinator.com/item?id=50939439 Points: 331 # Comments: 155",
   "tags": [
    "dev",
    "ia"
@@ -1273,7 +1441,7 @@
   "title": "Go 1.28 Release Candidate is released",
   "url": "https://go.dev/doc/go1.28",
   "date": "2026-12-17T17:08:18.000Z",
-  "summary": "Article URL: https://go.dev/doc/go1.28 Comments URL: https://news.ycombinator.com/item?id=50938897 Points: 167 # Comments: 70",
+  "summary": "Article URL: https://go.dev/doc/go1.28 Comments URL: https://news.ycombinator.com/item?id=50938897 Points: 170 # Comments: 70",
   "tags": [
    "dev",
    "ia"
@@ -1734,7 +1902,7 @@
   "title": "Goodbye Electron: Native desktop and web on Rune",
   "url": "https://opencode.ai/changelog/v2.6.0",
   "date": "2026-12-17T15:01:06.000Z",
-  "summary": "Article URL: https://opencode.ai/changelog/v2.6.0 Comments URL: https://news.ycombinator.com/item?id=50936753 Points: 804 # Comments: 467",
+  "summary": "Article URL: https://opencode.ai/changelog/v2.6.0 Comments URL: https://news.ycombinator.com/item?id=50936753 Points: 812 # Comments: 472",
   "tags": [
    "dev",
    "ia"
@@ -1891,7 +2059,7 @@
   "title": "Bill C-22's passage is a generational mistake",
   "url": "https://openmedia.org/press/item/bill-c-22s-passage-is-a-generational-mistake",
   "date": "2026-12-17T14:24:52.000Z",
-  "summary": "See also https://www.michaelgeist.ca/2026/12/lawful-access-vs-cyber-s... Related ongoing threads: Tell HN: Canada just passed privacy-destroying Bill C-22, companies are leaving - https://news.ycombinator.com/item?id=50927980 Windscribe Is Leaving Canada - https://news.ycombinator.com/item?id=50926931 Comments URL: https://news.ycombinator.com/item?id=50936183 Points: 1258 # Comments: 353",
+  "summary": "See also https://www.michaelgeist.ca/2026/12/lawful-access-vs-cyber-s... Related ongoing threads: Tell HN: Canada just passed privacy-destroying Bill C-22, companies are leaving - https://news.ycombinator.com/item?id=50927980 Windscribe Is Leaving Canada - https://news.ycombinator.com/item?id=50926931 Comments URL: https://news.ycombinator.com/item?id=50936183 Points: 1278 # Comments: 357",
   "tags": [
    "dev",
    "ia"
@@ -1919,7 +2087,7 @@
   "title": "CVE-2026-128988: PHP shell escaping bypass legacy charsets – command injection",
   "url": "https://github.com/php/php-src/security/advisories/GHSA-8w5p-3fr7-83xp",
   "date": "2026-12-17T14:22:02.000Z",
-  "summary": "Article URL: https://github.com/php/php-src/security/advisories/GHSA-8w5p-3fr7-83xp Comments URL: https://news.ycombinator.com/item?id=50936130 Points: 225 # Comments: 89",
+  "summary": "Article URL: https://github.com/php/php-src/security/advisories/GHSA-8w5p-3fr7-83xp Comments URL: https://news.ycombinator.com/item?id=50936130 Points: 226 # Comments: 90",
   "tags": [
    "dev",
    "ia"
@@ -1974,7 +2142,7 @@
   "title": "BX3D Engine for NES",
   "url": "https://www.bxfoundry.com/bx3d/",
   "date": "2026-12-17T14:05:39.000Z",
-  "summary": "https://x.com/benjedwards/status/2133306912720486587 Comments URL: https://news.ycombinator.com/item?id=50935913 Points: 101 # Comments: 15",
+  "summary": "https://x.com/benjedwards/status/2133306912720486587 Comments URL: https://news.ycombinator.com/item?id=50935913 Points: 108 # Comments: 15",
   "tags": [
    "dev",
    "ia"
@@ -2191,7 +2359,7 @@
   "title": "UK House of Lords to be scrapped in Burnham's 10-year plan",
   "url": "https://www.bbc.co.uk/news/live/c6n4e8gd77yrt",
   "date": "2026-12-17T12:12:01.000Z",
-  "summary": "Article URL: https://www.bbc.co.uk/news/live/c6n4e8gd77yrt Comments URL: https://news.ycombinator.com/item?id=50934614 Points: 270 # Comments: 279",
+  "summary": "Article URL: https://www.bbc.co.uk/news/live/c6n4e8gd77yrt Comments URL: https://news.ycombinator.com/item?id=50934614 Points: 275 # Comments: 288",
   "tags": [
    "dev",
    "ia"
@@ -2841,7 +3009,7 @@
   "title": "Reflections on xkcd's “Internet Friends”",
   "url": "https://www.standingpad.org/posts/2026/12/reflections-on-xkcd-s-internet-friends/",
   "date": "2026-12-17T05:55:27.000Z",
-  "summary": "Related: Internet Friends - https://news.ycombinator.com/item?id=50924121 Comments URL: https://news.ycombinator.com/item?id=50931374 Points: 428 # Comments: 302",
+  "summary": "Related: Internet Friends - https://news.ycombinator.com/item?id=50924121 Comments URL: https://news.ycombinator.com/item?id=50931374 Points: 435 # Comments: 309",
   "tags": [
    "dev",
    "ia"
@@ -2920,7 +3088,7 @@
   "title": "Unshredding the Epstein Files",
   "url": "https://thijs.net/posts/epstein-files-unshredded",
   "date": "2026-12-17T04:44:07.000Z",
-  "summary": "https://jmail.world/jshred Comments URL: https://news.ycombinator.com/item?id=50930817 Points: 417 # Comments: 145",
+  "summary": "https://jmail.world/jshred Comments URL: https://news.ycombinator.com/item?id=50930817 Points: 432 # Comments: 151",
   "tags": [
    "dev",
    "ia"
@@ -3419,7 +3587,7 @@
   "title": "Google Search now forcing login after 30 results",
   "url": "https://www.seroundtable.com/google-search-login-30-results-42783.html",
   "date": "2026-12-17T00:17:40.000Z",
-  "summary": "Article URL: https://www.seroundtable.com/google-search-login-30-results-42783.html Comments URL: https://news.ycombinator.com/item?id=50928360 Points: 364 # Comments: 213",
+  "summary": "Article URL: https://www.seroundtable.com/google-search-login-30-results-42783.html Comments URL: https://news.ycombinator.com/item?id=50928360 Points: 371 # Comments: 217",
   "tags": [
    "dev",
    "ia"
@@ -3534,6 +3702,19 @@
   ],
   "image": "",
   "fetched": "2026-12-17T02:10:56.494Z"
+ },
+ {
+  "id": "318c827e9741",
+  "source": "hn",
+  "title": "Superconductivity in high-pressure hydrides confirmed near the ice point",
+  "url": "https://www.mpic.de/6132695/superconductivity-in-high-pressure-hydrides",
+  "date": "2026-12-16T23:36:45.000Z",
+  "summary": "https://www.scientificamerican.com/article/scientists-just-s... https://www.nature.com/articles/s41586-026-11367-w Comments URL: https://news.ycombinator.com/item?id=50927911 Points: 101 # Comments: 91",
+  "tags": [
+   "dev",
+   "ia"
+  ],
+  "fetched": "2026-12-18T02:10:54.862Z"
  },
  {
   "id": "ae943c8f3d36",
@@ -4005,7 +4186,7 @@
   "title": "Evolving a Coding Font for Astigmatism",
   "url": "https://healeycodes.com/evolving-a-coding-font-for-astigmatism",
   "date": "2026-12-16T21:03:11.000Z",
-  "summary": "Article URL: https://healeycodes.com/evolving-a-coding-font-for-astigmatism Comments URL: https://news.ycombinator.com/item?id=50926093 Points: 175 # Comments: 51",
+  "summary": "Article URL: https://healeycodes.com/evolving-a-coding-font-for-astigmatism Comments URL: https://news.ycombinator.com/item?id=50926093 Points: 177 # Comments: 51",
   "tags": [
    "dev",
    "ia"
