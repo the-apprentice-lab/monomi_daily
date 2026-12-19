@@ -1,5 +1,524 @@
 [
  {
+  "id": "a5b3bc57988a",
+  "source": "devto-ai",
+  "title": "The fix that made it worse: building an on-call agent that learns in hindsight",
+  "url": "https://dev.to/amaancoderx/the-fix-that-made-it-worse-building-an-on-call-agent-that-learns-in-hindsight-4jb7",
+  "date": "2026-12-19T18:27:08.000Z",
+  "summary": "At 02:20 UTC the payments API starts returning 503s. Thirty one percent of card charges fail. The log line says remaining connection slots are reserved for non-replication superuser connections . Ask any large language model what to do and you will get a reasonable list: restart the pods, scale out, check the database. Every item on that list is something a real team at a real company once tried…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Finy15j9jdzjgvjibkxxr.png",
+  "fetched": "2026-12-19T18:38:46.987Z"
+ },
+ {
+  "id": "11bcca45a7b8",
+  "source": "devto-ai",
+  "title": "Building SkripsiKu: An Android Academic Writing Assistant Following Indonesian EYD V Standards",
+  "url": "https://dev.to/subhandeomukti/building-skripsiku-an-android-academic-writing-assistant-following-indonesian-eyd-v-standards-539c",
+  "date": "2026-12-19T18:26:19.000Z",
+  "summary": "Writing academic papers—ranging from coursework essays and journal articles to undergraduate theses—often takes up a massive amount of a student's time. Beyond conducting research, students frequently struggle with formatting document structures and adhering to strict formal grammar standards. To solve this problem, I, Subhan Deo Mukti, built SkripsiKu, an Android application designed to help…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fw67li2nna7a8i9tr8bhh.png",
+  "fetched": "2026-12-19T18:38:46.987Z"
+ },
+ {
+  "id": "6f2a910c7561",
+  "source": "devto-ai",
+  "title": "I tried to gaslight my security AI with a sneaky fake backup. Hindsight didn't buy it for a second.",
+  "url": "https://dev.to/charan11052/i-tried-to-gaslight-my-security-ai-with-a-sneaky-fake-backup-hindsight-didnt-buy-it-for-a-second-2g3h",
+  "date": "2026-12-19T18:26:13.000Z",
+  "summary": "Last week, while building ThreatMind Health, I came across an interesting question. What happens when an AI remembers a perfectly normal hospital workflow, and a new event looks almost exactly like it? Imagine a routine radiology backup at 2 AM. An analyst reviews it and marks it as a false positive. Now imagine a similar event appearing fifteen minutes later, with an important difference. Should…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto%2Cformat=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F5ju1icgbfbkxdjp8nas8.jpeg",
+  "fetched": "2026-12-19T18:38:46.987Z"
+ },
+ {
+  "id": "65c983b9da6c",
+  "source": "devto-ai",
+  "title": "I built RecallDesk:A support agent that actually remembers",
+  "url": "https://dev.to/swapna_banoth/i-built-recalldeska-support-agent-that-actually-remembers-2a0d",
+  "date": "2026-12-19T18:25:23.000Z",
+  "summary": "",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F3jwph7z8f64n472rox2r.png",
+  "fetched": "2026-12-19T18:38:46.987Z"
+ },
+ {
+  "id": "4607dcd2e7d9",
+  "source": "devto-ai",
+  "title": "I gave my agent one job and Hindsight the rest",
+  "url": "https://dev.to/ramireddyruthvika/i-gave-my-agent-one-job-and-hindsight-the-rest-34ad",
+  "date": "2026-12-19T18:24:55.000Z",
+  "summary": "The scam message says: \"CBI case. Do not tell anyone. Send ₹30,000 now.\" My agent puts a red screen over the phone, speaks one pre-recorded line, and alerts the family. The language model never sees that text. It will never see that text. That is not a limitation I am working around — it is the design. I build an assistant for people over sixty who are using a smartphone for the first time…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fm7gc3zq0ndib0c3bv2tx.png",
+  "fetched": "2026-12-19T18:38:46.987Z"
+ },
+ {
+  "id": "bd3f54aea751",
+  "source": "devto-ai",
+  "title": "Designing an Anti-Inflation UBI & Sybil-Resistant Protocol for Humans and AI Agents",
+  "url": "https://dev.to/hkancbn/designing-an-anti-inflation-ubi-sybil-resistant-protocol-for-humans-and-ai-agents-1d17",
+  "date": "2026-12-19T18:23:34.000Z",
+  "summary": "I recently open-sourced Universal Knowledge & Shared Utility Protocol (MIT License), a dependency-free Python core (core.py) built to register real-world knowledge and observations from both humans and autonomous AI agents without rigid categories. Core Architectural Primitives Asymmetric DIDs & AI Agent Ownership: Humans (did:universal:human:...) and AI agents (did:universal:ai:...) generate…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fazjl6202bsos57l585un.png",
+  "fetched": "2026-12-19T18:38:46.987Z"
+ },
+ {
+  "id": "eb21bd0a286d",
+  "source": "devto-ai",
+  "title": "Hindsight is not a database, and I learned it twice",
+  "url": "https://dev.to/ramireddyruthvika/hindsight-is-not-a-database-and-i-learned-it-twice-1610",
+  "date": "2026-12-19T18:23:13.000Z",
+  "summary": "The first time the fade worked end to end, my agent said almost nothing. Three weeks in, a user opened the phone app, tapped the star, tapped her grandson's face, tapped the green camera button, and the only thing the system produced was one short line at the end telling her she had done it alone. On day one the same task took eleven spoken directions and a rescue. That difference is the product…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F5dgsui4gh8yncg1k9o0b.png",
+  "fetched": "2026-12-19T18:38:46.987Z"
+ },
+ {
+  "id": "c33b02b3fce2",
+  "source": "devto-ai",
+  "title": "How to Use Gemini Helium for Beginners (Free Guide)",
+  "url": "https://dev.to/aitoolsteps/how-to-use-gemini-helium-for-beginners-free-guide-1af1",
+  "date": "2026-12-19T18:22:55.000Z",
+  "summary": "Learning how to use Gemini Helium is simple, and you can start free today. Google launched Gemini Helium on 18 December 2026 as its new fast, everyday AI model, replacing Gemini Hydrogen in the Gemini app, Google AI Studio, the Gemini API and Google Antigravity. Free users get it through Auto model selection in the Gemini app or the free tier in Google AI Studio, while Google AI Pro and Ultra…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto%2Cformat=auto/https%3A%2F%2Faitoolsteps.com%2Fwp-content%2Fuploads%2F2026%2F12%2Fhow-to-use-gemini-helium-for-beginners-diagram.png",
+  "fetched": "2026-12-19T18:38:46.987Z"
+ },
+ {
+  "id": "86c06b287849",
+  "source": "devto-ai",
+  "title": "Your AI Agent Says the Change Worked. Make the Router Prove It.",
+  "url": "https://dev.to/thinqtank/your-ai-agent-says-the-change-worked-make-the-router-prove-it-5ca7",
+  "date": "2026-12-19T18:22:21.000Z",
+  "summary": "TL;DR: Sooner or later, an AI agent that changes network config will report \"done, looks good\" about a change that broke something, sometimes the very path it would use to tell you. Don't let the agent decide whether its own change worked. Make every agent change apply with an automatic rollback timer (Junos commit confirmed , Cisco IOS configure terminal revert timer , Linux netplan try ), and…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fwyagrkp08r0cucvf9rx0.png",
+  "fetched": "2026-12-19T18:38:46.987Z"
+ },
+ {
+  "id": "bcadaa8c9e79",
+  "source": "devto-ai",
+  "title": "OpsWise AI",
+  "url": "https://dev.to/cheralaharshini/opswise-ai-6hi",
+  "date": "2026-12-19T18:21:15.000Z",
+  "summary": "OpsWise AI: Building an Industrial Maintenance Agent with Hindsight Memory What Changes When an Industrial AI Agent Remembers Every Verified Failure? A machine reports overheating today. A technician solved a similar failure last month. Why should the AI investigate as if it has never seen that problem before? That is the problem we explored with OpsWise AI. We built an industrial maintenance…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto%2Cformat=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fupvp0xqap5732cvxw9yb.png",
+  "fetched": "2026-12-19T18:38:46.987Z"
+ },
+ {
+  "id": "88de1682dd48",
+  "source": "devto-ai",
+  "title": "Building an AI Citation Agent That Remembers Competitor Moves and Past Regressions",
+  "url": "https://dev.to/malishkavarmaalt/building-an-ai-citation-agent-that-remembers-competitor-moves-and-past-regressions-pae",
+  "date": "2026-12-19T18:21:02.000Z",
+  "summary": "Building an AI Citation Agent That Remembers Competitor Moves and Past Regressions Modern search behavior has shifted from ten blue links to synthesized AI answers. Getting cited inside AI Overviews and answer engines requires a very different strategy than traditional keyword density—and more importantly, it requires institutional memory. When my teammate Malishka and I audited how existing SEO…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fdp5aagyvm2j96dercr46.png",
+  "fetched": "2026-12-19T18:38:46.987Z"
+ },
+ {
+  "id": "ec0e2d25c7f6",
+  "source": "devto-ai",
+  "title": "BLOOM CLOCK",
+  "url": "https://dev.to/gyana_chaithanya_tandra/bloom-clock-4l18",
+  "date": "2026-12-19T18:20:36.000Z",
+  "summary": "BLOOMCLOCK – Technical Project Activity Report Project Overview Project Name: BloomClock Project Type: AI-powered florist management and event-planning system Team Size: 6 Members GitHub: https://github.com/nagasrikarm-arch/bloomclock Objective To develop an intelligent florist workspace that organizes flower inventory, monitors blooming stages, manages event requirements, and uses historical…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fldyrbx2rsvy3k57w7wh3.png",
+  "fetched": "2026-12-19T18:38:46.987Z"
+ },
+ {
+  "id": "4a1f63795db2",
+  "source": "korben",
+  "title": "Livres piratés - Meta rattrapé par son client BitTorrent",
+  "url": "https://korben.info/meta-seeder-annas-archive.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+  "date": "2026-12-19T18:13:40.000Z",
+  "summary": "Les auteurs qui poursuivaient Meta pour avoir entraîné Llama sur des livres piratés sont en train de changer de cible. En effet, on apprend dans une requête déposée le 16 décembre dernier devant le tribunal fédéral de San Francisco que Sarah Silverman, Ta-Nehisi Coates et leurs co-plaignants demandent au juge de déclarer Meta responsable de contrefaçon . Hé ouais, direct, sans passer par un…",
+  "tags": [
+   "dev",
+   "fr"
+  ],
+  "image": "https://korben.info/meta-seeder-annas-archive/meta-seeder-annas-archive-1.jpg",
+  "fetched": "2026-12-19T18:38:46.987Z"
+ },
+ {
+  "id": "f5d6d6ce17a8",
+  "source": "hackaday",
+  "title": "Your First Animatronics",
+  "url": "https://hackaday.com/2026/12/19/your-first-animatronics/",
+  "date": "2026-12-19T18:00:05.000Z",
+  "summary": "People like to anthropomorphize, it’s hard-wired pretty deep down in our brains. There’s not much else to which we can ascribe the uncanny success of [Ben Eagan]’s JeffBot and further talking-head animatronic projects . But if someone stranded you on a desert island with just an Arduino, a speaker, and two servo motors … well, we think it’ll turn out better than talking to a blood-covered…",
+  "tags": [
+   "dev",
+   "infra"
+  ],
+  "image": "https://hackaday.com/wp-content/uploads/2026/12/the-simplest-diy-talking-head-known-to-man-kdmqt96bwl0-webm-shot0003_featured.png",
+  "fetched": "2026-12-19T18:38:46.987Z"
+ },
+ {
+  "id": "ff3b62ea322d",
+  "source": "techcrunch",
+  "title": "The Xteink X4 Classic is a great mini-reader, but it’s not really distraction-free",
+  "url": "https://techcrunch.com/2026/12/19/the-xteink-x4-classic-is-a-great-mini-reader-but-its-not-really-distraction-free/",
+  "date": "2026-12-19T18:00:00.000Z",
+  "summary": "For the $59 it's selling for right now, the X4 Classic packs quite the punch, but beware the allure of its app store.",
+  "tags": [
+   "monde"
+  ],
+  "image": "https://techcrunch.com/wp-content/uploads/2026/12/x4-classic-doggy-wallpaper.jpeg?resize=1200,675",
+  "fetched": "2026-12-19T18:38:46.987Z"
+ },
+ {
+  "id": "2343f35e4ae7",
+  "source": "lobsters",
+  "title": "Linear scan register allocation in Datalog",
+  "url": "https://bernsteinbear.com/blog/lsra-datalog/",
+  "date": "2026-12-19T17:59:56.000Z",
+  "summary": "Comments",
+  "tags": [
+   "dev"
+  ],
+  "image": "https://bernsteinbear.com/favicon.ico",
+  "fetched": "2026-12-19T18:38:46.987Z"
+ },
+ {
+  "id": "6d0aa04fdb47",
+  "source": "lobsters",
+  "title": "Are we over Electron yet?",
+  "url": "https://areweoverelectronyet.com",
+  "date": "2026-12-19T17:56:52.000Z",
+  "summary": "Comments",
+  "tags": [
+   "dev"
+  ],
+  "image": "",
+  "fetched": "2026-12-19T18:38:46.987Z"
+ },
+ {
+  "id": "e10bc8900f2d",
+  "source": "techcabal",
+  "title": "The most important global mobility trends to look out for in 2027",
+  "url": "https://techcabal.com/2026/12/19/global-mobility-trends-africans-2027/",
+  "date": "2026-12-19T17:34:00.000Z",
+  "summary": "Several global mobility moments defined 2026, and I kept my eyes on a few of them in this column. The reality is that some of the routes Africans have long relied on to enter Western markets, such as the United States and the United Kingdom, are getting harder to access. In Africa, travel across the continent is getting a serious nod, with West African leaders backing measures that could bring…",
+  "tags": [
+   "monde"
+  ],
+  "image": "https://c76c7bbc41.mjedge.net/wp-content/uploads/tc/2026/12/q1-2026-aubp-c-giz-1024x568.webp",
+  "fetched": "2026-12-19T18:38:46.987Z"
+ },
+ {
+  "id": "b0ef875cf3d2",
+  "source": "techcrunch",
+  "title": "The best gadgets to make traveling easier this holiday season",
+  "url": "https://techcrunch.com/2026/12/19/the-best-gadgets-to-make-traveling-easier-this-holiday-season/",
+  "date": "2026-12-19T17:23:18.000Z",
+  "summary": "Traveling can be stressful and exhausting, especially long-haul flights or roadtrips, but having the right gadgets and accessories can make any journey more comfortable and convenient.",
+  "tags": [
+   "monde"
+  ],
+  "image": "https://techcrunch.com/wp-content/uploads/2026/07/GettyImages-1366159069.jpg?resize=1200,900",
+  "fetched": "2026-12-19T18:38:46.987Z"
+ },
+ {
+  "id": "23dccd5725a4",
+  "source": "pod-techcabal",
+  "title": "Episode 45: What industry had the biggest impact in 2026? Ft Fatu Ogwuche",
+  "url": "https://podcasters.spotify.com/pod/show/techcabal5/episodes/Episode-45-What-industry-had-the-biggest-impact-in-2026--Ft-Fatu-Ogwuche-e3ujt1k",
+  "date": "2026-12-19T17:22:26.000Z",
+  "summary": "2026 has been a year for the books. From Flutterwave acquiring Mono and Uber exiting some African countries after years in operation, to South Africans being able to register to vote through WhatsApp. In our final episode of the year, Big Tech This Week founder Fatu Ogwuche joins us to break down the biggest moves that defined African tech in 2026, and what we’re predicting for 2027. What do you…",
+  "tags": [
+   "monde",
+   "podcast"
+  ],
+  "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/45217661/45217661-1772222138765-e61fdb631bd51.jpg",
+  "fetched": "2026-12-19T18:38:46.987Z"
+ },
+ {
+  "id": "ab3b0d267673",
+  "source": "newstack",
+  "title": "One engineer just rebuilt code review around his AI outages. Here’s why it matters for reviewers.",
+  "url": "https://thenewstack.io/ai-code-review-rubric-2/",
+  "date": "2026-12-19T16:30:00.000Z",
+  "summary": "When AI writes most of the syntax, the scarce skill on an engineering team changes. Producing a working endpoint is The post One engineer just rebuilt code review around his AI outages. Here’s why it matters for reviewers. appeared first on The New Stack .",
+  "tags": [
+   "devops",
+   "infra"
+  ],
+  "image": "https://cdn.thenewstack.io/media/2026/12/554a6974-planet-volumes-hs9aapz0qpa-unsplash-1024x658.jpg",
+  "fetched": "2026-12-19T18:38:46.987Z"
+ },
+ {
+  "id": "d608a5b0482f",
+  "source": "hn",
+  "title": "Mitnc – MIT for everyone except Anthropic license",
+  "url": "https://github.com/the-shop/mitnc",
+  "date": "2026-12-19T16:14:51.000Z",
+  "summary": "Article URL: https://github.com/the-shop/mitnc Comments URL: https://news.ycombinator.com/item?id=50966598 Points: 652 # Comments: 201",
+  "tags": [
+   "dev",
+   "ia"
+  ],
+  "image": "https://opengraph.githubassets.com/8da1816a86d6966e7320e40de41f24a2755e6afad7ebd243aa6c228b5a4e97b0/the-shop/mitnc",
+  "fetched": "2026-12-19T18:38:46.987Z"
+ },
+ {
+  "id": "5ed15e91b05e",
+  "source": "yt-bytebytego",
+  "title": "12 Must-Know Skills for Building AI Agents",
+  "url": "https://www.youtube.com/watch?v=-7M4JuxdWwc",
+  "date": "2026-12-19T16:00:06.000Z",
+  "summary": "",
+  "tags": [
+   "infra",
+   "video"
+  ],
+  "image": "https://i2.ytimg.com/vi/-7M4JuxdWwc/hqdefault.jpg",
+  "fetched": "2026-12-19T18:38:46.987Z"
+ },
+ {
+  "id": "cd8dcf1dd685",
+  "source": "hn",
+  "title": "Self-hosting your own media considered harmful according to YouTube (2025)",
+  "url": "https://www.jeffgeerling.com/blog/2025/self-hosting-your-own-media-considered-harmful-updated/",
+  "date": "2026-12-19T15:58:33.000Z",
+  "summary": "Article URL: https://www.jeffgeerling.com/blog/2025/self-hosting-your-own-media-considered-harmful-updated/ Comments URL: https://news.ycombinator.com/item?id=50966333 Points: 138 # Comments: 37",
+  "tags": [
+   "dev",
+   "ia"
+  ],
+  "image": "",
+  "fetched": "2026-12-19T18:38:46.987Z"
+ },
+ {
+  "id": "8eeea7a52172",
+  "source": "lobsters",
+  "title": "Semantic Versioning is Dead",
+  "url": "https://mike.daless.io/posts/2026/12/semantic-versioning-is-dead.html",
+  "date": "2026-12-19T15:55:05.000Z",
+  "summary": "Comments",
+  "tags": [
+   "dev"
+  ],
+  "image": "",
+  "fetched": "2026-12-19T18:38:46.987Z"
+ },
+ {
+  "id": "e6a8a3c0a540",
+  "source": "newstack",
+  "title": "Your agent’s answer was wrong. Every dashboard showed green.",
+  "url": "https://thenewstack.io/ai-agent-observability-decisions/",
+  "date": "2026-12-19T15:30:00.000Z",
+  "summary": "Your agent answers a question. The answer is wrong. Every dashboard shows green. By every traditional measure, it worked. The The post Your agent’s answer was wrong. Every dashboard showed green. appeared first on The New Stack .",
+  "tags": [
+   "devops",
+   "infra"
+  ],
+  "image": "https://cdn.thenewstack.io/media/2026/12/6ee39636-a-c-f3wxk6p9ue8-unsplash-1024x476.jpg",
+  "fetched": "2026-12-19T18:38:46.987Z"
+ },
+ {
+  "id": "733d74e0ac62",
+  "source": "newstack",
+  "title": "Anthropic built a programming language to verify AI-generated code — but there’s a catch",
+  "url": "https://thenewstack.io/anthropic-rattle-verified-language/",
+  "date": "2026-12-19T15:30:00.000Z",
+  "summary": "Anthropic has released Rattle, a Rust-like programming language that incorporates formal verification into the build process, potentially changing how engineering The post Anthropic built a programming language to verify AI-generated code — but there’s a catch appeared first on The New Stack .",
+  "tags": [
+   "devops",
+   "infra"
+  ],
+  "image": "https://cdn.thenewstack.io/media/2026/12/b74f5407-erwan-hesry-atpgq-1pdru-unsplash-1024x683.jpg",
+  "fetched": "2026-12-19T18:38:46.987Z"
+ },
+ {
+  "id": "40933b4df478",
+  "source": "hackaday",
+  "title": "Making an Electron Source for your DIY Electron Microscope",
+  "url": "https://hackaday.com/2026/12/19/making-an-electron-source-for-your-diy-electron-microscope/",
+  "date": "2026-12-19T15:00:41.000Z",
+  "summary": "Fundamentally, an electron microscope is a simple device, requiring just a vacuum, a source of electrons, and a sensor for the electrons after they have interacted with the sample. The devil here is definitely in the details, requiring specialty gear like a turbomolecular pump to achieve the requisite vacuum levels, as well as a controllable electron source. For his DIY electron microscope…",
+  "tags": [
+   "dev",
+   "infra"
+  ],
+  "image": "https://hackaday.com/wp-content/uploads/2026/12/thermionic_emission_test_tungsten_filament_chris_doble_youtube.jpg",
+  "fetched": "2026-12-19T18:38:46.987Z"
+ },
+ {
+  "id": "55036d1e032c",
+  "source": "verge",
+  "title": "The Verge’s 2026 holiday gift guide for kids",
+  "url": "https://www.theverge.com/gadgets/1056926/best-gifts-for-kids-2026",
+  "date": "2026-12-19T15:00:00.000Z",
+  "summary": "Buying a great gift for a friend or loved one can be tricky, but kids can be even harder. Toy and game trends change far too often, and with so many age ranges and play styles to consider, finding a holiday gift that will delight the little ones in your life can feel like trying […]",
+  "tags": [
+   "monde"
+  ],
+  "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/268757_2026_gift_guides_UNDER_25_CVirginia.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+  "fetched": "2026-12-19T18:38:46.987Z"
+ },
+ {
+  "id": "62ac0a4ffafc",
+  "source": "verge",
+  "title": "The year AI got better, and the backlash got worse",
+  "url": "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review",
+  "date": "2026-12-19T15:00:00.000Z",
+  "summary": "Today, Verge senior AI reporter Hayden Field is back for our end-of-year AI review, where we dig into your questions about AI and how we cover it. And we had a lot to cover. This was the year AI went from chatbots to agents, when the models got shockingly more capable, and the public got […]",
+  "tags": [
+   "monde"
+  ],
+  "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/268921_Decoder_Lead_Art_for_12_19_EOY_AI_wrapup_CVirginia.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+  "fetched": "2026-12-19T18:38:46.987Z"
+ },
+ {
+  "id": "1642b605f8ae",
+  "source": "lobsters",
+  "title": "SHIGURE: Connecting Software Architecture Analysis and Evolution in One Geometry",
+  "url": "https://arxiv.org/abs/2612.22869",
+  "date": "2026-12-19T14:36:44.000Z",
+  "summary": "Comments",
+  "tags": [
+   "dev"
+  ],
+  "image": "",
+  "fetched": "2026-12-19T18:38:46.987Z"
+ },
+ {
+  "id": "33e277dfbecc",
+  "source": "interconnects",
+  "title": "Anthropic’s guardrails against open science will rapidly increase AI risk",
+  "url": "https://www.interconnects.ai/p/anthropics-guardrails-against-open",
+  "date": "2026-12-19T14:24:43.000Z",
+  "summary": "Yesterday, Anthropic Co-Founder and Responsible Scaling Officer Sam McCandlish posted an update, expanding on their safeguards on AI research . This is a major step in the story we’ve seen unfold this year in Anthropic’s attempts to control knowledge at the frontier of AI. We’ll walk through the post, and its inferred world model for the future, which is a narrow-minded notion of safety that…",
+  "tags": [
+   "ia"
+  ],
+  "image": "https://substack-post-media.s3.amazonaws.com/public/images/fb245597-7454-4de0-a306-a13307eae3bc_3182x1790.png",
+  "fetched": "2026-12-19T18:38:46.987Z"
+ },
+ {
+  "id": "c8674f293dc3",
+  "source": "hn",
+  "title": "Anthropic is becoming one of the greatest threats to scientific freedom",
+  "url": "https://twitter.com/mark_k/status/2134189805395120497",
+  "date": "2026-12-19T14:06:24.000Z",
+  "summary": "Article URL: https://twitter.com/mark_k/status/2134189805395120497 Comments URL: https://news.ycombinator.com/item?id=50965083 Points: 1003 # Comments: 393",
+  "tags": [
+   "dev",
+   "ia"
+  ],
+  "image": "",
+  "fetched": "2026-12-19T18:38:46.987Z"
+ },
+ {
+  "id": "e6d959b1ae83",
+  "source": "verge",
+  "title": "Of course AI can’t make GTA VI",
+  "url": "https://www.theverge.com/entertainment/1059453/gta-6-ai-epic-games",
+  "date": "2026-12-19T14:00:00.000Z",
+  "summary": "The biggest and most influential piece of culture from this year is notable in large part because it was made by people. Grand Theft Auto VI, which had the biggest launch of any video game ever in the US, is a huge technical achievement, but also one filled with carefully crafted details that make it […]",
+  "tags": [
+   "monde"
+  ],
+  "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/GTAVI-18-copy.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+  "fetched": "2026-12-19T18:38:46.987Z"
+ },
+ {
+  "id": "38918de659b2",
+  "source": "verge",
+  "title": "It sure looks like LG tried to cheat on TV benchmarks earlier this year",
+  "url": "https://www.theverge.com/tech/1059729/tv-companies-naming-rtings-firmware",
+  "date": "2026-12-19T14:00:00.000Z",
+  "summary": "A video from product test site Rtings this week found something suspicious buried in the firmware of TVs from multiple companies, including Samsung, Hisense, TCL, and LG: multiple instances of Rtings' name alongside references to its measurement tests. I'm sure the discovery was surprising, and in the video, senior display tester Samuel Breton says they […]",
+  "tags": [
+   "monde"
+  ],
+  "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/rtings-firmware-featured.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+  "fetched": "2026-12-19T18:38:46.987Z"
+ },
+ {
+  "id": "4980d15ecb35",
+  "source": "hn",
+  "title": "Former employees say OpenAI and Anthropic prioritized winning over safety",
+  "url": "https://www.npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety",
+  "date": "2026-12-19T13:39:22.000Z",
+  "summary": "Article URL: https://www.npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety Comments URL: https://news.ycombinator.com/item?id=50964854 Points: 269 # Comments: 171",
+  "tags": [
+   "dev",
+   "ia"
+  ],
+  "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/2400x1350+0+0/resize/1400/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fb9%2Fb5%2F168df2524b74a57b8193e84a8b3c%2F3-images-2.png",
+  "fetched": "2026-12-19T18:38:46.987Z"
+ },
+ {
+  "id": "ebd980b5b793",
+  "source": "lobsters",
+  "title": "Progress on Fearless SIMD since v1.0",
+  "url": "https://linebender.org/blog/progress-since-fearless-simd-1-0/",
+  "date": "2026-12-19T13:32:48.000Z",
+  "summary": "Comments",
+  "tags": [
+   "dev"
+  ],
+  "image": "",
+  "fetched": "2026-12-19T18:38:46.987Z"
+ },
+ {
+  "id": "87c17ee81ac2",
+  "source": "hn",
+  "title": "The Wastefulness of Tech",
+  "url": "https://tadaima.bearblog.dev/buy-buy-buy-consume-consume-consume/",
+  "date": "2026-12-19T13:30:02.000Z",
+  "summary": "Article URL: https://tadaima.bearblog.dev/buy-buy-buy-consume-consume-consume/ Comments URL: https://news.ycombinator.com/item?id=50964784 Points: 337 # Comments: 218",
+  "tags": [
+   "dev",
+   "ia"
+  ],
+  "image": "https://bearblog.dev/static/og-image.png",
+  "fetched": "2026-12-19T18:38:46.987Z"
+ },
+ {
   "id": "83358ee08d3e",
   "source": "devto-ai",
   "title": "Claude Code Hooks in Practice: Automatic Task Completion Notifications",
@@ -615,7 +1134,7 @@
   "title": "Gitlab.com now supports post-quantum SSH keys",
   "url": "https://about.gitlab.com/blog/gitlabcom-now-supports-post-quantum-ssh/",
   "date": "2026-12-19T03:32:27.000Z",
-  "summary": "Article URL: https://about.gitlab.com/blog/gitlabcom-now-supports-post-quantum-ssh/ Comments URL: https://news.ycombinator.com/item?id=50961089 Points: 145 # Comments: 14",
+  "summary": "Article URL: https://about.gitlab.com/blog/gitlabcom-now-supports-post-quantum-ssh/ Comments URL: https://news.ycombinator.com/item?id=50961089 Points: 257 # Comments: 39",
   "tags": [
    "dev",
    "ia"
@@ -753,7 +1272,7 @@
   "title": "Expanding our safeguards on AI research",
   "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
   "date": "2026-12-19T02:07:26.000Z",
-  "summary": "Comments",
+  "summary": "Our Responsible Scaling Officer, Sam McCandlish, explains why Anthropic will block pretraining research on our next Opus model and slow how quickly Claude improves at LLM research and development.",
   "tags": [
    "dev"
   ],
@@ -877,7 +1396,7 @@
   "title": "Cyberpunk 2077 playable at 70fps on Linux on M5 Max MacBook",
   "url": "https://weirdware.io/aurora/cyberpunk-performance.html",
   "date": "2026-12-19T01:31:44.000Z",
-  "summary": "Article URL: https://weirdware.io/aurora/cyberpunk-performance.html Comments URL: https://news.ycombinator.com/item?id=50960211 Points: 305 # Comments: 165",
+  "summary": "Article URL: https://weirdware.io/aurora/cyberpunk-performance.html Comments URL: https://news.ycombinator.com/item?id=50960211 Points: 387 # Comments: 232",
   "tags": [
    "dev",
    "ia"
@@ -1270,7 +1789,7 @@
   "title": "GTA VI Now Playable at 30 FPS on Linux",
   "url": "https://portwatch-vi.xyz/",
   "date": "2026-12-18T21:47:17.000Z",
-  "summary": "Article URL: https://portwatch-vi.xyz/ Comments URL: https://news.ycombinator.com/item?id=50957790 Points: 531 # Comments: 450",
+  "summary": "Article URL: https://portwatch-vi.xyz/ Comments URL: https://news.ycombinator.com/item?id=50957790 Points: 655 # Comments: 605",
   "tags": [
    "dev",
    "ia"
@@ -1326,7 +1845,7 @@
   "title": "Muse Glimmer 1.5",
   "url": "https://dev.meta.ai/models/muse-glimmer",
   "date": "2026-12-18T21:24:54.000Z",
-  "summary": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B Comments URL: https://news.ycombinator.com/item?id=50957517 Points: 610 # Comments: 180",
+  "summary": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B Comments URL: https://news.ycombinator.com/item?id=50957517 Points: 698 # Comments: 203",
   "tags": [
    "dev",
    "ia"
@@ -1395,7 +1914,7 @@
   "title": "Redis confirms GitHub breach: Hijacked accounts hit signing key",
   "url": "https://knoxcall.com/blog/article/redis-github-breach-package-signing-key",
   "date": "2026-12-18T20:56:56.000Z",
-  "summary": "Article URL: https://knoxcall.com/blog/article/redis-github-breach-package-signing-key Comments URL: https://news.ycombinator.com/item?id=50957204 Points: 306 # Comments: 118",
+  "summary": "Article URL: https://knoxcall.com/blog/article/redis-github-breach-package-signing-key Comments URL: https://news.ycombinator.com/item?id=50957204 Points: 344 # Comments: 127",
   "tags": [
    "dev",
    "ia"
@@ -1823,7 +2342,7 @@
   "title": "Anna's Archive Torrent Swarm Triage",
   "url": "https://project-elyx.github.io/ATor/",
   "date": "2026-12-18T18:06:01.000Z",
-  "summary": "Article URL: https://project-elyx.github.io/ATor/ Comments URL: https://news.ycombinator.com/item?id=50955002 Points: 1263 # Comments: 340",
+  "summary": "Article URL: https://project-elyx.github.io/ATor/ Comments URL: https://news.ycombinator.com/item?id=50955002 Points: 1399 # Comments: 367",
   "tags": [
    "dev",
    "ia"
@@ -2071,7 +2590,7 @@
   "title": "Gemini Helium",
   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
   "date": "2026-12-18T16:33:12.000Z",
-  "summary": "Article URL: https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/ Comments URL: https://news.ycombinator.com/item?id=50953587 Points: 738 # Comments: 608",
+  "summary": "Article URL: https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/ Comments URL: https://news.ycombinator.com/item?id=50953587 Points: 792 # Comments: 642",
   "tags": [
    "dev",
    "ia"
@@ -2099,7 +2618,7 @@
   "title": "Anthropic's Rattle Language",
   "url": "https://github.com/anthropics/rattle",
   "date": "2026-12-18T16:15:01.000Z",
-  "summary": "Article URL: https://github.com/anthropics/rattle Comments URL: https://news.ycombinator.com/item?id=50953345 Points: 709 # Comments: 402",
+  "summary": "Article URL: https://github.com/anthropics/rattle Comments URL: https://news.ycombinator.com/item?id=50953345 Points: 768 # Comments: 428",
   "tags": [
    "dev",
    "ia"
@@ -7614,6 +8133,20 @@
   "fetched": "2026-12-18T01:36:00.149Z"
  },
  {
+  "id": "5e82c789627e",
+  "source": "hn",
+  "title": "UWS Woman Still Lives with 2 Turtles She Saved from Soup in 1975",
+  "url": "https://www.westsiderag.com/2026/12/07/uws-woman-saved-2-turtles-from-becoming-soup-at-citarella-in-1975-51-years-later-they-still-live-with-her",
+  "date": "2026-12-17T00:35:08.000Z",
+  "summary": "Article URL: https://www.westsiderag.com/2026/12/07/uws-woman-saved-2-turtles-from-becoming-soup-at-citarella-in-1975-51-years-later-they-still-live-with-her Comments URL: https://news.ycombinator.com/item?id=50928555 Points: 222 # Comments: 122",
+  "tags": [
+   "dev",
+   "ia"
+  ],
+  "image": "https://www.westsiderag.com/wp-content/uploads/2026/12/IMG_6714-scaled-e1796670081922.jpg",
+  "fetched": "2026-12-19T18:38:46.987Z"
+ },
+ {
   "id": "5d5f694a8826",
   "source": "techcrunch",
   "title": "Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive",
@@ -8852,14 +9385,14 @@
  {
   "id": "996c5552ab10",
   "source": "verge",
-  "title": "Here are our favorite on-sale gifts that will arrive in time for Christmas",
+  "title": "These are our favorite on-sale gifts you can still grab ahead of Christmas",
   "url": "https://www.theverge.com/gadgets/1056581/best-christmas-gifts-on-sale-last-minute-holiday-deals-2026",
   "date": "2026-12-16T17:26:06.000Z",
   "summary": "With Christmas around the corner and Black Friday behind us, you might think you’ve missed your chance to snag a deal on a would-be holiday gift. Fortunately, that’s not the case. Many of our favorite gifts are getting steep discounts right now, and some have returned to their lowest price to date, including the latest […]",
   "tags": [
    "monde"
   ],
-  "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/09/257943_Airpods_Pro3_AKrales_0103.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+  "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/2026-Kindle-Llifestyle-Press-Image.webp?quality=90&#038;strip=all&#038;crop=0,0,100,100",
   "fetched": "2026-12-16T21:51:26.765Z"
  },
  {
@@ -9399,6 +9932,20 @@
   "fetched": "2026-12-16T21:51:26.765Z"
  },
  {
+  "id": "677456a5e5b1",
+  "source": "hn",
+  "title": "What Happened to 3dfx",
+  "url": "https://dfarq.homeip.net/why-3dfx-failed-in-the-year-2000/",
+  "date": "2026-12-16T14:28:00.000Z",
+  "summary": "Article URL: https://dfarq.homeip.net/why-3dfx-failed-in-the-year-2000/ Comments URL: https://news.ycombinator.com/item?id=50920154 Points: 157 # Comments: 89",
+  "tags": [
+   "dev",
+   "ia"
+  ],
+  "image": "https://i0.wp.com/dfarq.homeip.net/wp-content/uploads/2024/10/why-3dfx-failed-social.jpg?fit=846%2C476&ssl=1",
+  "fetched": "2026-12-19T18:38:46.987Z"
+ },
+ {
   "id": "39d70c309a38",
   "source": "korben",
   "title": "App Xbox PC réécrite en Rust avec -2 sec de démarrage et +70 % de mémoire en moins",
@@ -9425,6 +9972,20 @@
   ],
   "image": "https://wp.technologyreview.com/wp-content/uploads/2026/06/AP25249306493046.jpg?fit=1456,818",
   "fetched": "2026-12-16T21:51:26.765Z"
+ },
+ {
+  "id": "0c8873f3926c",
+  "source": "hn",
+  "title": "The Missing IBM Slides",
+  "url": "https://mylesmarino.com/posts/ibm",
+  "date": "2026-12-16T14:06:04.000Z",
+  "summary": "Article URL: https://mylesmarino.com/posts/ibm Comments URL: https://news.ycombinator.com/item?id=50919853 Points: 184 # Comments: 22",
+  "tags": [
+   "dev",
+   "ia"
+  ],
+  "image": "https://mylesmarino.com/files/og/ibm.png",
+  "fetched": "2026-12-19T18:38:46.987Z"
  },
  {
   "id": "6e2da97c3f7a",
@@ -38243,112 +38804,5 @@
   ],
   "fetched": "2026-12-08T12:05:35.392Z",
   "image": "https://i2.ytimg.com/vi/M4j1DvT-wA8/hqdefault.jpg"
- },
- {
-  "id": "57728669e048",
-  "source": "google-ai",
-  "title": "Introducing Tool Retrieval in the Gemini API",
-  "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-tool-retrieval/",
-  "date": "2026-11-19T18:00:00.000Z",
-  "summary": "Give your agents access to hundreds of tools while using fewer tokens with Tool Retrieval, now in preview in the Gemini API.",
-  "tags": [
-   "ia"
-  ],
-  "fetched": "2026-12-08T11:36:38.489Z",
-  "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Tool_retrieval_hero.max-600x600.format-webp.webp"
- },
- {
-  "id": "a39c32c77234",
-  "source": "yt-fireship",
-  "title": "The only software that didn’t break this week...",
-  "url": "https://www.youtube.com/watch?v=Qxor6jpfSiU",
-  "date": "2026-11-19T17:40:33.000Z",
-  "summary": "",
-  "tags": [
-   "dev",
-   "video"
-  ],
-  "fetched": "2026-12-08T12:05:35.392Z",
-  "image": "https://i2.ytimg.com/vi/Qxor6jpfSiU/hqdefault.jpg"
- },
- {
-  "id": "04da227b0cee",
-  "source": "pragmatic",
-  "title": "The Pulse: Is Amazon’s writing culture collapsing because of AI?",
-  "url": "https://newsletter.pragmaticengineer.com/p/the-pulse-is-amazons-writing-culture",
-  "date": "2026-11-19T17:08:59.000Z",
-  "summary": "The Pulse is a series covering events, insights, and trends within Big Tech and startups. Today’s a busy day: Anthropic has gone public in the largest-ever IPO, and the GTA VI video game is out. Image by ex-Anthropic engineer, Thariq Shihipar I’ll make things a bit more concise than usual: Anthropic: the largest-ever IPO. The leading AI frontier lab raised … Read more",
-  "tags": [
-   "dev"
-  ],
-  "fetched": "2026-12-08T11:36:38.489Z",
-  "image": "https://substackcdn.com/image/fetch/$s_!dsZM!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Ff9817f36-232c-412a-89cc-57b2691171ec_819x900.png"
- },
- {
-  "id": "c3e7758a2373",
-  "source": "google-ai",
-  "title": "Walter Isaacson on curiosity and creativity in the AI age.",
-  "url": "https://blog.google/innovation-and-ai/technology/ai/dialogues-walter-isaacson/",
-  "date": "2026-11-19T17:00:00.000Z",
-  "summary": "Walter Isaacson joins Google to discuss how history’s greatest innovators inspire creativity and human judgment in the AI age. Watch the episode.",
-  "tags": [
-   "ia"
-  ],
-  "fetched": "2026-12-08T11:36:38.489Z",
-  "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Dialogues.max-600x600.format-webp.webp"
- },
- {
-  "id": "6379438ab178",
-  "source": "19th",
-  "title": "Democrats are ready to move past asking, ‘Can a woman win?’",
-  "url": "https://19thnews.org/2026/11/electability-women-democrats-2028/",
-  "date": "2026-11-19T16:53:47.000Z",
-  "summary": "DENVER — The question of whether America is ready to elect a woman for president has hung like a cloud over Democrats for the past three presidential elections. After Donald Trump twice beat women candidates to win the presidency, would voters be willing to bet on a woman as their nominee for the top office again? Should they be? But Democrats’ landslide wins in the midterm elections — many…",
-  "tags": [
-   "monde"
-  ],
-  "fetched": "2026-12-08T12:05:35.392Z",
-  "image": "https://19thnews.org/wp-content/uploads/2026/11/electibility_2.jpg?w=1024"
- },
- {
-  "id": "c7dfc2eda088",
-  "source": "github-blog",
-  "title": "The best things in open source are built together",
-  "url": "https://blog.github.com/open-source/maintainers/the-best-things-in-open-source-are-built-together/",
-  "date": "2026-11-19T16:00:00.000Z",
-  "summary": "In 2026, public contributions on GitHub soared to 2.5 billion , more than double last year’s total of 1.12 billion. It goes to show how open source remains a powerful mechanism for developers to build, share, and grow communities. Open source is how I began my GitHub journey. I contributed to Processing Foundation by adding alt-text to images on the p5.js website. This was the first time I felt…",
-  "tags": [
-   "dev"
-  ],
-  "fetched": "2026-12-08T11:36:38.489Z",
-  "image": "https://i.ytimg.com/vi/dcLy_Tq8LO4/hqdefault.jpg"
- },
- {
-  "id": "f9730375d00b",
-  "source": "yt-anthropic",
-  "title": "What we make of this moment, will make this moment.",
-  "url": "https://www.youtube.com/watch?v=JDsFHmq9hlA",
-  "date": "2026-11-19T15:02:49.000Z",
-  "summary": "",
-  "tags": [
-   "ia",
-   "video"
-  ],
-  "fetched": "2026-12-08T12:05:35.392Z",
-  "image": "https://i3.ytimg.com/vi/JDsFHmq9hlA/hqdefault.jpg"
- },
- {
-  "id": "948bd5f16aa8",
-  "source": "cloudflare",
-  "title": "Internet traffic and attacks during the 2026 U.S. midterm elections",
-  "url": "https://blog.cloudflare.com/internet-traffic-2026-us-election/",
-  "date": "2026-11-19T14:00:00.000Z",
-  "summary": "Visitors to government election websites surged 363% on November 3, the date of the 2026 midterm elections in the United States. Across Cloudflare's election protection programs, we also detected a significant shift in the types and timing of cyberattacks throughout 2026. Unlike what we saw in other recent elections, attackers focused on gaining access to internal systems and data, rather than…",
-  "tags": [
-   "infra",
-   "secu"
-  ],
-  "fetched": "2026-12-08T11:36:38.489Z",
-  "image": "https://blog.cloudflare.com/_emdash/api/media/file/01M7R61QF048WWQ6F9XZ3TXEG9.01M7R61R40AS8MPD7CDPFJVBQG.png"
  }
 ]
