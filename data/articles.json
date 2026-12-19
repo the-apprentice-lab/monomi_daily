@@ -1,5 +1,254 @@
 [
  {
+  "id": "d0b831390c68",
+  "source": "devto-ai",
+  "title": "Design system per l'AI: componenti React con le regole nei tipi",
+  "url": "https://dev.to/federico_vecce/design-system-per-lai-componenti-react-con-le-regole-nei-tipi-5cnm",
+  "date": "2026-12-19T06:29:13.000Z",
+  "summary": "Fino al capitolo 7 del libro un componente era un pezzo di HTML da copiare, con le sue classi. Funziona finché le copie restano poche. Poi divergono: un <button> senza type dentro un form invia il form, e nessuno se ne accorge finché non succede. Il capitolo 8 riscrive i componenti in React e TypeScript. Il contratto non cambia (varianti, stati, accessibilità), cambia chi lo fa rispettare: il…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fdt7o5cvryoyad0vk63qu.png",
+  "fetched": "2026-12-19T06:34:28.996Z"
+ },
+ {
+  "id": "0bc0926a3ac4",
+  "source": "devto-ai",
+  "title": "CodeRabbit Launches New Initiative to Protect Open-Source Software and Customers from Software Supply-Chain Attacks",
+  "url": "https://dev.to/hafidzdev/coderabbit-launches-new-initiative-to-protect-open-source-software-and-customers-from-software-542",
+  "date": "2026-12-19T06:27:57.000Z",
+  "summary": "Cover image credit: sdtimes.com (source article). SAN FRANCISCO — CodeRabbit, the governance and control layer for agentic software development, today announced free, continuous codebase protection for existing customers, adding Supply-Chain Protection to CodeRabbit Secure to help teams protect their code from vulnerabilities in the open-source code they depend on.… That is the core of the report…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto%2Cformat=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fublu6n8a66jsqcxt5x9y.png",
+  "fetched": "2026-12-19T06:34:28.996Z"
+ },
+ {
+  "id": "2f70d575a61a",
+  "source": "devto-ai",
+  "title": "How to Share Facebook, Instagram and TikTok Links",
+  "url": "https://dev.to/f2down13/how-to-share-facebook-instagram-and-tiktok-links-5hf6",
+  "date": "2026-12-19T06:27:39.000Z",
+  "summary": "Sharing content across social media platforms is a great way to connect with people and discover interesting videos. Whether you want to share Facebook videos, Instagram Reels, or TikTok clips, simply copy the video link and share it with friends, family, or your online community. You can also use * [F2Down.com ]( https://f2down.com/tr)* to save supported Facebook videos and Reels for convenient…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "",
+  "fetched": "2026-12-19T06:34:28.996Z"
+ },
+ {
+  "id": "fed287fb816f",
+  "source": "devto-ai",
+  "title": "Encoders vs decoders: the two halves of a transformer",
+  "url": "https://dev.to/headknothq/encoders-vs-decoders-the-two-halves-of-a-transformer-25hj",
+  "date": "2026-12-19T06:26:45.000Z",
+  "summary": "Originally published at headknot.com . Most people meet language models through chat assistants, which write text. But many of the models doing useful work never write a word. They read text and turn it into numbers: a label, a score, a list of numbers that stands for its meaning. Those are encoders. The models that write are decoders. Both come from the same 2017 paper, \"Attention Is All You…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fg5u4r5e1gi9sxugnus0b.png",
+  "fetched": "2026-12-19T06:34:28.996Z"
+ },
+ {
+  "id": "c4fb30520551",
+  "source": "devto-ai",
+  "title": "Skydive Cloned in 72 Hours: What the Rush Tells Us",
+  "url": "https://dev.to/max_quimby/skydive-cloned-in-72-hours-what-the-rush-tells-us-4npg",
+  "date": "2026-12-19T06:25:09.000Z",
+  "summary": "Skydive Cloned in 72 Hours: What the Rush Tells Us OpenAI shipped Skydive on December 14, 2026 — a voice-driven computer-use agent that streams live video of your desktop and executes actions in real time. Within 72 hours, the open-source community had produced over a dozen clones. Freefall crossed 24,000 GitHub stars in three days. DiveMakeup shipped a 30 MB Go binary with an undo journal. At…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto%2Cformat=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fnxaeu2ik338kwa9iptol.png",
+  "fetched": "2026-12-19T06:34:28.996Z"
+ },
+ {
+  "id": "0106ed535bee",
+  "source": "devto-ai",
+  "title": "I Tested AI Photo Effects on Portraits and Product Shots. Here's What Held Up",
+  "url": "https://dev.to/otyk_hey/i-tested-ai-photo-effects-on-portraits-and-product-shots-heres-what-held-up-1b8k",
+  "date": "2026-12-19T06:24:59.000Z",
+  "summary": "I needed new avatars and a few product shots for a side project last month, and I had no budget for a retoucher and no patience for a Photoshop course. So I tried AI photo effects instead — the kind that restyle a portrait, clean up a background, or turn a flat snapshot into something with a bit more polish. Some of them were genuinely good. A couple mangled my face so badly I laughed out loud…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fx3t7usytt2l76gy69h8n.png",
+  "fetched": "2026-12-19T06:34:28.996Z"
+ },
+ {
+  "id": "7425881647d7",
+  "source": "devto-ai",
+  "title": "Do AI Agents Still Need RAG and Knowledge Graphs?",
+  "url": "https://dev.to/cqwboznxjpgy/do-ai-agents-still-need-rag-and-knowledge-graphs-4j6g",
+  "date": "2026-12-19T06:23:35.000Z",
+  "summary": "I built a local code search system for my own software projects. It offers keyword search with BM25, vector search with embeddings and HNSW, and a code graph for looking up calls, definitions, and dependencies. I made all three available to coding agents through MCP. As I used it in day-to-day development, I noticed something. Even with all those tools available, the agents often reached for the…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto%2Cformat=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fruu11xodrqp6y7qxeg6l.png",
+  "fetched": "2026-12-19T06:34:28.996Z"
+ },
+ {
+  "id": "44e42e90471b",
+  "source": "devto-ai",
+  "title": "Designing Agent Skills That Adapt to Model Capabilities",
+  "url": "https://dev.to/cqwboznxjpgy/designing-agent-skills-that-adapt-to-model-capabilities-2mbh",
+  "date": "2026-12-19T06:23:33.000Z",
+  "summary": "As language models improve, coding agents can take on more complex tasks from start to finish. They can work out what a request means, read the code, plan a solution, implement it, write tests, and fix defects. Increasingly, they can organize that work themselves and get it right with little intervention. As I used coding agents to develop software, I gradually built up a collection of skills of…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto%2Cformat=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F4su0yu0ncn2g45ah3tmo.png",
+  "fetched": "2026-12-19T06:34:28.996Z"
+ },
+ {
+  "id": "7677ba4a35c8",
+  "source": "devto-ai",
+  "title": "Implementing Retrieval-Augmented Generation Grounding for Real Estate AI Systems",
+  "url": "https://dev.to/villabitai/implementing-retrieval-augmented-generation-grounding-for-real-estate-ai-systems-l29",
+  "date": "2026-12-19T06:22:28.000Z",
+  "summary": "Implementing Retrieval-Augmented Generation Grounding for Real Estate AI Systems When deploying automated AI agents on real estate brokerage websites, a primary engineering challenge is preventing large language models (LLMs) from hallucinating property specifications, pricing details, or availability. Standard model generation parameters often permit unconstrained creative completions, which can…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fe8tlhdycjdbke1b4gj5r.png",
+  "fetched": "2026-12-19T06:34:28.996Z"
+ },
+ {
+  "id": "5f148c9dded2",
+  "source": "devto-ai",
+  "title": "AI agents should never hold the keys: propose, then execute",
+  "url": "https://dev.to/nitish-builds/ai-agents-should-never-hold-the-keys-propose-then-execute-1j4m",
+  "date": "2026-12-19T06:21:17.000Z",
+  "summary": "The fastest way to build an AI sales assistant is to hand a model your email password and a list of prospects, then tell it to get to work. It will, right up until it emails your biggest customer a pitch meant for a stranger, or follows an instruction hidden in a web page it was asked to read. The problem isn't that models are careless. It's that a model reading the open web and a system holding…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fg6dnuwd7ydgpyte1vrqv.png",
+  "fetched": "2026-12-19T06:34:28.996Z"
+ },
+ {
+  "id": "383e2beed979",
+  "source": "devto-ai",
+  "title": "What an image file can actually tell you about AI: EXIF, C2PA, and the limits of a score",
+  "url": "https://dev.to/cw_qiu_56df3420ce408669c6/what-an-image-file-can-actually-tell-you-about-ai-exif-c2pa-and-the-limits-of-a-score-1d9o",
+  "date": "2026-12-19T06:20:40.000Z",
+  "summary": "I'm building an image checker, so assume I'm biased. The question that keeps pulling me back is narrower than \"is this image fake?\": how much can the file itself tell us, and what do we still have to check somewhere else? A verdict turns a messy question into a number. Someone posts a screenshot, a detector offers 98% AI, another says 64% human, and the argument starts around the number. I would…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F43myk5d7dhs5bl8qj6oi.png",
+  "fetched": "2026-12-19T06:34:28.996Z"
+ },
+ {
+  "id": "0df0b501213a",
+  "source": "devto-ai",
+  "title": "Connect Claude, Cursor, or Any AI Travel Agent to 2,897 Chain-Free European Boutique Hotels Over Remote MCP (Zero API Key)",
+  "url": "https://dev.to/boutiqo/connect-claude-cursor-or-any-ai-travel-agent-to-2897-chain-free-european-boutique-hotels-over-4120",
+  "date": "2026-12-19T06:20:34.000Z",
+  "summary": "When you ask an AI assistant for a quiet independent boutique hotel in Vienna, Salzburg, Prague, or Lisbon for New Year's Eve or January, it usually returns generic corporate chains or outdated blog lists without live nightly pricing or neighborhood noise data. We just shipped a free, read-only remote MCP server (Streamable HTTP, JSON-RPC 2.0, zero authentication) for Boutiqo covering 60 European…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fd4kx2kpvtc3eelczc9lg.png",
+  "fetched": "2026-12-19T06:34:28.996Z"
+ },
+ {
+  "id": "bea83766cc75",
+  "source": "latent",
+  "title": "[AINews] Live Duplex AI from OpenAI, Google, and Thinking Machines, under minimum wage! Plus: Atlassian CEO pod",
+  "url": "https://latent.space/p/ainews-gpt-live-1-2/",
+  "date": "2026-12-19T06:17:33.000Z",
+  "summary": "Four days ago, we covered Skydive's move from screenshots to continuous screen video and audio for computer use. Competitor models all shipped in the last 3 days… only to be outdone on benchmarks by GPT-Live-1.2 , presumably the Skydive model available as API. Dec 2 — Gemini 4 Live and Live Translate . Google reported 0.39s time to first audio, over 3x faster than 3.8 Live, with proactive video…",
+  "tags": [
+   "ia"
+  ],
+  "image": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/asset/file/37ee8c70-0a4c-4e85-bf1e-cb5c5e6cfe23/image.png?t=1797660282",
+  "fetched": "2026-12-19T06:34:28.996Z"
+ },
+ {
+  "id": "ab94c558102e",
+  "source": "hackaday",
+  "title": "Trilithon Magi Cluster Is The Adoration of the Raspberry",
+  "url": "https://hackaday.com/2026/12/18/trilithon-magi-cluster-is-the-adoration-of-the-raspberry/",
+  "date": "2026-12-19T06:00:51.000Z",
+  "summary": "A trilithon is a megalithic structure of three stones– two posts and a lintel, like at Stonehenge. We’re not sure what, exactly that has to do with compute clusters, but we still adore [Weii Wang]’s Trilithon Magi project , which as you might guess combines three computers into one. Specifically Raspberry Pi Compute Module 5s, giving it a pretty good amount of grunt for whatever he throws at it…",
+  "tags": [
+   "dev",
+   "infra"
+  ],
+  "image": "https://hackaday.com/wp-content/uploads/2026/12/magi.jpg",
+  "fetched": "2026-12-19T06:34:28.996Z"
+ },
+ {
+  "id": "550f5b152a1e",
+  "source": "hn",
+  "title": "Ask HN: How can one help improve open models?",
+  "url": "https://news.ycombinator.com/item?id=50960937",
+  "date": "2026-12-19T03:07:18.000Z",
+  "summary": "in the wake of anthropic's restrictions on pretraining research, i am curious, how can one help improve open models? Comments URL: https://news.ycombinator.com/item?id=50960937 Points: 140 # Comments: 41",
+  "tags": [
+   "dev",
+   "ia"
+  ],
+  "image": "",
+  "fetched": "2026-12-19T06:34:28.996Z"
+ },
+ {
+  "id": "108b6dcb0dfd",
+  "source": "hackaday",
+  "title": "Using Crystallography to See How Light-Sensitive Proteins Work",
+  "url": "https://hackaday.com/2026/12/18/using-crystallography-to-see-how-light-sensitive-proteins-work/",
+  "date": "2026-12-19T03:00:00.000Z",
+  "summary": "Light-sensitive proteins like cryptochromes are found throughout plants and animals where they play a role in such fundamental functions like determining when to start flowering and the circadian rhythm. When these cryptochromes are exposed to blue light they switch between an ordered-disordered state, each of which selects between different biochemical paths. Exactly how such light exposure…",
+  "tags": [
+   "dev",
+   "infra"
+  ],
+  "image": "https://hackaday.com/wp-content/uploads/2026/12/ja6c20043_0001.png",
+  "fetched": "2026-12-19T06:34:28.996Z"
+ },
+ {
+  "id": "4be900d8dfa9",
+  "source": "techcrunch",
+  "title": "Cybersecurity leaders are not alright",
+  "url": "https://techcrunch.com/2026/12/18/cybersecurity-leaders-are-not-alright/",
+  "date": "2026-12-19T02:45:00.000Z",
+  "summary": "A massive uptick in AI-driven cyberattacks has CISOs on notice, alarmed, and freaked out about their ability to defend against cybercriminal and government attackers. Some believe the worst is yet to come.",
+  "tags": [
+   "monde"
+  ],
+  "image": "https://techcrunch.com/wp-content/uploads/2026/12/office-window-187783642.jpg?resize=1200,819",
+  "fetched": "2026-12-19T06:34:28.996Z"
+ },
+ {
+  "id": "0a7b4da5828e",
+  "source": "lobsters",
+  "title": "What Was AlphaFold?",
+  "url": "https://blog.cappnc.org/blog/alphafold-part-two/",
+  "date": "2026-12-19T02:15:37.000Z",
+  "summary": "Comments",
+  "tags": [
+   "dev"
+  ],
+  "image": "",
+  "fetched": "2026-12-19T06:34:28.996Z"
+ },
+ {
   "id": "f91265718bd7",
   "source": "devto-ai",
   "title": "A New Member Is Not a Model Grant: A MonkeyAI Handoff Check",
@@ -134,7 +383,8 @@
   "tags": [
    "dev"
   ],
-  "fetched": "2026-12-19T02:11:01.240Z"
+  "fetched": "2026-12-19T02:11:01.240Z",
+  "image": "https://forum.openwrt.org/uploads/default/original/3X/2/9/2965b316403db302c535cae40139e8c49bbad6e3.png"
  },
  {
   "id": "9839837d2693",
@@ -191,6 +441,20 @@
   ],
   "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fjensen.meme%2Fnews%2Fmedia%2Fai-agent-parallel-rpc-kv-cache-latency-v1.jpg",
   "fetched": "2026-12-19T02:11:01.240Z"
+ },
+ {
+  "id": "4cb2c144b712",
+  "source": "hn",
+  "title": "Cyberpunk 2077 playable at 70fps on Linux on M5 Max MacBook",
+  "url": "https://weirdware.io/aurora/cyberpunk-performance.html",
+  "date": "2026-12-19T01:31:44.000Z",
+  "summary": "Article URL: https://weirdware.io/aurora/cyberpunk-performance.html Comments URL: https://news.ycombinator.com/item?id=50960211 Points: 149 # Comments: 86",
+  "tags": [
+   "dev",
+   "ia"
+  ],
+  "image": "",
+  "fetched": "2026-12-19T06:34:28.996Z"
  },
  {
   "id": "6471771f0208",
@@ -410,7 +674,8 @@
   "tags": [
    "dev"
   ],
-  "fetched": "2026-12-19T02:11:01.240Z"
+  "fetched": "2026-12-19T02:11:01.240Z",
+  "image": "https://weirdgloop.org/images/Weird%20Gloop%20square%20logo.png"
  },
  {
   "id": "92b78ba7f8d5",
@@ -562,7 +827,7 @@
   "title": "Immich v4.0",
   "url": "https://immich.app/blog/v4.0.0-release",
   "date": "2026-12-18T21:51:46.000Z",
-  "summary": "Article URL: https://immich.app/blog/v4.0.0-release Comments URL: https://news.ycombinator.com/item?id=50957839 Points: 166 # Comments: 61",
+  "summary": "Article URL: https://immich.app/blog/v4.0.0-release Comments URL: https://news.ycombinator.com/item?id=50957839 Points: 242 # Comments: 95",
   "tags": [
    "dev",
    "ia"
@@ -576,7 +841,7 @@
   "title": "GTA VI Now Playable at 30 FPS on Linux",
   "url": "https://portwatch-vi.xyz/",
   "date": "2026-12-18T21:47:17.000Z",
-  "summary": "Article URL: https://portwatch-vi.xyz/ Comments URL: https://news.ycombinator.com/item?id=50957790 Points: 234 # Comments: 216",
+  "summary": "Article URL: https://portwatch-vi.xyz/ Comments URL: https://news.ycombinator.com/item?id=50957790 Points: 327 # Comments: 312",
   "tags": [
    "dev",
    "ia"
@@ -632,7 +897,7 @@
   "title": "Muse Glimmer 1.5",
   "url": "https://dev.meta.ai/models/muse-glimmer",
   "date": "2026-12-18T21:24:54.000Z",
-  "summary": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B Comments URL: https://news.ycombinator.com/item?id=50957517 Points: 311 # Comments: 97",
+  "summary": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B Comments URL: https://news.ycombinator.com/item?id=50957517 Points: 452 # Comments: 141",
   "tags": [
    "dev",
    "ia"
@@ -701,7 +966,7 @@
   "title": "Redis confirms GitHub breach: Hijacked accounts hit signing key",
   "url": "https://knoxcall.com/blog/article/redis-github-breach-package-signing-key",
   "date": "2026-12-18T20:56:56.000Z",
-  "summary": "Article URL: https://knoxcall.com/blog/article/redis-github-breach-package-signing-key Comments URL: https://news.ycombinator.com/item?id=50957204 Points: 178 # Comments: 71",
+  "summary": "Article URL: https://knoxcall.com/blog/article/redis-github-breach-package-signing-key Comments URL: https://news.ycombinator.com/item?id=50957204 Points: 235 # Comments: 91",
   "tags": [
    "dev",
    "ia"
@@ -728,7 +993,7 @@
   "title": "New versions of CockroachDB are going to be closed source",
   "url": "https://www.cockroachlabs.com/blog/source-code-protection/",
   "date": "2026-12-18T20:50:26.000Z",
-  "summary": "Article URL: https://www.cockroachlabs.com/blog/source-code-protection/ Comments URL: https://news.ycombinator.com/item?id=50957123 Points: 222 # Comments: 141",
+  "summary": "Article URL: https://www.cockroachlabs.com/blog/source-code-protection/ Comments URL: https://news.ycombinator.com/item?id=50957123 Points: 302 # Comments: 192",
   "tags": [
    "dev",
    "ia"
@@ -950,12 +1215,13 @@
   "title": "Bongo Cat",
   "url": "https://bongo.cat/",
   "date": "2026-12-18T20:06:49.000Z",
-  "summary": "Article URL: https://bongo.cat/ Comments URL: https://news.ycombinator.com/item?id=50956647 Points: 150 # Comments: 18",
+  "summary": "Article URL: https://bongo.cat/ Comments URL: https://news.ycombinator.com/item?id=50956647 Points: 235 # Comments: 36",
   "tags": [
    "dev",
    "ia"
   ],
-  "fetched": "2026-12-19T02:11:01.240Z"
+  "fetched": "2026-12-19T02:11:01.240Z",
+  "image": "https://bongo.cat/meta/thumbnail.png"
  },
  {
   "id": "7331f45a06e5",
@@ -977,7 +1243,7 @@
   "title": "Show HN: 107.9 tok/s on one RTX 3090 with Mistral 5 Nano (95B)",
   "url": "https://github.com/V3sr/chonk.cpp",
   "date": "2026-12-18T19:57:18.000Z",
-  "summary": "Article URL: https://github.com/V3sr/chonk.cpp Comments URL: https://news.ycombinator.com/item?id=50956530 Points: 211 # Comments: 76",
+  "summary": "Article URL: https://github.com/V3sr/chonk.cpp Comments URL: https://news.ycombinator.com/item?id=50956530 Points: 268 # Comments: 85",
   "tags": [
    "dev",
    "ia"
@@ -1086,7 +1352,7 @@
   "title": "British tax agency was hacked and never told 8.5M people their data was stolen",
   "url": "https://therecord.media/british-tax-agency-hacked-and-never-told-victims",
   "date": "2026-12-18T18:20:59.000Z",
-  "summary": "Article URL: https://therecord.media/british-tax-agency-hacked-and-never-told-victims Comments URL: https://news.ycombinator.com/item?id=50955223 Points: 367 # Comments: 72",
+  "summary": "Article URL: https://therecord.media/british-tax-agency-hacked-and-never-told-victims Comments URL: https://news.ycombinator.com/item?id=50955223 Points: 431 # Comments: 79",
   "tags": [
    "dev",
    "ia"
@@ -1128,7 +1394,7 @@
   "title": "Anna's Archive Torrent Swarm Triage",
   "url": "https://project-elyx.github.io/ATor/",
   "date": "2026-12-18T18:06:01.000Z",
-  "summary": "Article URL: https://project-elyx.github.io/ATor/ Comments URL: https://news.ycombinator.com/item?id=50955002 Points: 891 # Comments: 278",
+  "summary": "Article URL: https://project-elyx.github.io/ATor/ Comments URL: https://news.ycombinator.com/item?id=50955002 Points: 1024 # Comments: 295",
   "tags": [
    "dev",
    "ia"
@@ -1353,7 +1619,8 @@
    "dev",
    "ia"
   ],
-  "fetched": "2026-12-19T02:11:01.240Z"
+  "fetched": "2026-12-19T02:11:01.240Z",
+  "image": ""
  },
  {
   "id": "00bed7d324c7",
@@ -1375,7 +1642,7 @@
   "title": "Gemini Helium",
   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
   "date": "2026-12-18T16:33:12.000Z",
-  "summary": "Article URL: https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/ Comments URL: https://news.ycombinator.com/item?id=50953587 Points: 617 # Comments: 489",
+  "summary": "Article URL: https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/ Comments URL: https://news.ycombinator.com/item?id=50953587 Points: 656 # Comments: 544",
   "tags": [
    "dev",
    "ia"
@@ -1403,7 +1670,7 @@
   "title": "Anthropic's Rattle Language",
   "url": "https://github.com/anthropics/rattle",
   "date": "2026-12-18T16:15:01.000Z",
-  "summary": "Article URL: https://github.com/anthropics/rattle Comments URL: https://news.ycombinator.com/item?id=50953345 Points: 579 # Comments: 363",
+  "summary": "Article URL: https://github.com/anthropics/rattle Comments URL: https://news.ycombinator.com/item?id=50953345 Points: 627 # Comments: 372",
   "tags": [
    "dev",
    "ia"
@@ -1459,7 +1726,7 @@
   "title": "GPT‑Live‑1.2 with full-duplex video",
   "url": "https://openai.com/index/introducing-gpt-live-1-2/",
   "date": "2026-12-18T16:04:39.000Z",
-  "summary": "Article URL: https://openai.com/index/introducing-gpt-live-1-2/ Comments URL: https://news.ycombinator.com/item?id=50953208 Points: 402 # Comments: 172",
+  "summary": "Article URL: https://openai.com/index/introducing-gpt-live-1-2/ Comments URL: https://news.ycombinator.com/item?id=50953208 Points: 425 # Comments: 195",
   "tags": [
    "dev",
    "ia"
@@ -1874,7 +2141,7 @@
   "title": "Run Gemma 4 faster on desktop with new LiteRT accelerators",
   "url": "https://developers.googleblog.com/run-gemma-4-faster-on-desktop-with-new-litert-accelerators/",
   "date": "2026-12-18T14:57:47.000Z",
-  "summary": "Article URL: https://developers.googleblog.com/run-gemma-4-faster-on-desktop-with-new-litert-accelerators/ Comments URL: https://news.ycombinator.com/item?id=50952346 Points: 177 # Comments: 38",
+  "summary": "Article URL: https://developers.googleblog.com/run-gemma-4-faster-on-desktop-with-new-litert-accelerators/ Comments URL: https://news.ycombinator.com/item?id=50952346 Points: 197 # Comments: 40",
   "tags": [
    "dev",
    "ia"
@@ -1955,7 +2222,7 @@
   "title": "The Future of Libjpeg-Turbo",
   "url": "https://github.com/libjpeg-turbo/libjpeg-turbo/discussions/959",
   "date": "2026-12-18T14:18:32.000Z",
-  "summary": "Article URL: https://github.com/libjpeg-turbo/libjpeg-turbo/discussions/959 Comments URL: https://news.ycombinator.com/item?id=50951802 Points: 253 # Comments: 116",
+  "summary": "Article URL: https://github.com/libjpeg-turbo/libjpeg-turbo/discussions/959 Comments URL: https://news.ycombinator.com/item?id=50951802 Points: 278 # Comments: 119",
   "tags": [
    "dev",
    "ia"
@@ -3682,6 +3949,20 @@
   ],
   "image": "https://images.ctfassets.net/kftzwdyauwt9/1ENI32BV0qrNfiSrp86w5o/74562cc0a8457d110162782679d30b6d/from-better-models-to-faster-inference-with-etched-social.png?w=1600&h=900&fit=fill",
   "fetched": "2026-12-19T00:45:09.319Z"
+ },
+ {
+  "id": "33bda3437351",
+  "source": "vercel",
+  "title": "Run Android in Vercel Sandbox",
+  "url": "https://vercel.com/changelog/run-android-in-vercel-sandbox",
+  "date": "2026-12-18T00:00:00.000Z",
+  "summary": "",
+  "tags": [
+   "front",
+   "infra"
+  ],
+  "image": "https://assets.vercel.com/image/upload/contentful/image/e5382hct74si/62u31lqbEXfcWKqX6Q1Hjl/748cfcf7947ef1c476811a3c38280ee2/run-android-in-vercel-sandbox-og.png",
+  "fetched": "2026-12-19T06:34:28.996Z"
  },
  {
   "id": "60ca13f8a0ac",
