@@ -1,0 +1,86 @@
+{
+  "date": "2026-12-19",
+  "intro": "Claude Code 2.1.353 généralise les skills issus de serveurs MCP, OpenAI sort GPT-Live-1.2 avec la vidéo en direct, et Mistral publie deux modèles développés avec Nvidia.",
+  "themes": ["Outils", "Modèles", "Front", "Infra", "French Tech"],
+  "sections": [
+    {
+      "title": "Claude Code 2.1.353 : les skills des serveurs MCP sont disponibles pour tous",
+      "theme": "Outils",
+      "text": "La version 2.1.353 de Claude Code déclare les skills fournis par des serveurs MCP généralement disponibles. La sortie JSON de claude -p contient aussi un champ earlier_results, qui rend les réponses des tours précédents quand un travail en arrière-plan relance un tour. Le raccourci ctrl+x d refuse un site ou une commande bloqués et passe au prompt suivant.\n\nPlusieurs comportements changent. Les réglages utilisateur disableAllHooks, disableSkillShellExecution et skipWebFetchPreflight l'emportent désormais sur le fichier .claude/settings.json du projet, mais pas sur settings.local.json. Les commandes find qui combinent -prune et -delete sont refusées, et /rewind n'écrase plus les fichiers modifiés seulement par la conversation précédente.\n\nCôté échéances, Opus 4.1 est annoncé en retrait sur Bedrock le 8 janvier 2027. Les connexions vers des serveurs qui ne gèrent que DSA ou Diffie-Hellman d'origine seront coupées à partir du 4 janvier 2027.",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.353",
+      "points": ["Skills MCP disponibles pour tous", "earlier_results dans la sortie JSON", "find -prune -delete refusé"],
+      "say": "Claude Code 2.1.353 généralise les skills issus de serveurs MCP et refuse les commandes find qui combinent prune et delete. Opus 4.1 sera retiré de Bedrock le 8 janvier."
+    },
+    {
+      "title": "GPT-Live-1.2 : la voix de ChatGPT voit ce que vous lui montrez",
+      "theme": "Modèles",
+      "text": "OpenAI présente GPT-Live-1.2, un modèle vocal full-duplex qui écoute, parle et regarde en même temps. Il reçoit la vidéo de la caméra du téléphone ou un partage d'écran lancé depuis le menu +. La caméra ne s'active que si l'utilisateur le décide.\n\nDans ChatGPT, il devient le modèle vocal par défaut des abonnés Plus, Pro, Business et Enterprise, avec la vidéo et le partage d'écran sur iOS et Android. Les utilisateurs Free et Go reçoivent GPT-Live-1.2 Quip. L'API l'inclut, vidéo full-duplex comprise, avec un nouveau paramètre speech_eagerness pour régler la vitesse de réponse.\n\nOpenAI reconnaît des limites : le modèle peut rater un mouvement rapide, mal lire un petit texte ou affirmer qu'une étape est faite alors qu'elle ne l'est pas. La page ne donne aucun prix.",
+      "url": "https://openai.com/index/introducing-gpt-live-1-2",
+      "points": ["Voix et vidéo en temps réel", "Paramètre API speech_eagerness", "Peut dire qu'une étape est faite à tort"],
+      "say": "GPT-Live-1.2 écoute, parle et regarde en même temps. L'API l'expose avec un paramètre speech_eagerness, mais OpenAI admet qu'il peut affirmer une étape faite alors qu'elle ne l'est pas."
+    },
+    {
+      "title": "Mistral 5 Nano et Mistral 5 Flash, développés avec Nvidia",
+      "theme": "French Tech",
+      "text": "Mistral publie deux modèles pour clore l'année. Mistral 5 Nano compte 95 milliards de paramètres dont 7 milliards actifs, et tient sur un seul GPU H100 ou H200. Les entreprises peuvent le déployer sur leur propre infrastructure pour des données sensibles.\n\nMistral 5 Flash monte à 422 milliards de paramètres dont 24 milliards actifs. Il obtient 40,4 à l'indice généraliste d'Artificial Analysis. Sur un test interne de 200 tâches de programmation tirées de projets de Mistral, il en résout 77 %, contre 60 % pour Mistral Large 4.\n\nNvidia fournit le calcul, Mistral gère le pré-entraînement et l'apprentissage par renforcement. Les modèles sont sur la plateforme de Mistral, sur OpenRouter et dans Mistral Vibe pour les abonnés payants. Maddyness les décrit comme open-weight, sans citer de licence.",
+      "url": "https://www.maddyness.com/2026/12/18/mistral-boucle-lannee-en-degainant-deux-nouveaux-modeles-dia-developpes-avec-nvidia/",
+      "points": ["Nano : 95 Md dont 7 Md actifs", "Flash : 77 % sur le test interne", "Dispo sur OpenRouter"],
+      "say": "Mistral sort 5 Nano, qui tient sur un seul GPU, et 5 Flash, qui résout 77 % d'un test interne de programmation. Les deux sont disponibles sur OpenRouter.",
+      "schema": {
+        "title": "Qui fait quoi sur les modèles Mistral 5",
+        "mermaid": "flowchart TD\n  A[Nvidia] -->|Calcul| C[Mistral 5]\n  B[Mistral] -->|Pré-entraînement et RL| C\n  C --> D[Nano 95 Md, 7 Md actifs]\n  C --> E[Flash 422 Md, 24 Md actifs]\n  D --> F[Un seul GPU H100 ou H200]\n  E --> G[Plateforme, OpenRouter, Vibe]"
+      }
+    },
+    {
+      "title": "Gemini Helium, Muse Glimmer 1.5 et un agent de code Perplexity",
+      "theme": "Modèles",
+      "text": "Trois annonces du 18 décembre, que The New Stack couvre. Les pages n'ont pas pu être lues en entier : ce qui suit repose sur les titres et les résumés des flux.\n\nGoogle a lancé Gemini Helium, un modèle de milieu de gamme conçu pour les agents de code et les usages à fort volume. Le titre annonce le même prix que Hydrogen, de meilleurs résultats et moins de tokens, cinq semaines après Hydrogen.\n\nMeta a lancé Muse Glimmer 1.5, un modèle dense de 30 milliards de paramètres aux poids ouverts. Selon le titre, il offre un niveau de code comparable à Haiku, en local sur un Mac. Perplexity a lancé jeudi un agent de code qui, selon son titre, dépasse Claude Code et Antigravity sur un benchmark de référence.",
+      "url": "https://thenewstack.io/google-gemini-helium-model/",
+      "points": ["Helium : même prix que Hydrogen", "Glimmer 1.5 : 30 Md, poids ouverts", "Perplexity : agent de code lancé jeudi"],
+      "say": "Google lance Gemini Helium pour les agents de code. Meta publie Muse Glimmer 1.5, un modèle de 30 milliards de paramètres aux poids ouverts. Perplexity lance son propre agent de code."
+    },
+    {
+      "title": "Comment OpenAI a construit l'interface intelligente de ChatGPT",
+      "theme": "Front",
+      "text": "OpenAI décrit un nouveau format de réponse proche de MDX : du Markdown, du JSX et du JavaScript, avec sa propre bibliothèque de composants. Le modèle décide peu de mise en page, car les composants ont de bonnes valeurs par défaut. Le HTML inline reste un recours.\n\nUn compilateur côté serveur transforme la réponse en programme JavaScript, ferme les balises dès qu'elles sont complètes et lance les tâches asynchrones demandées par le modèle. Côté client, un runtime exécute ce programme dans un bac à sable, sans accès direct au réseau, et conserve l'état des composants pendant le streaming.\n\nSur mobile, les composants sont rendus comme des vues natives. OpenAI indique que le coût CPU serveur a d'abord plus que doublé, avant de retomber à quelques pourcents après optimisation avec des agents Codex.",
+      "url": "https://openai.com/index/how-we-built-intelligent-ui",
+      "points": ["Format proche de MDX", "Compilateur serveur, runtime en sandbox", "Rendu natif sur mobile"],
+      "say": "OpenAI compile la réponse du modèle en programme JavaScript côté serveur, puis l'exécute dans un bac à sable côté client. Sur mobile, les composants deviennent des vues natives.",
+      "schema": {
+        "title": "Du modèle à l'écran",
+        "mermaid": "flowchart TD\n  A[Réponse du modèle] --> B[Compilateur serveur]\n  B --> C[Programme JavaScript]\n  C --> D[Runtime client en sandbox]\n  D --> E[Rendu natif mobile]\n  D --> F[Rendu web]"
+      }
+    },
+    {
+      "title": "Ajouter ses propres requêtes CodeQL à Code Scanning",
+      "theme": "Infra",
+      "text": "GitHub explique comment cibler des classes de bugs propres à un code source avec des requêtes CodeQL personnalisées. On crée un pack avec la CLI CodeQL, puis on écrit et teste les requêtes sur une base de données du code. L'article recommande le VS Code CodeQL Starter Workspace.\n\nLes requêtes vivent dans le dépôt, par exemple sous .github/codeql-queries. Un fichier .github/codeql/codeql-config.yml les référence, avec une suite comme security-extended, et peut en exclure via query-filters. L'étape github/codeql-action/init du workflow pointe vers ce fichier avec config-file.\n\nPublier le pack n'est utile que pour le partager entre dépôts. Une fois la configuration prête, elle peut être activée au niveau de l'organisation.",
+      "url": "https://blog.github.com/security/adding-custom-codeql-queries-to-code-scanning/",
+      "points": ["Pack créé avec la CLI CodeQL", "Config dans codeql-config.yml", "Activable au niveau organisation"],
+      "say": "Pour ajouter vos requêtes CodeQL, créez un pack, rangez les requêtes dans le dépôt et référencez-les dans codeql-config.yml. Le workflow y pointe avec config-file.",
+      "schema": {
+        "title": "Requêtes CodeQL personnalisées",
+        "mermaid": "flowchart TD\n  A[Créer un pack avec la CLI] --> B[Écrire et tester les requêtes]\n  B --> C[Placer dans .github/codeql-queries]\n  C --> D[Référencer dans codeql-config.yml]\n  D --> E[config-file dans codeql-action/init]"
+      }
+    },
+    {
+      "title": "STMicroelectronics signe un deuxième accord avec AWS sur des lasers",
+      "theme": "French Tech",
+      "text": "STMicroelectronics a annoncé le 16 décembre un deuxième accord commercial pluriannuel avec AWS, d'une valeur de plusieurs milliards de dollars. Il porte sur des lasers utilisés dans les liaisons optiques des centres de calcul.\n\nPour les produire, ST s'appuie sur le français ALMAE Technologies et ses lasers au phosphure d'indium. La salle blanche d'ALMAE, au sud de Paris, doit d'abord être étendue, puis la production en volume passera par Tours. ST a aussi accordé à AWS des droits d'acquérir jusqu'à 13,6 millions d'actions, exerçables par tranches selon les paiements pour les lasers.",
+      "url": "https://www.frenchweb.fr/breaking-news/stmicroelectronics-signe-un-nouvel-accord-avec-aws-et-prepare-la-production-de-lasers-a-tours/c913f8e1-4519-48bd-9034-26111216726e",
+      "points": ["Accord de plusieurs milliards avec AWS", "Production en volume à Tours", "Jusqu'à 13,6 M d'actions pour AWS"],
+      "say": "STMicroelectronics signe un deuxième accord pluriannuel avec AWS sur des lasers pour centres de calcul. La production en volume est prévue à Tours."
+    }
+  ],
+  "items": [
+    {"title": "Claude Code v2.1.353", "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.353", "why": "Les skills MCP sont stables et les réglages utilisateur priment sur ceux du projet pour trois options."},
+    {"title": "Introducing GPT-Live-1.2 with full-duplex video", "url": "https://openai.com/index/introducing-gpt-live-1-2", "why": "L'API accepte la vidéo en direct et le réglage speech_eagerness, utile pour un assistant vocal."},
+    {"title": "Mistral boucle l'année en dégainant deux nouveaux modèles d'IA développés avec Nvidia", "url": "https://www.maddyness.com/2026/12/18/mistral-boucle-lannee-en-degainant-deux-nouveaux-modeles-dia-developpes-avec-nvidia/", "why": "Un modèle français d'environ 7 milliards de paramètres actifs tient sur un seul GPU."},
+    {"title": "Google's Gemini Helium arrives 5 weeks after Hydrogen", "url": "https://thenewstack.io/google-gemini-helium-model/", "why": "Un nouveau modèle de milieu de gamme à tester pour les agents de code, sans surcoût annoncé."},
+    {"title": "Meta's Muse Glimmer 1.5 lets you run a Haiku-level coding model locally on your Mac", "url": "https://thenewstack.io/meta-muse-glimmer-1-5-local/", "why": "Un modèle de code à poids ouverts à essayer en local."},
+    {"title": "Perplexity's new coding agent outscores Claude Code and Antigravity on a leading coding benchmark", "url": "https://thenewstack.io/perplexity-engineering-coding-agent/", "why": "Un concurrent de plus parmi les agents de code, à comparer sur vos propres tâches."},
+    {"title": "How we built Intelligent UI in ChatGPT", "url": "https://openai.com/index/how-we-built-intelligent-ui", "why": "Un exemple d'architecture pour afficher des composants interactifs depuis la sortie d'un modèle."},
+    {"title": "Adding custom CodeQL queries to Code Scanning", "url": "https://blog.github.com/security/adding-custom-codeql-queries-to-code-scanning/", "why": "Donne la marche à suivre pour détecter des bugs propres à votre base de code."},
+    {"title": "STMICROELECTRONICS signe un nouvel accord avec AWS et prépare la production de lasers à Tours", "url": "https://www.frenchweb.fr/breaking-news/stmicroelectronics-signe-un-nouvel-accord-avec-aws-et-prepare-la-production-de-lasers-a-tours/c913f8e1-4519-48bd-9034-26111216726e", "why": "Montre un accord de plusieurs milliards autour des lasers optiques des centres de calcul."}
+  ]
+}

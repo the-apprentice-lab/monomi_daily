@@ -1,5 +1,211 @@
 [
  {
+  "id": "f91265718bd7",
+  "source": "devto-ai",
+  "title": "A New Member Is Not a Model Grant: A MonkeyAI Handoff Check",
+  "url": "https://dev.to/codepy_1473/a-new-member-is-not-a-model-grant-a-monkeyai-handoff-check-49ic",
+  "date": "2026-12-19T02:09:12.000Z",
+  "summary": "An onboarding ticket can look complete after the member exists, yet the person still has no team model. The MonkeyAI self-host setup guide separates the two actions: add a member in System → Members / Groups, then grant a team model to that member or a group in Resources → Models ( setup guide ). That separation is the reader problem: what should an admin check before closing the ticket? The…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fsz2pitg23zndfk2txau0.png",
+  "fetched": "2026-12-19T02:11:01.240Z"
+ },
+ {
+  "id": "7de7a4399618",
+  "source": "devto-ai",
+  "title": "MonkeyAI Model Toggle: Enabled Is Not a Per-Group Grant",
+  "url": "https://dev.to/devio_2749/monkeyai-model-toggle-enabled-is-not-a-per-group-grant-2285",
+  "date": "2026-12-19T02:09:00.000Z",
+  "summary": "An admin wants to stop one group from seeing a MonkeyAI model while keeping it available to another group. The tempting control is the model's enabled switch. In the documented editor mapping, enabled is read separately from the authorization lists, so that switch cannot express a per-group exception by itself. The task below is a hand-check of editor state; it does not prove what the server will…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fsy1xsb4uhrdlokls534q.png",
+  "fetched": "2026-12-19T02:11:01.240Z"
+ },
+ {
+  "id": "85df5aeb4c1c",
+  "source": "devto-ai",
+  "title": "Your screen, built on the spot by AI. Real? Yes. Ready? Not yet.",
+  "url": "https://dev.to/jian_hong_5afb8bc1ea45789/your-screen-built-on-the-spot-by-ai-real-yes-ready-not-yet-4a3f",
+  "date": "2026-12-19T02:08:31.000Z",
+  "summary": "Your screen, built on the spot by AI. Real? Yes. Ready? Not yet. ✨ Day 3 of 5 on the AI hardware shift: generative UI. Instead of a fixed layout, the model builds a visual, interactive page for the question you asked. Google is rolling it out in the Gemini app and in Google Search, starting with AI Mode. But it's still rough. A team that built an LLM-driven phone OS found: \"The UIs the LLM made…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto%2Cformat=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Ffyijkvia6ezz1ng76dn3.png",
+  "fetched": "2026-12-19T02:11:01.240Z"
+ },
+ {
+  "id": "dfd32ebd2de6",
+  "source": "devto-ai",
+  "title": "What an AI subprocessor list must contain, with a worked example",
+  "url": "https://dev.to/diasso/what-an-ai-subprocessor-list-must-contain-with-a-worked-example-3h68",
+  "date": "2026-12-19T02:08:29.000Z",
+  "summary": "We first published this on diasso.dev. Diasso helps AI startups answer the AI part of security reviews, and we maintain ai-inventory, an MIT scanner that finds AI vendors in code. An AI tool helped with the draft; we checked the vendor docs ourselves. A German agency posted to a GDPR forum this month. Their clients wanted a full subprocessor list with processing only in Germany, and they weren’t…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdiasso.dev%2Fblog%2Fog%2Fai-subprocessor-list-example.png",
+  "fetched": "2026-12-19T02:11:01.240Z"
+ },
+ {
+  "id": "ada26ad7887c",
+  "source": "devto-ai",
+  "title": "Building PortfolioAI: A Multi-Agent Financial Portfolio Analyzer with LangGraph, Google Gemini, Tavily & Streamlit",
+  "url": "https://dev.to/houssam_tachnout_c7091b90/building-portfolioai-a-multi-agent-financial-portfolio-analyzer-with-langgraph-google-gemini-543k",
+  "date": "2026-12-19T02:07:57.000Z",
+  "summary": "Contexte & Objectif Analyser un portefeuille d'investissement demande à la fois des calculs quantitatifs exacts (répartition sectorielle, poids des actifs, risque de concentration), une veille marché en temps réel et une synthèse structurée . Confier tout cela à un seul prompt LLM mène souvent à des approximations mathématiques ou à des sources inventées. J'ai conçu PortfolioAI , une application…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto%2Cformat=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Frczxsa0jtjc08htee1md.png",
+  "fetched": "2026-12-19T02:11:01.240Z"
+ },
+ {
+  "id": "1e81f7a864f1",
+  "source": "lobsters",
+  "title": "Expanding our safeguards on AI research",
+  "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+  "date": "2026-12-19T02:07:26.000Z",
+  "summary": "Comments",
+  "tags": [
+   "dev"
+  ],
+  "image": "https://assets.claude.com/52556007ea87e96dcefad45982e60bb9b8af69e3.jpg?rect=0%2C0%2C1200%2C630&w=1200&h=630&fit=crop",
+  "fetched": "2026-12-19T02:11:01.240Z"
+ },
+ {
+  "id": "9bf9461099b6",
+  "source": "devto-ai",
+  "title": "Gemini Helium vs Gemini 4 Neon: how many retries erase the savings?",
+  "url": "https://dev.to/aihubmix/gemini-helium-vs-gemini-4-neon-how-many-retries-erase-the-savings-23fe",
+  "date": "2026-12-19T02:06:26.000Z",
+  "summary": "In a queue of 100 bug fixes, a Helium-first router can afford 50 fresh Neon retries before it costs as much as sending every job straight to Neon. Pass along another 20,000 uncached input tokens on each retry and that number drops to 30. Those are break-even points for the example below, not measured failure rates. Say a CSV export turns the account ID 00427 into 427 . You know the offending…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Faihubmix.com%2Fblog-media%2Fimages%2F2026%2F12%2F7509621aaac5e270.png",
+  "fetched": "2026-12-19T02:11:01.240Z"
+ },
+ {
+  "id": "864a8fd32021",
+  "source": "devto-ai",
+  "title": "Missing List, Empty Array: A MonkeyAI Model Edit Payload Check",
+  "url": "https://dev.to/gitlab_3188/missing-list-empty-array-a-monkeyai-model-edit-payload-check-2092",
+  "date": "2026-12-19T02:06:02.000Z",
+  "summary": "You open a model in the MonkeyAI admin editor, change one thing that has nothing to do with permissions — the enabled switch, say — and save. The two authorization lists look the same before and after. The record you send back may still not match the record you loaded: a list that was absent in the stored record is read as an empty array in the editor and, if the save path serializes both editor…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fi0b9fjgp8wz4uzqi8qib.png",
+  "fetched": "2026-12-19T02:11:01.240Z"
+ },
+ {
+  "id": "0ffc2732c6ad",
+  "source": "devto-ai",
+  "title": "Designing AI-Enabled Medication Review Before Medical Procedures",
+  "url": "https://dev.to/onyedikachi_onwurah_00ba3/designing-ai-enabled-medication-review-before-medical-procedures-3003",
+  "date": "2026-12-19T02:05:51.000Z",
+  "summary": "Perioperative medication management is a useful example of how healthcare AI can improve clinical workflows without taking over clinical decision-making. Before a patient undergoes surgery or another medical procedure, the healthcare team needs to understand the patient's medication history and determine whether any medicines require additional assessment. This can become difficult when…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F6mx0fz9tdexmco0hj5ku.png",
+  "fetched": "2026-12-19T02:11:01.240Z"
+ },
+ {
+  "id": "7f410c813295",
+  "source": "lobsters",
+  "title": "OpenWrt: Changes to the Security Support Policy",
+  "url": "https://forum.openwrt.org/t/openwrt-changes-to-the-security-support-policy/256452",
+  "date": "2026-12-19T02:05:49.000Z",
+  "summary": "Comments",
+  "tags": [
+   "dev"
+  ],
+  "fetched": "2026-12-19T02:11:01.240Z"
+ },
+ {
+  "id": "9839837d2693",
+  "source": "devto-ai",
+  "title": "190 AI prompts I actually use for YouTube, coding, and content",
+  "url": "https://dev.to/limonislam4u/190-ai-prompts-i-actually-use-for-youtube-coding-and-content-1b1o",
+  "date": "2026-12-19T02:04:50.000Z",
+  "summary": "I'm Limon Islam, a developer and tech YouTuber from Bangladesh. My channel, Favorite Web Tech, has 7,370 subscribers, and most of my week is split between writing code, recording tutorials, and trying to turn what I learn into small digital products. I'm building those products in public, so here's the honest starting point: as of Dec 19, my Gumroad store had 38 views and $0 in sales. No success…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F062n8m0tgwaiomej12aj.png",
+  "fetched": "2026-12-19T02:11:01.240Z"
+ },
+ {
+  "id": "1307d920f103",
+  "source": "devto-ai",
+  "title": "Cloning a MonkeyAI Model? Compare Raw Authorization, Not the Form",
+  "url": "https://dev.to/datacpp_8185/cloning-a-monkeyai-model-compare-raw-authorization-not-the-form-47gn",
+  "date": "2026-12-19T02:03:51.000Z",
+  "summary": "Cloning a team model looks like a copy operation, but the MonkeyAI model editor is a normalized view. The editor maps authorization.group_ids to groupIds and authorization.user_ids to memberIds , substitutes [] when either list is missing, and reads enabled separately ( model editor mapping ). Those fields describe editor state, not the server's access-control decision. The practical takeaway…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fbrk7gqng4vbypixiw8kr.png",
+  "fetched": "2026-12-19T02:11:01.240Z"
+ },
+ {
+  "id": "8181ca4f59fe",
+  "source": "devto-ai",
+  "title": "How AI Photo Colorization Actually Works Under the Hood (Without Altering Facial Identity)",
+  "url": "https://dev.to/viki_xu/how-ai-photo-colorization-actually-works-under-the-hood-without-altering-facial-identity-4h4h",
+  "date": "2026-12-19T02:02:21.000Z",
+  "summary": "If you ask a general-purpose generative image model (like ChatGPT's image editor or a standard diffusion pipeline) to colorize an old black-and-white family photo, you will often notice a frustrating side effect: it subtly changes the person's face . Why does a multi-billion-parameter generative model struggle to keep a grandfather's eyes identical, while a dedicated photo colorizer preserves…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto%2Cformat=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fhavpnhy44dq7ayez0oh5.jpg",
+  "fetched": "2026-12-19T02:11:01.240Z"
+ },
+ {
+  "id": "ef2572f51ea5",
+  "source": "devto-ai",
+  "title": "Cutting Multi-Step AI Agent p99 Latency by 64%: Prefix KV-Cache Pinning & Parallel EVM JSON-RPC Batching",
+  "url": "https://dev.to/jack_phantom_4d82ff040770/cutting-multi-step-ai-agent-p99-latency-by-64-prefix-kv-cache-pinning-parallel-evm-json-rpc-25ad",
+  "date": "2026-12-19T02:01:29.000Z",
+  "summary": "Originally published on JENSEN Research . When multi-turn autonomous AI agents move from single-user benchmarks into live traffic, end-to-end turnaround routinely degrades from 2 seconds to 11.8 seconds at p99 . Distributed traces reveal that raw GPU token decoding accounts for under 30% of wall-clock latency —the other 70% vanishes into invalidated prompt KV caches and serial JSON-RPC tool…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fjensen.meme%2Fnews%2Fmedia%2Fai-agent-parallel-rpc-kv-cache-latency-v1.jpg",
+  "fetched": "2026-12-19T02:11:01.240Z"
+ },
+ {
+  "id": "6471771f0208",
+  "source": "techcrunch",
+  "title": "What Colossal didn’t say about its dire wolves",
+  "url": "https://techcrunch.com/2026/12/18/what-colossal-didnt-say-about-its-dire-wolves/",
+  "date": "2026-12-19T01:10:18.000Z",
+  "summary": "The dire wolf story is coming apart.",
+  "tags": [
+   "monde"
+  ],
+  "image": "https://techcrunch.com/wp-content/uploads/2025/04/BenLamm_DW.jpg?resize=1200,903",
+  "fetched": "2026-12-19T02:11:01.240Z"
+ },
+ {
   "id": "278e76e865b0",
   "source": "devto-ai",
   "title": "Before you pay for the 4K final: a cheap first pass for AI video takes",
@@ -195,6 +401,18 @@
   "fetched": "2026-12-19T00:45:09.319Z"
  },
  {
+  "id": "abcc08cba2d1",
+  "source": "lobsters",
+  "title": "I think City Wikis could make the internet kinda fun again",
+  "url": "https://weirdgloop.org/blog/i-think-city-wikis-could-make-the-internet-kinda-fun-again",
+  "date": "2026-12-18T23:51:53.000Z",
+  "summary": "Comments",
+  "tags": [
+   "dev"
+  ],
+  "fetched": "2026-12-19T02:11:01.240Z"
+ },
+ {
   "id": "92b78ba7f8d5",
   "source": "verge",
   "title": "Linux app support fixes one of the Googlebooks’ biggest problems",
@@ -344,7 +562,7 @@
   "title": "Immich v4.0",
   "url": "https://immich.app/blog/v4.0.0-release",
   "date": "2026-12-18T21:51:46.000Z",
-  "summary": "Article URL: https://immich.app/blog/v4.0.0-release Comments URL: https://news.ycombinator.com/item?id=50957839 Points: 116 # Comments: 35",
+  "summary": "Article URL: https://immich.app/blog/v4.0.0-release Comments URL: https://news.ycombinator.com/item?id=50957839 Points: 166 # Comments: 61",
   "tags": [
    "dev",
    "ia"
@@ -358,7 +576,7 @@
   "title": "GTA VI Now Playable at 30 FPS on Linux",
   "url": "https://portwatch-vi.xyz/",
   "date": "2026-12-18T21:47:17.000Z",
-  "summary": "Article URL: https://portwatch-vi.xyz/ Comments URL: https://news.ycombinator.com/item?id=50957790 Points: 160 # Comments: 119",
+  "summary": "Article URL: https://portwatch-vi.xyz/ Comments URL: https://news.ycombinator.com/item?id=50957790 Points: 234 # Comments: 216",
   "tags": [
    "dev",
    "ia"
@@ -414,7 +632,7 @@
   "title": "Muse Glimmer 1.5",
   "url": "https://dev.meta.ai/models/muse-glimmer",
   "date": "2026-12-18T21:24:54.000Z",
-  "summary": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B Comments URL: https://news.ycombinator.com/item?id=50957517 Points: 247 # Comments: 84",
+  "summary": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B Comments URL: https://news.ycombinator.com/item?id=50957517 Points: 311 # Comments: 97",
   "tags": [
    "dev",
    "ia"
@@ -483,7 +701,7 @@
   "title": "Redis confirms GitHub breach: Hijacked accounts hit signing key",
   "url": "https://knoxcall.com/blog/article/redis-github-breach-package-signing-key",
   "date": "2026-12-18T20:56:56.000Z",
-  "summary": "Article URL: https://knoxcall.com/blog/article/redis-github-breach-package-signing-key Comments URL: https://news.ycombinator.com/item?id=50957204 Points: 148 # Comments: 53",
+  "summary": "Article URL: https://knoxcall.com/blog/article/redis-github-breach-package-signing-key Comments URL: https://news.ycombinator.com/item?id=50957204 Points: 178 # Comments: 71",
   "tags": [
    "dev",
    "ia"
@@ -510,7 +728,7 @@
   "title": "New versions of CockroachDB are going to be closed source",
   "url": "https://www.cockroachlabs.com/blog/source-code-protection/",
   "date": "2026-12-18T20:50:26.000Z",
-  "summary": "Article URL: https://www.cockroachlabs.com/blog/source-code-protection/ Comments URL: https://news.ycombinator.com/item?id=50957123 Points: 180 # Comments: 117",
+  "summary": "Article URL: https://www.cockroachlabs.com/blog/source-code-protection/ Comments URL: https://news.ycombinator.com/item?id=50957123 Points: 222 # Comments: 141",
   "tags": [
    "dev",
    "ia"
@@ -727,6 +945,19 @@
   "fetched": "2026-12-18T20:39:46.536Z"
  },
  {
+  "id": "5e39732661eb",
+  "source": "hn",
+  "title": "Bongo Cat",
+  "url": "https://bongo.cat/",
+  "date": "2026-12-18T20:06:49.000Z",
+  "summary": "Article URL: https://bongo.cat/ Comments URL: https://news.ycombinator.com/item?id=50956647 Points: 150 # Comments: 18",
+  "tags": [
+   "dev",
+   "ia"
+  ],
+  "fetched": "2026-12-19T02:11:01.240Z"
+ },
+ {
   "id": "7331f45a06e5",
   "source": "simonw",
   "title": "datasette-import-from-url 0.1a1",
@@ -746,7 +977,7 @@
   "title": "Show HN: 107.9 tok/s on one RTX 3090 with Mistral 5 Nano (95B)",
   "url": "https://github.com/V3sr/chonk.cpp",
   "date": "2026-12-18T19:57:18.000Z",
-  "summary": "Article URL: https://github.com/V3sr/chonk.cpp Comments URL: https://news.ycombinator.com/item?id=50956530 Points: 181 # Comments: 67",
+  "summary": "Article URL: https://github.com/V3sr/chonk.cpp Comments URL: https://news.ycombinator.com/item?id=50956530 Points: 211 # Comments: 76",
   "tags": [
    "dev",
    "ia"
@@ -855,7 +1086,7 @@
   "title": "British tax agency was hacked and never told 8.5M people their data was stolen",
   "url": "https://therecord.media/british-tax-agency-hacked-and-never-told-victims",
   "date": "2026-12-18T18:20:59.000Z",
-  "summary": "Article URL: https://therecord.media/british-tax-agency-hacked-and-never-told-victims Comments URL: https://news.ycombinator.com/item?id=50955223 Points: 337 # Comments: 67",
+  "summary": "Article URL: https://therecord.media/british-tax-agency-hacked-and-never-told-victims Comments URL: https://news.ycombinator.com/item?id=50955223 Points: 367 # Comments: 72",
   "tags": [
    "dev",
    "ia"
@@ -897,7 +1128,7 @@
   "title": "Anna's Archive Torrent Swarm Triage",
   "url": "https://project-elyx.github.io/ATor/",
   "date": "2026-12-18T18:06:01.000Z",
-  "summary": "Article URL: https://project-elyx.github.io/ATor/ Comments URL: https://news.ycombinator.com/item?id=50955002 Points: 830 # Comments: 263",
+  "summary": "Article URL: https://project-elyx.github.io/ATor/ Comments URL: https://news.ycombinator.com/item?id=50955002 Points: 891 # Comments: 278",
   "tags": [
    "dev",
    "ia"
@@ -1112,6 +1343,19 @@
   "fetched": "2026-12-18T20:39:46.536Z"
  },
  {
+  "id": "1834eeeb5a5b",
+  "source": "hn",
+  "title": "Academic Conferences Are Overloaded. Peer Review Is Broken",
+  "url": "https://rohan.padhye.org/posts/peer-review-is-broken.html",
+  "date": "2026-12-18T16:48:29.000Z",
+  "summary": "Article URL: https://rohan.padhye.org/posts/peer-review-is-broken.html Comments URL: https://news.ycombinator.com/item?id=50953837 Points: 100 # Comments: 73",
+  "tags": [
+   "dev",
+   "ia"
+  ],
+  "fetched": "2026-12-19T02:11:01.240Z"
+ },
+ {
   "id": "00bed7d324c7",
   "source": "cloudflare",
   "title": "Observing BGP during an RPKI outage",
@@ -1131,7 +1375,7 @@
   "title": "Gemini Helium",
   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
   "date": "2026-12-18T16:33:12.000Z",
-  "summary": "Article URL: https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/ Comments URL: https://news.ycombinator.com/item?id=50953587 Points: 589 # Comments: 475",
+  "summary": "Article URL: https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/ Comments URL: https://news.ycombinator.com/item?id=50953587 Points: 617 # Comments: 489",
   "tags": [
    "dev",
    "ia"
@@ -1159,7 +1403,7 @@
   "title": "Anthropic's Rattle Language",
   "url": "https://github.com/anthropics/rattle",
   "date": "2026-12-18T16:15:01.000Z",
-  "summary": "Article URL: https://github.com/anthropics/rattle Comments URL: https://news.ycombinator.com/item?id=50953345 Points: 555 # Comments: 349",
+  "summary": "Article URL: https://github.com/anthropics/rattle Comments URL: https://news.ycombinator.com/item?id=50953345 Points: 579 # Comments: 363",
   "tags": [
    "dev",
    "ia"
@@ -1215,7 +1459,7 @@
   "title": "GPT‑Live‑1.2 with full-duplex video",
   "url": "https://openai.com/index/introducing-gpt-live-1-2/",
   "date": "2026-12-18T16:04:39.000Z",
-  "summary": "Article URL: https://openai.com/index/introducing-gpt-live-1-2/ Comments URL: https://news.ycombinator.com/item?id=50953208 Points: 385 # Comments: 167",
+  "summary": "Article URL: https://openai.com/index/introducing-gpt-live-1-2/ Comments URL: https://news.ycombinator.com/item?id=50953208 Points: 402 # Comments: 172",
   "tags": [
    "dev",
    "ia"
@@ -1630,7 +1874,7 @@
   "title": "Run Gemma 4 faster on desktop with new LiteRT accelerators",
   "url": "https://developers.googleblog.com/run-gemma-4-faster-on-desktop-with-new-litert-accelerators/",
   "date": "2026-12-18T14:57:47.000Z",
-  "summary": "Article URL: https://developers.googleblog.com/run-gemma-4-faster-on-desktop-with-new-litert-accelerators/ Comments URL: https://news.ycombinator.com/item?id=50952346 Points: 165 # Comments: 37",
+  "summary": "Article URL: https://developers.googleblog.com/run-gemma-4-faster-on-desktop-with-new-litert-accelerators/ Comments URL: https://news.ycombinator.com/item?id=50952346 Points: 177 # Comments: 38",
   "tags": [
    "dev",
    "ia"
@@ -1711,7 +1955,7 @@
   "title": "The Future of Libjpeg-Turbo",
   "url": "https://github.com/libjpeg-turbo/libjpeg-turbo/discussions/959",
   "date": "2026-12-18T14:18:32.000Z",
-  "summary": "Article URL: https://github.com/libjpeg-turbo/libjpeg-turbo/discussions/959 Comments URL: https://news.ycombinator.com/item?id=50951802 Points: 242 # Comments: 114",
+  "summary": "Article URL: https://github.com/libjpeg-turbo/libjpeg-turbo/discussions/959 Comments URL: https://news.ycombinator.com/item?id=50951802 Points: 253 # Comments: 116",
   "tags": [
    "dev",
    "ia"
@@ -1808,7 +2052,7 @@
   "title": "Long Live Anna's Archive",
   "url": "https://murugappan.com/long-live-annas-archive/",
   "date": "2026-12-18T13:33:32.000Z",
-  "summary": "Article URL: https://murugappan.com/long-live-annas-archive/ Comments URL: https://news.ycombinator.com/item?id=50951237 Points: 1113 # Comments: 303",
+  "summary": "Article URL: https://murugappan.com/long-live-annas-archive/ Comments URL: https://news.ycombinator.com/item?id=50951237 Points: 1148 # Comments: 308",
   "tags": [
    "dev",
    "ia"
@@ -2323,7 +2567,7 @@
   "title": "Lies, Damned Lies, and AI Benchmarks",
   "url": "https://hamel.dev/blog/posts/benchmarks/",
   "date": "2026-12-18T08:44:07.000Z",
-  "summary": "Article URL: https://hamel.dev/blog/posts/benchmarks/ Comments URL: https://news.ycombinator.com/item?id=50948647 Points: 466 # Comments: 171",
+  "summary": "Article URL: https://hamel.dev/blog/posts/benchmarks/ Comments URL: https://news.ycombinator.com/item?id=50948647 Points: 489 # Comments: 175",
   "tags": [
    "dev",
    "ia"
