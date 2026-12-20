@@ -1,5 +1,308 @@
 [
  {
+  "id": "234bc76186e7",
+  "source": "devto-ai",
+  "title": "71% of ChatGPT Citations Go to Pages That Never Rank on Google's First Page",
+  "url": "https://dev.to/contentrails/71-of-chatgpt-citations-go-to-pages-that-never-rank-on-googles-first-page-3mgk",
+  "date": "2026-12-20T23:40:05.000Z",
+  "summary": "A study published in early November 2026 by OMNIFAMOUS found that 71% of ChatGPT citations went to websites missing from Google's first page of results [1] . If you run a blog, that number should worry you less than the scoreboard behind it: the clicks AI answers are eating are now awarded on a scoreboard your rank tracker doesn't read. What the study actually tracked The headline says 71%, and…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fj8jzvcausbw5712iogz6.png",
+  "fetched": "2026-12-20T23:44:22.473Z"
+ },
+ {
+  "id": "767dd5a4d567",
+  "source": "devto-ai",
+  "title": "Eine neue Architektur, die MCP und Skills ersetzt: Warum die Kommandozeile der Goldstandard für Enterprise-Agenten ist",
+  "url": "https://dev.to/openonion/eine-neue-architektur-die-mcp-und-skills-ersetzt-warum-die-kommandozeile-der-goldstandard-fur-43fj",
+  "date": "2026-12-20T23:39:46.000Z",
+  "summary": "Wer KI-Agenten innerhalb eines Unternehmens baut oder als Forward Deployed Engineer (FDE) Automatisierung in die Systeme eines Kunden bringt, probiert fast immer zwei Ansätze aus. Auf dem Papier sehen beide vernünftig aus. In der Praxis sind sie teuer. Der erste Ansatz: Man bindet einen Stapel MCP-Server und Connectors an. Die Einrichtung ist mühsam, die Connectors sind umständlich, und viele…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fx2gea41lamtpon35ek4f.png",
+  "fetched": "2026-12-20T23:44:22.473Z"
+ },
+ {
+  "id": "79131ea1292a",
+  "source": "devto-ai",
+  "title": "Une nouvelle architecture qui remplace à la fois MCP et les Skills : pourquoi la ligne de commande est la référence pour les agents d'entreprise",
+  "url": "https://dev.to/openonion/une-nouvelle-architecture-qui-remplace-a-la-fois-mcp-et-les-skills-pourquoi-la-ligne-de-commande-3n18",
+  "date": "2026-12-20T23:39:27.000Z",
+  "summary": "Quand on construit des agents IA dans une entreprise, ou qu'on intervient comme Forward Deployed Engineer (FDE) pour déployer de l'automatisation chez un client, on finit presque toujours par essayer deux approches. Raisonnables sur le papier, coûteuses sur le terrain. La première consiste à brancher une pile de serveurs MCP et de connecteurs. La configuration est pénible, les connecteurs sont…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F8bhsgk9ouk2gbivsawzw.png",
+  "fetched": "2026-12-20T23:44:22.473Z"
+ },
+ {
+  "id": "64e5104cd737",
+  "source": "devto-ai",
+  "title": "Sonos Ace Headphones Discount: How They Compare for Noise-Canceling Audio",
+  "url": "https://dev.to/deiaynguyen/sonos-ace-headphones-discount-how-they-compare-for-noise-canceling-audio-41j6",
+  "date": "2026-12-20T23:33:31.000Z",
+  "summary": "The original Sonos Ace headphones are currently available for $229 —a steep $120 discount off their $349 retail price—offering consumers a high-end active noise cancellation (ANC) experience at almost half the cost of the flagship $449 Ace Ultra. Featuring excellent transparency modes, dynamic head tracking, and seamless wireless home theater integration, this price drop positions the original…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto%2Cformat=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F3q9a2dr5e3pmd0ld5qmh.jpg",
+  "fetched": "2026-12-20T23:44:22.473Z"
+ },
+ {
+  "id": "4ecea61e562a",
+  "source": "devto-ai",
+  "title": "Rattle and the Gap Between Correct Code and Correct Systems",
+  "url": "https://dev.to/sublang/rattle-and-the-gap-between-correct-code-and-correct-systems-2878",
+  "date": "2026-12-20T23:33:05.000Z",
+  "summary": "Are you still confident pressing the release button today? Review cannot keep up with agents, and tests written by AI have blind spots. Managing the risks of AI-generated software is becoming one of the industry’s biggest challenges. Anthropic recently released Rattle , a new programming language with formal verification as a first-class citizen. Each function can carry proofs of its contracts…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Ffnawhqwahvxzaa8tsy8x.png",
+  "fetched": "2026-12-20T23:44:22.473Z"
+ },
+ {
+  "id": "25705dfe2227",
+  "source": "devto-ai",
+  "title": "크기가 다른 리더보드의 순위를 한 축에 놓는 법: 등재 29개 이상 큰 보드 5곳에서 상위 비율 1.2%~10.0%, 1위 10개",
+  "url": "https://dev.to/vidraft_lab/keugiga-dareun-rideobodeuyi-sunwireul-han-cuge-nohneun-beob-deungjae-29gae-isang-keun-bodeu-5goseseo-sangwi-biyul-12100-1wi-10gae-4nf2",
+  "date": "2026-12-20T23:32:25.000Z",
+  "summary": "TL;DR 허깅페이스 공인 벤치마크 리더보드는 등재 수가 2개짜리부터 167개짜리까지 제각각이라 「몇 위」만으로는 서로 비교가 되지 않습니다. 2026-12-21에 API 70개 데이터셋을 훑어 FINAL-Bench(Darwin 계열)가 올라 있는 18개 보드를 순위 ÷ 등재 수 (상위 비율)로 바꿔 보면, 등재 29개 이상인 큰 보드 5곳에서 MMLU-Pro 2위/167개(상위 1.2% ), GPQA Diamond 2위/137개( 1.5% ), AIME 2026 1위/44개( 2.3% ), HMMT Feb 2026 1위/29개( 3.4% ), IFBench 3위/30개( 10.0% )입니다. 18개 보드 중 1위는 10개 입니다. 이 글은 응답을 파이썬 30줄로 집계해 같은 표를 직접 만드는 방법을…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fquickchart.io%2Fchart%3Fw%3D1000%26h%3D420%26bkg%3Dwhite%26c%3D%257B%2522type%2522%253A%2522bar%2522%252C%2522data%2522%253A%257B%2522labels%2522%253A%255B%2522MMLU-Pro%2520167%2522%252C%2522GPQA%2520137%2522%252C%2522AIME26%252044%2522%252C%2522HMMT26%252029%2522%252C%2522IFBench%252030%2522%255D%252C%2522datasets%2522%253A%255B%257B%2522data%2522%253A%255B1.2%252C1.5%252C2.3%252C3.4%252C10.0%255D%252C%2522backgroundColor%2522%253A%2522%2523f08c00%2522%257D%255D%257D%252C%2522options%2522%253A%257B%2522plugins%2522%253A%257B%2522title%2522%253A%257B%2522display%2522%253Atrue%252C%2522text%2522%253A%2522%25EB%2593%25B1%25EC%259E%25AC%252029%25EA%25B0%259C%2520%25EC%259D%25B4%25EC%2583%2581%2520%25EB%25B3%25B4%25EB%2593%259C%253A%2520%25EC%2583%2581%25EC%259C%2584%2520%25EB%25B9%2584%25EC%259C%25A8%2528%2525%2529%25202026-12-21%2522%252C%2522font%2522%253A%257B%2522size%2522%253A22%257D%257D%252C%2522legend%2522%253A%257B%2522display%2522%253Afalse%257D%257D%257D%257D",
+  "fetched": "2026-12-20T23:44:22.473Z"
+ },
+ {
+  "id": "87ceec9e4a14",
+  "source": "devto-ai",
+  "title": "Great to see better Markdown support added to VSCode, Google Drive and elsewhere. Pleasant side effect of the AI hype cycle.",
+  "url": "https://dev.to/conw_y/great-to-see-better-markdown-support-added-to-vscode-google-drive-and-elsewhere-pleasant-side-3dal",
+  "date": "2026-12-20T23:32:09.000Z",
+  "summary": "",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fbllw4tx8y7a42hcq2vvs.png",
+  "fetched": "2026-12-20T23:44:22.473Z"
+ },
+ {
+  "id": "98c76bdad0bb",
+  "source": "devto-ai",
+  "title": "Test FP4 and FP6 against a higher-precision reference",
+  "url": "https://dev.to/conorbronsdon/test-fp4-and-fp6-against-a-higher-precision-reference-3d0d",
+  "date": "2026-12-20T23:30:07.000Z",
+  "summary": "Lower inference precision to FP4 or FP6 only on prompts that stay inside a tolerance you set against a higher-precision reference. In June 2025, Anush Elangovan put the MI350 series at 20 petaflops of FP4, described FP6 throughput as almost like an FP4 data type, and said teams could step from FP8 to FP6 before FP4. He also stated a 40% tokens-per-dollar saving for that series versus the…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto%2Cformat=auto/https%3A%2F%2Fis1-ssl.mzstatic.com%2Fimage%2Fthumb%2FPodcasts211%2Fv4%2F76%2Fd9%2Faf%2F76d9af12-5a52-5875-6654-4c586e27fd7b%2Fmza_12799862996253560936.jpg%2F1200x1200ECA.PESS01-60.jpg%3FimgShow%3DPodcasts221%2Fv4%2Fee%2Ff2%2F1b%2Feef21b19-f090-f9b4-fc85-ffc84f80fad7%2Fmza_6548396687882944514.jpg",
+  "fetched": "2026-12-20T23:44:22.473Z"
+ },
+ {
+  "id": "497ab5aabcbc",
+  "source": "devto-ai",
+  "title": "Same model, three harness types: the bill moves",
+  "url": "https://dev.to/sunnydachs/same-model-three-harness-types-the-bill-moves-1akc",
+  "date": "2026-12-20T23:28:19.000Z",
+  "summary": "The code and raw outputs are public: sunnydachs / harness-type-showdown Three public agent harnesses of different types, one recorded wire: the success rate doesn't move — the bill does harness-type-showdown Three public agent harnesses of different types, one recorded wire: do the load-bearing seams move? An agent is a model plus a harness. harness-showdown measured the seams inside one…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fassets.st-note.com%2Fproduction%2Fuploads%2Fimages%2F352926570%2Frectangle_large_type_2_a7168f7d867568476a61c977f656d962.png",
+  "fetched": "2026-12-20T23:44:22.473Z"
+ },
+ {
+  "id": "4b78ba4cce31",
+  "source": "devto-ai",
+  "title": "AI Security Testing 103: Unsafe Outputs, Bias, Hallucinations, and Toxic Content",
+  "url": "https://dev.to/vanessa_sastre/ai-security-testing-103-unsafe-outputs-bias-hallucinations-and-toxic-content-4h1c",
+  "date": "2026-12-20T23:26:44.000Z",
+  "summary": "This is the third post in a series on AI application security testing, following the structure of the OWASP AI Testing Guide 's AI Application Testing category (AITG-APP). The previous post covered information disclosure: whether an AI application exposes information that should remain protected. This post focuses on a different question: whether the content an application generates is itself…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fyc28620loa0lbry8jqrq.png",
+  "fetched": "2026-12-20T23:44:22.473Z"
+ },
+ {
+  "id": "d2ba1a9cbb08",
+  "source": "devto-ai",
+  "title": "I tested my AI tutor with fake students and an AI judge. Here's what broke.",
+  "url": "https://dev.to/armin_amrollahian_bee5b38/i-tested-my-ai-tutor-with-fake-students-and-an-ai-judge-heres-what-broke-26ec",
+  "date": "2026-12-20T23:25:54.000Z",
+  "summary": "How I built behavioural tests for a Claude Code teaching skill, with simulated learners, sandboxed state and an independent LLM judge, and what they caught (and missed). I built learnloop , an open-source tutor for Claude Code. It checks your level before teaching, sets a target depth for every subtopic, refuses to move on until you pass a \"gate\", and brings material back with spaced repetition…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F5kt5ivax8vhkna4qr4a5.png",
+  "fetched": "2026-12-20T23:44:22.473Z"
+ },
+ {
+  "id": "8f76df6e06b6",
+  "source": "devto-ai",
+  "title": "HTTP 402 is a feature: a per-key token budget stops the surprise bill",
+  "url": "https://dev.to/mamalubitlal/http-402-is-a-feature-a-per-key-token-budget-stops-the-surprise-bill-njb",
+  "date": "2026-12-20T23:25:13.000Z",
+  "summary": "HTTP 402 is a feature: a per-key token budget stops the surprise bill Most API keys fail in one of two ways. They work, or they answer 401 when the key is wrong. Between those two there is a third state that nobody plans for: the key works and quietly spends money you did not budget. On our small router every key carries a token budget. When the budget is gone the key answers HTTP 402 Payment…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fqv57vid6pvfhbfzkm7ig.png",
+  "fetched": "2026-12-20T23:44:22.473Z"
+ },
+ {
+  "id": "c8f82caec708",
+  "source": "simonw",
+  "title": "The Web Component (Datasette Advent Day 20)",
+  "url": "https://simonwillison.net/2026/Dec/20/datasette-lite-web-component/",
+  "date": "2026-12-20T22:50:17.000Z",
+  "summary": "The <datasette-lite> Web Component (Datasette Advent Day 20) Datasette Lite runs Datasette entirely in your web browser using Pyodide and WebAssembly - see this previous video for more on how that works. Until recently, self-hosting Datasette Lite on your own site has been an undocumented and convoluted process. I've just released a datasette-lite npm package which turns Datasette Lite into a…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://img.youtube.com/vi/-UymVrp2UnA/maxresdefault.jpg",
+  "fetched": "2026-12-20T23:44:22.473Z"
+ },
+ {
+  "id": "7c8f04593ecd",
+  "source": "postgres",
+  "title": "Chris van Eijk: PostgreSQL could not extend file: No space left on device",
+  "url": "https://postgr.es/p/9I7",
+  "date": "2026-12-20T22:45:11.000Z",
+  "summary": "could not extend file: No space left on device (53100), measured: data full is an ERROR, pg_wal full a PANIC, one volume both. What frees space.",
+  "tags": [
+   "data"
+  ],
+  "image": "https://now-next.nl/og/en-insights.jpg",
+  "fetched": "2026-12-20T23:44:22.473Z"
+ },
+ {
+  "id": "a7de0e012d46",
+  "source": "techcrunch",
+  "title": "‘Dune’ director says ‘there’s no AI in the film’",
+  "url": "https://techcrunch.com/2026/12/20/dune-director-says-theres-no-ai-in-the-film/",
+  "date": "2026-12-20T21:48:42.000Z",
+  "summary": "\"If it replaces human creativity, then there's a problem.\"",
+  "tags": [
+   "monde"
+  ],
+  "image": "https://techcrunch.com/wp-content/uploads/2026/12/dune-part-3.jpg?resize=1200,800",
+  "fetched": "2026-12-20T23:44:22.473Z"
+ },
+ {
+  "id": "b579bc75af0d",
+  "source": "lobsters",
+  "title": "We have protobuf at home",
+  "url": "https://linkdd.github.io/blog/posts/2026-12-20-we-have-protobuf-at-home/",
+  "date": "2026-12-20T21:15:44.000Z",
+  "summary": "Comments",
+  "tags": [
+   "dev"
+  ],
+  "image": "",
+  "fetched": "2026-12-20T23:44:22.473Z"
+ },
+ {
+  "id": "b58f6db9e047",
+  "source": "techcrunch",
+  "title": "US Senate passes new chip export controls",
+  "url": "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/",
+  "date": "2026-12-20T21:05:06.000Z",
+  "summary": "The House could take up the bill on Monday.",
+  "tags": [
+   "monde"
+  ],
+  "image": "https://techcrunch.com/wp-content/uploads/2026/11/GettyImages-2264644532.jpg?resize=1200,800",
+  "fetched": "2026-12-20T23:44:22.473Z"
+ },
+ {
+  "id": "af3f23f6394e",
+  "source": "hackaday",
+  "title": "Camera Lens Changes Shape to Adjust Focus",
+  "url": "https://hackaday.com/2026/12/20/camera-lens-changes-shape-to-adjust-focus/",
+  "date": "2026-12-20T21:00:56.000Z",
+  "summary": "The human eye is a remarkable piece of optical equipment, accomplishing with two organic lenses what generally takes a camera lens four or more precision-made elements to achieve. A healthy eye can focus at distances ranging from a few centimeters to infinity, a feat it manages by changing the shape of one lens. This approach inspired [Snappiness] to create his own shape-morphing camera lens…",
+  "tags": [
+   "dev",
+   "infra"
+  ],
+  "image": "https://hackaday.com/wp-content/uploads/2026/12/deforming_lens.png",
+  "fetched": "2026-12-20T23:44:22.473Z"
+ },
+ {
+  "id": "a0e914825c36",
+  "source": "hn",
+  "title": "I got a live feed of everyone's Gemini chat titles",
+  "url": "https://paul.koeck.dev/writeups/gemini-chat-titles",
+  "date": "2026-12-20T19:52:05.000Z",
+  "summary": "Article URL: https://paul.koeck.dev/writeups/gemini-chat-titles Comments URL: https://news.ycombinator.com/item?id=50980867 Points: 290 # Comments: 90",
+  "tags": [
+   "dev",
+   "ia"
+  ],
+  "image": "https://paul.koeck.dev/og/gemini-chat-titles.png",
+  "fetched": "2026-12-20T23:44:22.473Z"
+ },
+ {
+  "id": "d7aff186cf8f",
+  "source": "newstack",
+  "title": "Developers hand agents a human’s credentials. Then the logs say the human did it.",
+  "url": "https://thenewstack.io/ory-ai-agent-permissions/",
+  "date": "2026-12-20T19:30:00.000Z",
+  "summary": "Nearly half of the technology and security executives surveyed for a new study commissioned by identity management company Ory said The post Developers hand agents a human’s credentials. Then the logs say the human did it. appeared first on The New Stack .",
+  "tags": [
+   "devops",
+   "infra"
+  ],
+  "image": "https://cdn.thenewstack.io/media/2026/12/d4a543d8-pawel-czerwinski-_vktnbqirou-unsplash-1024x683.jpg",
+  "fetched": "2026-12-20T23:44:22.473Z"
+ },
+ {
+  "id": "2dc2292ca58d",
+  "source": "postgres",
+  "title": "Hubert 'depesz' Lubaczewski: Waiting for PostgreSQL 20 – Add IMPLIES logical operator.",
+  "url": "https://postgr.es/p/9I6",
+  "date": "2026-12-20T19:25:50.000Z",
+  "summary": "On 11th of December 2026, Nathan Bossart committed patch: Add IMPLIES logical operator. This commit adds an IMPLIES operator for boolean values. \"a IMPLIES b\" is equivalent to \"NOT a OR b\", but it is easier to read in conditional rules like CHECK constraints. For example, CHECK (NOT shipped OR ship_date IS NOT … Continue reading \"Waiting for PostgreSQL 20 – Add IMPLIES logical operator.\"",
+  "tags": [
+   "data"
+  ],
+  "image": "",
+  "fetched": "2026-12-20T23:44:22.473Z"
+ },
+ {
+  "id": "9d82cb2e6ba9",
+  "source": "korben",
+  "title": "Qu'est-ce que je fais en ce moment ?",
+  "url": "https://korben.info/now/?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+  "date": "2026-12-20T19:25:22.000Z",
+  "summary": "Dernière mise à jour : 20 décembre 2026 Bookmarkez cette page pour ne pas manquer mon actualité personnelle. NOËL APPROCHE ! ( non pas lui ) Et ici on a dû annuler tous nos plans pour cause de Covid... Ouin. Bref, cette semaine, comme y'aura pas de moment en famille et tout le toutim, ce sera donc comme d'hab, à savoir boulot-boulot mais aussi GTA VI puisque je suis devenu accro ^^. Hé oui, tous…",
+  "tags": [
+   "dev",
+   "fr"
+  ],
+  "image": "https://korben.info/now/now-1-0673404f.jpg",
+  "fetched": "2026-12-20T23:44:22.473Z"
+ },
+ {
   "id": "344fa637cec9",
   "source": "devto-ai",
   "title": "How to Fix My Speaker When Phone Audio Sounds Muffled",
@@ -181,6 +484,20 @@
   "fetched": "2026-12-20T19:27:27.353Z"
  },
  {
+  "id": "dc955f0de454",
+  "source": "hn",
+  "title": "3FS: High Performance Distributed Filesystem",
+  "url": "https://github.com/deepseek-ai/3fs",
+  "date": "2026-12-20T18:22:56.000Z",
+  "summary": "Article URL: https://github.com/deepseek-ai/3fs Comments URL: https://news.ycombinator.com/item?id=50979897 Points: 231 # Comments: 47",
+  "tags": [
+   "dev",
+   "ia"
+  ],
+  "image": "https://opengraph.githubassets.com/70889529a2ced0c09be17a919f760d4a4f2226fa0a2a82d6d5ac28ecbba39dff/deepseek-ai/3FS",
+  "fetched": "2026-12-20T23:44:22.473Z"
+ },
+ {
   "id": "cea1709000fa",
   "source": "hackaday",
   "title": "A Web Browser From Scratch, In 6000 Lines Of C",
@@ -286,6 +603,20 @@
   ],
   "image": "https://korben.info/capteur-aliments-avaries/capteur-aliments-avaries-1.jpg",
   "fetched": "2026-12-20T19:27:27.353Z"
+ },
+ {
+  "id": "02253cbd32fd",
+  "source": "hn",
+  "title": "Eating blueberries increases blood flow to brain regions linked to cognition",
+  "url": "https://www.kumc.edu/about/news/news-archive/blueberries-brain-health.html",
+  "date": "2026-12-20T16:57:50.000Z",
+  "summary": "Article URL: https://www.kumc.edu/about/news/news-archive/blueberries-brain-health.html Comments URL: https://news.ycombinator.com/item?id=50978800 Points: 187 # Comments: 67",
+  "tags": [
+   "dev",
+   "ia"
+  ],
+  "image": "https://www.kumc.edu/images/neurology/news/news-blueberries-brain-health.jpeg",
+  "fetched": "2026-12-20T23:44:22.473Z"
  },
  {
   "id": "9cd9f5edad64",
@@ -552,6 +883,20 @@
   "fetched": "2026-12-20T15:22:04.866Z"
  },
  {
+  "id": "ea9b65c77c6b",
+  "source": "hn",
+  "title": "Ask HN: What are your predictions for 2027?",
+  "url": "https://news.ycombinator.com/item?id=50977627",
+  "date": "2026-12-20T15:06:01.000Z",
+  "summary": "- Use lists instead of long paragraphs. - One prediction per list item. Historical: 2026: https://news.ycombinator.com/item?id=46297348 2025: https://news.ycombinator.com/item?id=42490343 2024: https://news.ycombinator.com/item?id=38777115 2023: https://news.ycombinator.com/item?id=34125628 2022: https://news.ycombinator.com/item?id=29746236 2021: https://news.ycombinator.com/item?id=25594068…",
+  "tags": [
+   "dev",
+   "ia"
+  ],
+  "image": "",
+  "fetched": "2026-12-20T23:44:22.473Z"
+ },
+ {
   "id": "2cd9ea32f95a",
   "source": "hackaday",
   "title": "Color e-ink Pokémon: Gotta Dither ‘Em All!",
@@ -663,7 +1008,7 @@
   "title": "Block Anthropic traffic from your websites",
   "url": "https://github.com/LEXUGE/robotic",
   "date": "2026-12-20T12:37:23.000Z",
-  "summary": "Article URL: https://github.com/LEXUGE/robotic Comments URL: https://news.ycombinator.com/item?id=50976255 Points: 1175 # Comments: 477",
+  "summary": "Article URL: https://github.com/LEXUGE/robotic Comments URL: https://news.ycombinator.com/item?id=50976255 Points: 1344 # Comments: 571",
   "tags": [
    "dev",
    "ia"
@@ -732,7 +1077,7 @@
   "title": "Cloudflare blocks users who try to avoid being fingerprinted",
   "url": "https://lemmy.ml/pictrs/image/62b066e7-d3b4-43c0-b8a2-b4b4f6d5fe2f.jpeg",
   "date": "2026-12-20T11:13:15.000Z",
-  "summary": "Article URL: https://lemmy.ml/pictrs/image/62b066e7-d3b4-43c0-b8a2-b4b4f6d5fe2f.jpeg Comments URL: https://news.ycombinator.com/item?id=50975635 Points: 478 # Comments: 266",
+  "summary": "Article URL: https://lemmy.ml/pictrs/image/62b066e7-d3b4-43c0-b8a2-b4b4f6d5fe2f.jpeg Comments URL: https://news.ycombinator.com/item?id=50975635 Points: 634 # Comments: 320",
   "tags": [
    "dev",
    "ia"
@@ -773,7 +1118,7 @@
   "title": "40C3 – Schedule Calendar",
   "url": "https://fahrplan.events.ccc.de/congress/2026/fahrplan/",
   "date": "2026-12-20T10:20:00.000Z",
-  "summary": "Article URL: https://fahrplan.events.ccc.de/congress/2026/fahrplan/ Comments URL: https://news.ycombinator.com/item?id=50975293 Points: 153 # Comments: 24",
+  "summary": "Article URL: https://fahrplan.events.ccc.de/congress/2026/fahrplan/ Comments URL: https://news.ycombinator.com/item?id=50975293 Points: 209 # Comments: 38",
   "tags": [
    "dev",
    "ia"
@@ -1010,7 +1355,7 @@
   "title": "TypeScript's new Content Mapper API is a big deal",
   "url": "https://colinhacks.com/essays/typescript-content-mappers",
   "date": "2026-12-20T07:48:49.000Z",
-  "summary": "Article URL: https://colinhacks.com/essays/typescript-content-mappers Comments URL: https://news.ycombinator.com/item?id=50974454 Points: 452 # Comments: 116",
+  "summary": "Article URL: https://colinhacks.com/essays/typescript-content-mappers Comments URL: https://news.ycombinator.com/item?id=50974454 Points: 528 # Comments: 136",
   "tags": [
    "dev",
    "ia"
@@ -2216,6 +2561,20 @@
   ],
   "image": "https://substack-post-media.s3.amazonaws.com/public/images/fb245597-7454-4de0-a306-a13307eae3bc_3182x1790.png",
   "fetched": "2026-12-19T18:38:46.987Z"
+ },
+ {
+  "id": "00e9ccc11127",
+  "source": "hn",
+  "title": "Flipping 450 pixels with 9 solenoids and precision timing [video]",
+  "url": "https://www.youtube.com/watch?v=t78lDbjub_c",
+  "date": "2026-12-19T14:15:53.000Z",
+  "summary": "Article URL: https://www.youtube.com/watch?v=t78lDbjub_c Comments URL: https://news.ycombinator.com/item?id=50965179 Points: 115 # Comments: 14",
+  "tags": [
+   "dev",
+   "ia"
+  ],
+  "image": "",
+  "fetched": "2026-12-20T23:44:22.473Z"
  },
  {
   "id": "c8674f293dc3",
@@ -4934,6 +5293,20 @@
   "fetched": "2026-12-18T20:39:46.536Z"
  },
  {
+  "id": "a219fa2fe888",
+  "source": "hn",
+  "title": "Mistral 5 Architecture Notes",
+  "url": "https://sebastianraschka.com/blog/2026/mistral-5-architecture-notes.html",
+  "date": "2026-12-18T14:51:24.000Z",
+  "summary": "Article URL: https://sebastianraschka.com/blog/2026/mistral-5-architecture-notes.html Comments URL: https://news.ycombinator.com/item?id=50952276 Points: 291 # Comments: 39",
+  "tags": [
+   "dev",
+   "ia"
+  ],
+  "image": "https://sebastianraschka.com/llm-architecture-gallery/images/architectures/mistral-5-flash-preview-422b-a24b.webp",
+  "fetched": "2026-12-20T23:44:22.473Z"
+ },
+ {
   "id": "f59cd7878f39",
   "source": "korben",
   "title": "Enshittification Index - Quand les services web empirent",
@@ -6633,7 +7006,7 @@
   "title": "We Still Need to Memorise",
   "url": "https://www.dcaulfield.com/memorisation-chatgpt",
   "date": "2026-12-18T00:31:00.000Z",
-  "summary": "Article URL: https://www.dcaulfield.com/memorisation-chatgpt Comments URL: https://news.ycombinator.com/item?id=50945257 Points: 237 # Comments: 88",
+  "summary": "Article URL: https://www.dcaulfield.com/memorisation-chatgpt Comments URL: https://news.ycombinator.com/item?id=50945257 Points: 292 # Comments: 109",
   "tags": [
    "dev",
    "ia"
@@ -7804,7 +8177,7 @@
   "title": "Show HN: Tiny Camera with Lidar and SLAM for drones and robots",
   "url": "https://mightycamera.com/pro",
   "date": "2026-12-17T17:41:40.000Z",
-  "summary": "Article URL: https://mightycamera.com/pro Comments URL: https://news.ycombinator.com/item?id=50939404 Points: 159 # Comments: 49",
+  "summary": "Article URL: https://mightycamera.com/pro Comments URL: https://news.ycombinator.com/item?id=50939404 Points: 196 # Comments: 60",
   "tags": [
    "dev",
    "ia"
@@ -8292,7 +8665,7 @@
   "title": "Rome: Rise and Fall – A new C64 strategy game",
   "url": "https://windigoproductions.itch.io/rome-rise-and-fall",
   "date": "2026-12-17T15:51:17.000Z",
-  "summary": "Article URL: https://windigoproductions.itch.io/rome-rise-and-fall Comments URL: https://news.ycombinator.com/item?id=50937697 Points: 123 # Comments: 39",
+  "summary": "Article URL: https://windigoproductions.itch.io/rome-rise-and-fall Comments URL: https://news.ycombinator.com/item?id=50937697 Points: 177 # Comments: 61",
   "tags": [
    "dev",
    "ia"
@@ -40373,74 +40746,5 @@
   ],
   "fetched": "2026-12-08T12:05:35.392Z",
   "image": "https://static.audiomeans.fr/img/episode/b21ef8df-f15a-4539-9186-0b37db172edc.jpg"
- },
- {
-  "id": "064d8fb5049e",
-  "source": "google-research",
-  "title": "How Google Duplex evolved to also call businesses for you in Gemini",
-  "url": "https://research.google/blog/how-google-duplex-evolved-to-also-call-businesses-for-you-in-gemini/",
-  "date": "2026-11-20T23:30:30.000Z",
-  "summary": "Generative AI",
-  "tags": [
-   "ia"
-  ],
-  "image": "https://storage.googleapis.com/gweb-research2023-media/original_images/Duplex1-TasksInGeminiHero.png",
-  "fetched": "2026-12-08T17:17:07.638Z"
- },
- {
-  "id": "7ce40af71312",
-  "source": "claude-code",
-  "title": "v2.1.330",
-  "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.330",
-  "date": "2026-11-20T22:32:56.000Z",
-  "summary": "What's changed Added sign-in to organizations managed in Anthropic's Enterprise Admin Console: after claude auth login , Claude Code applies the organization's settings and uses its cloud provider or gateway Added easel, a built-in mod that draws charts when asked and under MCP metrics results, on Pro, Max and, where available, Team and Enterprise on macOS and Linux; turn automatic charts off in…",
-  "tags": [
-   "ia",
-   "release"
-  ],
-  "fetched": "2026-12-08T11:36:38.489Z",
-  "image": "https://avatars.githubusercontent.com/u/76263028?s=60&v=4"
- },
- {
-  "id": "53a222836069",
-  "source": "cloudflare",
-  "title": "How Cloudflare WAF protects against ruby2shell (CVE-2026-132825)",
-  "url": "https://blog.cloudflare.com/ruby2shell-waf-protection/",
-  "date": "2026-11-20T20:24:38.000Z",
-  "summary": "On November 19, 2026, the Ruby team disclosed ruby2shell ( CVE-2026-132825 ), a heap buffer overflow in the way Ruby changes the case of strings. Ruby rates the flaw Critical and says it is aware of proofs of concept that achieve remote code execution in some scenarios. Fixes shipped in Ruby 3.3.14, 3.4.13, and 4.0.10 . The reach is wide. Veria Labs reports that Ruby on Rails and classic-style…",
-  "tags": [
-   "infra",
-   "secu"
-  ],
-  "fetched": "2026-12-08T11:36:38.489Z",
-  "image": "https://blog.cloudflare.com/_emdash/api/media/file/01M7X91CB1DQF7DRZ96WG5VETW.png"
- },
- {
-  "id": "9cc860f8d2c5",
-  "source": "cloudflare",
-  "title": "How Cloudflare WAF helps protect against phpAfterShell and other critical PHP flaws",
-  "url": "https://blog.cloudflare.com/phpaftershell-waf-protection/",
-  "date": "2026-11-20T20:00:45.000Z",
-  "summary": "On November 19, 2026, the security research company depthfirst disclosed phpAfterShell (CVE-2026-126714) , a vulnerability in PHP's default file-based session handler that can lead to remote code execution. Under the Common Vulnerability Scoring System (CVSS) 4.0, it scores 9.2 out of 10 (Critical). The PHP project fixed it the same day in versions 8.2.36, 8.3.37, 8.4.28, 8.5.13, and 8.6.0. These…",
-  "tags": [
-   "infra",
-   "secu"
-  ],
-  "fetched": "2026-12-08T11:36:38.489Z",
-  "image": "https://blog.cloudflare.com/_emdash/api/media/file/01M7X76DTFTZ4PHVTH5XWJ37KT.png"
- },
- {
-  "id": "1a4bdd1f6733",
-  "source": "yt-fireship",
-  "title": "If you’ve deployed anything since 2015, I have bad news...",
-  "url": "https://www.youtube.com/watch?v=rMaMe32qQkA",
-  "date": "2026-11-20T19:49:02.000Z",
-  "summary": "",
-  "tags": [
-   "dev",
-   "video"
-  ],
-  "fetched": "2026-12-08T12:05:35.392Z",
-  "image": "https://i3.ytimg.com/vi/rMaMe32qQkA/hqdefault.jpg"
  }
 ]
