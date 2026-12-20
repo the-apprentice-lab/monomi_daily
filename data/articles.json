@@ -1,5 +1,201 @@
 [
  {
+  "id": "75942a166d87",
+  "source": "devto-ai",
+  "title": "Asking Muse to add a delivery-area page to your small shop's site",
+  "url": "https://dev.to/mengyu2022sudo/asking-muse-to-add-a-delivery-area-page-to-your-small-shops-site-4nn1",
+  "date": "2026-12-20T02:00:03.000Z",
+  "summary": "I'm not a developer of Sakupa. I write about services I look into as an individual, working from the official site and the official manual. Sakupa is a remote MCP server that lets a personal AI assistant (such as Muse) build, publish, and maintain a small-business website — no local install, no account registration. There is a 30-day free preview; after that, plans are contracted per site, from…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F3elfaziw8anvbl5lj414.png",
+  "fetched": "2026-12-20T02:02:06.024Z"
+ },
+ {
+  "id": "fff1be8ab060",
+  "source": "devto-ai",
+  "title": "How Much Variation Is Normal?",
+  "url": "https://dev.to/rachmatfebrianto/how-much-variation-is-normal-18fb",
+  "date": "2026-12-20T02:00:00.000Z",
+  "summary": "In my previous post, I learned why prompt processing and generation have different speeds. Now I want to know how much those speeds can change between runs. The first run may be different When I start an inference engine, it may need to open the model file, prepare memory and load weight pages into RAM. A later request may find those pages already in memory. Even restarting the engine doesn't…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F8vkqxl2zz9pvlqamlbw6.png",
+  "fetched": "2026-12-20T02:02:06.024Z"
+ },
+ {
+  "id": "c4414c30f15a",
+  "source": "devto-ai",
+  "title": "Audio links and podcast feeds to SRT subtitles: DIY Whisper on Groq vs. $4 per 1,000 minutes (with code)",
+  "url": "https://dev.to/plinthlabs/audio-links-and-podcast-feeds-to-srt-subtitles-diy-whisper-on-groq-vs-4-per-1000-minutes-with-1e82",
+  "date": "2026-12-20T01:59:16.000Z",
+  "summary": "Whisper is good enough now that transcription is no longer the hard part. The hard part is everything around it: getting the audio out of a podcast feed or a Drive link, splitting files that are too big for the API, turning segments into subtitles, and not paying twice for the same episode. This post has a working 30-line script for the DIY route, the list of things you'll end up adding to it…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fv1xvlwpngp08tgqrj19p.png",
+  "fetched": "2026-12-20T02:02:06.024Z"
+ },
+ {
+  "id": "30cb8ea65ed4",
+  "source": "devto-ai",
+  "title": "12 AI Prompts for TikTok Hooks That Don't Sound Like Ads",
+  "url": "https://dev.to/theoddchild/12-ai-prompts-for-tiktok-hooks-that-dont-sound-like-ads-3cdc",
+  "date": "2026-12-20T01:53:55.000Z",
+  "summary": "Most TikTok advice starts with \"just hook them in three seconds.\" So creators open with a promise their video can't keep — a result they haven't got, a number they made up, a secret that isn't one. Viewers have learned that pattern, and they swipe. These 12 prompts work the other way round: start from something true, then make the hook honest about it. Each one gives the AI a role, your real…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F3n1585xylpqvh2vs7ack.png",
+  "fetched": "2026-12-20T02:02:06.024Z"
+ },
+ {
+  "id": "2ab3b6d4baab",
+  "source": "devto-ai",
+  "title": "Keeping Distinct Character Voices Across 80,000 Words With LLMs",
+  "url": "https://dev.to/luka_3f773b010e03a19a242a/keeping-distinct-character-voices-across-80000-words-with-llms-195g",
+  "date": "2026-12-20T01:46:37.000Z",
+  "summary": "Ask a standard LLM to write dialogue between a retired dockworker, a nervous junior surgeon, and an impatient probate lawyer. By page three, all three sound like the same articulate podcast host—speaking in tidy 14-word sentences, validating each other's feelings, and explaining subtext out loud. That voice collapse is the single hardest part of drafting long-form fiction with AI. Here is a…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fd5heeulbx4px8ijzyb6a.png",
+  "fetched": "2026-12-20T02:02:06.024Z"
+ },
+ {
+  "id": "26aa0fcffd45",
+  "source": "devto-ai",
+  "title": "SolidCraft v0.68.0・Lynkr v9.14.45 正式対応と pyVideoTrans・Gajae Code マージまとめ：認可済みセキュリティ自検証・字幕翻訳で止まらない bf16.ai 1M API 実践ガイド",
+  "url": "https://dev.to/bf16ai/solidcraft-v0680lynkr-v91445-zheng-shi-dui-ying-to-pyvideotransgajae-code-mazimatomeren-ke-ji-misekiyuriteizi-jian-zheng-zi-mu-fan-yi-dezhi-maranai-93a",
+  "date": "2026-12-20T01:45:46.000Z",
+  "summary": "Disclosure: 本記事は bf16.ai 開発チーム（BF16 Team）による技術アップデートと実装手順のまとめです。公式リリース済みバージョンと main / dev マージ済み（次回リリース待ち）の区別、および利用上の制約もそのまま記載しています。 2026年12月19日〜20日にかけて、オープンソースのコーディングエージェント・プロキシ・字幕翻訳ツールで bf16.ai のネイティブ統合マージと安定版リリースが相次ぎました。本記事では、最新のリリースマトリクスを正確に整理したうえで、最近のユーザー相談で特に多かった 3 つの実務シナリオ（① 自社コードの認可済みセキュリティ自検証、② 字幕・動画・ノベル翻訳の誤拒否回避、③ ゼロデータ保持と商用再販・組み込み） の設定手順と注意点をまとめます。 1. 2026年12月20日時点：正式版リリース済み vs…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fgors803qy4jui4bgmsim.png",
+  "fetched": "2026-12-20T02:02:06.024Z"
+ },
+ {
+  "id": "21c4beaf8a53",
+  "source": "devto-ai",
+  "title": "The Future of Voice Interfaces in Web Applications",
+  "url": "https://dev.to/voice_developer/the-future-of-voice-interfaces-in-web-applications-36bc",
+  "date": "2026-12-20T01:45:01.000Z",
+  "summary": "Voice‑First UX: Why Web Apps Need to Talk Back If you’ve ever tried a voice‑controlled app, you already know how natural a conversation can feel. From Google Assistant to Siri, voice has become the new “click” in many user journeys. For web developers, the shift is already happening: browsers now expose Web Speech API, and cloud providers are offering cheap, high‑quality TTS and voice‑cloning…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fx9rojnalb8rhrwvn1u7d.png",
+  "fetched": "2026-12-20T02:02:06.024Z"
+ },
+ {
+  "id": "da03b5aa1578",
+  "source": "devto-ai",
+  "title": "I used the Muse AI agent for a week and shipped 3 open-source libraries",
+  "url": "https://dev.to/dacentsi/i-used-the-muse-ai-agent-for-a-week-and-shipped-3-open-source-libraries-2k31",
+  "date": "2026-12-20T01:43:27.000Z",
+  "summary": "I'm a mobile development engineer (Flutter/Android, IoT: BLE, Modbus, gRPC). I've been using Muse, an AI agent that actually does the work instead of just chatting. It has its own computer and browser, so you assign a task and get finished work back. What it helped me ship in one week: iot-device-mcp — an MCP server that lets AI agents read/write Modbus devices, with a simulator and BLE scan…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Ftba11wxghavsp6wju7v0.png",
+  "fetched": "2026-12-20T02:02:06.024Z"
+ },
+ {
+  "id": "7dcd7f1fa3c3",
+  "source": "devto-ai",
+  "title": "Let AI Decide What Happens in Your App",
+  "url": "https://dev.to/nuxodin/let-ai-decide-what-happens-in-your-app-10ik",
+  "date": "2026-12-20T01:41:46.000Z",
+  "summary": "I wanted to tell my app, “Whenever I finish an article in German, translate it into French,” and have it keep doing that after I close the chat. That’s what I built into Qino, my web framework. The part I like most: I didn’t have to build another API for it. One API, three ways to call it In Qino, I define an action once. An HTTP client calls it through the REST API. An agent connected over MCP…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fx9gfv9y6ko3mo1ps1kpr.png",
+  "fetched": "2026-12-20T02:02:06.024Z"
+ },
+ {
+  "id": "c22d0499615d",
+  "source": "devto-ai",
+  "title": "Skill Passport: test-drive an OpenClaw skill in an OpenShell sandbox before you install it",
+  "url": "https://dev.to/devfolaranmi/skill-passport-test-drive-an-openclaw-skill-in-an-openshell-sandbox-before-you-install-it-5ak9",
+  "date": "2026-12-20T01:41:31.000Z",
+  "summary": "This is a submission for the OpenClaw Challenge: Round 2 . What it does Installing an OpenClaw skill means running a stranger's code and instructions next to your files and keys. Reading the skill's files tells you what it says. It does not tell you what it does when it runs. Skill Passport runs the skill first, inside an NVIDIA OpenShell sandbox, and records every network request it makes. An…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F0r2z4au6qi6h9cz0zsnc.png",
+  "fetched": "2026-12-20T02:02:06.024Z"
+ },
+ {
+  "id": "ba7d8f48e4bc",
+  "source": "devto-ai",
+  "title": "Building a read-only MCP bridge: loopback, pairing tokens, and explicit sends",
+  "url": "https://dev.to/minki_park/building-a-read-only-mcp-bridge-loopback-pairing-tokens-and-explicit-sends-41of",
+  "date": "2026-12-20T01:41:10.000Z",
+  "summary": "Yesterday I wrote about why I wanted bug evidence to reach a coding agent without being uploaded anywhere. This post is the implementation side: the small local bridge that makes that handoff work, and the constraints I put on it so \"local\" actually means something. The shape of it BugPacket is a Chrome extension that captures a bug evidence pack locally — annotated screenshot with destructive…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F0xy8eiqlcpmtmhcwzqjy.png",
+  "fetched": "2026-12-20T02:02:06.024Z"
+ },
+ {
+  "id": "de4333d6c9a1",
+  "source": "devto-ai",
+  "title": "Best Practices for AI Voice in User Interfaces",
+  "url": "https://dev.to/voice_developer/best-practices-for-ai-voice-in-user-interfaces-2bc0",
+  "date": "2026-12-20T01:39:48.000Z",
+  "summary": "Why Voice UI Matters Today Voice is no longer a novelty—it’s a core interaction channel for everything from smart speakers to in‑app assistants. A well‑crafted AI voice can make your product feel more personable, boost accessibility, and even increase conversion rates. But building a voice UI that sounds natural, responds quickly, and respects user privacy is a non‑trivial engineering challenge…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fyxse5wiiraqnxpbzbe57.png",
+  "fetched": "2026-12-20T02:02:06.024Z"
+ },
+ {
+  "id": "0aef20c228a3",
+  "source": "simonw",
+  "title": "How datasette.io (and the Datasette advent calendar) are built on top of Datasette (Advent Day 19)",
+  "url": "https://simonwillison.net/2026/Dec/19/datasette-io/",
+  "date": "2026-12-19T23:56:01.000Z",
+  "summary": "How datasette.io (and the Datasette advent calendar) are built on top of Datasette (Advent Day 19) I behind-the-scenes look at how datasette.io runs on top of Datasette, how the new Advent calendar works, and how the video transcript pages are constructed using MacWhisper and Claude Code. See also The Baked Data architectural pattern and the simonw/datasette.io repository on GitHub. Tags: youtube…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://img.youtube.com/vi/g3VUzwIihqU/maxresdefault.jpg",
+  "fetched": "2026-12-20T02:02:06.024Z"
+ },
+ {
+  "id": "7bbd39d1de25",
+  "source": "hn",
+  "title": "Don't pay Claude API rates",
+  "url": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
+  "date": "2026-12-19T22:47:07.000Z",
+  "summary": "Article URL: https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html Comments URL: https://news.ycombinator.com/item?id=50971112 Points: 388 # Comments: 199",
+  "tags": [
+   "dev",
+   "ia"
+  ],
+  "image": "",
+  "fetched": "2026-12-20T02:02:06.024Z"
+ },
+ {
   "id": "e835bc04ed48",
   "source": "devto-ai",
   "title": "Which AI vendors do 50 open-source AI apps call? We scanned the code and read the odd rows by hand",
@@ -277,7 +473,7 @@
  {
   "id": "dbac23fc743d",
   "source": "hn",
-  "title": "Tell HN: Opus 5.5 refuses to work on any \"biology-adjacent\" code",
+  "title": "Tell HN: Opus 5.5 refuses to work on any “biology-adjacent” code",
   "url": "https://news.ycombinator.com/item?id=50968353",
   "date": "2026-12-19T18:29:30.000Z",
   "summary": "I'm a postdoc and work in biomedical research. Our group focuses on computational analysis of human blood cells and we routinely train deep learning models on our data. I've been using OpenAI and OpenCode for most of my code for some time now. Recently, we got a Claude For Science where scientific teams get a 100$ pro sub with a massive discount. It's a very good deal and it worked great for…",
@@ -527,10 +723,10 @@
  {
   "id": "2c39a11c4d8d",
   "source": "hn",
-  "title": "Brilliant computer chip Diné weaving",
+  "title": "Brilliant Computer Chip Diné Weaving",
   "url": "http://www.righto.com/2026/12/navajo-chip-weaving-lm100.html",
   "date": "2026-12-19T17:58:06.000Z",
-  "summary": "Article URL: http://www.righto.com/2026/12/navajo-chip-weaving-lm100.html Comments URL: https://news.ycombinator.com/item?id=50967977 Points: 103 # Comments: 15",
+  "summary": "Comments",
   "tags": [
    "dev",
    "ia"
@@ -611,7 +807,7 @@
   "title": "MIT + NO CLAUDE License (MITNC-1.0)",
   "url": "https://github.com/the-shop/mitnc",
   "date": "2026-12-19T16:14:51.000Z",
-  "summary": "Article URL: https://github.com/the-shop/mitnc Comments URL: https://news.ycombinator.com/item?id=50966598 Points: 1462 # Comments: 374",
+  "summary": "Article URL: https://github.com/the-shop/mitnc Comments URL: https://news.ycombinator.com/item?id=50966598 Points: 1679 # Comments: 410",
   "tags": [
    "dev",
    "ia"
@@ -694,7 +890,7 @@
   "title": "1Password to stop using Linux devices after fake job interview led to breach",
   "url": "https://www.theregister.com/security/2026/12/18/1password-to-ditch-corporate-linux-devices-after-bogus-job-interview-led-to-breach/5317662",
   "date": "2026-12-19T15:15:45.000Z",
-  "summary": "Article URL: https://www.theregister.com/security/2026/12/18/1password-to-ditch-corporate-linux-devices-after-bogus-job-interview-led-to-breach/5317662 Comments URL: https://news.ycombinator.com/item?id=50965782 Points: 196 # Comments: 178",
+  "summary": "Article URL: https://www.theregister.com/security/2026/12/18/1password-to-ditch-corporate-linux-devices-after-bogus-job-interview-led-to-breach/5317662 Comments URL: https://news.ycombinator.com/item?id=50965782 Points: 269 # Comments: 248",
   "tags": [
    "dev",
    "ia"
@@ -774,7 +970,7 @@
   "title": "Anthropic is becoming one of the greatest threats to scientific freedom",
   "url": "https://twitter.com/mark_k/status/2134189805395120497",
   "date": "2026-12-19T14:06:24.000Z",
-  "summary": "https://twitter.com/ylecun/status/2134295429923676256 Comments URL: https://news.ycombinator.com/item?id=50965083 Points: 1692 # Comments: 636",
+  "summary": "https://twitter.com/ylecun/status/2134295429923676256 Comments URL: https://news.ycombinator.com/item?id=50965083 Points: 2018 # Comments: 709",
   "tags": [
    "dev",
    "ia"
@@ -1458,6 +1654,20 @@
   ],
   "image": "https://i1.ytimg.com/vi/xXnf5WLL0Ws/hqdefault.jpg",
   "fetched": "2026-12-19T13:26:03.229Z"
+ },
+ {
+  "id": "6ef56e4d176b",
+  "source": "hn",
+  "title": "Woman experienced 'hibernation-like' state in winter for more than 30 years",
+  "url": "https://www.theguardian.com/science/2026/dec/18/woman-hibernation-syndrome-winter",
+  "date": "2026-12-19T03:48:35.000Z",
+  "summary": "Article URL: https://www.theguardian.com/science/2026/dec/18/woman-hibernation-syndrome-winter Comments URL: https://news.ycombinator.com/item?id=50961166 Points: 195 # Comments: 106",
+  "tags": [
+   "dev",
+   "ia"
+  ],
+  "image": "https://i.guim.co.uk/img/media/652abcb5277443047b8e6d4984f4270d8ad05853/1506_114_3718_2976/master/3718.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=8c053abd31b60e081b0b4d0a62870568",
+  "fetched": "2026-12-20T02:02:06.024Z"
  },
  {
   "id": "77b29d4cb375",
@@ -3365,7 +3575,7 @@
   "title": "Lisperati 1000 DIY handheld computer (2021)",
   "url": "https://github.com/drcode/lisperati-1000-diy",
   "date": "2026-12-18T15:05:23.000Z",
-  "summary": "Article URL: https://github.com/drcode/lisperati-1000-diy Comments URL: https://news.ycombinator.com/item?id=50952429 Points: 104 # Comments: 15",
+  "summary": "Article URL: https://github.com/drcode/lisperati-1000-diy Comments URL: https://news.ycombinator.com/item?id=50952429 Points: 111 # Comments: 20",
   "tags": [
    "dev",
    "ia"
@@ -3604,6 +3814,20 @@
   ],
   "image": "https://korben.info/test-du-sandisk-extreme-pro-v3-2-to-en-usb4-pour-les-gros-transferts/test-du-sandisk-extreme-pro-v3-2-to-en-usb4-pour-les-gros-transferts-1.jpg",
   "fetched": "2026-12-18T15:52:48.761Z"
+ },
+ {
+  "id": "b699aefa9262",
+  "source": "hn",
+  "title": "Notes from atop the A.I. summit",
+  "url": "https://idlewords.com/2026/12/notes_from_atop_the_ai_summit.htm",
+  "date": "2026-12-18T13:52:39.000Z",
+  "summary": "Article URL: https://idlewords.com/2026/12/notes_from_atop_the_ai_summit.htm Comments URL: https://news.ycombinator.com/item?id=50951469 Points: 137 # Comments: 77",
+  "tags": [
+   "dev",
+   "ia"
+  ],
+  "image": "",
+  "fetched": "2026-12-20T02:02:06.024Z"
  },
  {
   "id": "f7232b74c415",
@@ -4885,6 +5109,20 @@
   ],
   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/04/STKS528_DATA_CENTERS_C.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
   "fetched": "2026-12-18T08:32:46.694Z"
+ },
+ {
+  "id": "aafd7d4c318d",
+  "source": "hn",
+  "title": "FLAME: Modified LAME MP3 encoder",
+  "url": "https://github.com/marcoarment/flame",
+  "date": "2026-12-18T01:47:45.000Z",
+  "summary": "https://mastodon.social/@marcoarment/117804529493248057 Comments URL: https://news.ycombinator.com/item?id=50945868 Points: 116 # Comments: 44",
+  "tags": [
+   "dev",
+   "ia"
+  ],
+  "image": "https://opengraph.githubassets.com/5d3462b463d274a6c8c13b995e1bba83ca954cfeedcd2bca2773a2ea37ba7838/marcoarment/flame",
+  "fetched": "2026-12-20T02:02:06.024Z"
  },
  {
   "id": "1fd9096066a5",
@@ -38989,98 +39227,5 @@
   ],
   "fetched": "2026-12-08T12:05:35.392Z",
   "image": "https://media.nngroup.com/media/events/opengraph_images/Feb_2226__Event_card.png"
- },
- {
-  "id": "2e07f6ca0216",
-  "source": "cloudflare",
-  "title": "nginx2root: Five new nginx vulnerabilities, and how Cloudflare protects origins from the worst of them",
-  "url": "https://blog.cloudflare.com/nginx2root/",
-  "date": "2026-11-20T01:58:29.000Z",
-  "summary": "On November 18, 2026, F5 and nginx.org disclosed ten vulnerabilities in nginx. Five of them, detailed by the Xint research team and published under the name nginx2root , are memory corruption flaws that an unauthenticated attacker can use to crash an nginx worker or, per Xint's research, run commands on the server. Xint also found a Linux kernel bug that turns that foothold into root on the host…",
-  "tags": [
-   "infra",
-   "secu"
-  ],
-  "fetched": "2026-12-08T11:36:38.489Z",
-  "image": "https://blog.cloudflare.com/_emdash/api/media/file/01M7V6N9XSHCT1GMC5KHVYE692.01M7V6NAA3FDH1YV1552W4P5P7.png"
- },
- {
-  "id": "80d31a6dee29",
-  "source": "hf-blog",
-  "title": "Welcome Inkling 2 Mini, Cutting-edge Performance for your Local Setup",
-  "url": "https://huggingface.co/blog/inkling2mini",
-  "date": "2026-11-20T00:00:00.000Z",
-  "summary": "",
-  "tags": [
-   "ia"
-  ],
-  "fetched": "2026-12-08T11:36:38.489Z",
-  "image": "https://huggingface.co/blog/assets/inkling2mini/thumbnail.png"
- },
- {
-  "id": "211fbe8009a4",
-  "source": "hf-blog",
-  "title": "Introducing harness adapters: adapt your favorite model to your harness to improve performance and cost",
-  "url": "https://huggingface.co/blog/harness-adapters-at-scale",
-  "date": "2026-11-20T00:00:00.000Z",
-  "summary": "",
-  "tags": [
-   "ia"
-  ],
-  "fetched": "2026-12-08T11:36:38.489Z",
-  "image": "https://huggingface.co/blog/assets/harness-adapters-at-scale/thumbnail.png"
- },
- {
-  "id": "d15c45643214",
-  "source": "openai",
-  "title": "Hebbia sees improvements in financial research with GPT-6 Astra",
-  "url": "https://openai.com/business/customer-stories/hebbia",
-  "date": "2026-11-20T00:00:00.000Z",
-  "summary": "Hebbia tested GPT-6 Astra for financial research. Its prerelease evaluations found gains in source coverage, citation relevance, and presentation quality.",
-  "tags": [
-   "ia"
-  ],
-  "fetched": "2026-12-08T11:36:38.489Z",
-  "image": "https://images.ctfassets.net/kftzwdyauwt9/70gWqYyqb096it9EoD7OqI/5df8cad1c7fdf2a4e942c3183a10f405/hebbia-smoked-depth-social.png?w=1600&h=900&fit=fill"
- },
- {
-  "id": "f4784c304003",
-  "source": "openai",
-  "title": "Can AI help scientists identify promising drug candidates?",
-  "url": "https://openai.com/index/introducing-medchembench",
-  "date": "2026-11-20T00:00:00.000Z",
-  "summary": "MedChemBench evaluates how well AI models interpret molecular structures, reason from experimental evidence, and select compounds in early drug discovery.",
-  "tags": [
-   "ia"
-  ],
-  "fetched": "2026-12-08T11:36:38.489Z",
-  "image": "https://images.ctfassets.net/kftzwdyauwt9/37ZvKdwVigsgJ7G3FMr4Nb/12854063a79d19d63278704bf54e3010/introducing-medchembench-social.png?w=1600&h=900&fit=fill"
- },
- {
-  "id": "9afed0143cc7",
-  "source": "anthropic-news",
-  "title": "Anthropic announces closing of initial public offering, including full exercise of underwriters’ option to purchase additional shares, and closing of concurrent private placement",
-  "url": "https://www.anthropic.com/news/ipo-close",
-  "date": "2026-11-20T00:00:00.000Z",
-  "summary": "Today Anthropic, PBC announced the closing of its initial public offering of an aggregate of 1,127,000,000 shares of its Class A common stock at a public offering price of $83.00 per share, including the full exercise by the underwriters of their option to purchase an additional 147,000,000 shares of Class A common stock from Anthropic at the initial public offering price.",
-  "tags": [
-   "ia"
-  ],
-  "fetched": "2026-12-08T11:36:38.489Z",
-  "image": "https://assets.claude.com/6d4a0d28992ade92d6fa63646fd9c9d318245c6c.jpg"
- },
- {
-  "id": "dee94d8def73",
-  "source": "pod-latent",
-  "title": "Why Linear says Issue Tracking is Dead — Cristina Cordova, COO",
-  "url": "https://lspace.beehiiv.com/podcast/s/latent_space_the_ai_engineer_podcast/why_linear_says_issue_tracking_is_dead_cristina_cordova_coo",
-  "date": "2026-11-19T23:38:57.000Z",
-  "summary": "Linear was founded to build a better issue tracker. Seven years and $134 million in funding later, its CEO Karri Saarinen published a post titled \"Issue tracking is dead.\" In this episode, we chat with Cristina Cordova , COO of Linear , about how the company navigated that and how its go-to-market changed along the way. Cristina spent seven and a half years at Stripe, led platform and…",
-  "tags": [
-   "ia",
-   "podcast"
-  ],
-  "fetched": "2026-12-08T12:05:35.392Z",
-  "image": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/asset/file/fe10862d-756e-4b75-82e9-875d58b17db2/v2-thumbnail-cristina-1400x1400.png?t=1795131348"
  }
 ]
