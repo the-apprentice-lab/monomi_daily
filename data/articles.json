@@ -1,5 +1,375 @@
 [
  {
+  "id": "344fa637cec9",
+  "source": "devto-ai",
+  "title": "How to Fix My Speaker When Phone Audio Sounds Muffled",
+  "url": "https://dev.to/zeeshan_tufail/how-to-fix-my-speaker-when-phone-audio-sounds-muffled-4jbm",
+  "date": "2026-12-20T19:24:31.000Z",
+  "summary": "How to Fix My Speaker When Phone Audio Sounds Muffled Sometimes phone speakers sound muffled because of dust or moisture. Here are some simple tips: Check your phone speaker for dust. Clean the outside gently with a dry cloth. Avoid putting sharp objects inside the speaker. Try a speaker cleaning sound tool. You can try this free \"fix my speaker\" ( https://ifixmyspeaker.com/ ) tool to help remove…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fkg54ethuxp4gw7qzwqzz.png",
+  "fetched": "2026-12-20T19:27:27.353Z"
+ },
+ {
+  "id": "dd69d2a80b21",
+  "source": "devto-ai",
+  "title": "5 ways to turn launch and video comments into a feedback list (2026)",
+  "url": "https://dev.to/yining_lin_5ee8680314309e/5-ways-to-turn-launch-and-video-comments-into-a-feedback-list-2026-4jji",
+  "date": "2026-12-20T19:24:25.000Z",
+  "summary": "Your launch post or demo video got a few hundred comments. Somewhere in there are the bug reports, the \"does it work with X?\" questions and the two people who would pay today. Scrolling won't get them out. Here are five ways to turn a comment section into a feedback list, checked on 2026-12-21. Disclosure: I built one of them (AI Comment Exporter). 1. YouTube Data API plus your own prompt What it…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Ftrfagcpvva1yy978lzs1.png",
+  "fetched": "2026-12-20T19:27:27.353Z"
+ },
+ {
+  "id": "2ae6a3d01cfa",
+  "source": "devto-ai",
+  "title": "SpanPilot: Debugging a 7.3s Multi-Step AI Agent Down to 960ms with Sentry Agent Tracing",
+  "url": "https://dev.to/crawlslim_dev/spanpilot-debugging-a-73s-multi-step-ai-agent-down-to-960ms-with-sentry-agent-tracing-4ijj",
+  "date": "2026-12-20T19:23:36.000Z",
+  "summary": "This is a submission for the Sentry Agent Tracing Challenge What I Built SpanPilot is an interactive multi-step AI agent observability workbench built to surface—and fix—the hidden failure modes of production tool-calling agents using Sentry Agent Tracing ( @sentry/browser\\ v10.78.2 and the Sentry v7 Envelope API). Multi-step agents rarely fail in one obvious place. Instead, they suffer from…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto%2Cformat=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Faw3xxkgg08p3xfgrg3gx.png",
+  "fetched": "2026-12-20T19:27:27.353Z"
+ },
+ {
+  "id": "649ab832e452",
+  "source": "devto-ai",
+  "title": "Unpopular Opinion: You Don't Need a Second Monitor for AI Coding in 2026, 8 Mac Apps That Make One Screen Enough (Loop, Moom, Ice)",
+  "url": "https://dev.to/jeff_feldman_7ab3898/unpopular-opinion-you-dont-need-a-second-monitor-for-ai-coding-in-2026-8-mac-apps-that-make-one-58cg",
+  "date": "2026-12-20T19:22:15.000Z",
+  "summary": "Scroll through any \"my AI coding setup\" photo and there it is: a second monitor, sometimes a third, usually with Slack on it. Unpopular opinion: for most AI coding on a MacBook, a second screen is just somewhere new to lose windows. One laptop screen, arranged on purpose, does the job, and these are the 8 Mac apps I'd use to make that true in 2026. 1. A second monitor is mostly a parking lot The…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto%2Cformat=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fex5qtnkyup0wb3gtreru.png",
+  "fetched": "2026-12-20T19:27:27.353Z"
+ },
+ {
+  "id": "a3f172104a4a",
+  "source": "devto-ai",
+  "title": "Don't Max Out Reasoning Effort: Cost & Reliability Across 6 Public Benchmarks",
+  "url": "https://dev.to/folkbench/dont-max-out-reasoning-effort-cost-reliability-across-6-public-benchmarks-3j3l",
+  "date": "2026-12-20T19:19:32.000Z",
+  "summary": "Originally published on Folkbench Research: https://folkbench.com/en/research/dev/reasoning-effort-by-workload Why locking xhigh wastes 4.37× on routine work, why medium can perform worse than low, and how 6 benchmarks—UT Austin, SlopCodeBench, Terminal-Bench 4.1, ALE v1.1, SWE-bench Pro, and ARC-AGI-3—map out smarter routing 4.37× (−77.1%) — Over-provisioning tax of static xhigh vs. task-optimal…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto%2Cformat=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F9nhxen4avx2t4gp8d4hy.png",
+  "fetched": "2026-12-20T19:27:27.353Z"
+ },
+ {
+  "id": "0cf281f76800",
+  "source": "devto-ai",
+  "title": "Hiya vs RoboKiller: Which Spam Call Blocker Fits You?",
+  "url": "https://dev.to/assindo/hiya-vs-robokiller-which-spam-call-blocker-fits-you-3cog",
+  "date": "2026-12-20T19:19:25.000Z",
+  "summary": "Hiya and RoboKiller are two of the best known apps for stopping spam calls, and people comparing them usually want to know two things: which one blocks more junk, and which one is worth paying for. They overlap a lot, but they are built differently. Hiya has a free tier and a low-cost Premium plan with an AI call screener. RoboKiller needs a subscription after its trial and is known for its…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F05urlhtn2uajey9eog7g.png",
+  "fetched": "2026-12-20T19:27:27.353Z"
+ },
+ {
+  "id": "7b394fb93df4",
+  "source": "devto-ai",
+  "title": "Which commit did your AI agent actually test?",
+  "url": "https://dev.to/demion_l/which-commit-did-your-ai-agent-actually-test-3ki1",
+  "date": "2026-12-20T19:19:18.000Z",
+  "summary": "An AI coding agent hands you a patch and says “tests passed.” Before reviewing the patch, I want one more piece of information: which commit passed? A green result can be accurate and still be the wrong evidence for the code in front of you. The agent might have run the tests, made one last edit, and then written the handoff. The handoff isn't necessarily wrong about the run. It's just easy to…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F5ji1edpo1iu9tmph5xtf.png",
+  "fetched": "2026-12-20T19:27:27.353Z"
+ },
+ {
+  "id": "343a5548bbd0",
+  "source": "devto-ai",
+  "title": "Nano Banana 3 changed how I prompt image edits",
+  "url": "https://dev.to/ali_sandhu_a8904c2ed047fc/nano-banana-3-changed-how-i-prompt-image-edits-4kdm",
+  "date": "2026-12-20T19:18:38.000Z",
+  "summary": "Google launched Nano Banana 3 on December 8, and the interesting part is not raw image quality. It is control. The model can isolate individual objects in a picture, so you can edit one element while the rest of the scene stays intact. It can split an image into editable layers, produce native transparent backgrounds, and hold a character consistent across step-by-step edits. That changes how a…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F5k3ha0v4dnnxj35czn97.png",
+  "fetched": "2026-12-20T19:27:27.353Z"
+ },
+ {
+  "id": "89d8a0a733c8",
+  "source": "devto-ai",
+  "title": "What LoRA rank and alpha should you use?",
+  "url": "https://dev.to/viswaretas_kotra/what-lora-rank-and-alpha-should-you-use-3log",
+  "date": "2026-12-20T19:16:43.000Z",
+  "summary": "Start with rank 16 and alpha 32 on every linear layer, keep alpha fixed, and raise the rank only when a held-out eval shows the adapter is too small. Nodus's managed nodus/sft fine-tuning runtime uses exactly those defaults when you set nothing. In the QLoRA paper, which layers you adapt mattered more than the rank, and on Qwen3-8B going from rank 16 to 64 adds under 3% to the training…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto%2Cformat=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fbxz29qxtzx36pk1ov579.png",
+  "fetched": "2026-12-20T19:27:27.353Z"
+ },
+ {
+  "id": "e0abdeee1137",
+  "source": "devto-ai",
+  "title": "NVIDIA acelera 14 veces la corrección de errores cuánticos, clave para estabilizar sistemas",
+  "url": "https://dev.to/rriostrujillo/nvidia-acelera-14-veces-la-correccion-de-errores-cuanticos-clave-para-estabilizar-sistemas-1310",
+  "date": "2026-12-20T19:16:35.000Z",
+  "summary": "NVIDIA ha anunciado una aceleración de casi 14 veces en la decodificación de corrección de errores cuánticos, un avance clave para estabilizar los sistemas cuánticos y hacerlos viables a gran escala. La corrección de errores es uno de los mayores obstáculos en la computación cuántica, ya que los qubits son extremadamente sensibles al ruido ambiental y tienden a perder su estado cuántico en…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fimages.unsplash.com%2Fphoto-1550751827-4bd374c3f58b",
+  "fetched": "2026-12-20T19:27:27.353Z"
+ },
+ {
+  "id": "d9e31fbc1843",
+  "source": "devto-ai",
+  "title": "Building a Voice AI Portfolio Site That Gets You Hired",
+  "url": "https://dev.to/voice_developer/building-a-voice-ai-portfolio-site-that-gets-you-hired-13ea",
+  "date": "2026-12-20T19:16:08.000Z",
+  "summary": "Why a Voice‑AI Portfolio Site Matters If you’re a developer who’s spent the last year learning speech‑to‑text, text‑to‑speech (TTS), or voice‑cloning, you already know that the real value lies in showing something tangible to potential employers. A polished portfolio that lets recruiters listen to your samples, interact with a demo, and see your code in action is a game‑changer. In this post…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F5fty56j93ejhoj4jbrqk.png",
+  "fetched": "2026-12-20T19:27:27.353Z"
+ },
+ {
+  "id": "9086860c5810",
+  "source": "devto-ai",
+  "title": "Musk Targets Grok 4.8 Next Week and 4.9 in January",
+  "url": "https://dev.to/jimclydegm/musk-targets-grok-48-next-week-and-49-in-january-3o04",
+  "date": "2026-12-20T19:15:53.000Z",
+  "summary": "xAI plans to release two new Grok models within weeks and start training a much larger 3.6-trillion-parameter model on Christmas Eve. Elon Musk says xAI will release Grok 4.8 next week, with Grok 4.9 following in January 2027. The two models are already at different stages of training, and Musk has set December 24 as the starting date for a third model twice the size of Grok 4.9. In a December 18…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto/https%3A%2F%2Fpub-ba5c43665e644241b633ec86c4967bb2.r2.dev%2Farticle-images%2F2026-12-18%2Fmusk-targets-grok-4-8-next-week-and-4-9-in-january-qy4kyap3%2Fcover%2Fcover-20261218-104705-583.webp",
+  "fetched": "2026-12-20T19:27:27.353Z"
+ },
+ {
+  "id": "9c1561fbfb97",
+  "source": "techcrunch",
+  "title": "The underrated pleasures of an internet radio",
+  "url": "https://techcrunch.com/2026/12/20/the-underrated-pleasures-of-an-internet-radio/",
+  "date": "2026-12-20T18:34:00.000Z",
+  "summary": "For anyone suffering digital burnout, an internet radio offers a screenless way to listen to thousands of stations worldwide",
+  "tags": [
+   "monde"
+  ],
+  "image": "https://techcrunch.com/wp-content/uploads/2026/12/IMG_5289.jpeg?resize=1200,900",
+  "fetched": "2026-12-20T19:27:27.353Z"
+ },
+ {
+  "id": "cea1709000fa",
+  "source": "hackaday",
+  "title": "A Web Browser From Scratch, In 6000 Lines Of C",
+  "url": "https://hackaday.com/2026/12/20/a-web-browser-from-scratch-in-6000-lines-of-c/",
+  "date": "2026-12-20T18:00:11.000Z",
+  "summary": "It’s a sad indictment of 2026 that when we see a seemingly impressive piece of work, our first instinct is to check to see how much it owes to an LLM. It’s refreshing, then, to see one that doesn’t have any of those cues and instead appears to be an impressive piece of work by a solitary developer. [Satish Singh] is here with Santra; it’s a web browser built from scratch in 6000 lines of C . It…",
+  "tags": [
+   "dev",
+   "infra"
+  ],
+  "image": "https://hackaday.com/wp-content/uploads/2026/12/santra-browser-featured.jpg",
+  "fetched": "2026-12-20T19:27:27.353Z"
+ },
+ {
+  "id": "8ecfbbf17e45",
+  "source": "newstack",
+  "title": "Your AI agent finished the job. Why does it still have access?",
+  "url": "https://thenewstack.io/1password-agents-standing-access/",
+  "date": "2026-12-20T18:00:00.000Z",
+  "summary": "As the current chief product officer at 1Password and former longtime employee at Amazon and Amazon Web Services (AWS), Aashish The post Your AI agent finished the job. Why does it still have access? appeared first on The New Stack .",
+  "tags": [
+   "devops",
+   "infra"
+  ],
+  "image": "https://cdn.thenewstack.io/media/2026/12/1ca2a0fe-eva-wahyuni-jq1f2wl_lxa-unsplash-1024x768.jpg",
+  "fetched": "2026-12-20T19:27:27.353Z"
+ },
+ {
+  "id": "bc8a75898d9a",
+  "source": "lobsters",
+  "title": "A 17 year old macOS bug",
+  "url": "https://blog.yossarian.net/2026/12/20/a-17-year-old-macos-bug",
+  "date": "2026-12-20T17:59:44.000Z",
+  "summary": "Comments",
+  "tags": [
+   "dev"
+  ],
+  "image": "https://blog.yossarian.net/assets/consensual.png",
+  "fetched": "2026-12-20T19:27:27.353Z"
+ },
+ {
+  "id": "a0b59f8d6d20",
+  "source": "techcrunch",
+  "title": "Timothée Chalamet closes SNL with a plea for AI guardrails",
+  "url": "https://techcrunch.com/2026/12/20/timothee-chalamet-closes-snl-with-a-plea-for-ai-guardrails/",
+  "date": "2026-12-20T17:26:34.000Z",
+  "summary": "Timothée Chalamet ended his fourth stint hosting “Saturday NIght Live” with an F-bomb and a plea to the AI industry.",
+  "tags": [
+   "monde"
+  ],
+  "image": "https://techcrunch.com/wp-content/uploads/2026/12/chalamet-screenshot.jpg?resize=1200,597",
+  "fetched": "2026-12-20T19:27:27.353Z"
+ },
+ {
+  "id": "735343f0cf23",
+  "source": "postgres",
+  "title": "Pavel Stehule: new extension pg_search_path_guard",
+  "url": "https://postgr.es/p/9I5",
+  "date": "2026-12-20T17:24:19.000Z",
+  "summary": "I wrote new small extension pg_search_path_guard . This extension doesn't allow query execution when the search_path setting is possibly insecure (when a schema pg_catalog is explicitly specified there and it is not first item of list). (2026-12-20 17:57:53) postgres=# show shared_preload_libraries ; ┌──────────────────────────┐ │ shared_preload_libraries │ ╞══════════════════════════╡ │…",
+  "tags": [
+   "data"
+  ],
+  "image": "",
+  "fetched": "2026-12-20T19:27:27.353Z"
+ },
+ {
+  "id": "da5e6c683d27",
+  "source": "lobsters",
+  "title": "Oxygen Labs Project Experimenting With New KDE Styling Concepts",
+  "url": "https://www.phoronix.com/news/KDE-Oxygen-Labs-Styling",
+  "date": "2026-12-20T17:10:14.000Z",
+  "summary": "Comments",
+  "tags": [
+   "dev"
+  ],
+  "image": "",
+  "fetched": "2026-12-20T19:27:27.353Z"
+ },
+ {
+  "id": "5e10875c0c28",
+  "source": "techcrunch",
+  "title": "TechCrunch Mobility: From a beer run to a driverless truck business",
+  "url": "https://techcrunch.com/2026/12/20/techcrunch-mobility-from-a-beer-run-to-a-driverless-truck-business/",
+  "date": "2026-12-20T17:05:00.000Z",
+  "summary": "Welcome back to TechCrunch Mobility, your hub for the future of transportation and, now more than ever, the role AI is playing in it.",
+  "tags": [
+   "monde"
+  ],
+  "image": "https://techcrunch.com/wp-content/uploads/2026/12/Kodiak_Driverless_1_1.jpg?resize=1200,675",
+  "fetched": "2026-12-20T19:27:27.353Z"
+ },
+ {
+  "id": "139ff70b7244",
+  "source": "korben",
+  "title": "Un patch pour détecter la nourriture avariée mieux que ne le ferait votre nez",
+  "url": "https://korben.info/capteur-aliments-avaries.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+  "date": "2026-12-20T16:57:58.000Z",
+  "summary": "J'sais pas si vous êtes au courant mais le réveillon de Noël approche, et avec lui un grand classique de nos familles de dégénérés : el famoso saumon fumé que vos parents ont chopé en promo parce qu'il \" périme le 24, mais on le mange le 24, alors ça va ? \". Et vous voilà donc à table, la fourchette en l'air, à renifler discrètement votre toast en espérant que personne ne vous voie faire... lol…",
+  "tags": [
+   "dev",
+   "fr"
+  ],
+  "image": "https://korben.info/capteur-aliments-avaries/capteur-aliments-avaries-1.jpg",
+  "fetched": "2026-12-20T19:27:27.353Z"
+ },
+ {
+  "id": "9cd9f5edad64",
+  "source": "hn",
+  "title": "It's already too late",
+  "url": "https://geohot.github.io//blog/jekyll/update/2026/12/20/its-already-too-late.html",
+  "date": "2026-12-20T16:41:00.000Z",
+  "summary": "Article URL: https://geohot.github.io//blog/jekyll/update/2026/12/20/its-already-too-late.html Comments URL: https://news.ycombinator.com/item?id=50978627 Points: 521 # Comments: 480",
+  "tags": [
+   "dev",
+   "ia"
+  ],
+  "image": "",
+  "fetched": "2026-12-20T19:27:27.353Z"
+ },
+ {
+  "id": "6ec312f7d0c4",
+  "source": "korben",
+  "title": "Yuri's Revenge - Le jeu refait à l'octet près grâce à l'IA",
+  "url": "https://korben.info/yuris-revenge-code-source-reconstruit.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+  "date": "2026-12-20T16:32:40.000Z",
+  "summary": "Hé trop cool, y'a le code source de Yuri's Revenge qui vient de débouler sur GitHub et qui évidemment ne sort pas des cartons d'Electronic Arts... Ahaha. Si vous ne connaissez pas Yuri's Revenge, c'est une extension d'Alerte Rouge 2 sortie en 2001. Et celle-ci vient donc d'être intégralement refaite en C++ par le projet ra2-decomp . Sur les 19 353 fonctions de l'exécutable original gamemd.exe, 19…",
+  "tags": [
+   "dev",
+   "fr"
+  ],
+  "image": "https://korben.info/yuris-revenge-code-source-reconstruit/yuris-revenge-code-source-reconstruit-1.jpg",
+  "fetched": "2026-12-20T19:27:27.353Z"
+ },
+ {
+  "id": "727ee636288c",
+  "source": "techcrunch",
+  "title": "a16z’s Martin Casado has been so successful in AI, he’s building his own Westworld",
+  "url": "https://techcrunch.com/2026/12/20/a16zs-martin-casado-has-been-so-successful-in-ai-hes-building-his-own-westworld/",
+  "date": "2026-12-20T16:10:00.000Z",
+  "summary": "Martin Casado has gone so all-in on AI that he's building a persistent world inspired by Westworld, and he's turned his house over to Grokbot and letting it build a \"Weird Science\" home.",
+  "tags": [
+   "monde"
+  ],
+  "image": "https://techcrunch.com/wp-content/uploads/2022/11/yp94aOXzuqcQHva90B3jxLfnOO9.jpg?resize=1200,675",
+  "fetched": "2026-12-20T19:27:27.353Z"
+ },
+ {
+  "id": "5a53b3200e18",
+  "source": "korben",
+  "title": "SpannerCG ou CodeGraph - Quel graphe de code pour vos agents ?",
+  "url": "https://korben.info/google-code-graph-agents-tokens.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+  "date": "2026-12-20T16:00:31.000Z",
+  "summary": "Google vient de présenter SpannerCG , un outil open source qui va vous permettre de faire maigrir la note très salée de tokens que consomment vos agents de code en roue libre. Ça se branche sur Claude Code, Codex ou Antigravity et l'idée, c'est de ranger votre code dans un graphe (en gros, qui appelle quoi, qui dépend de qui...) pour que l'agent arrête d'enchaîner les grep et les lectures de…",
+  "tags": [
+   "dev",
+   "fr"
+  ],
+  "image": "https://korben.info/google-code-graph-agents-tokens/google-code-graph-agents-tokens-1.jpg",
+  "fetched": "2026-12-20T19:27:27.353Z"
+ },
+ {
+  "id": "17f1d5c43e34",
+  "source": "korben",
+  "title": "Bield - Pour gérer au même endroit vos machines Tailscale ou Headscale",
+  "url": "https://korben.info/bield-tableau-de-bord-tailscale.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+  "date": "2026-12-20T15:43:49.000Z",
+  "summary": "Avec un NAS, deux Raspberry Pi et un VPS sur Tailscale, vous connaissez par cœur ces outils : La console d'admin pour voir qui est en ligne, l'outil de supervision pour la charge, et un petit terminal SSH pour relancer le conteneur planté. La routine quoi... Hé bien Bield regroupe tout ça sur une seule page web, et ça fonctionne aussi avec Headscale , le serveur de contrôle libre à auto-héberger…",
+  "tags": [
+   "dev",
+   "fr"
+  ],
+  "image": "https://korben.info/bield-tableau-de-bord-tailscale/bield-tableau-de-bord-tailscale-1.jpg",
+  "fetched": "2026-12-20T19:27:27.353Z"
+ },
+ {
+  "id": "bb7fdb0f8c13",
+  "source": "lobsters",
+  "title": "Postmortem on Compiler Explorer hacks 2026-12-17 through 2026-12-19",
+  "url": "https://www.patreon.com/mattgodbolt/posts/postmortem-on-12-178783593",
+  "date": "2026-12-20T15:41:11.000Z",
+  "summary": "Comments",
+  "tags": [
+   "dev"
+  ],
+  "image": "",
+  "fetched": "2026-12-20T19:27:27.353Z"
+ },
+ {
   "id": "3eb3341b96ee",
   "source": "devto-ai",
   "title": "Everyone is talking about building AI agents.",
@@ -170,7 +540,7 @@
  {
   "id": "20333ddb7ca3",
   "source": "korben",
-  "title": "OpenBattlenet - Un Battle.net libre sous Linux, à vos risques",
+  "title": "OpenBattlenet - Un Battle.net libre sous Linux, à vos risques et périls",
   "url": "https://korben.info/openbattlenet-linux.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
   "date": "2026-12-20T15:11:22.000Z",
   "summary": "Thomas Crider, alias GloriousEggroll, le gars derrière GE-Proton, vient de nous pondre un truc super : OpenBattlenet . C'est un launcher libre totalement codé en Rust, qui vient remplacer l'appli Battle.net officielle... sous Linux !! Mais ça ne remplace pas Proton pour autant puisque vos bons vieux jeux Blizzard restent encore des versions Windows lancées via umu-launcher et Proton. Mais ce qui…",
@@ -219,7 +589,8 @@
   "tags": [
    "dev"
   ],
-  "fetched": "2026-12-20T15:22:04.866Z"
+  "fetched": "2026-12-20T15:22:04.866Z",
+  "image": ""
  },
  {
   "id": "1c5dad6b844d",
@@ -292,7 +663,7 @@
   "title": "Block Anthropic traffic from your websites",
   "url": "https://github.com/LEXUGE/robotic",
   "date": "2026-12-20T12:37:23.000Z",
-  "summary": "Article URL: https://github.com/LEXUGE/robotic Comments URL: https://news.ycombinator.com/item?id=50976255 Points: 527 # Comments: 254",
+  "summary": "Article URL: https://github.com/LEXUGE/robotic Comments URL: https://news.ycombinator.com/item?id=50976255 Points: 1175 # Comments: 477",
   "tags": [
    "dev",
    "ia"
@@ -361,7 +732,7 @@
   "title": "Cloudflare blocks users who try to avoid being fingerprinted",
   "url": "https://lemmy.ml/pictrs/image/62b066e7-d3b4-43c0-b8a2-b4b4f6d5fe2f.jpeg",
   "date": "2026-12-20T11:13:15.000Z",
-  "summary": "Article URL: https://lemmy.ml/pictrs/image/62b066e7-d3b4-43c0-b8a2-b4b4f6d5fe2f.jpeg Comments URL: https://news.ycombinator.com/item?id=50975635 Points: 246 # Comments: 137",
+  "summary": "Article URL: https://lemmy.ml/pictrs/image/62b066e7-d3b4-43c0-b8a2-b4b4f6d5fe2f.jpeg Comments URL: https://news.ycombinator.com/item?id=50975635 Points: 478 # Comments: 266",
   "tags": [
    "dev",
    "ia"
@@ -395,6 +766,20 @@
   ],
   "image": "",
   "fetched": "2026-12-20T15:22:04.866Z"
+ },
+ {
+  "id": "4bf78a3d9943",
+  "source": "hn",
+  "title": "40C3 – Schedule Calendar",
+  "url": "https://fahrplan.events.ccc.de/congress/2026/fahrplan/",
+  "date": "2026-12-20T10:20:00.000Z",
+  "summary": "Article URL: https://fahrplan.events.ccc.de/congress/2026/fahrplan/ Comments URL: https://news.ycombinator.com/item?id=50975293 Points: 153 # Comments: 24",
+  "tags": [
+   "dev",
+   "ia"
+  ],
+  "image": "",
+  "fetched": "2026-12-20T19:27:27.353Z"
  },
  {
   "id": "d8bb5bc31996",
@@ -625,7 +1010,7 @@
   "title": "TypeScript's new Content Mapper API is a big deal",
   "url": "https://colinhacks.com/essays/typescript-content-mappers",
   "date": "2026-12-20T07:48:49.000Z",
-  "summary": "Article URL: https://colinhacks.com/essays/typescript-content-mappers Comments URL: https://news.ycombinator.com/item?id=50974454 Points: 314 # Comments: 83",
+  "summary": "Article URL: https://colinhacks.com/essays/typescript-content-mappers Comments URL: https://news.ycombinator.com/item?id=50974454 Points: 452 # Comments: 116",
   "tags": [
    "dev",
    "ia"
@@ -659,6 +1044,21 @@
   ],
   "image": "https://hackaday.com/wp-content/uploads/2026/12/nokia-ngage-featured.jpg",
   "fetched": "2026-12-20T08:30:03.572Z"
+ },
+ {
+  "id": "d8513b0f909b",
+  "source": "maddyness",
+  "title": "Le plateau de Saclay est-il vraiment devenu une «Silicon Valley» à la française ?",
+  "url": "https://www.maddyness.com/2026/12/20/le-plateau-de-saclay-est-il-vraiment-devenu-une-silicon-valley-a-la-francaise/",
+  "date": "2026-12-20T06:00:26.000Z",
+  "summary": "L’article Le plateau de Saclay est-il vraiment devenu une «Silicon Valley» à la française ? est apparu en premier sur Maddyness - Le média pour comprendre l'économie de demain .",
+  "tags": [
+   "french",
+   "monde",
+   "fr"
+  ],
+  "image": "https://www.maddyness.com/app/uploads/2026/12/Ecole-Polytechnique-Saclay-1024x564.png",
+  "fetched": "2026-12-20T19:27:27.353Z"
  },
  {
   "id": "fcc3af790d41",
@@ -998,7 +1398,7 @@
   "title": "The rank conjecture of Birch and Swinnerton-Dyer for elliptic curves over Q",
   "url": "https://www.alphaxiv.org/abs/2612.birch-and-swinnerton-dyer-rank-conjecture",
   "date": "2026-12-20T00:59:15.000Z",
-  "summary": "https://github.com/openai/math/tree/82134501e62799757b9ca899... Comments URL: https://news.ycombinator.com/item?id=50972208 Points: 321 # Comments: 250",
+  "summary": "https://github.com/openai/math/tree/82134501e62799757b9ca899... Comments URL: https://news.ycombinator.com/item?id=50972208 Points: 353 # Comments: 269",
   "tags": [
    "dev",
    "ia"
@@ -1729,7 +2129,7 @@
   "title": "Anthropic built a programming language to verify AI-generated code — but there’s a catch",
   "url": "https://thenewstack.io/anthropic-rattle-verified-language/",
   "date": "2026-12-19T15:30:00.000Z",
-  "summary": "Anthropic has released Rattle, a Rust-like programming language that incorporates formal verification into the build process, potentially changing how engineering The post Anthropic built a programming language to verify AI-generated code — but there’s a catch appeared first on The New Stack .",
+  "summary": "Anthropic released Rattle on Thursday, a Rust-like programming language that incorporates formal verification into the build process, which could potentially The post Anthropic built a programming language to verify AI-generated code — but there’s a catch appeared first on The New Stack .",
   "tags": [
    "devops",
    "infra"
@@ -4467,7 +4867,7 @@
  {
   "id": "0ba32df26fe2",
   "source": "yt-latent",
-  "title": "Would You Send an AI Agent to a Meeting in Your Place? — Atlassian CEO Mike Cannon-Brookes",
+  "title": "Dark Factories Are Total Bullshit — Atlassian CEO Mike Cannon-Brookes",
   "url": "https://www.youtube.com/watch?v=5AC_gIAjrtg",
   "date": "2026-12-18T15:00:26.000Z",
   "summary": "",
@@ -4757,7 +5157,7 @@
   "title": "Show HN: Supergif – Rethinking GIF compression 38 years later",
   "url": "https://github.com/jordanful/supergif",
   "date": "2026-12-18T13:13:40.000Z",
-  "summary": "Article URL: https://github.com/jordanful/supergif Comments URL: https://news.ycombinator.com/item?id=50950997 Points: 103 # Comments: 26",
+  "summary": "Article URL: https://github.com/jordanful/supergif Comments URL: https://news.ycombinator.com/item?id=50950997 Points: 146 # Comments: 36",
   "tags": [
    "dev",
    "ia"
@@ -6233,7 +6633,7 @@
   "title": "We Still Need to Memorise",
   "url": "https://www.dcaulfield.com/memorisation-chatgpt",
   "date": "2026-12-18T00:31:00.000Z",
-  "summary": "Article URL: https://www.dcaulfield.com/memorisation-chatgpt Comments URL: https://news.ycombinator.com/item?id=50945257 Points: 134 # Comments: 56",
+  "summary": "Article URL: https://www.dcaulfield.com/memorisation-chatgpt Comments URL: https://news.ycombinator.com/item?id=50945257 Points: 237 # Comments: 88",
   "tags": [
    "dev",
    "ia"
@@ -7399,6 +7799,20 @@
   "fetched": "2026-12-17T21:24:32.436Z"
  },
  {
+  "id": "41ab887a041c",
+  "source": "hn",
+  "title": "Show HN: Tiny Camera with Lidar and SLAM for drones and robots",
+  "url": "https://mightycamera.com/pro",
+  "date": "2026-12-17T17:41:40.000Z",
+  "summary": "Article URL: https://mightycamera.com/pro Comments URL: https://news.ycombinator.com/item?id=50939404 Points: 159 # Comments: 49",
+  "tags": [
+   "dev",
+   "ia"
+  ],
+  "image": "https://mightycamera.com/og/pro.png",
+  "fetched": "2026-12-20T19:27:27.353Z"
+ },
+ {
   "id": "130d159fbca7",
   "source": "techcrunch",
   "title": "Suno’s new Spin feature lets users remix AI music without writing prompts",
@@ -7871,6 +8285,20 @@
   ],
   "image": "https://techcrunch.com/wp-content/uploads/2026/12/marathon-fusion-materials-research.jpeg?resize=1200,800",
   "fetched": "2026-12-17T16:45:03.088Z"
+ },
+ {
+  "id": "49cc174c8143",
+  "source": "hn",
+  "title": "Rome: Rise and Fall – A new C64 strategy game",
+  "url": "https://windigoproductions.itch.io/rome-rise-and-fall",
+  "date": "2026-12-17T15:51:17.000Z",
+  "summary": "Article URL: https://windigoproductions.itch.io/rome-rise-and-fall Comments URL: https://news.ycombinator.com/item?id=50937697 Points: 123 # Comments: 39",
+  "tags": [
+   "dev",
+   "ia"
+  ],
+  "image": "",
+  "fetched": "2026-12-20T19:27:27.353Z"
  },
  {
   "id": "d94a5a114e02",
@@ -40014,60 +40442,5 @@
   ],
   "fetched": "2026-12-08T12:05:35.392Z",
   "image": "https://i3.ytimg.com/vi/rMaMe32qQkA/hqdefault.jpg"
- },
- {
-  "id": "e2ef4ccd4600",
-  "source": "yt-primetime",
-  "title": "OpenAI is Cooked",
-  "url": "https://www.youtube.com/watch?v=pAGwvAWV4bk",
-  "date": "2026-11-20T18:53:03.000Z",
-  "summary": "",
-  "tags": [
-   "dev",
-   "video"
-  ],
-  "fetched": "2026-12-08T12:05:35.392Z",
-  "image": "https://i1.ytimg.com/vi/pAGwvAWV4bk/hqdefault.jpg"
- },
- {
-  "id": "54efde07cb56",
-  "source": "nngroup",
-  "title": "Qualitative User-Research Methods: An Overview",
-  "url": "https://www.nngroup.com/articles/qual-research-methods/?utm_source=rss&utm_medium=feed&utm_campaign=rss-syndication",
-  "date": "2026-11-20T18:00:00.000Z",
-  "summary": "Summary: Want to know why users struggle or what they need? Start by choosing the right method. Here are 4 of the most popular qualitative UX-research methods. This article covers 4 of the most popular qualitative-research methods: usability testing, user interview, field studies (including contextual inquiry), and diary studies. This article is intended as a companion to Quantitative…",
-  "tags": [
-   "ux"
-  ],
-  "fetched": "2026-12-08T12:05:35.392Z",
-  "image": "https://media.nngroup.com/media/articles/opengraph_images/Qualitative_User_Research_Card.png"
- },
- {
-  "id": "893670a0af88",
-  "source": "nngroup",
-  "title": "Can AI Generate Good Designs from Raw User Data?",
-  "url": "https://www.nngroup.com/articles/raw-data-vs-synthesized-data/?utm_source=rss&utm_medium=feed&utm_campaign=rss-syndication",
-  "date": "2026-11-20T18:00:00.000Z",
-  "summary": "Summary: In our study, AI-generated designs were better when the AI received synthesized findings and recommendations instead of raw user comments alone. AI can now analyze user data, provide design recommendations, and generate interfaces all in one go. So, is it still worth synthesizing research and developing recommendations first, or can teams hand AI the raw data and let it decide which user…",
-  "tags": [
-   "ux"
-  ],
-  "fetched": "2026-12-08T12:05:35.392Z",
-  "image": "https://media.nngroup.com/media/articles/opengraph_images/Can_AI_Card.png"
- },
- {
-  "id": "c968bf39a11b",
-  "source": "yt-underscore",
-  "title": "Cette limite physique va faire tomber Nvidia",
-  "url": "https://www.youtube.com/watch?v=7Jk8FFFqLW0",
-  "date": "2026-11-20T16:11:01.000Z",
-  "summary": "",
-  "tags": [
-   "monde",
-   "dev",
-   "video"
-  ],
-  "fetched": "2026-12-08T12:05:35.392Z",
-  "image": "https://i4.ytimg.com/vi/7Jk8FFFqLW0/hqdefault.jpg"
  }
 ]
