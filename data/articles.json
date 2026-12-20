@@ -1,5 +1,295 @@
 [
  {
+  "id": "349a57f0f2a0",
+  "source": "devto-ai",
+  "title": "Live Data: Claude Opus 5.5 Refusal Reports Spiked 12.8x in 24 Hours",
+  "url": "https://dev.to/nerfcheck/live-data-claude-opus-55-refusal-reports-spiked-128x-in-24-hours-1afa",
+  "date": "2026-12-20T08:28:53.000Z",
+  "summary": "Over the past 24 hours (snapshot at 2026-12-20 08:22 UTC), refusal reports on Claude Opus 5.5 reached 12.8x its 30-day quiet-day baseline on NerfCheck . Opus 5.5, Claude Web, and Claude Fable 5.2 all hold active Sustained Nerf status while competing frontier models sit inside their normal bands. Live 24h Telemetry: Anthropic vs. Peer Models Entity Live Status 24h vs. Calm Reports (24h / 1h) Hours…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fs2c5mghuh1ocdhl7apn9.png",
+  "fetched": "2026-12-20T08:30:03.572Z"
+ },
+ {
+  "id": "330a94f2babf",
+  "source": "devto-ai",
+  "title": "Three New Members, Two Grant Records: A Pre-Onboarding Count",
+  "url": "https://dev.to/ananyaiyer71/three-new-members-two-grant-records-a-pre-onboarding-count-50bp",
+  "date": "2026-12-20T08:28:39.000Z",
+  "summary": "Adding a person to a team AI workspace and giving that person access to a team model are separate administrative actions. In MonkeyAI, an open-source team AI workspace, the self-host setup guide says to add a member in System → Members / Groups and to grant a team model to a member or group in Resources → Models; if a model is missing, it advises checking whether the model is enabled and…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fxa3kqa8o3469313xpdtn.png",
+  "fetched": "2026-12-20T08:30:03.572Z"
+ },
+ {
+  "id": "219c8f5954a7",
+  "source": "devto-ai",
+  "title": "Agent Skills: a free curated marketplace of 1,000 AI agent skills",
+  "url": "https://dev.to/kaze_ora_971e4b3315905320/agent-skills-a-free-curated-marketplace-of-1000-ai-agent-skills-2c7",
+  "date": "2026-12-20T08:27:55.000Z",
+  "summary": "Most coding agents can load reusable skills now: Claude Code, Codex CLI, ChatGPT and Cursor all understand the open SKILL.md format. The hard part is no longer whether your agent can use a skill. It is finding the good ones among tens of thousands of repositories. Agent Skills is a free, curated marketplace that tries to solve exactly that. It starts from roughly 63,000 GitHub skills and keeps…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fxuq3udn42jsf8q83wvpp.png",
+  "fetched": "2026-12-20T08:30:03.572Z"
+ },
+ {
+  "id": "187d2aa494b6",
+  "source": "devto-ai",
+  "title": "Non-Atomic AI Agent Rollback & Saga Custody (PostgreSQL & Kubernetes)",
+  "url": "https://dev.to/supranon/non-atomic-ai-agent-rollback-saga-custody-postgresql-kubernetes-fo0",
+  "date": "2026-12-20T08:27:11.000Z",
+  "summary": "Originally published by Supranon with offline-verifiable cryptographic proofs at supranon.com/notes/non-atomic-postgres-k8s-custody . How Supranon enforces coupled cross-domain invariants across PostgreSQL and Kubernetes (where no native two-phase commit exists) using isolated counterfactual probes, prestate pinning, and poststate reconciliation. 1. Why Non-Atomic AI Agent Rollbacks & Distributed…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Flm5ooa3d8rmj2wn921ee.png",
+  "fetched": "2026-12-20T08:30:03.572Z"
+ },
+ {
+  "id": "f229f11a8ada",
+  "source": "devto-ai",
+  "title": "eBPF LSM AI Agent Sandbox & Kernel Execution Custody Benchmarks",
+  "url": "https://dev.to/supranon/ebpf-lsm-ai-agent-sandbox-kernel-execution-custody-benchmarks-cjg",
+  "date": "2026-12-20T08:26:55.000Z",
+  "summary": "Originally published by Supranon with offline-verifiable cryptographic proofs at supranon.com/benchmarks/bpf-lsm-custody . Full 5-demo unedited terminal playlist: Supranon CustodyRuntime on YouTube Why userspace SDK wrappers and prompt filters fail against child processes and native extensions, and how cgroup-scoped eBPF LSM custody enforces non-bypassable OS boundaries with zero host-bundle…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fn2q5tqtm14mpu2ai0zjj.png",
+  "fetched": "2026-12-20T08:30:03.572Z"
+ },
+ {
+  "id": "2daf7e6f260f",
+  "source": "devto-ai",
+  "title": "Direct Member Grants in the Model Editor: What the UI Shows",
+  "url": "https://dev.to/astridhansen588/direct-member-grants-in-the-model-editor-what-the-ui-shows-45in",
+  "date": "2026-12-20T08:26:43.000Z",
+  "summary": "A model record can have an empty group list and one direct member. The MonkeyAI model editor maps authorization.group_ids to groupIds , authorization.user_ids to memberIds , uses [] for either missing list, and reads enabled separately ( source ). Those fields describe editor state, not the server's access-control decision. The task is to calculate the editor display from one record and stop…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fzn6f6cew9ur5w36e7hkr.png",
+  "fetched": "2026-12-20T08:30:03.572Z"
+ },
+ {
+  "id": "bfabd40ba65e",
+  "source": "devto-ai",
+  "title": "Fencing Tokens & Idempotency Keys for AI Agent Retries",
+  "url": "https://dev.to/supranon/fencing-tokens-idempotency-keys-for-ai-agent-retries-4p0m",
+  "date": "2026-12-20T08:26:30.000Z",
+  "summary": "Originally published by Supranon with offline-verifiable cryptographic proofs at supranon.com/notes/fenced-retry-custody . Full 5-demo unedited terminal playlist: Supranon CustodyRuntime on YouTube Why client-side idempotency keys fail across non-atomic agent boundaries, and how Supranon refuses uncustodied retries under mid-flight socket drops by holding indeterminate transitions fail-closed. 1…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fxcykewvyepqazwus1bg7.png",
+  "fetched": "2026-12-20T08:30:03.572Z"
+ },
+ {
+  "id": "7fcd5b26ea89",
+  "source": "devto-ai",
+  "title": "MonkeyAI: Check Direct and Group Model Grants Before a Move",
+  "url": "https://dev.to/rohansingh697/monkeyai-check-direct-and-group-model-grants-before-a-move-3e95",
+  "date": "2026-12-20T08:26:27.000Z",
+  "summary": "Moving a teammate between groups is a routine admin action, but it can make a model disappear for one person while remaining visible for another. The first thing to check is whether the model is reached by a direct member grant or by a group grant. In MonkeyAI's self-host guide, adding a member in System → Members / Groups and granting a team model to a member or group in Resources → Models are…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fcpvnfodgbs9zo0pnq5w1.png",
+  "fetched": "2026-12-20T08:30:03.572Z"
+ },
+ {
+  "id": "fc844ed55ca5",
+  "source": "devto-ai",
+  "title": "Debugging LLM & MCP Server-Sent Events (SSE) Streams Locally: Reconstructing Tool-Call Deltas",
+  "url": "https://dev.to/weio/debugging-llm-mcp-server-sent-events-sse-streams-locally-reconstructing-tool-call-deltas-3b2g",
+  "date": "2026-12-20T08:25:25.000Z",
+  "summary": "When streaming tool calls break in production, raw text/event-stream logs are painful to read by eye: a single JSON argument string arrives fragmented across 30 data: {...} frames, interleaved with keepalive comments, [DONE] sentinels, or provider-specific event names ( content_block_delta vs choices[0].delta.tool_calls ). Three Bugs You Spot Immediately Once You Reconstruct the Stream Broken…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Feu5szwgpsadnbhlh3sue.png",
+  "fetched": "2026-12-20T08:30:03.572Z"
+ },
+ {
+  "id": "1127455a0d51",
+  "source": "devto-ai",
+  "title": "ParseBench-2 on Hugging Face: 0 of 24 Rows Are Verified, Parameter Count Does Not Predict Rank, and Rank 1 Leads by 6.35",
+  "url": "https://dev.to/ward_ed_6b5e6aa8ded94a987/parsebench-2-on-hugging-face-0-of-24-rows-are-verified-parameter-count-does-not-predict-rank-and-2352",
+  "date": "2026-12-20T08:25:11.000Z",
+  "summary": "TL;DR: The ParseBench-2 board on Hugging Face ( llamaindex/ParseBench-2 ) lists 24 document-parsing models on Dec 20, 2026, and 0 of 24 rows are verified. Rank 1 is llamaindex/OCRia-1 at 85.24, which is 6.35 points above rank 2 ( KDLAI/KDL-Frontier-Parser-nano-v2 , 78.89). Below that, ranks 3 to 7 sit inside a 1.49-point band (77.08 down to 75.59). Parameter count does not predict rank: the…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fquickchart.io%2Fchart%3Fw%3D1000%26h%3D420%26bkg%3Dwhite%26c%3D%257B%2522type%2522%253A%2522bar%2522%252C%2522data%2522%253A%257B%2522labels%2522%253A%255B%2522OCRia-1%2522%252C%2522KDL-Frontier-Parser-nano-v2%2522%252C%2522Infinity-Parser2-Pro%2522%252C%2522LightOnOCR-3-4B%2522%252C%2522chandra-ocr-2%2522%252C%2522LightOnOCR-3-0.8B%2522%252C%2522MinerU2.5-Pro-2605-1.2B%2522%252C%2522PaddleOCR-VL-1.8%2522%252C%2522Infinity-Parser2-Flash%2522%252C%2522Nemotron-3.5-Parse%2522%255D%252C%2522datasets%2522%253A%255B%257B%2522label%2522%253A%2522Overall%2520score%2522%252C%2522data%2522%253A%255B85.24%252C78.89%252C77.08%252C77.02%252C76.32%252C75.88%252C75.59%252C74.54%252C74.37%252C73.44%255D%252C%2522backgroundColor%2522%253A%255B%2522%2523e53e3e%2522%252C%2522%25233182ce%2522%252C%2522%25233182ce%2522%252C%2522%25233182ce%2522%252C%2522%25233182ce%2522%252C%2522%25233182ce%2522%252C%2522%25233182ce%2522%252C%2522%25233182ce%2522%252C%2522%25233182ce%2522%252C%2522%25233182ce%2522%255D%257D%255D%257D%252C%2522options%2522%253A%257B%2522title%2522%253A%257B%2522display%2522%253Atrue%252C%2522text%2522%253A%2522ParseBench-2%2520on%2520Hugging%2520Face%252C%2520Dec%252020%252C%25202026%253A%2520top%252010%2520of%252024%2520rows%252C%25200%2520verified%2522%252C%2522fontSize%2522%253A13%257D%252C%2522legend%2522%253A%257B%2522display%2522%253Afalse%257D%257D%257D",
+  "fetched": "2026-12-20T08:30:03.572Z"
+ },
+ {
+  "id": "599ac8467d14",
+  "source": "devto-ai",
+  "title": "Building Highland Valley: A 3D Browser Game with Three.js and AI",
+  "url": "https://dev.to/sohrabzia/building-highland-valley-a-3d-browser-game-with-threejs-and-ai-1k7k",
+  "date": "2026-12-20T08:25:07.000Z",
+  "summary": "What if sharing a game were as simple as sharing a link? That question is at the heart of Highland Valley, a 3D open-world game I have been working on for the browser. There is no installer for a player to download: open the page, load the world and start exploring. The browser still downloads the game’s assets, of course, so loading time and device performance matter. Play Highland Valley - open…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto%2Cformat=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Ftyvj7lln4rk7hqzucwp7.png",
+  "fetched": "2026-12-20T08:30:03.572Z"
+ },
+ {
+  "id": "949e29c76bdb",
+  "source": "devto-ai",
+  "title": "Two Generals Problem in AI Agents: Lost-ACK Reconciliation",
+  "url": "https://dev.to/supranon/two-generals-problem-in-ai-agents-lost-ack-reconciliation-4dii",
+  "date": "2026-12-20T08:24:50.000Z",
+  "summary": "Originally published by Supranon with offline-verifiable cryptographic proofs at supranon.com/notes/lost-ack-reconciliation . How Supranon handles Two Generals commit ambiguity when a socket drops mid-flight, quarantining the transition as HELD_RETAINED_INDETERMINATE and reconciling against unsampled ground truth rather than guessing. 1. The Two Generals Problem in LLM Tool Calls & Lost-ACK…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fhbws5monca2yv6rrzabb.png",
+  "fetched": "2026-12-20T08:30:03.572Z"
+ },
+ {
+  "id": "4a87d19d2d8c",
+  "source": "yt-mlst",
+  "title": "Why a good simulation leaves things out — Dennis Wilson",
+  "url": "https://www.youtube.com/shorts/WBduInNhsAc",
+  "date": "2026-12-20T08:06:41.000Z",
+  "summary": "",
+  "tags": [
+   "ia",
+   "video"
+  ],
+  "image": "https://i4.ytimg.com/vi/WBduInNhsAc/hqdefault.jpg",
+  "fetched": "2026-12-20T08:30:03.572Z"
+ },
+ {
+  "id": "6731fb30dfa8",
+  "source": "lobsters",
+  "title": "Tomy Tutor Transfer: a bitbanged serial port in TMS9995 assembly",
+  "url": "http://oldvcr.blogspot.com/2026/12/tomy-tutor-transfer-bitbanged-serial.html",
+  "date": "2026-12-20T06:01:13.000Z",
+  "summary": "Comments",
+  "tags": [
+   "dev"
+  ],
+  "image": "",
+  "fetched": "2026-12-20T08:30:03.572Z"
+ },
+ {
+  "id": "dee40103dffa",
+  "source": "hackaday",
+  "title": "Reviving the N-Gage Online Experience",
+  "url": "https://hackaday.com/2026/12/19/reviving-the-n-gage-online-experience/",
+  "date": "2026-12-20T06:00:33.000Z",
+  "summary": "For around two decades, Sega was a key competitor in the video game console wars. They competed by attempting to place technological capability at the forefront of their consoles, often hoisting their own petards in the process. The Dreamcast is perhaps their most famous, despite having many technical advantages over the GameCube and Playstation 2, it was just a bit too far ahead of its time to…",
+  "tags": [
+   "dev",
+   "infra"
+  ],
+  "image": "https://hackaday.com/wp-content/uploads/2026/12/nokia-ngage-featured.jpg",
+  "fetched": "2026-12-20T08:30:03.572Z"
+ },
+ {
+  "id": "d14de1e1f33c",
+  "source": "lobsters",
+  "title": "Ruby 4.1 Is the Most Memory Efficient Version of Ruby",
+  "url": "https://railsatscale.com/2026-12-19-ruby-4-1-is-the-most-memory-efficient-version-of-ruby/",
+  "date": "2026-12-20T05:42:33.000Z",
+  "summary": "Comments",
+  "tags": [
+   "dev"
+  ],
+  "image": "https://railsatscale.com/2026-12-19-ruby-4-1-is-the-most-memory-efficient-version-of-ruby/31c8bff3058f0615265eb509a2375fda8bffb210.png",
+  "fetched": "2026-12-20T08:30:03.572Z"
+ },
+ {
+  "id": "50cf4992409c",
+  "source": "lobsters",
+  "title": "Adobe Must Die",
+  "url": "https://www.youtube.com/watch?v=5Xhs11FMI0w",
+  "date": "2026-12-20T04:13:26.000Z",
+  "summary": "Comments",
+  "tags": [
+   "dev"
+  ],
+  "image": "",
+  "fetched": "2026-12-20T08:30:03.572Z"
+ },
+ {
+  "id": "88727db0851a",
+  "source": "hackaday",
+  "title": "Useless Box Finds Its Purpose as Xmas Decor",
+  "url": "https://hackaday.com/2026/12/19/useless-box-finds-its-purpose-as-xmas-decor/",
+  "date": "2026-12-20T03:00:33.000Z",
+  "summary": "The useless box is a fun little staple of the electronics hobby. In case you somehow missed decades of people building these things, there’s a box with a switch, which when activated, cases a tiny arm to pop up and push the switch back to the starting position. That’s it. Perfectly useless like it says on the tin, right? Well, hold on– [Ben Emmett]’s “Grinchy Box” project shows that with a few…",
+  "tags": [
+   "dev",
+   "infra"
+  ],
+  "image": "https://hackaday.com/wp-content/uploads/2026/12/Screenshot-2026-12-19-at-10-32-57-Grinchy-Box-Notes-To-Self.png",
+  "fetched": "2026-12-20T08:30:03.572Z"
+ },
+ {
+  "id": "63cf05c9cb3f",
+  "source": "hn",
+  "title": "Cheapest/Fastest Uncensored DeepSeek v4.1 1214 Flash – 812 token/s",
+  "url": "https://compute.cheap/models/deepseek-v4-1-flash",
+  "date": "2026-12-20T02:44:21.000Z",
+  "summary": "Article URL: https://compute.cheap/models/deepseek-v4-1-flash Comments URL: https://news.ycombinator.com/item?id=50972876 Points: 328 # Comments: 133",
+  "tags": [
+   "dev",
+   "ia"
+  ],
+  "image": "https://compute.cheap/og.png?v=2",
+  "fetched": "2026-12-20T08:30:03.572Z"
+ },
+ {
+  "id": "77cc992f5e91",
+  "source": "lobsters",
+  "title": "Is this a pigeon? (×300)",
+  "url": "https://johnlian.net/posts/wingdex/",
+  "date": "2026-12-20T02:30:47.000Z",
+  "summary": "Comments",
+  "tags": [
+   "dev"
+  ],
+  "image": "https://johnlian.net/posts/wingdex/featured-collage.jpg",
+  "fetched": "2026-12-20T08:30:03.572Z"
+ },
+ {
+  "id": "8c7e53a88b51",
+  "source": "hn",
+  "title": "Claudnt: A chatbot that refuses every request",
+  "url": "https://www.daniellitt.com/research-preview/",
+  "date": "2026-12-20T02:16:33.000Z",
+  "summary": "Article URL: https://www.daniellitt.com/research-preview/ Comments URL: https://news.ycombinator.com/item?id=50972693 Points: 267 # Comments: 53",
+  "tags": [
+   "dev",
+   "ia"
+  ],
+  "image": "https://www.daniellitt.com/research-preview/preview.jpg",
+  "fetched": "2026-12-20T08:30:03.572Z"
+ },
+ {
   "id": "dd26fe011039",
   "source": "devto-ai",
   "title": "5 Tell-Tale Patterns of AI-Generated Code (And How to Clean Them Up)",
@@ -224,6 +514,20 @@
   "fetched": "2026-12-20T02:02:06.024Z"
  },
  {
+  "id": "53b2031ed341",
+  "source": "hn",
+  "title": "The rank conjecture of Birch and Swinnerton-Dyer for elliptic curves over Q",
+  "url": "https://www.alphaxiv.org/abs/2612.birch-and-swinnerton-dyer-rank-conjecture",
+  "date": "2026-12-20T00:59:15.000Z",
+  "summary": "https://github.com/openai/math/tree/82134501e62799757b9ca899... Comments URL: https://news.ycombinator.com/item?id=50972208 Points: 234 # Comments: 186",
+  "tags": [
+   "dev",
+   "ia"
+  ],
+  "image": "https://api.alphaxiv.org/open-graph/v1/paper/2612.birch-and-swinnerton-dyer-rank-conjecture.png?v=2",
+  "fetched": "2026-12-20T08:30:03.572Z"
+ },
+ {
   "id": "cf18782be973",
   "source": "hackaday",
   "title": "A Private, Self-Hosted 5G Network On Consumer Hardware",
@@ -243,7 +547,7 @@
   "title": "How datasette.io (and the Datasette advent calendar) are built on top of Datasette (Advent Day 19)",
   "url": "https://simonwillison.net/2026/Dec/19/datasette-io/",
   "date": "2026-12-19T23:56:01.000Z",
-  "summary": "How datasette.io (and the Datasette advent calendar) are built on top of Datasette (Advent Day 19) I behind-the-scenes look at how datasette.io runs on top of Datasette, how the new Advent calendar works, and how the video transcript pages are constructed using MacWhisper and Claude Code. See also The Baked Data architectural pattern and the simonw/datasette.io repository on GitHub. Tags: youtube…",
+  "summary": "How datasette.io (and the Datasette advent calendar) are built on top of Datasette (Advent Day 19) A behind-the-scenes look at how datasette.io runs on top of Datasette, how the new Advent calendar works, and how the video transcript pages are constructed using MacWhisper and Claude Code. See also The Baked Data architectural pattern and the simonw/datasette.io repository on GitHub. Tags: youtube…",
   "tags": [
    "ia",
    "dev"
@@ -257,7 +561,7 @@
   "title": "Don't pay Claude API rates",
   "url": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
   "date": "2026-12-19T22:47:07.000Z",
-  "summary": "Article URL: https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html Comments URL: https://news.ycombinator.com/item?id=50971112 Points: 413 # Comments: 205",
+  "summary": "Article URL: https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html Comments URL: https://news.ycombinator.com/item?id=50971112 Points: 720 # Comments: 332",
   "tags": [
    "dev",
    "ia"
@@ -877,7 +1181,7 @@
   "title": "MIT + NO CLAUDE License (MITNC-1.0)",
   "url": "https://github.com/the-shop/mitnc",
   "date": "2026-12-19T16:14:51.000Z",
-  "summary": "Article URL: https://github.com/the-shop/mitnc Comments URL: https://news.ycombinator.com/item?id=50966598 Points: 1689 # Comments: 410",
+  "summary": "Article URL: https://github.com/the-shop/mitnc Comments URL: https://news.ycombinator.com/item?id=50966598 Points: 1867 # Comments: 442",
   "tags": [
    "dev",
    "ia"
@@ -960,7 +1264,7 @@
   "title": "1Password to stop using Linux devices after fake job interview led to breach",
   "url": "https://www.theregister.com/security/2026/12/18/1password-to-ditch-corporate-linux-devices-after-bogus-job-interview-led-to-breach/5317662",
   "date": "2026-12-19T15:15:45.000Z",
-  "summary": "Article URL: https://www.theregister.com/security/2026/12/18/1password-to-ditch-corporate-linux-devices-after-bogus-job-interview-led-to-breach/5317662 Comments URL: https://news.ycombinator.com/item?id=50965782 Points: 274 # Comments: 253",
+  "summary": "Article URL: https://www.theregister.com/security/2026/12/18/1password-to-ditch-corporate-linux-devices-after-bogus-job-interview-led-to-breach/5317662 Comments URL: https://news.ycombinator.com/item?id=50965782 Points: 350 # Comments: 314",
   "tags": [
    "dev",
    "ia"
@@ -1040,7 +1344,7 @@
   "title": "Anthropic is becoming one of the greatest threats to scientific freedom",
   "url": "https://twitter.com/mark_k/status/2134189805395120497",
   "date": "2026-12-19T14:06:24.000Z",
-  "summary": "https://twitter.com/ylecun/status/2134295429923676256 Comments URL: https://news.ycombinator.com/item?id=50965083 Points: 2038 # Comments: 715",
+  "summary": "See also https://twitter.com/ylecun/status/2134295429923676256 Comments URL: https://news.ycombinator.com/item?id=50965083 Points: 2358 # Comments: 799",
   "tags": [
    "dev",
    "ia"
@@ -1731,7 +2035,7 @@
   "title": "Woman experienced 'hibernation-like' state in winter for more than 30 years",
   "url": "https://www.theguardian.com/science/2026/dec/18/woman-hibernation-syndrome-winter",
   "date": "2026-12-19T03:48:35.000Z",
-  "summary": "Article URL: https://www.theguardian.com/science/2026/dec/18/woman-hibernation-syndrome-winter Comments URL: https://news.ycombinator.com/item?id=50961166 Points: 200 # Comments: 107",
+  "summary": "Article URL: https://www.theguardian.com/science/2026/dec/18/woman-hibernation-syndrome-winter Comments URL: https://news.ycombinator.com/item?id=50961166 Points: 313 # Comments: 153",
   "tags": [
    "dev",
    "ia"
@@ -2367,6 +2671,20 @@
   ],
   "image": "https://techcrunch.com/wp-content/uploads/2019/10/google-search-app-ios.jpg?resize=1200,644",
   "fetched": "2026-12-19T00:45:09.319Z"
+ },
+ {
+  "id": "ef88e03d3e58",
+  "source": "hn",
+  "title": "Digital Watercolors Postcards",
+  "url": "https://postcards.olup.me/windward-point",
+  "date": "2026-12-18T22:19:41.000Z",
+  "summary": "Article URL: https://postcards.olup.me/windward-point Comments URL: https://news.ycombinator.com/item?id=50958165 Points: 108 # Comments: 10",
+  "tags": [
+   "dev",
+   "ia"
+  ],
+  "image": "",
+  "fetched": "2026-12-20T08:30:03.572Z"
  },
  {
   "id": "45f1898d326a",
@@ -3891,7 +4209,7 @@
   "title": "Notes from atop the A.I. summit",
   "url": "https://idlewords.com/2026/12/notes_from_atop_the_ai_summit.htm",
   "date": "2026-12-18T13:52:39.000Z",
-  "summary": "Article URL: https://idlewords.com/2026/12/notes_from_atop_the_ai_summit.htm Comments URL: https://news.ycombinator.com/item?id=50951469 Points: 142 # Comments: 82",
+  "summary": "Article URL: https://idlewords.com/2026/12/notes_from_atop_the_ai_summit.htm Comments URL: https://news.ycombinator.com/item?id=50951469 Points: 262 # Comments: 153",
   "tags": [
    "dev",
    "ia"
@@ -5186,7 +5504,7 @@
   "title": "FLAME: Modified LAME MP3 encoder",
   "url": "https://github.com/marcoarment/flame",
   "date": "2026-12-18T01:47:45.000Z",
-  "summary": "https://mastodon.social/@marcoarment/117804529493248057 Comments URL: https://news.ycombinator.com/item?id=50945868 Points: 123 # Comments: 47",
+  "summary": "https://mastodon.social/@marcoarment/117804529493248057 Comments URL: https://news.ycombinator.com/item?id=50945868 Points: 180 # Comments: 73",
   "tags": [
    "dev",
    "ia"
@@ -39271,31 +39589,5 @@
   ],
   "fetched": "2026-12-08T11:36:38.489Z",
   "image": "https://images.ctfassets.net/kftzwdyauwt9/5SUtPGdssrttC7LfP1yoJ1/b6b000846ab3576c1735c29534ab20b0/combatting-adversarial-distillation-social.png?w=1600&h=900&fit=fill"
- },
- {
-  "id": "5681323f856d",
-  "source": "nngroup",
-  "title": "UX Conference March Announced (Mar 1 - Mar 4)",
-  "url": "https://www.nngroup.com/training/nov-asia-au/?utm_source=rss&utm_medium=feed&utm_campaign=rss-syndication",
-  "date": "2026-11-20T03:44:24.000Z",
-  "summary": "Take up to 2 in-depth training courses, teaching user experience best practices for successful design. Live online training focused on long-lasting skills for UX professionals. March 1-4, 2027 (Americas) | March 205 (Asia/AU). See Full Schedule and Pricing",
-  "tags": [
-   "ux"
-  ],
-  "fetched": "2026-12-08T12:05:35.392Z",
-  "image": "https://media.nngroup.com/media/events/opengraph_images/Mar_Asia__Event_card.png"
- },
- {
-  "id": "d9e8e7c7e3ed",
-  "source": "nngroup",
-  "title": "UX Conference February Announced (Feb 22 - Feb 26)",
-  "url": "https://www.nngroup.com/training/february/?utm_source=rss&utm_medium=feed&utm_campaign=rss-syndication",
-  "date": "2026-11-20T03:16:44.000Z",
-  "summary": "Take up to 5 in-depth training courses, teaching user experience best practices for successful design. Courses focused on long-lasting skills for UX professionals. February 22 - February 26, 2027. See Full Schedule and Pricing",
-  "tags": [
-   "ux"
-  ],
-  "fetched": "2026-12-08T12:05:35.392Z",
-  "image": "https://media.nngroup.com/media/events/opengraph_images/Feb_2226__Event_card.png"
  }
 ]
