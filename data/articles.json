@@ -1,5 +1,443 @@
 [
  {
+  "id": "3eb3341b96ee",
+  "source": "devto-ai",
+  "title": "Everyone is talking about building AI agents.",
+  "url": "https://dev.to/jhparmar/everyone-is-talking-about-building-ai-agents-10m7",
+  "date": "2026-12-20T15:17:56.000Z",
+  "summary": "Everyone is talking about building AI agents. But before choosing another framework, it helps to understand the engineering decisions behind them. Here are 13 resources to help you learn how AI agents are designed, orchestrated, evaluated, and deployed. Start with the fundamentals Anthropic: Building Effective Agents https://lnkd.in/gcsV9imC OpenAI: A Practical Guide to Building Agents…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fs07lxhd1qjhx8ekxo93a.png",
+  "fetched": "2026-12-20T15:22:04.866Z"
+ },
+ {
+  "id": "6e27bade3155",
+  "source": "devto-ai",
+  "title": "600K Monthly Agent Calls, Sandbox Escapes & Pfizer's 140-Country AI Rollout: Banking ROI & Agent Security",
+  "url": "https://dev.to/jhparmar/600k-monthly-agent-calls-sandbox-escapes-pfizers-140-country-ai-rollout-banking-roi-agent-11o6",
+  "date": "2026-12-20T15:17:34.000Z",
+  "summary": "Wells Fargo, Bank of America, Customers Bancorp, and JPMorgan are finally printing hard AI numbers — right as ServiceNow CVEs and coding-agent breaches force enterprises to lock down external agents. In 2026, Wall Street stopped bragging about AI pilots and started publishing agent counts, dollar returns, and external-agent bans — in the exact same month that sandbox escapes and compromised…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fym6wvdsp5rutwsy0a46l.png",
+  "fetched": "2026-12-20T15:22:04.866Z"
+ },
+ {
+  "id": "6f9ff8dfb54d",
+  "source": "devto-ai",
+  "title": "A Voice Agent Can Hear You Clearly and Still Interrupt",
+  "url": "https://dev.to/ganesh_sivakumar_359edfcd/a-voice-agent-can-hear-you-clearly-and-still-interrupt-4928",
+  "date": "2026-12-20T15:17:19.000Z",
+  "summary": "A caller says, \"Tuesday at two. Actually, make that Thursday.\" A transcript can spell every word correctly and still be useless if the voice agent started booking on \"Tuesday.\" A voice system needs to get the words right, decide when it has heard enough to reply, and know when it has enough agreement to act. Those are three different jobs. Inworld's December 17 release of Realtime STT-1.5 offers…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F8r56s943w4hjkldycrzq.png",
+  "fetched": "2026-12-20T15:22:04.866Z"
+ },
+ {
+  "id": "e6b4cf1d125f",
+  "source": "devto-ai",
+  "title": "How to Add AI to Existing Software Without a Rewrite",
+  "url": "https://dev.to/karthik_poluri/how-to-add-ai-to-existing-software-without-a-rewrite-4khc",
+  "date": "2026-12-20T15:16:29.000Z",
+  "summary": "To add AI to existing software, choose a recurring task, connect a model through the application's backend, and show its suggestions where users already work. Keep existing permissions, validation, and manual entry in place, then assess quality, completion time, and cost before expanding the feature. That task might be extracting details from a document, tagging a support ticket, or drafting a…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fj3wllhoesaeoq8tma1oq.png",
+  "fetched": "2026-12-20T15:22:04.866Z"
+ },
+ {
+  "id": "a74f1d829045",
+  "source": "devto-ai",
+  "title": "Coding From Your Parents' Couch This Holiday? 8 Mac Apps I'd Set Up Before Leaving Home (2026)",
+  "url": "https://dev.to/jeff_feldman_7ab3898/coding-from-your-parents-couch-this-holiday-8-mac-apps-id-set-up-before-leaving-home-2026-f3k",
+  "date": "2026-12-20T15:16:24.000Z",
+  "summary": "The desk setup stays home for the holidays. What comes along is a MacBook, one charger, whatever Wi-Fi the house has, and a side project you swore you'd finish before January. That setup breaks in predictable ways: the home desktop is out of reach, the hotspot gets eaten by a background update, the laptop sits at 100% on the charger for a week, and the long agent session stops at the worst…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto%2Cformat=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fwhr3yy971xolln6izka7.png",
+  "fetched": "2026-12-20T15:22:04.866Z"
+ },
+ {
+  "id": "beb92b5fd025",
+  "source": "devto-ai",
+  "title": "Why Your AI Agent Keeps Repeating Tasks and How to Fix Its Memory",
+  "url": "https://dev.to/procwire/why-your-ai-agent-keeps-repeating-tasks-and-how-to-fix-its-memory-3ggf",
+  "date": "2026-12-20T15:15:52.000Z",
+  "summary": "When you deploy autonomous workflows or AI coding agents, you eventually run into a frustrating pattern. The agent picks up a task, runs through the steps, finishes successfully, and marks it done. But instead of moving to the next item in the queue, it reads its own recent memory, gets confused by the history, and starts the exact same ticket all over again. This infinite loop happens because of…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fi.ibb.co%2FcXrXKpNb%2Fe23b0d51c3fc.jpg",
+  "fetched": "2026-12-20T15:22:04.866Z"
+ },
+ {
+  "id": "203c120c59c6",
+  "source": "devto-ai",
+  "title": "3B active params doing agentic coding is the part I keep thinking about",
+  "url": "https://dev.to/juniorsir/3b-active-params-doing-agentic-coding-is-the-part-i-keep-thinking-about-2bn8",
+  "date": "2026-12-20T15:15:17.000Z",
+  "summary": "NVIDIA published Nemotron-Labs Cascade-3, a 30B mixture of experts model with about 3B active per token and a long context window, aimed at agentic coding. Scores are vendor reported so take them with salt. The interesting bit for a student laptop budget is active params decide speed and cost more than total params on the poster. A big total number looks scary, but if only a small part wakes up…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fvntmz9uoiixbqd432kgh.png",
+  "fetched": "2026-12-20T15:22:04.866Z"
+ },
+ {
+  "id": "3d06a4804367",
+  "source": "devto-ai",
+  "title": "How to Write Test Cases With ChatGPT or Claude (Without Letting AI Invent Your App)",
+  "url": "https://dev.to/simantdhakal/how-to-write-test-cases-with-chatgpt-or-claude-without-letting-ai-invent-your-app-28j4",
+  "date": "2026-12-20T15:15:16.000Z",
+  "summary": "Writing test cases from scratch is slow, and everyone knows it. So manual testers open ChatGPT or Claude, type \"write test cases for a login page,\" and get back a neat table in ten seconds. It feels like magic — until you read it closely and notice the AI has invented features your app doesn't have, assumed rules nobody told it, and skipped the edge cases that actually break in production. AI can…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fsimant.com.np%2Fassets%2Fimages%2Farticle-ai-test-cases.jpg",
+  "fetched": "2026-12-20T15:22:04.866Z"
+ },
+ {
+  "id": "c793dc507278",
+  "source": "devto-ai",
+  "title": "Is Anyone Still Writing Code Without AI?",
+  "url": "https://dev.to/bec_ky_x/is-anyone-still-writing-code-without-ai-44d1",
+  "date": "2026-12-20T15:15:02.000Z",
+  "summary": "Is Anyone Still Writing Code Without AI? I want to hear from the person who still opens a blank file, turns off completions and starts typing. Especially if that same person pays for a coding assistant. The usual argument about coding without AI gets stuck on speed. One developer says the assistant finished a task in thirty seconds. Another says it took forty minutes to fix the result. Then…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fuploads.postiz.com%2FxB9IbLDDVb.jpg",
+  "fetched": "2026-12-20T15:22:04.866Z"
+ },
+ {
+  "id": "dc964c63b10f",
+  "source": "devto-ai",
+  "title": "Build a Seedance 2.5 loop from two stills and one FFmpeg command",
+  "url": "https://dev.to/chet103cc/build-a-seedance-25-loop-from-two-stills-and-one-ffmpeg-command-35a4",
+  "date": "2026-12-20T15:15:02.000Z",
+  "summary": "A hanging paper moon rocks to the right, eases to a stop and swings back. That's a useful little animation for a night market homepage. It also has a property worth money. Watch it backward and the motion still makes sense. I'd use Veylgrain to generate just the outward swing with the native Seedance 2.5 first and last frame operation . Then I'd build the return trip in FFmpeg. The browser gets a…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fpxgtvudv6konquipm42z.webp",
+  "fetched": "2026-12-20T15:22:04.866Z"
+ },
+ {
+  "id": "5decc518caba",
+  "source": "devto-ai",
+  "title": "Meta Muse Glimmer 1.5 (30B): How a 1M-Context Local Model Fits in ~22 GiB VRAM and Hits 271 tok/s",
+  "url": "https://dev.to/muhammad_rauf_94e46dca55a/meta-muse-glimmer-15-30b-how-a-1m-context-local-model-fits-in-22-gib-vram-and-hits-271-toks-1fg1",
+  "date": "2026-12-20T15:15:01.000Z",
+  "summary": "The real milestone in open-weight AI is no longer raw parameter count—it is fitting a 1-million-token, video-capable agent onto a single workstation GPU without surrendering usability. For most engineering teams, e-commerce operators, and agencies, local LLMs have always carried an awkward compromise: small models forgot your codebase after ten files, while capable models demanded multi-GPU…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fbd6e4xpx0qvmovo18ux0.png",
+  "fetched": "2026-12-20T15:22:04.866Z"
+ },
+ {
+  "id": "ee2945523af1",
+  "source": "devto-ai",
+  "title": "Pennsylvania's AI Ad Law Starts Dec 21, Fines Up to $3,000",
+  "url": "https://dev.to/yousif_alias_c623bba6573f/pennsylvanias-ai-ad-law-starts-dec-21-fines-up-to-3000-d6k",
+  "date": "2026-12-20T15:14:50.000Z",
+  "summary": "What does Pennsylvania's new AI ad law require? Starting December 21, 2026, an ad shown in Pennsylvania needs a clear AI disclosure if it uses AI-made or heavily AI-edited images, video or audio in a way that gives buyers a false impression of what's being sold. Courts can fine advertisers up to $3,000, plus attorney fees. Governor Josh Shapiro signed the law on October 22. Kelley Drye says an…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fai-thumbnails.s3.amazonaws.com%2Feditor%2F83fbbdc8-323a-41a0-97dd-f8c8fd735342%2F405f363a-c2ea-4fd5-bb0e-b08f99e79029.png",
+  "fetched": "2026-12-20T15:22:04.866Z"
+ },
+ {
+  "id": "20333ddb7ca3",
+  "source": "korben",
+  "title": "OpenBattlenet - Un Battle.net libre sous Linux, à vos risques",
+  "url": "https://korben.info/openbattlenet-linux.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+  "date": "2026-12-20T15:11:22.000Z",
+  "summary": "Thomas Crider, alias GloriousEggroll, le gars derrière GE-Proton, vient de nous pondre un truc super : OpenBattlenet . C'est un launcher libre totalement codé en Rust, qui vient remplacer l'appli Battle.net officielle... sous Linux !! Mais ça ne remplace pas Proton pour autant puisque vos bons vieux jeux Blizzard restent encore des versions Windows lancées via umu-launcher et Proton. Mais ce qui…",
+  "tags": [
+   "dev",
+   "fr"
+  ],
+  "image": "https://korben.info/openbattlenet-linux/openbattlenet-linux-1.jpg",
+  "fetched": "2026-12-20T15:22:04.866Z"
+ },
+ {
+  "id": "2cd9ea32f95a",
+  "source": "hackaday",
+  "title": "Color e-ink Pokémon: Gotta Dither ‘Em All!",
+  "url": "https://hackaday.com/2026/12/20/color-e-ink-pokemon-gotta-dither-em-all/",
+  "date": "2026-12-20T15:00:26.000Z",
+  "summary": "Collecting all 20,000 cards in the Pokémon trading card game is a daunting and expensive pursuit. [Zeroshot] has a solution: an electronic Pokémon card using an e-ink display . The trick is that they hide the electronics in an enclosure that mimics graded card cases. [Zeroshot] designed a custom circuit board that connects an ESP32-C3 microcontroller to the e-ink display driver, micro SD card…",
+  "tags": [
+   "dev",
+   "infra"
+  ],
+  "image": "https://hackaday.com/wp-content/uploads/2026/12/pokemon_eink_card_1ff59d.jpg",
+  "fetched": "2026-12-20T15:22:04.866Z"
+ },
+ {
+  "id": "b229510d6013",
+  "source": "newstack",
+  "title": "Bun 1.5: the compiler behind Claude Code’s 40% memory cut opens to everyone",
+  "url": "https://thenewstack.io/bun-javascript-aot-compiler/",
+  "date": "2026-12-20T14:58:30.000Z",
+  "summary": "We knew it was likely coming, but Bun, the JavaScript runtime acquired by Anthropic last year, has shipped the compiler The post Bun 1.5: the compiler behind Claude Code’s 40% memory cut opens to everyone appeared first on The New Stack .",
+  "tags": [
+   "devops",
+   "infra"
+  ],
+  "image": "https://cdn.thenewstack.io/media/2026/12/4cc797ae-bekeen-co-sfaxnu0hjz0-unsplash-1024x768.png",
+  "fetched": "2026-12-20T15:22:04.866Z"
+ },
+ {
+  "id": "ef6df3da0514",
+  "source": "lobsters",
+  "title": "You can tell",
+  "url": "https://asciipr0n.com/bonnie/art.html",
+  "date": "2026-12-20T14:37:38.000Z",
+  "summary": "Comments",
+  "tags": [
+   "dev"
+  ],
+  "fetched": "2026-12-20T15:22:04.866Z"
+ },
+ {
+  "id": "1c5dad6b844d",
+  "source": "lobsters",
+  "title": "Built it, own it",
+  "url": "https://carette.xyz/posts/one_project_all_responsible/",
+  "date": "2026-12-20T14:33:42.000Z",
+  "summary": "Comments",
+  "tags": [
+   "dev"
+  ],
+  "image": "",
+  "fetched": "2026-12-20T15:22:04.866Z"
+ },
+ {
+  "id": "0203e5e99d62",
+  "source": "lobsters",
+  "title": "The idea was so cool, I just had to try it",
+  "url": "https://unsung.aresluna.org/the-idea-was-so-cool-i-just-had-to-try-it/",
+  "date": "2026-12-20T14:13:15.000Z",
+  "summary": "Comments",
+  "tags": [
+   "dev"
+  ],
+  "image": "",
+  "fetched": "2026-12-20T15:22:04.866Z"
+ },
+ {
+  "id": "aa1ff8513a5d",
+  "source": "techcabal",
+  "title": "The Next Wave: African tech ran out of excuses in 2026",
+  "url": "https://techcabal.com/2026/12/20/african-tech-ran-out-of-excuses-2026/",
+  "date": "2026-12-20T14:07:40.000Z",
+  "summary": "December 20, 2026 | Read online Hello, and welcome to The Next Wave. Over the past 12 months, this newsletter watched African tech drop the grand 10-year pitches and focus on making it to December. Founders stopped selling potential and started defending margins. Investors stopped rewarding user counts and asked for cash flow. Back in August, we called this phase “ coping ugly .” Reading through…",
+  "tags": [
+   "monde"
+  ],
+  "image": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80,width=1920,height=3840/uploads/asset/file/034d7178-06aa-4b9f-b51c-2d334dc7e1f0/Next_Wave_Hero_image_%2B__updated___latest__sponsor_asset___3_.png?t=1795962557",
+  "fetched": "2026-12-20T15:22:04.866Z"
+ },
+ {
+  "id": "2e082e72b9a3",
+  "source": "verge",
+  "title": "Sonos’ original Ace headphones are a great buy at $120 off",
+  "url": "https://www.theverge.com/gadgets/1059387/sonos-ace-noise-canceling-headphones-holiday-2026-deal-sale",
+  "date": "2026-12-20T14:00:00.000Z",
+  "summary": "The best Sonos headphones you can buy are the $449 Ace Ultra. They feature stellar sound and improved noise cancellation, but their standout feature is Wi-Fi audio streaming. Their ability to pull audio over Wi-Fi from most Sonos speakers is their biggest draw over the original Ace, which are limited to being an optional source […]",
+  "tags": [
+   "monde"
+  ],
+  "image": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/25475342/DSCF7284.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+  "fetched": "2026-12-20T15:22:04.866Z"
+ },
+ {
+  "id": "b676e89ec31d",
+  "source": "verge",
+  "title": "The US is supercharging car dependency",
+  "url": "https://www.theverge.com/column/1057494/car-dependency-trump-mass-transit",
+  "date": "2026-12-20T13:00:00.000Z",
+  "summary": "This is The Stepback, a weekly newsletter breaking down one essential story from the tech world. For more on the costs of car ownership, follow Andrew J. Hawkins. The Stepback arrives in our subscribers' inboxes on Sunday at 8AM ET. Opt in for The Stepback here. The Stepback is taking next Sunday off for the […]",
+  "tags": [
+   "monde"
+  ],
+  "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2198788504.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+  "fetched": "2026-12-20T15:22:04.866Z"
+ },
+ {
+  "id": "293a93e68933",
+  "source": "hn",
+  "title": "Block Anthropic traffic from your websites",
+  "url": "https://github.com/LEXUGE/robotic",
+  "date": "2026-12-20T12:37:23.000Z",
+  "summary": "Article URL: https://github.com/LEXUGE/robotic Comments URL: https://news.ycombinator.com/item?id=50976255 Points: 527 # Comments: 254",
+  "tags": [
+   "dev",
+   "ia"
+  ],
+  "image": "https://opengraph.githubassets.com/a5b74319a9bdfcb4dd7e61a2bff27378cfa5a7ce9bfd31af098e2e5bbfa42b47/LEXUGE/robotic",
+  "fetched": "2026-12-20T15:22:04.866Z"
+ },
+ {
+  "id": "dee113a8833f",
+  "source": "hackaday",
+  "title": "A DVD Player for the Sega Genesis",
+  "url": "https://hackaday.com/2026/12/20/a-dvd-player-for-the-sega-genesis/",
+  "date": "2026-12-20T12:00:53.000Z",
+  "summary": "Back in the 90s, video game console manufacturers had to plan a bit for the future. Hardware and software improved so rapidly back then that a console could be wildly obsolete within a few years, so systems of the era often had expansion ports that hinted at the potential for additional capabilities being added in the future. Today those expansion ports are gold for console modders and can be…",
+  "tags": [
+   "dev",
+   "infra"
+  ],
+  "image": "https://hackaday.com/wp-content/uploads/2026/12/sega-dvd-main.png",
+  "fetched": "2026-12-20T15:22:04.866Z"
+ },
+ {
+  "id": "c42d35410246",
+  "source": "verge",
+  "title": "OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics",
+  "url": "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem",
+  "date": "2026-12-20T11:59:15.000Z",
+  "summary": "OpenAI says it has solved one of mathematics' most fiendish open problems, overcoming a challenge that has eluded some of the world's best mathematicians for decades. If verified, it would add to a growing series of groundbreaking AI achievements that has rapidly upended the field and left mathematicians struggling to keep up. In a casually […]",
+  "tags": [
+   "monde"
+  ],
+  "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2309357767.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+  "fetched": "2026-12-20T15:22:04.866Z"
+ },
+ {
+  "id": "9e6a87dbf2d2",
+  "source": "korben",
+  "title": "Mortal Kombat Platinum - Reptile enfin jouable dans le MK de 92",
+  "url": "https://korben.info/mortal-kombat-platinum-remaster-fan.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+  "date": "2026-12-20T11:40:06.000Z",
+  "summary": "Ce mois de décembre avec tous ces projets d'IA qui pleuvent dans tous les sens, c'est que des cadeaux, notamment pour les fans de rétro-gaming ! J'en veux pour preuve ce tout premier Mortal Kombat, celui des salles d'arcade de 1992, qui a lui aussi le droit à une refonte HD faite par des fans ! Hé ouais ! Et même que ça s'appelle Mortal Kombat Platinum , que c'est signé Vista Larga Games, et le…",
+  "tags": [
+   "dev",
+   "fr"
+  ],
+  "image": "https://korben.info/mortal-kombat-platinum-remaster-fan/mortal-kombat-platinum-remaster-fan-1.jpg",
+  "fetched": "2026-12-20T15:22:04.866Z"
+ },
+ {
+  "id": "315d66e76d98",
+  "source": "korben",
+  "title": "1Password - Un réglage pour ne pas faire fuiter vos adresses e-mails",
+  "url": "https://korben.info/1password-extension-emails-sites.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+  "date": "2026-12-20T11:21:30.000Z",
+  "summary": "Oren Yomtov, chercheur chez Terra, a sorti cette semaine un billet assez gênant comme disent les jeunes, concernant 1Password . D'après ce qu'il a découvert, n'importe quelle page web ouverte pendant que votre coffre était déverrouillé pouvait lire votre nom, vos adresses e-mail et les quatre premiers et quatre derniers chiffres de vos cartes bancaires enregistrées, tout ça via le menu…",
+  "tags": [
+   "dev",
+   "fr"
+  ],
+  "image": "https://korben.info/1password-extension-emails-sites/1password-extension-emails-sites-1.jpg",
+  "fetched": "2026-12-20T15:22:04.866Z"
+ },
+ {
+  "id": "fb54b814ab50",
+  "source": "hn",
+  "title": "Cloudflare blocks users who try to avoid being fingerprinted",
+  "url": "https://lemmy.ml/pictrs/image/62b066e7-d3b4-43c0-b8a2-b4b4f6d5fe2f.jpeg",
+  "date": "2026-12-20T11:13:15.000Z",
+  "summary": "Article URL: https://lemmy.ml/pictrs/image/62b066e7-d3b4-43c0-b8a2-b4b4f6d5fe2f.jpeg Comments URL: https://news.ycombinator.com/item?id=50975635 Points: 246 # Comments: 137",
+  "tags": [
+   "dev",
+   "ia"
+  ],
+  "image": "",
+  "fetched": "2026-12-20T15:22:04.866Z"
+ },
+ {
+  "id": "3ae58e52e327",
+  "source": "uxcollective",
+  "title": "The rules we cite but never read",
+  "url": "https://uxdesign.cc/the-rules-we-cite-but-never-read-7e779d9e3801?source=rss----138adf9c44c---4",
+  "date": "2026-12-20T10:44:24.000Z",
+  "summary": "Seven items, three clicks, and a 1948 fruit fly experiment: what happens when design rules get cited but never checked. Continue reading on UX Collective »",
+  "tags": [
+   "ux"
+  ],
+  "image": "https://cdn-images-1.medium.com/max/800/0*Bcjpu6Sx6NVRFv2N.jpg",
+  "fetched": "2026-12-20T15:22:04.866Z"
+ },
+ {
+  "id": "446ec20471af",
+  "source": "hn",
+  "title": "US found forever chemicals, sewage sludge in milk, beef; downplayed risk",
+  "url": "https://apnews.com/article/forever-chemicals-investigation-4645c8ca5a52ea82419a0a3601027388",
+  "date": "2026-12-20T10:44:11.000Z",
+  "summary": "Article URL: https://apnews.com/article/forever-chemicals-investigation-4645c8ca5a52ea82419a0a3601027388 Comments URL: https://news.ycombinator.com/item?id=50975457 Points: 156 # Comments: 79",
+  "tags": [
+   "dev",
+   "ia"
+  ],
+  "image": "",
+  "fetched": "2026-12-20T15:22:04.866Z"
+ },
+ {
+  "id": "d8bb5bc31996",
+  "source": "hn",
+  "title": "Show HN: A web browser for going down rabbit holes",
+  "url": "https://news.ycombinator.com/item?id=50975131",
+  "date": "2026-12-20T09:50:06.000Z",
+  "summary": "Hey HN! I'm John, the solo dev behind Canvas Browser. I've been working with canvas like UIs for work and wondered: what if we could apply the same UX to browsing the internet? After a few months of working on this, I'm sharing my little experiment: https://canvasbrowser.io Instead of opening tabs, you open webpages on an infinite canvas. Option+click a link and a new page opens next to its…",
+  "tags": [
+   "dev",
+   "ia"
+  ],
+  "image": "",
+  "fetched": "2026-12-20T15:22:04.866Z"
+ },
+ {
+  "id": "058b3c52ec24",
+  "source": "hackaday",
+  "title": "Nothing Jingles Like Bells You Make Yourself",
+  "url": "https://hackaday.com/2026/12/20/nothing-jingles-like-bells-you-make-yourself/",
+  "date": "2026-12-20T09:00:26.000Z",
+  "summary": "Here’s a simple, totally analog holiday project to get your hands dirty with: making your own sleigh bells out of brass sheet, with hand tools. It’s easier than it looks if you know what you’re doing, and tanks to [Max Randolf] over on YouTube soon you’ll know too. [Max] is a blacksmith, but you don’t need a fire or anvil to make brass bells. Aside from a suitable sheet of material — ideally…",
+  "tags": [
+   "dev",
+   "infra"
+  ],
+  "image": "https://hackaday.com/wp-content/uploads/2026/12/making-jingle-bells.jpg",
+  "fetched": "2026-12-20T15:22:04.866Z"
+ },
+ {
+  "id": "fe54f6060297",
+  "source": "lobsters",
+  "title": "Pwning the Wii: Contentbomb",
+  "url": "https://layle.me/posts/contentbomb/",
+  "date": "2026-12-20T08:49:29.000Z",
+  "summary": "Comments",
+  "tags": [
+   "dev"
+  ],
+  "image": "",
+  "fetched": "2026-12-20T15:22:04.866Z"
+ },
+ {
   "id": "349a57f0f2a0",
   "source": "devto-ai",
   "title": "Live Data: Claude Opus 5.5 Refusal Reports Spiked 12.8x in 24 Hours",
@@ -182,6 +620,20 @@
   "fetched": "2026-12-20T08:30:03.572Z"
  },
  {
+  "id": "6d89e8592c1d",
+  "source": "hn",
+  "title": "TypeScript's new Content Mapper API is a big deal",
+  "url": "https://colinhacks.com/essays/typescript-content-mappers",
+  "date": "2026-12-20T07:48:49.000Z",
+  "summary": "Article URL: https://colinhacks.com/essays/typescript-content-mappers Comments URL: https://news.ycombinator.com/item?id=50974454 Points: 314 # Comments: 83",
+  "tags": [
+   "dev",
+   "ia"
+  ],
+  "image": "https://colinhacks.com/content-mappers/prism.png",
+  "fetched": "2026-12-20T15:22:04.866Z"
+ },
+ {
   "id": "6731fb30dfa8",
   "source": "lobsters",
   "title": "Tomy Tutor Transfer: a bitbanged serial port in TMS9995 assembly",
@@ -207,6 +659,19 @@
   ],
   "image": "https://hackaday.com/wp-content/uploads/2026/12/nokia-ngage-featured.jpg",
   "fetched": "2026-12-20T08:30:03.572Z"
+ },
+ {
+  "id": "fcc3af790d41",
+  "source": "postgres",
+  "title": "Semyon Binev: Inside LogIndex, Part III: Scaling the Primary Write Path — the Flush List, the Buffer Map, and the XLog Queue",
+  "url": "https://postgr.es/p/9I3",
+  "date": "2026-12-20T06:00:00.000Z",
+  "summary": "Every write on a shared-storage primary goes through three hot structures: one flush list, a coarsely partitioned buffer map, and a spinlock that serializes WAL reservation. This article takes them apart and shows how we scaled them, and finally removed the reservation spinlock with a lock-free CAS.",
+  "tags": [
+   "data"
+  ],
+  "image": "",
+  "fetched": "2026-12-20T15:22:04.866Z"
  },
  {
   "id": "d14de1e1f33c",
@@ -261,6 +726,20 @@
   ],
   "image": "https://compute.cheap/og.png?v=2",
   "fetched": "2026-12-20T08:30:03.572Z"
+ },
+ {
+  "id": "a9a8f0b66970",
+  "source": "hn",
+  "title": "Show HN: ESP-DECT, a DECT base station on a $5 ESP32-S3, no DECT chip",
+  "url": "https://github.com/gianklug/esp-dect",
+  "date": "2026-12-20T02:43:03.000Z",
+  "summary": "Article URL: https://github.com/gianklug/esp-dect Comments URL: https://news.ycombinator.com/item?id=50972864 Points: 126 # Comments: 43",
+  "tags": [
+   "dev",
+   "ia"
+  ],
+  "image": "https://opengraph.githubassets.com/b8095090ea20035f1365583208d7d925059ca627bd00bf9821ba2df2641c90e4/ESP-DECT/esp-dect",
+  "fetched": "2026-12-20T15:22:04.866Z"
  },
  {
   "id": "77cc992f5e91",
@@ -519,7 +998,7 @@
   "title": "The rank conjecture of Birch and Swinnerton-Dyer for elliptic curves over Q",
   "url": "https://www.alphaxiv.org/abs/2612.birch-and-swinnerton-dyer-rank-conjecture",
   "date": "2026-12-20T00:59:15.000Z",
-  "summary": "https://github.com/openai/math/tree/82134501e62799757b9ca899... Comments URL: https://news.ycombinator.com/item?id=50972208 Points: 234 # Comments: 186",
+  "summary": "https://github.com/openai/math/tree/82134501e62799757b9ca899... Comments URL: https://news.ycombinator.com/item?id=50972208 Points: 321 # Comments: 250",
   "tags": [
    "dev",
    "ia"
@@ -561,7 +1040,7 @@
   "title": "Don't pay Claude API rates",
   "url": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
   "date": "2026-12-19T22:47:07.000Z",
-  "summary": "Article URL: https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html Comments URL: https://news.ycombinator.com/item?id=50971112 Points: 720 # Comments: 332",
+  "summary": "Article URL: https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html Comments URL: https://news.ycombinator.com/item?id=50971112 Points: 877 # Comments: 399",
   "tags": [
    "dev",
    "ia"
@@ -1264,7 +1743,7 @@
   "title": "1Password to stop using Linux devices after fake job interview led to breach",
   "url": "https://www.theregister.com/security/2026/12/18/1password-to-ditch-corporate-linux-devices-after-bogus-job-interview-led-to-breach/5317662",
   "date": "2026-12-19T15:15:45.000Z",
-  "summary": "Article URL: https://www.theregister.com/security/2026/12/18/1password-to-ditch-corporate-linux-devices-after-bogus-job-interview-led-to-breach/5317662 Comments URL: https://news.ycombinator.com/item?id=50965782 Points: 350 # Comments: 314",
+  "summary": "Article URL: https://www.theregister.com/security/2026/12/18/1password-to-ditch-corporate-linux-devices-after-bogus-job-interview-led-to-breach/5317662 Comments URL: https://news.ycombinator.com/item?id=50965782 Points: 423 # Comments: 378",
   "tags": [
    "dev",
    "ia"
@@ -1344,7 +1823,7 @@
   "title": "Anthropic is becoming one of the greatest threats to scientific freedom",
   "url": "https://twitter.com/mark_k/status/2134189805395120497",
   "date": "2026-12-19T14:06:24.000Z",
-  "summary": "See also https://twitter.com/ylecun/status/2134295429923676256 Comments URL: https://news.ycombinator.com/item?id=50965083 Points: 2358 # Comments: 799",
+  "summary": "See also https://twitter.com/ylecun/status/2134295429923676256 Comments URL: https://news.ycombinator.com/item?id=50965083 Points: 2664 # Comments: 883",
   "tags": [
    "dev",
    "ia"
@@ -2035,7 +2514,7 @@
   "title": "Woman experienced 'hibernation-like' state in winter for more than 30 years",
   "url": "https://www.theguardian.com/science/2026/dec/18/woman-hibernation-syndrome-winter",
   "date": "2026-12-19T03:48:35.000Z",
-  "summary": "Article URL: https://www.theguardian.com/science/2026/dec/18/woman-hibernation-syndrome-winter Comments URL: https://news.ycombinator.com/item?id=50961166 Points: 313 # Comments: 153",
+  "summary": "Article URL: https://www.theguardian.com/science/2026/dec/18/woman-hibernation-syndrome-winter Comments URL: https://news.ycombinator.com/item?id=50961166 Points: 389 # Comments: 206",
   "tags": [
    "dev",
    "ia"
@@ -2544,10 +3023,10 @@
  {
   "id": "abcc08cba2d1",
   "source": "lobsters",
-  "title": "I think City Wikis could make the internet kinda fun again",
+  "title": "City Wikis could make the internet kinda fun again",
   "url": "https://weirdgloop.org/blog/i-think-city-wikis-could-make-the-internet-kinda-fun-again",
   "date": "2026-12-18T23:51:53.000Z",
-  "summary": "Comments",
+  "summary": "Article URL: https://weirdgloop.org/blog/i-think-city-wikis-could-make-the-internet-kinda-fun-again Comments URL: https://news.ycombinator.com/item?id=50955613 Points: 327 # Comments: 110",
   "tags": [
    "dev"
   ],
@@ -4273,6 +4752,20 @@
   "fetched": "2026-12-18T15:52:48.761Z"
  },
  {
+  "id": "218b595a5d7b",
+  "source": "hn",
+  "title": "Show HN: Supergif – Rethinking GIF compression 38 years later",
+  "url": "https://github.com/jordanful/supergif",
+  "date": "2026-12-18T13:13:40.000Z",
+  "summary": "Article URL: https://github.com/jordanful/supergif Comments URL: https://news.ycombinator.com/item?id=50950997 Points: 103 # Comments: 26",
+  "tags": [
+   "dev",
+   "ia"
+  ],
+  "image": "https://opengraph.githubassets.com/b7f08e9935f3258589e77bb2bd138efa4472902262a7383ce741029f5a3b5157/jordanful/supergif",
+  "fetched": "2026-12-20T15:22:04.866Z"
+ },
+ {
   "id": "927f00e688e8",
   "source": "mit-tr",
   "title": "The Download: Changing Hollywood’s longevity narrative",
@@ -5733,6 +6226,20 @@
   ],
   "image": "",
   "fetched": "2026-12-18T08:32:46.694Z"
+ },
+ {
+  "id": "4f2116a97de8",
+  "source": "hn",
+  "title": "We Still Need to Memorise",
+  "url": "https://www.dcaulfield.com/memorisation-chatgpt",
+  "date": "2026-12-18T00:31:00.000Z",
+  "summary": "Article URL: https://www.dcaulfield.com/memorisation-chatgpt Comments URL: https://news.ycombinator.com/item?id=50945257 Points: 134 # Comments: 56",
+  "tags": [
+   "dev",
+   "ia"
+  ],
+  "image": "",
+  "fetched": "2026-12-20T15:22:04.866Z"
  },
  {
   "id": "5e6e4b492d3a",
@@ -8825,6 +9332,20 @@
   ],
   "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fs64plr5akf253n8flr61.png",
   "fetched": "2026-12-17T02:36:38.093Z"
+ },
+ {
+  "id": "98ea66c12fe8",
+  "source": "hn",
+  "title": "The reconstructed Simula 1986 standard is now available",
+  "url": "https://news.ycombinator.com/item?id=50929628",
+  "date": "2026-12-17T02:15:52.000Z",
+  "summary": "This year I gained access to the minutes of the Simula Standards Group. I'm doing a study on the evolution of the language. As a side effect and to my surprise, the document assumed to be the 1986 standard so far turned out to actually be an incomplete draft. The 1986 SSG minutes not only contain the decision for the 1986 standard to become official, but also all corrections and additions to the…",
+  "tags": [
+   "dev",
+   "ia"
+  ],
+  "image": "",
+  "fetched": "2026-12-20T15:22:04.866Z"
  },
  {
   "id": "2780d2b37efb",
@@ -28184,7 +28705,7 @@
    "dev",
    "podcast"
   ],
-  "image": "https://static.audiomeans.fr/img/episode/c751b4d6-b2f6-4f26-acfa-613e5ea790bb.jpg",
+  "image": "https://static.audiomeans.fr/img/episode/86534463-adc4-45f1-877e-f279ffb29ca8.jpg",
   "fetched": "2026-12-09T18:08:55.061Z"
  },
  {
@@ -36911,7 +37432,7 @@
    "podcast"
   ],
   "fetched": "2026-12-08T12:05:35.392Z",
-  "image": "https://static.audiomeans.fr/img/episode/63719b11-5d59-4a7f-9afa-4794a0fdb127.jpg"
+  "image": "https://static.audiomeans.fr/img/episode/f904d760-faef-4686-9e77-61c7149ea689.jpg"
  },
  {
   "id": "a7ba952ed867",
@@ -39548,46 +40069,5 @@
   ],
   "fetched": "2026-12-08T12:05:35.392Z",
   "image": "https://i4.ytimg.com/vi/7Jk8FFFqLW0/hqdefault.jpg"
- },
- {
-  "id": "190c5812569b",
-  "source": "19th",
-  "title": "‘GTA 6’ is introducing a new kind of mission: being a good partner",
-  "url": "https://19thnews.org/2026/11/grand-theft-auto-vi-women-gender-relationships/",
-  "date": "2026-11-20T15:21:45.000Z",
-  "summary": "“ Grand Theft Auto VI,” also referred to as “GTA 6,” is the latest in the crime-spree, action-packed series from Rockstar Games. It’s the first new installment since 2013 and was one of the most anticipated video games of the year. The game is a cultural phenomenon: Even before Thursday’s launch, the game had made more than a billion dollars in presales, with more than 11 million copies…",
-  "tags": [
-   "monde"
-  ],
-  "fetched": "2026-12-08T12:05:35.392Z",
-  "image": "https://19thnews.org/wp-content/uploads/2026/11/Lucia_Caminos_08.jpg?w=1024"
- },
- {
-  "id": "8499b8206cda",
-  "source": "pod-shipit",
-  "title": "Java4Shell OpenJDK Flaw, Microsoft Agent Framework PyPI Package Hijacked, Confluence Axis RCE Exploited & FAA Ground Stop Traced to a Router",
-  "url": "https://rss.com/podcasts/ship-it-weekly/3337913",
-  "date": "2026-11-20T12:00:00.000Z",
-  "summary": "This week on Ship It Weekly , Java4Shell: a memory bug in the OpenJDK HotSpot JVM's Base64 decoder, fixed Tuesday, that only bites on x86 CPUs with AVX-512 VBMI. Microsoft's agent-framework package on PyPI shipped a credential stealer in two versions that were live for under an hour. Attackers are exploiting Confluence Data Center through CVE-2026-90436, a bug in its old Apache Axis SOAP library…",
-  "tags": [
-   "devops",
-   "infra",
-   "podcast"
-  ],
-  "fetched": "2026-12-08T12:05:35.392Z",
-  "image": "https://media.rss.com/ship-it-weekly/ep_cover_20261120_193658_4fb075039416a9406fda91e2d19fdd65.jpg"
- },
- {
-  "id": "3ea993db7e3c",
-  "source": "openai",
-  "title": "Combatting adversarial distillation",
-  "url": "https://openai.com/index/combatting-adversarial-distillation",
-  "date": "2026-11-20T10:00:00.000Z",
-  "summary": "OpenAI’s layered approach to adversarial distillation combines model training, safeguards, detection, and enforcement to protect against capability extraction.",
-  "tags": [
-   "ia"
-  ],
-  "fetched": "2026-12-08T11:36:38.489Z",
-  "image": "https://images.ctfassets.net/kftzwdyauwt9/5SUtPGdssrttC7LfP1yoJ1/b6b000846ab3576c1735c29534ab20b0/combatting-adversarial-distillation-social.png?w=1600&h=900&fit=fill"
  }
 ]
