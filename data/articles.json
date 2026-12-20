@@ -1,5 +1,61 @@
 [
  {
+  "id": "dd26fe011039",
+  "source": "devto-ai",
+  "title": "5 Tell-Tale Patterns of AI-Generated Code (And How to Clean Them Up)",
+  "url": "https://dev.to/huzikit/5-tell-tale-patterns-of-ai-generated-code-and-how-to-clean-them-up-2p66",
+  "date": "2026-12-20T02:01:48.000Z",
+  "summary": "AI coding assistants like ChatGPT, Copilot, and Claude save hours of typing. But when you paste raw AI output straight into a repository, experienced developers can spot it almost immediately. Here are 5 common patterns that make AI-generated code look robotic — and simple ways to refactor them so your pull requests are cleaner and easier to maintain. 1. Generic Variable Names LLMs love textbook…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fio99mz8lg3fjc3km2qu1.png",
+  "fetched": "2026-12-20T02:10:54.120Z"
+ },
+ {
+  "id": "acdae9675f0b",
+  "source": "devto-ai",
+  "title": "Gemini Helium: Same Price, 43% Fewer Output Tokens",
+  "url": "https://dev.to/huang_stephen/gemini-helium-same-price-43-fewer-output-tokens-2npi",
+  "date": "2026-12-20T02:01:08.000Z",
+  "summary": "The list price did not move. The savings come from the default thinking level: last generation's top score with about 43% fewer output tokens. The 55 that matches Opus 5.5 is a different tier at a different price. Gemini Helium costs exactly what Gemini 4 Hydrogen cost. 1.50 dollars per million input tokens, 7.50 dollars per million output tokens, unchanged from the model released 36 days…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto%2Cformat=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fqdqsp2lhevuxyymvjtym.png",
+  "fetched": "2026-12-20T02:10:54.120Z"
+ },
+ {
+  "id": "a6f682cc971e",
+  "source": "devto-ai",
+  "title": "Parsing messy PDFs for $0: Unstructured's $150 free credit, and when local tools are enough",
+  "url": "https://dev.to/cheng-ka-tw/parsing-messy-pdfs-for-0-unstructureds-150-free-credit-and-when-local-tools-are-enough-5b7c",
+  "date": "2026-12-20T02:00:51.000Z",
+  "summary": "Most \"chat with your documents\" demos die on the same step: the PDF. Scanned pages, dense tables, two-column layouts — a plain text extractor returns soup, and the LLM downstream faithfully summarizes the soup. So the practical question is not which model to use, but how much document parsing you can get for free before paying anyone. One option checked this week is unusually generous. Numbers…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fgjst7g7mn8ijj8h21czy.png",
+  "fetched": "2026-12-20T02:10:54.120Z"
+ },
+ {
+  "id": "58306ac4b9dd",
+  "source": "devto-ai",
+  "title": "Benchmark vs Real-World Coding: Why SWE-Bench Scores Lie to Developers",
+  "url": "https://dev.to/metechtech/benchmark-vs-real-world-coding-why-swe-bench-scores-lie-to-developers-5ag8",
+  "date": "2026-12-20T02:00:10.000Z",
+  "summary": "Claude Opus 4.5 owns the SWE-Bench leaderboard at 80.9%, but Reddit developers report Gemini 3 Pro solves their production bugs faster — and GPT-5.2 costs one-sixth as much at scale. The gap between benchmark vs real-world coding performance is not a rounding error. It is a structural problem: SWE-Bench tests public GitHub issues with predictable, well-documented patterns, not the proprietary…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Frwgfb1hnees26y9nftzr.png",
+  "fetched": "2026-12-20T02:10:54.120Z"
+ },
+ {
   "id": "75942a166d87",
   "source": "devto-ai",
   "title": "Asking Muse to add a delivery-area page to your small shop's site",
@@ -168,6 +224,20 @@
   "fetched": "2026-12-20T02:02:06.024Z"
  },
  {
+  "id": "cf18782be973",
+  "source": "hackaday",
+  "title": "A Private, Self-Hosted 5G Network On Consumer Hardware",
+  "url": "https://hackaday.com/2026/12/19/a-private-self-hosted-5g-network-on-consumer-hardware/",
+  "date": "2026-12-20T00:00:30.000Z",
+  "summary": "Over the last few decades, cellular networks have allowed a large percentage of humanity to have always-on access to the world’s information. Generally, these networks are built and run by huge corporations. Building a personal cellular network for real cell modems has generally been out of reach or, at best, an extremely niche hobbyist project. But thanks to open standards of 5G and the…",
+  "tags": [
+   "dev",
+   "infra"
+  ],
+  "image": "https://hackaday.com/wp-content/uploads/2026/12/private-5g-main.jpg",
+  "fetched": "2026-12-20T02:10:54.120Z"
+ },
+ {
   "id": "0aef20c228a3",
   "source": "simonw",
   "title": "How datasette.io (and the Datasette advent calendar) are built on top of Datasette (Advent Day 19)",
@@ -187,7 +257,7 @@
   "title": "Don't pay Claude API rates",
   "url": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
   "date": "2026-12-19T22:47:07.000Z",
-  "summary": "Article URL: https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html Comments URL: https://news.ycombinator.com/item?id=50971112 Points: 388 # Comments: 199",
+  "summary": "Article URL: https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html Comments URL: https://news.ycombinator.com/item?id=50971112 Points: 413 # Comments: 205",
   "tags": [
    "dev",
    "ia"
@@ -807,7 +877,7 @@
   "title": "MIT + NO CLAUDE License (MITNC-1.0)",
   "url": "https://github.com/the-shop/mitnc",
   "date": "2026-12-19T16:14:51.000Z",
-  "summary": "Article URL: https://github.com/the-shop/mitnc Comments URL: https://news.ycombinator.com/item?id=50966598 Points: 1679 # Comments: 410",
+  "summary": "Article URL: https://github.com/the-shop/mitnc Comments URL: https://news.ycombinator.com/item?id=50966598 Points: 1689 # Comments: 410",
   "tags": [
    "dev",
    "ia"
@@ -890,7 +960,7 @@
   "title": "1Password to stop using Linux devices after fake job interview led to breach",
   "url": "https://www.theregister.com/security/2026/12/18/1password-to-ditch-corporate-linux-devices-after-bogus-job-interview-led-to-breach/5317662",
   "date": "2026-12-19T15:15:45.000Z",
-  "summary": "Article URL: https://www.theregister.com/security/2026/12/18/1password-to-ditch-corporate-linux-devices-after-bogus-job-interview-led-to-breach/5317662 Comments URL: https://news.ycombinator.com/item?id=50965782 Points: 269 # Comments: 248",
+  "summary": "Article URL: https://www.theregister.com/security/2026/12/18/1password-to-ditch-corporate-linux-devices-after-bogus-job-interview-led-to-breach/5317662 Comments URL: https://news.ycombinator.com/item?id=50965782 Points: 274 # Comments: 253",
   "tags": [
    "dev",
    "ia"
@@ -970,7 +1040,7 @@
   "title": "Anthropic is becoming one of the greatest threats to scientific freedom",
   "url": "https://twitter.com/mark_k/status/2134189805395120497",
   "date": "2026-12-19T14:06:24.000Z",
-  "summary": "https://twitter.com/ylecun/status/2134295429923676256 Comments URL: https://news.ycombinator.com/item?id=50965083 Points: 2018 # Comments: 709",
+  "summary": "https://twitter.com/ylecun/status/2134295429923676256 Comments URL: https://news.ycombinator.com/item?id=50965083 Points: 2038 # Comments: 715",
   "tags": [
    "dev",
    "ia"
@@ -1661,7 +1731,7 @@
   "title": "Woman experienced 'hibernation-like' state in winter for more than 30 years",
   "url": "https://www.theguardian.com/science/2026/dec/18/woman-hibernation-syndrome-winter",
   "date": "2026-12-19T03:48:35.000Z",
-  "summary": "Article URL: https://www.theguardian.com/science/2026/dec/18/woman-hibernation-syndrome-winter Comments URL: https://news.ycombinator.com/item?id=50961166 Points: 195 # Comments: 106",
+  "summary": "Article URL: https://www.theguardian.com/science/2026/dec/18/woman-hibernation-syndrome-winter Comments URL: https://news.ycombinator.com/item?id=50961166 Points: 200 # Comments: 107",
   "tags": [
    "dev",
    "ia"
@@ -3575,7 +3645,7 @@
   "title": "Lisperati 1000 DIY handheld computer (2021)",
   "url": "https://github.com/drcode/lisperati-1000-diy",
   "date": "2026-12-18T15:05:23.000Z",
-  "summary": "Article URL: https://github.com/drcode/lisperati-1000-diy Comments URL: https://news.ycombinator.com/item?id=50952429 Points: 111 # Comments: 20",
+  "summary": "Article URL: https://github.com/drcode/lisperati-1000-diy Comments URL: https://news.ycombinator.com/item?id=50952429 Points: 112 # Comments: 20",
   "tags": [
    "dev",
    "ia"
@@ -3821,7 +3891,7 @@
   "title": "Notes from atop the A.I. summit",
   "url": "https://idlewords.com/2026/12/notes_from_atop_the_ai_summit.htm",
   "date": "2026-12-18T13:52:39.000Z",
-  "summary": "Article URL: https://idlewords.com/2026/12/notes_from_atop_the_ai_summit.htm Comments URL: https://news.ycombinator.com/item?id=50951469 Points: 137 # Comments: 77",
+  "summary": "Article URL: https://idlewords.com/2026/12/notes_from_atop_the_ai_summit.htm Comments URL: https://news.ycombinator.com/item?id=50951469 Points: 142 # Comments: 82",
   "tags": [
    "dev",
    "ia"
@@ -5116,7 +5186,7 @@
   "title": "FLAME: Modified LAME MP3 encoder",
   "url": "https://github.com/marcoarment/flame",
   "date": "2026-12-18T01:47:45.000Z",
-  "summary": "https://mastodon.social/@marcoarment/117804529493248057 Comments URL: https://news.ycombinator.com/item?id=50945868 Points: 116 # Comments: 44",
+  "summary": "https://mastodon.social/@marcoarment/117804529493248057 Comments URL: https://news.ycombinator.com/item?id=50945868 Points: 123 # Comments: 47",
   "tags": [
    "dev",
    "ia"
