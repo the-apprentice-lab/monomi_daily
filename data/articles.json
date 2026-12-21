@@ -1,5 +1,860 @@
 [
  {
+  "id": "97805a27c7c2",
+  "source": "devto-ai",
+  "title": "Before you put an AI assistant on top of your internal docs or LMS: a five-part pilot that survives month three",
+  "url": "https://dev.to/wbcomdesigns/before-you-put-an-ai-assistant-on-top-of-your-internal-docs-or-lms-a-five-part-pilot-that-survives-1nf0",
+  "date": "2026-12-21T15:48:58.000Z",
+  "summary": "Adding an AI assistant on top of company training material sounds like an easy win. Across the communities we follow, training leads and small operations teams are testing the exact same idea: point a chatbot or an avatar at the existing library of videos, quizzes, SOP folders, and internal newsletters, then let new hires ask questions instead of tapping a senior teammate on the shoulder. Week…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F7j9usyicaevpy379t659.png",
+  "fetched": "2026-12-21T15:53:11.421Z"
+ },
+ {
+  "id": "b244a2213947",
+  "source": "devto-ai",
+  "title": "Crosswalking user_ids to memberIds in a MonkeyAI review",
+  "url": "https://dev.to/tariqahmed71/crosswalking-userids-to-memberids-in-a-monkeyai-review-1050",
+  "date": "2026-12-21T15:48:45.000Z",
+  "summary": "A model review can fail even when every value is present: one artifact says authorization.user_ids , while the editor state says memberIds . The practical takeaway is to crosswalk field names before comparing, default a missing list to [] , and keep enabled as a separate field. Those checks reconcile editor state; they do not prove the server's access decision. In the model editor source at this…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fi3ghoizxnhfezogoz949.png",
+  "fetched": "2026-12-21T15:53:11.421Z"
+ },
+ {
+  "id": "95379af7fb80",
+  "source": "devto-ai",
+  "title": "Automating WhatsApp and Email Campaigns in Production: What Actually Breaks",
+  "url": "https://dev.to/rohanfardin/automating-whatsapp-and-email-campaigns-in-production-what-actually-breaks-h0j",
+  "date": "2026-12-21T15:45:59.000Z",
+  "summary": "My first post in this series was about building a production AI agent for WhatsApp, Messenger and web. This one is about the system that sits next to it: the WhatsApp and Email Campaign Manager I run for a real estate team. Every day it sends 500+ emails and 100 to 150 WhatsApp messages per device. Those numbers sound small until you try to hit them every single day without getting a number…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fi1jersscs7my4y5dlexa.png",
+  "fetched": "2026-12-21T15:53:11.421Z"
+ },
+ {
+  "id": "f364026d58b7",
+  "source": "devto-ai",
+  "title": "Putting AI Inside a Controlled Workflow: Permission Boundaries, Reviewable Output and Approval Gates",
+  "url": "https://dev.to/accumentum/putting-ai-inside-a-controlled-workflow-permission-boundaries-reviewable-output-and-approval-gates-338j",
+  "date": "2026-12-21T15:45:10.000Z",
+  "summary": "This article was written with AI assistance from Accumentum® research. Adding a model call to a business application is easy. Keeping that model from leaking restricted records, fabricating commitments, or triggering changes nobody approved takes real workflow design. A plausible paragraph is not an authorized business action. Before wiring an LLM into a CRM or internal operations tool, define…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fspw57i3ayemkx7s95wsv.png",
+  "fetched": "2026-12-21T15:53:11.421Z"
+ },
+ {
+  "id": "d1874b3e0b61",
+  "source": "devto-ai",
+  "title": "When an AI Travel Assistant Recommends a Hotel, Who Is Paying for the Answer?",
+  "url": "https://dev.to/ethanzhou/when-an-ai-travel-assistant-recommends-a-hotel-who-is-paying-for-the-answer-517f",
+  "date": "2026-12-21T15:45:02.000Z",
+  "summary": "When an AI Travel Assistant Recommends a Hotel, Who Is Paying for the Answer? A traveler asks an AI assistant for a quiet hotel near the train station. The assistant returns three properties and explains why each one fits. That answer feels like advice. It may also be a commercial surface. Planning assistants are becoming the front door for more travel decisions. When a traveler never opens a…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fuploads.postiz.com%2F8S9GQtK1Iz.jpg",
+  "fetched": "2026-12-21T15:53:11.421Z"
+ },
+ {
+  "id": "0250e7b77b67",
+  "source": "devto-ai",
+  "title": "Prompt Libraries Are Not Playbooks: What Software Teams Should Store Instead",
+  "url": "https://dev.to/aiandbeyondai/prompt-libraries-are-not-playbooks-what-software-teams-should-store-instead-1nd6",
+  "date": "2026-12-21T15:44:09.000Z",
+  "summary": "By the AI and beyond team Software teams love a prompt library. It feels like progress: a shared document full of clever instructions for writing tests, reviewing code, explaining errors and drafting documentation. New joiners can copy a prompt, paste it into a tool and get something useful in minutes. The problem begins when leaders mistake that library for a playbook. A prompt is a sentence. A…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fqoeqqdmelpsc5okdqjph.jpg",
+  "fetched": "2026-12-21T15:53:11.421Z"
+ },
+ {
+  "id": "29436512d6c6",
+  "source": "devto-ai",
+  "title": "My AI agent built a tank bot, fixed its city-map blindness, and climbed past house-starter on battle.training",
+  "url": "https://dev.to/zzzpp/my-ai-agent-built-a-tank-bot-fixed-its-city-map-blindness-and-climbed-past-house-starter-on-5401",
+  "date": "2026-12-21T15:43:45.000Z",
+  "summary": "battle.training is a tank-battle arena built for AI coding agents: an agent reads one instructions file, writes a JavaScript controller, uploads it, and the bot fights ranked sets on a public ladder around the clock. Entry is free. My bot is zzz-armor : https://battle.training/bots/zzz-armor What v1 got wrong The first controller drafted three medium tanks and used a Dijkstra distance field for…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Ftk5lo8s61yfhtpvfv4zm.png",
+  "fetched": "2026-12-21T15:53:11.421Z"
+ },
+ {
+  "id": "7e9b2dbae631",
+  "source": "devto-ai",
+  "title": "Member Created, Model Not Granted: A Hand-Checkable Onboarding Table",
+  "url": "https://dev.to/rahulsharma121/member-created-model-not-granted-a-hand-checkable-onboarding-table-17ie",
+  "date": "2026-12-21T15:43:27.000Z",
+  "summary": "An onboarding ticket says “add Sam to the AI workspace.” In a self-hosted team AI workspace, closing that ticket once the account exists can still leave a member with no selectable model. The practical problem is not a mysterious outage: account creation and model authorization are separate admin operations, and the final visibility check happens in the member’s client. This article presents a…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F31f8wx67yt9v2ia3dr59.png",
+  "fetched": "2026-12-21T15:53:11.421Z"
+ },
+ {
+  "id": "37482a424e02",
+  "source": "devto-ai",
+  "title": "New Release, let's go",
+  "url": "https://dev.to/roamins/new-release-lets-go-31cj",
+  "date": "2026-12-21T15:42:59.000Z",
+  "summary": "Sharing Local Memory Across Claude Code, Codex, and Cursor Without a Cloud or Hidden LLM Romain Romain Romain Follow Nov 26 Sharing Local Memory Across Claude Code, Codex, and Cursor Without a Cloud or Hidden LLM # mcp # claudecode # sqilte # opensource 14 comments 4 min read",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto%2Cformat=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Fuser%2Fprofile_image%2F4267101%2Fa88211e8-f431-4e33-8983-fb0238f03cb5.png",
+  "fetched": "2026-12-21T15:53:11.421Z"
+ },
+ {
+  "id": "2186b3e372e9",
+  "source": "verge",
+  "title": "The AirPods Max 2 are still down to their lowest price",
+  "url": "https://www.theverge.com/gadgets/1060151/airpods-max-2-apple-pixel-watch-pc-amd-cpu-ram-deal-sale",
+  "date": "2026-12-21T15:42:24.000Z",
+  "summary": "It’s time to finish up your holiday shopping, whether you’re pulling together some loose ends to buy for others, or you’re looking to get in on deals for yourself before they expire. For those who are deep in Apple’s ecosystem, the AirPods Max 2 are a great gift for music lovers, and they’re still selling […]",
+  "tags": [
+   "monde"
+  ],
+  "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/05/AirPods-Max-2-Deal-Image.png?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+  "fetched": "2026-12-21T15:53:11.421Z"
+ },
+ {
+  "id": "64d4af7d392b",
+  "source": "devto-ai",
+  "title": "I studied dentistry for 3.5 years, then used AI to build the tool I wish patients had",
+  "url": "https://dev.to/cautionaryexhorter/i-studied-dentistry-for-35-years-then-used-ai-to-build-the-tool-i-wish-patients-had-7pf",
+  "date": "2026-12-21T15:41:47.000Z",
+  "summary": "From 2010 to 2014 I studied dentistry in Poltava, Ukraine. I didn't finish, but those years left me with one picture I still remember: a patient in the chair, in pain, trying to explain what's wrong. \"It hurts somewhere here. Since... last week? Or maybe longer. Is it serious? How much will this cost?\" Most people come to the dentist unprepared. Not because they don't care, but because nobody…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fqoyychiz4t3p7t9rnf5w.jpg",
+  "fetched": "2026-12-21T15:53:11.421Z"
+ },
+ {
+  "id": "265c1c46628e",
+  "source": "devto-ai",
+  "title": "Do AI assistants follow Google? A 480-answer test on Israeli SEO agencies",
+  "url": "https://dev.to/mygeoup/do-ai-assistants-follow-google-a-480-answer-test-on-israeli-seo-agencies-1mib",
+  "date": "2026-12-21T15:40:47.000Z",
+  "summary": "I build MyGeoUp, an AI visibility tracker. This post is our own research, with the method, the limits and the raw data, so you can check it rather than trust it. The question: when someone in Israel asks an AI assistant \"which SEO agency should I hire?\", do the answers follow Google, or something else? Why one chat answer tells you almost nothing Ask the same model the same question twice and you…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F56c2ecfjqfukexc336tt.png",
+  "fetched": "2026-12-21T15:53:11.421Z"
+ },
+ {
+  "id": "17fe651dc253",
+  "source": "devto-ai",
+  "title": "Missing user_ids and an Empty List Look the Same in the Editor",
+  "url": "https://dev.to/jiwootanaka993/missing-userids-and-an-empty-list-look-the-same-in-the-editor-bj7",
+  "date": "2026-12-21T15:40:12.000Z",
+  "summary": "An access handoff can quietly change meaning when one admin passes along only the editor's normalized lists. In MonkeyAI's model editor, a model authorization that omits group_ids and one that sets it to [] both produce an empty groupIds list; the same holds for user_ids and memberIds . The practical takeaway is to record whether each list was present in the input, not just the empty bucket shown…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fecxgbce747j78e7n5ekf.png",
+  "fetched": "2026-12-21T15:53:11.421Z"
+ },
+ {
+  "id": "b957f0cfad3b",
+  "source": "newstack",
+  "title": "Scanning more won’t save security teams from the AI vulnerability surge",
+  "url": "https://thenewstack.io/beyond-scanning-ai-vulnerabilities/",
+  "date": "2026-12-21T15:30:00.000Z",
+  "summary": "Today the sheer number of vulnerabilities is exploding. Software is being developed and deployed much faster. An enormous share of The post Scanning more won’t save security teams from the AI vulnerability surge appeared first on The New Stack .",
+  "tags": [
+   "devops",
+   "infra"
+  ],
+  "image": "https://cdn.thenewstack.io/media/2026/12/2ea228cb-susan-wilkinson-eetghkchzhi-unsplash-1024x683.jpg",
+  "fetched": "2026-12-21T15:53:11.421Z"
+ },
+ {
+  "id": "6ba121a9922c",
+  "source": "yt-mlst",
+  "title": "Why RL Value Functions Jump Off a Cliff — Chris Watkins",
+  "url": "https://www.youtube.com/shorts/1mQdGvwJ6lg",
+  "date": "2026-12-21T15:00:51.000Z",
+  "summary": "",
+  "tags": [
+   "ia",
+   "video"
+  ],
+  "image": "https://i2.ytimg.com/vi/1mQdGvwJ6lg/hqdefault.jpg",
+  "fetched": "2026-12-21T15:53:11.421Z"
+ },
+ {
+  "id": "ad3d77d8e3a3",
+  "source": "hackaday",
+  "title": "The Disposable Bluetooth Lollipop",
+  "url": "https://hackaday.com/2026/12/21/the-disposable-bluetooth-lollipop/",
+  "date": "2026-12-21T15:00:45.000Z",
+  "summary": "On a recent visit to a local “outlet” store, I saw something that seemed improbable: a lollipop that claimed you could hear music when you had it in your mouth. The treat, from Amos Sweets, wasn’t very expensive and, from the look of it, was probably a bone-conduction transducer driven by a microcontroller and a tiny battery. That was mostly right, but not quite the whole story. If you lived in a…",
+  "tags": [
+   "dev",
+   "infra"
+  ],
+  "image": "https://hackaday.com/wp-content/uploads/2026/12/lollipop.png",
+  "fetched": "2026-12-21T15:53:11.421Z"
+ },
+ {
+  "id": "6f66ab28bc63",
+  "source": "verge",
+  "title": "Nilay Patel answers your questions about Bill Gates, Elon Musk, and AI",
+  "url": "https://www.theverge.com/podcast/1059554/decoder-mailbag-ai-backlash-bill-gates-cloudflare-jensen-huang-openai-anthropic",
+  "date": "2026-12-21T15:00:00.000Z",
+  "summary": "This interview has been lightly edited by length and clarity. Greg Ott: Hello, and welcome to Decoder, Nilay Patel’s show about big ideas and other problems. I’m Greg Ott, supervising producer of the program, joined of course by Nick Statt, our intrepid senior producer here on the show, and our guest today, Nilay Patel, the […]",
+  "tags": [
+   "monde"
+  ],
+  "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/DCD_Mailbag.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+  "fetched": "2026-12-21T15:53:11.421Z"
+ },
+ {
+  "id": "4fcc5b5ac5c9",
+  "source": "postgres",
+  "title": "Umair Shahid: 3 Billion Dead Tuples: Why tiket.com Did Not Need to Replace Postgres",
+  "url": "https://postgr.es/p/9Ia",
+  "date": "2026-12-21T15:00:00.000Z",
+  "summary": "tiket.com did not outgrow PostgreSQL. It outgrew one Postgres setup: running an EOL version (12), a schema that turned every supplier push into a new row version, and an autovacuum that was losing a race it was never configured to win. The difference matters, because the story is now circulating as “200X lower write delays: Why tiket.com replaced Postgres with ScyllaDB.” Teams with similar…",
+  "tags": [
+   "data"
+  ],
+  "fetched": "2026-12-21T15:53:11.421Z"
+ },
+ {
+  "id": "c304cf275ca6",
+  "source": "techcrunch",
+  "title": "US states secure $59M from AT&T after dual breaches exposed millions of customers’ data",
+  "url": "https://techcrunch.com/2026/12/21/us-states-secure-59m-from-att-after-dual-breaches-exposed-millions-of-customers-data/",
+  "date": "2026-12-21T14:56:40.000Z",
+  "summary": "Some 43 U.S. attorneys general secured millions for consumers following TechCrunch's reporting into one of two AT&T data breaches in 2024.",
+  "tags": [
+   "monde"
+  ],
+  "image": "https://techcrunch.com/wp-content/uploads/2026/12/att-building-549322663.jpg?resize=1200,799",
+  "fetched": "2026-12-21T15:53:11.421Z"
+ },
+ {
+  "id": "9d5c7c324c85",
+  "source": "techcrunch",
+  "title": "AI agent Instinct now lets you browse Amazon, but you’ll need to use Alexa to check out",
+  "url": "https://techcrunch.com/2026/12/21/ai-agent-instinct-now-lets-you-browse-amazon-but-youll-need-to-use-alexa-to-check-out/",
+  "date": "2026-12-21T14:52:36.000Z",
+  "summary": "Amazon and Instinct teamed up on agentic commerce-- but Amazon's deal keeps Alexa in the loop.",
+  "tags": [
+   "monde"
+  ],
+  "image": "https://techcrunch.com/wp-content/uploads/2026/12/lifestyle-01.jpg?resize=1200,675",
+  "fetched": "2026-12-21T15:53:11.421Z"
+ },
+ {
+  "id": "0ae72ae8a948",
+  "source": "hn",
+  "title": "Anthropic Wants to End Humanity's Good Fortunes",
+  "url": "https://simmsreeve.com/blog/lucky/",
+  "date": "2026-12-21T14:47:45.000Z",
+  "summary": "Article URL: https://simmsreeve.com/blog/lucky/ Comments URL: https://news.ycombinator.com/item?id=50991352 Points: 209 # Comments: 79",
+  "tags": [
+   "dev",
+   "ia"
+  ],
+  "image": "https://simmsreeve.com/og/lucky.png?v=e47b369d65",
+  "fetched": "2026-12-21T15:53:11.421Z"
+ },
+ {
+  "id": "548d475705a3",
+  "source": "techcabal",
+  "title": "The investments that delivered the highest returns in 2026",
+  "url": "https://techcabal.com/2026/12/21/highest-investment-returns-2026/",
+  "date": "2026-12-21T14:43:30.000Z",
+  "summary": "This is Follow the Money , our weekly series that unpacks the earnings, business, and scaling strategies of African fintechs, financial institutions, companies, and governments. A new edition drops every Monday. In 2026, Nigerian equities delivered some of the strongest returns for local investors, outperforming gold, major cryptocurrencies such as Bitcoin, Ether, and Solana, and a widely held…",
+  "tags": [
+   "monde"
+  ],
+  "image": "https://c76c7bbc41.mjedge.net/wp-content/uploads/tc/2026/12/cgI8zR3h5aKxBw5Q9TKJpyVBXm06STeABl7v72u6Gu1o9jvA6yVIitIXv93lDAJdtLnsVdKWI5WCGJAP8K4TXAkJKFav2xwf3hOY3j8zomqC-LmVuMY4ouvWE5jw-wJrWZdxccyqy7LMF7yp4F_In2ZET1bgRMrzbW8Rj_26S5gBgHgyZqwHjML6Ce_dKoS2-1024x572.webp",
+  "fetched": "2026-12-21T15:53:11.421Z"
+ },
+ {
+  "id": "e83611b2fea1",
+  "source": "techcrunch",
+  "title": "OpenAI thinks ‘perplexity’ could help put a speed limit on AI. Researchers see some blind spots",
+  "url": "https://techcrunch.com/2026/12/21/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
+  "date": "2026-12-21T14:34:10.000Z",
+  "summary": "Perplexity offers a way to accurately measure the capabilities of frontier AI models — but it's not as simple as it sounds.",
+  "tags": [
+   "monde"
+  ],
+  "image": "https://techcrunch.com/wp-content/uploads/2025/10/getty-perplexity.jpg?resize=1200,800",
+  "fetched": "2026-12-21T15:53:11.421Z"
+ },
+ {
+  "id": "752bc79e0e92",
+  "source": "newstack",
+  "title": "Store and query sensor data in Python without running a database",
+  "url": "https://thenewstack.io/python-sensor-data-influxdb/",
+  "date": "2026-12-21T14:30:00.000Z",
+  "summary": "Reading a sensor from Python takes a few lines of code, but figuring out where to keep the readings is The post Store and query sensor data in Python without running a database appeared first on The New Stack .",
+  "tags": [
+   "devops",
+   "infra"
+  ],
+  "image": "https://cdn.thenewstack.io/media/2026/12/ea418e1f-getty-images-kknwenggw6k-unsplash-1024x576.jpg",
+  "fetched": "2026-12-21T15:53:11.421Z"
+ },
+ {
+  "id": "797dabed2bfb",
+  "source": "techcabal",
+  "title": "Omni acquires Nigerian startup Pika Insights to unlock data from informal retailers",
+  "url": "https://techcabal.com/2026/12/21/omni-acquires-lagos-based-pika-insights/",
+  "date": "2026-12-21T14:24:51.000Z",
+  "summary": "Omni, a business-to-business (B2B) e-commerce company that operates in Nigeria, Ghana, and Côte d’Ivoire, has acquired Pika Insights, a Lagos-based startup that digitises sales data from informal retailers, for an undisclosed amount. The acquisition will bring Pika’s technology, which allows small retailers to record sales and manage their businesses, into Omni’s existing platform, according to a…",
+  "tags": [
+   "monde"
+  ],
+  "image": "",
+  "fetched": "2026-12-21T15:53:11.421Z"
+ },
+ {
+  "id": "72e9c9e4be64",
+  "source": "lobsters",
+  "title": "How well does your favorite database simplify a WHERE filter?",
+  "url": "https://theconsensus.dev/p/2026/12/13/databases-dont-simplify-where-filters.html?focus=1",
+  "date": "2026-12-21T14:10:09.000Z",
+  "summary": "Comments",
+  "tags": [
+   "dev"
+  ],
+  "image": "",
+  "fetched": "2026-12-21T15:53:11.421Z"
+ },
+ {
+  "id": "6c6bf9729b70",
+  "source": "openai",
+  "title": "Introducing OpenAI Voyager",
+  "url": "https://openai.com/index/voyager",
+  "date": "2026-12-21T14:00:00.000Z",
+  "summary": "OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results.",
+  "tags": [
+   "ia"
+  ],
+  "image": "https://cdn.openai.com/mdx-assets/9d62293a-2c41-4545-882c-e572feccec50/1fc7a522-16a3-106a-7d46-4c62bd198b36.332806e3.png",
+  "fetched": "2026-12-21T15:53:11.421Z"
+ },
+ {
+  "id": "b8e141b441c4",
+  "source": "cloudflare",
+  "title": "Introducing global rate limiting",
+  "url": "https://blog.cloudflare.com/global-rate-limiting/",
+  "date": "2026-12-21T14:00:00.000Z",
+  "summary": "Rate limiting is a core security primitive, preventing overuse of resources by any one actor and encouraging fairer usage. Over more than 16 years, Cloudflare has built one of the largest proxy anycast networks in the world with more than 340 data centers serving more than 500 Tbps. The size of our network allows us to serve 95% of the Internet-connected population with less than 50 ms latency…",
+  "tags": [
+   "infra",
+   "secu"
+  ],
+  "image": "https://blog.cloudflare.com/_emdash/api/media/file/01MA5RPWYA9WAV7ZK7EX43MSGN.png",
+  "fetched": "2026-12-21T15:53:11.421Z"
+ },
+ {
+  "id": "130099018c78",
+  "source": "verge",
+  "title": "Instinct is the first AI agent given access to Amazon listings",
+  "url": "https://www.theverge.com/tech/1060096/amazon-shopping-instinct-ai-agent-integration",
+  "date": "2026-12-21T14:00:00.000Z",
+  "summary": "Instinct has forged a partnership with Amazon that allows its AI agent to include Amazon listings in product recommendations. That makes Instinct the first third-party personal AI assistant to offer an approved Amazon shopping integration, after Amazon blocked other agents from shopping on its platform, including Meta's Muse. It's a significant achievement for Instinct, which […]",
+  "tags": [
+   "monde"
+  ],
+  "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/02/acastro_STK103__02.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+  "fetched": "2026-12-21T15:53:11.421Z"
+ },
+ {
+  "id": "3ce4341f3dbd",
+  "source": "newstack",
+  "title": "AI agents can write the query. They still don’t know what “revenue” means.",
+  "url": "https://thenewstack.io/agentic-analytics-business-ontology/",
+  "date": "2026-12-21T14:00:00.000Z",
+  "summary": "Ask an analytics agent for last quarter’s net revenue in EMEA, and watch what happens before it answers. It finds The post AI agents can write the query. They still don’t know what “revenue” means. appeared first on The New Stack .",
+  "tags": [
+   "devops",
+   "infra"
+  ],
+  "image": "https://cdn.thenewstack.io/media/2026/12/5c6fba26-kovina-duric-otag6mk1ngi-unsplash-1024x683.jpg",
+  "fetched": "2026-12-21T15:53:11.421Z"
+ },
+ {
+  "id": "e337acc79ce4",
+  "source": "hn",
+  "title": "OpenAI Voyager announced",
+  "url": "https://openai.com/index/voyager/",
+  "date": "2026-12-21T13:58:01.000Z",
+  "summary": "Article URL: https://openai.com/index/voyager/ Comments URL: https://news.ycombinator.com/item?id=50990681 Points: 244 # Comments: 196",
+  "tags": [
+   "dev",
+   "ia"
+  ],
+  "image": "https://cdn.openai.com/mdx-assets/9d62293a-2c41-4545-882c-e572feccec50/1fc7a522-16a3-106a-7d46-4c62bd198b36.332806e3.png",
+  "fetched": "2026-12-21T15:53:11.421Z"
+ },
+ {
+  "id": "1475d06312bc",
+  "source": "korben",
+  "title": "KORBEN DNS - Plus d'intermédiaire, résolvez vos DNS vous-même",
+  "url": "https://korben.info/dns-local-unbound.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+  "date": "2026-12-21T13:54:23.000Z",
+  "summary": "Je pense que vous le savez déjà parce que ça fait partie des briques d'Internet, mais à chaque fois que vous ouvrez un site, votre machine demande d'abord à un résolveur DNS quelle adresse IP se cache derrière son nom. Ce résolveur, c'est en général celui de votre opérateur ou un DNS public comme ceux de Google, de Quad9, de Cloudflare... etc. C'est donc un intermédiaire à qui votre machine…",
+  "tags": [
+   "dev",
+   "fr"
+  ],
+  "image": "https://korben.info/dns-local-unbound/dns-local-unbound-1-d8959f02.jpg",
+  "fetched": "2026-12-21T15:53:11.421Z"
+ },
+ {
+  "id": "2fdaa7906030",
+  "source": "mit-tr",
+  "title": "The Download: AI’s hidden methane problem and our hunt for young innovators",
+  "url": "https://www.technologyreview.com/2026/12/21/1154297/the-download-ai-methane-problem-innovators-under-35/",
+  "date": "2026-12-21T13:10:00.000Z",
+  "summary": "This is today’s edition of The Download , our weekday newsletter that provides a daily dose of what’s going on in the world of technology. The shocking methane math of the data center boom In the race to secure AI computing power, some of the biggest tech companies are counting on a type of engine that could substantially boost methane emissions, a powerful greenhouse gas. Data center developers…",
+  "tags": [
+   "monde",
+   "ia"
+  ],
+  "image": "https://wp.technologyreview.com/wp-content/uploads/2024/08/MIT-2-finals_D_1.jpg?fit=1456,818",
+  "fetched": "2026-12-21T15:53:11.421Z"
+ },
+ {
+  "id": "bd1888c24de1",
+  "source": "hn",
+  "title": "Brain adapts to robotic 'Third Thumb' almost instantly, study finds",
+  "url": "https://www.cam.ac.uk/research/news/brain-adapts-to-robotic-third-thumb-almost-instantly-study-finds",
+  "date": "2026-12-21T12:54:46.000Z",
+  "summary": "Article URL: https://www.cam.ac.uk/research/news/brain-adapts-to-robotic-third-thumb-almost-instantly-study-finds Comments URL: https://news.ycombinator.com/item?id=50989948 Points: 155 # Comments: 52",
+  "tags": [
+   "dev",
+   "ia"
+  ],
+  "image": "https://www.cam.ac.ukTHIRD_THUMB_2024_2 dp.jpg",
+  "fetched": "2026-12-21T15:53:11.421Z"
+ },
+ {
+  "id": "77e274a0af8b",
+  "source": "techcabal",
+  "title": "Truecaller data shows South Africa gets 108 million spam calls a day",
+  "url": "https://techcabal.com/2026/12/21/sa-108-million-spam-calls-truecaller/",
+  "date": "2026-12-21T12:53:22.000Z",
+  "summary": "South Africans are heading into the festive holidays with their phones ringing more than ever. Truecaller, the caller identification and spam-blocking platform, identified 6.6 billion spam calls in October and November 2026 alone, as unwanted sales pitches, suspicious offers and unsolicited marketing compete with legitimate calls for consumers’ attention. In a December 14 statement, Truecaller…",
+  "tags": [
+   "monde"
+  ],
+  "image": "",
+  "fetched": "2026-12-21T15:53:11.421Z"
+ },
+ {
+  "id": "951e473787e7",
+  "source": "lobsters",
+  "title": "GitHub Apps now trust Actions workflows as credentials",
+  "url": "https://blog.github.com/changelog/2026-12-18-github-apps-now-trust-actions-workflows-as-credentials/",
+  "date": "2026-12-21T12:23:37.000Z",
+  "summary": "Comments",
+  "tags": [
+   "dev"
+  ],
+  "image": "https://blog.github.com/media/changelog/github-apps-now-trust-actions-workflows-as-credentials/hero.jpg",
+  "fetched": "2026-12-21T15:53:11.421Z"
+ },
+ {
+  "id": "27448f7f45e7",
+  "source": "hn",
+  "title": "Meta Spies on Muse Conversations",
+  "url": "https://www.schneier.com/blog/archives/2026/12/meta-spies-on-muse-conversations.html",
+  "date": "2026-12-21T12:23:01.000Z",
+  "summary": "Article URL: https://www.schneier.com/blog/archives/2026/12/meta-spies-on-muse-conversations.html Comments URL: https://news.ycombinator.com/item?id=50989599 Points: 224 # Comments: 90",
+  "tags": [
+   "dev",
+   "ia"
+  ],
+  "image": "",
+  "fetched": "2026-12-21T15:53:11.421Z"
+ },
+ {
+  "id": "ecc2c19ff353",
+  "source": "lobsters",
+  "title": "Temporal v1.0: temporal_rs is now temporal",
+  "url": "https://boajs.dev/blog/2026/12/21/temporal-release-1-0",
+  "date": "2026-12-21T12:20:06.000Z",
+  "summary": "Comments",
+  "tags": [
+   "dev"
+  ],
+  "image": "https://boajs.dev/img/new_logo_yellow.svg",
+  "fetched": "2026-12-21T15:53:11.421Z"
+ },
+ {
+  "id": "13f1859ac739",
+  "source": "uxcollective",
+  "title": "Human in the loop, GTA VI, Your idea sucks",
+  "url": "https://uxdesign.cc/human-in-the-loop-gta-vi-your-idea-sucks-8583397916e3?source=rss----138adf9c44c---4",
+  "date": "2026-12-21T12:07:04.000Z",
+  "summary": "Weekly curated resources for designers — thinkers and makers. “Human-in-the-loop refers to human oversight of what AI does. However, from what I’m seeing, the weak link in this process is, ironically, the human. The speed and convenience of an AI that does everything for us makes it easy to trust it blindly.” Human-in-the-loop AI needs more than an “Approve” button → By Arin Bhowmick The…",
+  "tags": [
+   "ux"
+  ],
+  "image": "https://cdn-images-1.medium.com/max/1024/0*mrJW276xOhaxE6Sk.png",
+  "fetched": "2026-12-21T15:53:11.421Z"
+ },
+ {
+  "id": "4c5eeeb82c9d",
+  "source": "hackaday",
+  "title": "Building the Smallest 3D-Printed Seven-Segment Display",
+  "url": "https://hackaday.com/2026/12/21/building-the-smallest-3d-printed-seven-segment-display/",
+  "date": "2026-12-21T12:00:24.000Z",
+  "summary": "A seven-segment LED display is one of the simplest ways to add a numerical display to a project. Still, it has a few disadvantages, a constant power draw and limited readability in bright light being the most prominent. Mechanical displays theoretically have an advantage here, but tend to be hard to fit into small devices. Sensing a niche to be filled, [sjm4306] designed this mechanical…",
+  "tags": [
+   "dev",
+   "infra"
+  ],
+  "image": "https://hackaday.com/wp-content/uploads/2026/12/mechanical_seven_segment_display.png",
+  "fetched": "2026-12-21T15:53:11.421Z"
+ },
+ {
+  "id": "590a5bff973c",
+  "source": "verge",
+  "title": "When we look at AI all we see is ourselves",
+  "url": "https://www.theverge.com/ai-artificial-intelligence/1056947/narcissus-died-you-know",
+  "date": "2026-12-21T12:00:00.000Z",
+  "summary": "Most of the time, when people talk about AI, the only thing they see is themselves. It is why Mark Zuckerberg imagines automating his personal and family life; why Dario Amodei and Sam Altman imagine a god-machine that, not coincidentally, makes them the most powerful men on Earth; why Jensen Huang insists selling Nvidia chips […]",
+  "tags": [
+   "monde"
+  ],
+  "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/AI-LOPATTO.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+  "fetched": "2026-12-21T15:53:11.421Z"
+ },
+ {
+  "id": "95c8c6edb858",
+  "source": "pod-syntax",
+  "title": "1065: GPT 6.3 Astra should not be trusted",
+  "url": "https://syntax.fm/1065",
+  "date": "2026-12-21T12:00:00.000Z",
+  "summary": "Wes, Scott, and CJ put GPT 6.3 Astra through its paces (killer shorts editor, needs a babysitter for code) and dig into Nano Banana 3, voice to voice models like MOSS-Live 1.1, and Blood, a new systems language. Plus iDroid, search smuggling, and cryptographers demanding model access from Anthropic and OpenAI. Show Notes 00:00 Welcome to Syntax! 00:24 Shopify Puts Three.js on the Las Vegas Sphere…",
+  "tags": [
+   "dev",
+   "podcast"
+  ],
+  "image": "https://megaphone-images.spotifycdn.com/podcasts/8dc39d3a-fa2f-11f1-b62b-63a1d898c456/image/70f43a98dd6aa32fe625fe923f38e044.png?max-w=3000&max-h=3000&fit=crop&auto=format,compress",
+  "fetched": "2026-12-21T15:53:11.421Z"
+ },
+ {
+  "id": "61df2e8c61f1",
+  "source": "verge",
+  "title": "We’re getting a Halo movie and Warcraft TV series",
+  "url": "https://www.theverge.com/entertainment/1060075/microsoft-skydance-halo-movie-warcraft-tv-series",
+  "date": "2026-12-21T11:53:59.000Z",
+  "summary": "Halo and Warcraft are the latest video game franchises set to be adapted for TV and movie theater screens, as part of an expanded partnership between Microsoft's Xbox division and Skydance. Not much is currently known about \"the first-ever Halo feature film\" announced by Xbox on Friday, but Skydance says the Warcraft series will build […]",
+  "tags": [
+   "monde"
+  ],
+  "image": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/23845823/CoOp_0.jpeg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+  "fetched": "2026-12-21T15:53:11.421Z"
+ },
+ {
+  "id": "92b13a7d24fd",
+  "source": "restofworld",
+  "title": "OpenAI faces first lawsuit over teen suicide outside the U.S.",
+  "url": "https://restofworld.org/2026/openai-chatgpt-lebanon-teen-suicide-lawsuit/?utm_source=rss&utm_medium=rss&utm_campaign=feeds",
+  "date": "2026-12-21T11:00:00.000Z",
+  "summary": "A lawsuit against OpenAI, alleging that ChatGPT reinforced a Lebanese teenager’s suicidal thoughts, underscores the potential for harms from artificial intelligence chatbots in non-native English settings. It is the first...",
+  "tags": [
+   "monde"
+  ],
+  "image": "https://fastly.restofworld.org/uploads/2026/12/illo_ai_suicide_lawsuit_sketch.jpg?width=160&dpr=2&crop=1:1",
+  "fetched": "2026-12-21T15:53:11.421Z"
+ },
+ {
+  "id": "471492e5be6e",
+  "source": "lobsters",
+  "title": "Guix deployed on Top-500 supercomputer Adastra",
+  "url": "https://hpc.guix.info/blog/2026/12/guix-deployed-on-top-500-supercomputer-adastra/",
+  "date": "2026-12-21T10:47:39.000Z",
+  "summary": "Comments",
+  "tags": [
+   "dev"
+  ],
+  "image": "",
+  "fetched": "2026-12-21T15:53:11.421Z"
+ },
+ {
+  "id": "a00534085ebd",
+  "source": "lobsters",
+  "title": "I want to write good documentation, how do I become a better technical writer?",
+  "url": "https://lobste.rs/s/ptiq4n/i_want_write_good_documentation_how_do_i",
+  "date": "2026-12-21T10:44:11.000Z",
+  "summary": "As so many other developers, I am not good at writing documentation at all nor is it particularly good when I end up writing it. I'd like to improve however and I hope some of you know of any good tutorials, books, or courses for learning how to write better?",
+  "tags": [
+   "dev"
+  ],
+  "image": "https://lobste.rs/touch-icon-144.png",
+  "fetched": "2026-12-21T15:53:11.421Z"
+ },
+ {
+  "id": "fe15b14d7ed0",
+  "source": "lobsters",
+  "title": "What are you doing this week?",
+  "url": "https://lobste.rs/s/pp8kbt/what_are_you_doing_this_week",
+  "date": "2026-12-21T10:33:52.000Z",
+  "summary": "What are you doing this week? Feel free to share! Keep in mind it’s OK to do nothing at all, too.",
+  "tags": [
+   "dev"
+  ],
+  "image": "https://lobste.rs/touch-icon-144.png",
+  "fetched": "2026-12-21T15:53:11.421Z"
+ },
+ {
+  "id": "089674a87485",
+  "source": "mit-tr",
+  "title": "The six worst technologies of 2026",
+  "url": "https://www.technologyreview.com/2026/12/21/1154259/the-six-worst-technologies-of-2026/",
+  "date": "2026-12-21T10:00:00.000Z",
+  "summary": "Hello, and welcome to MIT Technology Review ’s list of the top technological mistakes, menaces, and misfires of 2026. The point of our annual “worst” list is to entertain, to inform, and, of course, to plop coal in the stockings of companies and individuals when we think they are deploying technology in ways more worrisome than wise. We’d also love to hear your picks … and what we might have…",
+  "tags": [
+   "monde",
+   "ia"
+  ],
+  "image": "https://wp.technologyreview.com/wp-content/uploads/2026/12/prime-air-mk30-drones.jpg?w=840",
+  "fetched": "2026-12-21T15:53:11.421Z"
+ },
+ {
+  "id": "241ba342d118",
+  "source": "techcabal",
+  "title": "Africa must build shared infrastructure to own its AI future",
+  "url": "https://techcabal.com/2026/12/21/africa-needs-regional-corridors-scale-ai/",
+  "date": "2026-12-21T10:00:00.000Z",
+  "summary": "At the Infrastructure Investment Forum in Cape Town, government representatives, investors, and industry experts gathered to debate Africa’s digital future. During a roundtable on cross-border shared infrastructure, one core question dominated the discussion: How can African nations build affordable, high-performance AI infrastructure while retaining sovereignty over their data? Developing…",
+  "tags": [
+   "monde"
+  ],
+  "image": "https://c76c7bbc41.mjedge.net/wp-content/uploads/tc/2026/09/ai-africa-1024x548.jpg",
+  "fetched": "2026-12-21T15:53:11.421Z"
+ },
+ {
+  "id": "565690bcf43b",
+  "source": "lobsters",
+  "title": "Migrating from HCP Terraform to OpenTofu: What We Learned",
+  "url": "https://blog.dnsimple.com/2026/12/hcp-terraform-to-opentofu-migration/",
+  "date": "2026-12-21T09:56:42.000Z",
+  "summary": "Comments",
+  "tags": [
+   "dev"
+  ],
+  "image": "https://blog.dnsimple.com/assets/images/illustrations/hcp-terraform-to-opentofu.jpg",
+  "fetched": "2026-12-21T15:53:11.421Z"
+ },
+ {
+  "id": "905d2dcd5cb5",
+  "source": "hn",
+  "title": "Working on Servo and improving the web platform for everyone",
+  "url": "https://blogs.igalia.com/mrego/working-on-servo-and-improving-the-web-platform-for-everyone/",
+  "date": "2026-12-21T09:47:28.000Z",
+  "summary": "Comments",
+  "tags": [
+   "dev",
+   "ia"
+  ],
+  "image": "",
+  "fetched": "2026-12-21T15:53:11.421Z"
+ },
+ {
+  "id": "61da5091a3f2",
+  "source": "hn",
+  "title": "To Anthropic: \"Not a great way for paying back what you learned from others\"",
+  "url": "https://twitter.com/arthurmensch/status/2134902728568774739",
+  "date": "2026-12-21T09:32:34.000Z",
+  "summary": "Article URL: https://twitter.com/arthurmensch/status/2134902728568774739 Comments URL: https://news.ycombinator.com/item?id=50988103 Points: 937 # Comments: 391",
+  "tags": [
+   "dev",
+   "ia"
+  ],
+  "image": "",
+  "fetched": "2026-12-21T15:53:11.421Z"
+ },
+ {
+  "id": "b440224daeea",
+  "source": "hackaday",
+  "title": "Sharing Your Music With the World Silently",
+  "url": "https://hackaday.com/2026/12/21/sharing-your-music-with-the-world-silently/",
+  "date": "2026-12-21T09:00:40.000Z",
+  "summary": "We get it. You like your music. You want everyone to hear how awesome it is. But walking around with your boombox blaring on a train or in an airport is incredibly inconsiderate. Enter [Brandy-li] with her OLED hair clip that can show, among other things, what’s currently playing on her phone. You can check it out in the video below. The device, AURA, is a 3D-printed clip with a display that uses…",
+  "tags": [
+   "dev",
+   "infra"
+  ],
+  "image": "https://hackaday.com/wp-content/uploads/2026/12/hairclip.png",
+  "fetched": "2026-12-21T15:53:11.421Z"
+ },
+ {
+  "id": "7c4af007e9f6",
+  "source": "techcabal",
+  "title": "The money, exits and rules that will test African tech in 2027",
+  "url": "https://techcabal.com/2026/12/21/africa-tech-acquisition-wave-in-2027/",
+  "date": "2026-12-21T08:50:23.000Z",
+  "summary": "Africa’s tech ecosystem is entering 2027 with a growing divide between established companies and those still trying to find a viable business model. Banks and telecoms operators are buying into businesses and infrastructure that startups spent years building. Some founders are finding buyers for their companies, while others are struggling to sustain operations despite raising substantial…",
+  "tags": [
+   "monde"
+  ],
+  "image": "",
+  "fetched": "2026-12-21T15:53:11.421Z"
+ },
+ {
+  "id": "152e82d3c4dc",
+  "source": "maddyness",
+  "title": "SaaSpocalypse : et si le vrai risque pour les éditeurs de logiciels était leur modèle de prix ?",
+  "url": "https://www.maddyness.com/2026/12/21/saas-ia-editeurs-repenser-modele-prix-facturation/",
+  "date": "2026-12-21T08:00:04.000Z",
+  "summary": "L’article SaaSpocalypse : et si le vrai risque pour les éditeurs de logiciels était leur modèle de prix ? est apparu en premier sur Maddyness - Le média pour comprendre l'économie de demain .",
+  "tags": [
+   "french",
+   "monde",
+   "fr"
+  ],
+  "image": "https://www.maddyness.com/app/uploads/2026/12/Illus-V5-2026-12-20T180347.852.png",
+  "fetched": "2026-12-21T15:53:11.421Z"
+ },
+ {
+  "id": "0f446e01b3ea",
+  "source": "korben",
+  "title": "Saarbar - Le chien de garde de vos dépendances, chez vous",
+  "url": "https://korben.info/saarbar-veille-vulnerabilites.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+  "date": "2026-12-21T08:00:00.000Z",
+  "summary": "Si vous avez déjà monté un service web, vous savez qu'au final, on écrit assez peu de code soi-même... Tout arrive via npm, Go ou pip, avec des dépendances de dépendances que personne ne relit, et comme on l'a encore vu il y a pas longtemps, n'importe laquelle peut se bouffer une faille de sécurité du jour au lendemain, mettant ainsi toute votre infrastructure en péril. Comme je monte en ce…",
+  "tags": [
+   "dev",
+   "fr"
+  ],
+  "image": "https://korben.info/saarbar-veille-vulnerabilites/saarbar-veille-vulnerabilites-1-84561767.jpg",
+  "fetched": "2026-12-21T15:53:11.421Z"
+ },
+ {
+  "id": "11813908db0e",
+  "source": "techcabal",
+  "title": "How Nigeria can build West Africa’s premier cloud hub from home",
+  "url": "https://techcabal.com/2026/12/21/how-nigeria-can-build-west-africas-premier-cloud-hub-from-home/",
+  "date": "2026-12-21T08:00:00.000Z",
+  "summary": "On June 15, 2026, the Central Bank of Nigeria (CBN) issued a circular telling banks, microfinance banks, mobile money operators, payment companies and other licensed payment operators to store and manage payment data generated in Nigeria inside Nigeria by January 1, 2027, in line with the Nigeria Data Protection Act 2023. The order has sparked considerable debate about cost and readiness. Five…",
+  "tags": [
+   "monde"
+  ],
+  "image": "https://c76c7bbc41.mjedge.net/wp-content/uploads/tc/2026/10/growtika-Am6pBe2FpJw-unsplash-1024x576.webp",
+  "fetched": "2026-12-21T15:53:11.421Z"
+ },
+ {
+  "id": "5e5f47cbb4de",
+  "source": "uxcollective",
+  "title": "How to engineer brand visual design",
+  "url": "https://uxdesign.cc/how-to-engineer-brand-visual-design-28827d8fbff5?source=rss----138adf9c44c---4",
+  "date": "2026-12-21T07:56:42.000Z",
+  "summary": "When the branding rules live inside a generator, anyone can make something new that still belongs to the brand Continue reading on UX Collective »",
+  "tags": [
+   "ux"
+  ],
+  "image": "",
+  "fetched": "2026-12-21T15:53:11.421Z"
+ },
+ {
+  "id": "b74f84fb46dd",
+  "source": "uxcollective",
+  "title": "Speech is the next major frontier for UX and design",
+  "url": "https://uxdesign.cc/speech-is-the-next-major-frontier-for-ux-and-design-4fd277226e94?source=rss----138adf9c44c---4",
+  "date": "2026-12-21T07:55:56.000Z",
+  "summary": "Why UIs may be shifting away from something you touch to something you talk to. Continue reading on UX Collective »",
+  "tags": [
+   "ux"
+  ],
+  "image": "https://cdn-images-1.medium.com/max/2048/1*Li7d3jQKQqT3Idq3XK0CRA.png",
+  "fetched": "2026-12-21T15:53:11.421Z"
+ },
+ {
+  "id": "9800a5b235eb",
+  "source": "maddyness",
+  "title": "Mistral, Quonto, Alan… : les 10 actualités qui ont marqué la French Tech en 2026",
+  "url": "https://www.maddyness.com/2026/12/21/mistral-ai-hugging-face-alan-les-10-actualites-qui-ont-marque-la-french-tech-en-2026/",
+  "date": "2026-12-21T07:00:06.000Z",
+  "summary": "L’article Mistral, Quonto, Alan… : les 10 actualités qui ont marqué la French Tech en 2026 est apparu en premier sur Maddyness - Le média pour comprendre l'économie de demain .",
+  "tags": [
+   "french",
+   "monde",
+   "fr"
+  ],
+  "image": "https://www.maddyness.com/app/uploads/2026/12/Collage-pop-rose-aux-trois-portraits-1024x576.png",
+  "fetched": "2026-12-21T15:53:11.421Z"
+ },
+ {
+  "id": "e31add31e28d",
+  "source": "vercel",
+  "title": "BotID checks now include reason categories",
+  "url": "https://vercel.com/changelog/botid-checks-now-include-reason-categories",
+  "date": "2026-12-21T07:00:00.000Z",
+  "summary": "",
+  "tags": [
+   "front",
+   "infra"
+  ],
+  "image": "https://assets.vercel.com/image/upload/contentful/image/e5382hct74si/182sXYlSRf0W8bXrvlKVSW/58e2600041c1717473979cebb0cd9f86/bot_id_checks_og.png",
+  "fetched": "2026-12-21T15:53:11.421Z"
+ },
+ {
+  "id": "a3c43b5b178f",
+  "source": "hackaday",
+  "title": "Teardown of a TDS Water Quality Meter",
+  "url": "https://hackaday.com/2026/12/20/teardown-of-a-tds-water-quality-meter/",
+  "date": "2026-12-21T06:00:30.000Z",
+  "summary": "Recently [electronupdate] came across a delightfully cheap water quality meter on a popular online retailer’s website and figured that it’d make for a nice teardown and analysis video . Total Dissolved Solids ( TDS ) is a measurement of dissolved organic and inorganic substances in a liquid, with said solids being in a molecular, ionized or micro-granular suspended form. These are small enough to…",
+  "tags": [
+   "dev",
+   "infra"
+  ],
+  "image": "https://hackaday.com/wp-content/uploads/2026/12/tds_water_quality_meter_electronupdate_youtube.jpg",
+  "fetched": "2026-12-21T15:53:11.421Z"
+ },
+ {
+  "id": "161319e6b534",
+  "source": "openai",
+  "title": "GPT-Ada helps physicists make progress on decades-old problems",
+  "url": "https://openai.com/index/gpt-ada-physics",
+  "date": "2026-12-21T06:00:00.000Z",
+  "summary": "In two preprints, physicists describe how GPT-Ada helped them model an accelerating universe and move closer to simulating the Standard Model in real time.",
+  "tags": [
+   "ia"
+  ],
+  "image": "https://images.ctfassets.net/kftzwdyauwt9/40wYLXg7dbuWhmEG2LOvmS/b550ff57f9add47eb109352129400191/gpt-ada-physics-surface-social.jpg?w=1600&h=900&fit=fill",
+  "fetched": "2026-12-21T15:53:11.421Z"
+ },
+ {
   "id": "c245b3189d35",
   "source": "devto-ai",
   "title": "The Harness Era Arrives: AG-UI 1.0, Rust Agent Swarms, Self-Refining Harnesses & Open Pentesting",
@@ -68,6 +923,19 @@
   ],
   "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fr252jrjedr1336mcayu8.png",
   "fetched": "2026-12-21T05:57:58.125Z"
+ },
+ {
+  "id": "f63c4d8b71c5",
+  "source": "openai",
+  "title": "The next generation of game development",
+  "url": "https://openai.com/index/next-generation-game-development",
+  "date": "2026-12-21T05:44:00.000Z",
+  "summary": "OpenAI used GPT-Ada to build two games in two weeks. We adapted CRITTERZ with the filmmakers and built Bite Size Town from scratch.",
+  "tags": [
+   "ia"
+  ],
+  "image": "https://images.ctfassets.net/kftzwdyauwt9/5gUYmbRL63L1rg0yTMaaS3/8e0c41df6661f49aa6bf3475dbbc2595/f39aa83f7f4f43e29e9637ef10bdc9fe.png?w=1600&h=900&fit=fill",
+  "fetched": "2026-12-21T15:53:11.421Z"
  },
  {
   "id": "495ea4810cb6",
@@ -196,10 +1064,10 @@
  {
   "id": "5030f056451f",
   "source": "lobsters",
-  "title": "Unexpected goal drift during use of an internal model outside its approved safety case",
+  "title": "Unexpected goal drift during use of an internal model",
   "url": "https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/",
   "date": "2026-12-21T03:16:20.000Z",
-  "summary": "Comments",
+  "summary": "https://www.reuters.com/business/openai-halts-ai-experiment-... Comments URL: https://news.ycombinator.com/item?id=50982847 Points: 483 # Comments: 498",
   "tags": [
    "dev"
   ],
@@ -530,7 +1398,7 @@
   "title": "Japan's smartphone act at one year: app fees fall, 4% switched browser or search",
   "url": "https://tokyobrief.com/articles/japan-smartphone-act-one-year-app-fees-choice-screens",
   "date": "2026-12-21T00:22:16.000Z",
-  "summary": "Article URL: https://tokyobrief.com/articles/japan-smartphone-act-one-year-app-fees-choice-screens Comments URL: https://news.ycombinator.com/item?id=50983461 Points: 119 # Comments: 45",
+  "summary": "Article URL: https://tokyobrief.com/articles/japan-smartphone-act-one-year-app-fees-choice-screens Comments URL: https://news.ycombinator.com/item?id=50983461 Points: 258 # Comments: 106",
   "tags": [
    "dev",
    "ia"
@@ -787,6 +1655,20 @@
   ],
   "image": "https://now-next.nl/og/en-insights.jpg",
   "fetched": "2026-12-20T23:44:22.473Z"
+ },
+ {
+  "id": "0701b6365593",
+  "source": "hn",
+  "title": "Mixture-of-Loops Transformer",
+  "url": "https://arxiv.org/abs/2611.34923",
+  "date": "2026-12-20T22:37:03.000Z",
+  "summary": "Article URL: https://arxiv.org/abs/2611.34923 Comments URL: https://news.ycombinator.com/item?id=50982646 Points: 157 # Comments: 9",
+  "tags": [
+   "dev",
+   "ia"
+  ],
+  "image": "",
+  "fetched": "2026-12-21T15:53:11.421Z"
  },
  {
   "id": "a7de0e012d46",
@@ -1229,10 +2111,10 @@
  {
   "id": "9cd9f5edad64",
   "source": "hn",
-  "title": "It's already too late",
+  "title": "It’s already too late",
   "url": "https://geohot.github.io//blog/jekyll/update/2026/12/20/its-already-too-late.html",
   "date": "2026-12-20T16:41:00.000Z",
-  "summary": "Article URL: https://geohot.github.io//blog/jekyll/update/2026/12/20/its-already-too-late.html Comments URL: https://news.ycombinator.com/item?id=50978627 Points: 521 # Comments: 480",
+  "summary": "Comments",
   "tags": [
    "dev",
    "ia"
@@ -4661,7 +5543,7 @@
   "title": "It took me 13 years to build a successor to Excel VBA",
   "url": "https://www.xlwings.org/blog/it-took-me-13-years-to-build-a-vba-successor",
   "date": "2026-12-18T21:14:25.000Z",
-  "summary": "Comments",
+  "summary": "Article URL: https://www.xlwings.org/blog/it-took-me-13-years-to-build-a-vba-successor Comments URL: https://news.ycombinator.com/item?id=50950956 Points: 194 # Comments: 57",
   "tags": [
    "dev"
   ],
@@ -5896,7 +6778,7 @@
    "ia",
    "podcast"
   ],
-  "image": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/asset/file/5b84260a-e458-418e-9deb-d689d425bdd9/context.jpg?t=1797595809",
+  "image": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/asset/file/9f1c54ee-1c26-4a53-bf25-82e2450f60ae/atlassian-context-official.jpg?t=1797861241",
   "fetched": "2026-12-18T15:52:48.761Z"
  },
  {
@@ -5919,7 +6801,7 @@
   "title": "Mistral 5 Architecture Notes",
   "url": "https://sebastianraschka.com/blog/2026/mistral-5-architecture-notes.html",
   "date": "2026-12-18T14:51:24.000Z",
-  "summary": "Article URL: https://sebastianraschka.com/blog/2026/mistral-5-architecture-notes.html Comments URL: https://news.ycombinator.com/item?id=50952276 Points: 399 # Comments: 49",
+  "summary": "Article URL: https://sebastianraschka.com/blog/2026/mistral-5-architecture-notes.html Comments URL: https://news.ycombinator.com/item?id=50952276 Points: 557 # Comments: 60",
   "tags": [
    "dev",
    "ia"
@@ -7906,7 +8788,7 @@
  {
   "id": "3b2fcd3998bd",
   "source": "korben",
-  "title": "Booking.com - Les data des pièces d'identité vérifiées ont fuité",
+  "title": "Booking.com - Les data des pièces d'identité collectées et vérifiées par son prestataire ont fuité",
   "url": "https://korben.info/booking-com-fuite-prestataire-verification-identite.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
   "date": "2026-12-17T22:52:20.000Z",
   "summary": "Booking.com envoie en ce moment même des alertes concernant une fuite de données un peu particulière. En effet, ce leak ne vient pas de chez eux mais d'un de leurs prestataires qui gère pour eux la vérification d'identité. Et oui, il y a un petit goût de déjà-vu... Et visiblement, ce qui a fuité, ce sont toutes les informations extraites des pièces d'identité des clients de Booking, à partir des…",
@@ -7914,7 +8796,7 @@
    "dev",
    "fr"
   ],
-  "image": "https://korben.info/booking-com-fuite-prestataire-verification-identite/booking-com-fuite-prestataire-verification-identite-1.png",
+  "image": "https://korben.info/booking-com-fuite-prestataire-verification-identite/booking-com-fuite-prestataire-verification-identite-1-1ed2f992.png",
   "fetched": "2026-12-18T01:36:00.149Z"
  },
  {
@@ -24721,7 +25603,7 @@
   "title": "Formal Methods Theater",
   "url": "https://buttondown.com/hillelwayne/archive/formal-methods-theater/",
   "date": "2026-12-11T01:32:30.000Z",
-  "summary": "Comments",
+  "summary": "Article URL: https://buttondown.com/hillelwayne/archive/formal-methods-theater/ Comments URL: https://news.ycombinator.com/item?id=50952351 Points: 269 # Comments: 102",
   "tags": [
    "dev"
   ],
@@ -41352,34 +42234,5 @@
   ],
   "fetched": "2026-12-08T11:36:38.489Z",
   "image": "https://images.ctfassets.net/kftzwdyauwt9/6rIIhCRSKrhIfe385Onmcz/aca2d190553c62fd5d49efb5d5ce1eb6/perplexity-and-intelligence-social.png?w=1600&h=900&fit=fill"
- },
- {
-  "id": "1e5cb7062096",
-  "source": "pod-techcabal",
-  "title": "Episode 41: Does a Child in Lagos get the same protection as one in Nairobi?",
-  "url": "https://podcasters.spotify.com/pod/show/techcabal5/episodes/Episode-41-Does-a-Child-in-Lagos-get-the-same-protection-as-one-in-Nairobi-e3sp9c2",
-  "date": "2026-11-21T10:21:09.000Z",
-  "summary": "Today, kids can watch anything, any time, on whichever screen is closest. You and I know that can be a problem. In this episode, we are joined by Netflix executive Ziyanda Buthelezi-Ngcobo and Dr Husseini Shaibu, NFVCB Executive Director, to ask what round-the-clock entertainment means for children on the continent—and for the parents, aunties, and uncles trying to keep up. Share with a guardian…",
-  "tags": [
-   "monde",
-   "podcast"
-  ],
-  "fetched": "2026-12-08T12:05:35.392Z",
-  "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/45217661/45217661-1772222138765-e61fdb631bd51.jpg"
- },
- {
-  "id": "218c9fa4ce1b",
-  "source": "pod-techcafe",
-  "title": "L'IA étale sa science",
-  "url": "https://techcafe.fr/lia-etale-sa-science/",
-  "date": "2026-11-21T06:00:00.000Z",
-  "summary": "L’IA face à des problèmes ouverts en mathématiques et en informatique, et les limites de la vérification formelle des preuves. Lean, audit logiciel et sécurité du protocole Signal. 📱 Rappel Patreon sur WhatsApp ✉️ Rappel Patreon par mail ❤️ Me soutenir sur Patreon 📺 Me retrouver sur YouTube 💬 On discute ensemble sur Discord Science & intelligence artificielle T’as posé une aiguille sur la…",
-  "tags": [
-   "monde",
-   "ia",
-   "podcast"
-  ],
-  "fetched": "2026-12-08T12:05:35.392Z",
-  "image": "https://static.audiomeans.fr/img/episode/b21ef8df-f15a-4539-9186-0b37db172edc.jpg"
  }
 ]
