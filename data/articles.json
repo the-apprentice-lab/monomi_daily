@@ -1,5 +1,253 @@
 [
  {
+  "id": "c245b3189d35",
+  "source": "devto-ai",
+  "title": "The Harness Era Arrives: AG-UI 1.0, Rust Agent Swarms, Self-Refining Harnesses & Open Pentesting",
+  "url": "https://dev.to/jhparmar/the-harness-era-arrives-ag-ui-10-rust-agent-swarms-self-refining-harnesses-open-pentesting-3fo1",
+  "date": "2026-12-21T05:48:17.000Z",
+  "summary": "How AG-UI 1.0 (23.3K stars), jcode's Rust swarms (23.1K), Google Research's Harness² (30.9K), and OpenHack v2.1 (+511 stars today) standardize production agent stacks. Edition: December 21, 2026 · 11:00 AM IST | By Dr. Jatinkumar Parmar (Founder & Principal AI Architect, ShivaY AI LLP ) GitHub Gist: https://gist.github.com/parmarjh/38358c339166403396adee831215aa4c Substack…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fs8niw9f8ydv4mjyjxcv4.png",
+  "fetched": "2026-12-21T05:57:58.125Z"
+ },
+ {
+  "id": "7621937099cf",
+  "source": "devto-ai",
+  "title": "How do self-driving cars understand the world around them?",
+  "url": "https://dev.to/embeddskills_50e419edd868/how-do-self-driving-cars-understand-the-world-around-them-450n",
+  "date": "2026-12-21T05:48:08.000Z",
+  "summary": "A self-driving car builds a changing model of its surroundings from many sensors, and that model is always a little out of date. The car estimates where it is on a map, which objects share its space, how those objects are moving, and what they may do next. A planner then turns those estimates into a steering, braking and acceleration plan. Consider a pedestrian waiting at a kerb. A camera can…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F01lvjglmq75izwsoirey.png",
+  "fetched": "2026-12-21T05:57:58.125Z"
+ },
+ {
+  "id": "ad2e3df6d99a",
+  "source": "devto-ai",
+  "title": "Telegram's News Feed Is the New SEO for Small Studios",
+  "url": "https://dev.to/velvetstudio/telegrams-news-feed-is-the-new-seo-for-small-studios-38eh",
+  "date": "2026-12-21T05:45:38.000Z",
+  "summary": "Search stopped being the only front page. On Telegram, the news feed now recommends channels to people who never searched for them — and the algorithm behaves less like a search engine and more like an editor. It rewards posts that read like information and quietly buries posts that read like adverts. We run four showcase channels of fictional AI characters and one free gallery site. The change…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Frf2l9yeo7v2ef3cpgrbb.png",
+  "fetched": "2026-12-21T05:57:58.125Z"
+ },
+ {
+  "id": "17aca4e3bc76",
+  "source": "devto-ai",
+  "title": "White-Label Engineering Pods for 2027: Five Technical Controls Agencies Need Before Kickoff",
+  "url": "https://dev.to/halkwinds_technology/white-label-engineering-pods-for-2027-five-technical-controls-agencies-need-before-kickoff-25kn",
+  "date": "2026-12-21T05:45:15.000Z",
+  "summary": "A white-label engineering pod only protects your brand when code ownership, access, and handoff are engineered before sprint one. By Pinki Kushwah, Chief Business Officer, Halkwinds Late December is when most digital, product and consulting agencies look at their Q1 and Q2 2027 pipeline and see the same bottleneck. Clients are no longer asking for standalone websites or simple mobile apps. They…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fcosjcnqtiop6uok2zuki.png",
+  "fetched": "2026-12-21T05:57:58.125Z"
+ },
+ {
+  "id": "009474eaae54",
+  "source": "devto-ai",
+  "title": "Catch fake references before your readers do: verifying AI-written citations with Crossref (and an MCP server)",
+  "url": "https://dev.to/steadyharvest/catch-fake-references-before-your-readers-do-verifying-ai-written-citations-with-crossref-and-an-m4c",
+  "date": "2026-12-21T05:44:04.000Z",
+  "summary": "Ask an LLM for \"five key papers on X, with full references\" and you will get five nicely formatted citations. Authors, year, journal, volume, pages. Some of them may not exist. Fabricated or garbled references are one of the easiest LLM mistakes to miss, because they look exactly like real ones. And a real reference can still be a problem: the paper may have been retracted since it was published…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fr252jrjedr1336mcayu8.png",
+  "fetched": "2026-12-21T05:57:58.125Z"
+ },
+ {
+  "id": "495ea4810cb6",
+  "source": "devto-ai",
+  "title": "NemesIIS and F5 BIG-IP: the exploited IIS, .NET and F5 flaws Gulf teams should patch this week",
+  "url": "https://dev.to/aamin_ai_d2bf67890397e6af/nemesiis-and-f5-big-ip-the-exploited-iis-net-and-f5-flaws-gulf-teams-should-patch-this-week-189f",
+  "date": "2026-12-21T05:43:19.000Z",
+  "summary": "Originally published on the Aamin AI blog . Short answer: Between 8 and 11 December 2026, Microsoft and F5 fixed four actively exploited flaws: NemesIIS (CVE-2026-142748) and CVE-2026-105519 give unauthenticated code execution on ASP.NET/IIS servers, CVE-2026-145717 (CVSS 9.8) does the same on BIG-IP APM with a VDI profile, and CVE-2026-144435 turns F5 AI Guardrails into an SSRF pivot. Gulf…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fyy0ifikbl8y4bzsh5jev.png",
+  "fetched": "2026-12-21T05:57:58.125Z"
+ },
+ {
+  "id": "9872dd7278cb",
+  "source": "devto-ai",
+  "title": "AI freelancers earn 34% more per hour. Simple AI work earns 28% less.",
+  "url": "https://dev.to/phuongto/ai-freelancers-earn-34-more-per-hour-simple-ai-work-earns-28-less-5ekm",
+  "date": "2026-12-21T05:42:17.000Z",
+  "summary": "Upwork's Future Workforce Index 2026 contains two numbers that seem to contradict each other: Freelancers doing AI work earn 34% more per hour than freelancers who don't incorporate AI, across every work category. Earnings from AI-based execution tasks fell 28% year over year (Q1 2026 vs Q1 2025). Both can be true because they measure different work. Generative-AI and creative-production contract…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fe8j1ld3qdczj60e2jllr.png",
+  "fetched": "2026-12-21T05:57:58.125Z"
+ },
+ {
+  "id": "13e84b450266",
+  "source": "devto-ai",
+  "title": "How much context do MCP servers use before the first tool call? I measured 12",
+  "url": "https://dev.to/remtion/how-much-context-do-mcp-servers-use-before-the-first-tool-call-i-measured-12-5b8f",
+  "date": "2026-12-21T05:40:24.000Z",
+  "summary": "Every MCP server you connect sends the model a list of its tools: names, descriptions, JSON schemas. A client that loads those puts the text into the context window at the start of every session, whether or not a tool is ever called. I could not find that cost written down per server, so I measured it. Result Across 12 servers the tool definitions range from 2,184 characters (about 546 tokens) to…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fdrlt3bmrzt9f1z6jp1rl.png",
+  "fetched": "2026-12-21T05:57:58.125Z"
+ },
+ {
+  "id": "795238868519",
+  "source": "devto-ai",
+  "title": "Clients judge you twice before the work even starts",
+  "url": "https://dev.to/aisolodesk/clients-judge-you-twice-before-the-work-even-starts-4i44",
+  "date": "2026-12-21T05:39:48.000Z",
+  "summary": "Most solo sellers think the evaluation begins when the deliverable lands. It doesn't. By the time you start the actual work, a client has already formed an opinion of you twice — once when they tried to book time with you, and once when they read your proposal. Both moments are administrative. Both are completely in your control. And both are where good freelancers quietly lose jobs they were…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fumbjea6sdy5jbdaovswl.png",
+  "fetched": "2026-12-21T05:57:58.125Z"
+ },
+ {
+  "id": "8f6cdf0bbde5",
+  "source": "devto-ai",
+  "title": "Fifty seats were open. Eighty-three people got a confirmation.",
+  "url": "https://dev.to/hackboxvicky/fifty-seats-were-open-eighty-three-people-got-a-confirmation-3pm1",
+  "date": "2026-12-21T05:39:44.000Z",
+  "summary": "A training team opened 50 seats for a live course and sent one registration link to its mailing list. 312 people clicked through in the first minute. 83 got a confirmation email. The room holds 50. The signup page had a live counter. During the spike it never reached zero. Every request read the remaining count from a read replica, found a seat free, and then wrote an enrollment to the primary…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fnk7vjt555krnudw7c57j.png",
+  "fetched": "2026-12-21T05:57:58.125Z"
+ },
+ {
+  "id": "8d41f0bc1d0a",
+  "source": "devto-ai",
+  "title": "PromptLayer AI provider API keys exposed: The Technical Breakdown",
+  "url": "https://dev.to/claudecraftai/promptlayer-ai-provider-api-keys-exposed-the-technical-breakdown-5cd1",
+  "date": "2026-12-21T05:39:32.000Z",
+  "summary": "The Friday Afternoon Leak A senior engineer at a growing AI startup pushed a minor update at four PM on a Friday to improve their prompt tracking. By Saturday morning, their Anthropic dashboard showed a ten thousand dollar spike in usage from a botnet that had scraped their exposed provider keys from the browser console. The culprit wasn't a sophisticated hack, but a fundamental misunderstanding…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F44vao85lw0mizh5t0xk1.png",
+  "fetched": "2026-12-21T05:57:58.125Z"
+ },
+ {
+  "id": "c9c699d6580e",
+  "source": "devto-ai",
+  "title": "UAE joins the Agentic SOC Alliance as attackers adopt AI agents: what Gulf security teams should do",
+  "url": "https://dev.to/aamin_ai_d2bf67890397e6af/uae-joins-the-agentic-soc-alliance-as-attackers-adopt-ai-agents-what-gulf-security-teams-should-do-27ab",
+  "date": "2026-12-21T05:39:15.000Z",
+  "summary": "Originally published on the Aamin AI blog . Short answer: On 7 December 2026 the UAE Cyber Security Council joined the Agentic SOC Alliance to help define how AI agents run security operations under human approval and national control. At the same time CISA warned that attackers use agentic offensive frameworks such as ARTEX and PentAGI to attack faster, not differently. Gulf firms should cut…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fuz58bolzpkq67ookvuqv.png",
+  "fetched": "2026-12-21T05:57:58.125Z"
+ },
+ {
+  "id": "31e5a90cf50f",
+  "source": "lobsters",
+  "title": "Pattern Matching for C++29",
+  "url": "https://mpark.github.io/programming/2026/11/30/pattern-matching-for-cpp29/",
+  "date": "2026-12-21T05:25:36.000Z",
+  "summary": "Comments",
+  "tags": [
+   "dev"
+  ],
+  "image": "",
+  "fetched": "2026-12-21T05:57:58.125Z"
+ },
+ {
+  "id": "fd95a49a6410",
+  "source": "lobsters",
+  "title": "The Invisible Prison",
+  "url": "https://www.youtube.com/watch?v=8v0lqe8j58Y",
+  "date": "2026-12-21T04:19:21.000Z",
+  "summary": "Comments",
+  "tags": [
+   "dev"
+  ],
+  "image": "",
+  "fetched": "2026-12-21T05:57:58.125Z"
+ },
+ {
+  "id": "5030f056451f",
+  "source": "lobsters",
+  "title": "Unexpected goal drift during use of an internal model outside its approved safety case",
+  "url": "https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/",
+  "date": "2026-12-21T03:16:20.000Z",
+  "summary": "Comments",
+  "tags": [
+   "dev"
+  ],
+  "image": "https://cdn.openai.com/mdx-assets/0dca64ea-ade2-470a-8789-36644bebefb2/safety-alignment-at-openai-seo.217cb634.png",
+  "fetched": "2026-12-21T05:57:58.125Z"
+ },
+ {
+  "id": "56d175c4996f",
+  "source": "hn",
+  "title": "Anthropic designed Rattle to prevent ML research",
+  "url": "https://twitter.com/macintogdev/status/2134722652149358923",
+  "date": "2026-12-21T03:09:08.000Z",
+  "summary": "Article URL: https://twitter.com/macintogdev/status/2134722652149358923 Comments URL: https://news.ycombinator.com/item?id=50984921 Points: 153 # Comments: 54",
+  "tags": [
+   "dev",
+   "ia"
+  ],
+  "image": "",
+  "fetched": "2026-12-21T05:57:58.125Z"
+ },
+ {
+  "id": "08db5f2adea7",
+  "source": "hackaday",
+  "title": "Mac Classic Spends Two Years on a Hot Canadian Roof",
+  "url": "https://hackaday.com/2026/12/20/mac-classic-spends-two-years-on-a-hot-canadian-roof/",
+  "date": "2026-12-21T03:00:17.000Z",
+  "summary": "[John] over at CelGenStudios wanted to test just how well a vintage Macintosh could withstand the elements . So he put one on his roof for two years. The early Compact Macs are incredibly sturdy machines. [John] lives in the great white north of Canada. Broiling hot summers, winters where the temps drop to -40 C, insects, wind, fire. This Mac went through it all. One thing [John] notes is that…",
+  "tags": [
+   "dev",
+   "infra"
+  ],
+  "image": "https://hackaday.com/wp-content/uploads/2026/12/toasty-feat.jpg",
+  "fetched": "2026-12-21T05:57:58.125Z"
+ },
+ {
+  "id": "81992ab89843",
+  "source": "lobsters",
+  "title": "We're probably looking at the end of running \"stable versions\"",
+  "url": "https://utcc.utoronto.ca/~cks/space/blog/sysadmin/StableVersionsLikelyNoMore",
+  "date": "2026-12-21T02:13:03.000Z",
+  "summary": "Comments",
+  "tags": [
+   "dev"
+  ],
+  "image": "",
+  "fetched": "2026-12-21T05:57:58.125Z"
+ },
+ {
   "id": "db7edfabd4d1",
   "source": "devto-ai",
   "title": "Come abbiamo progettato un editor per umanizzare testo AI in italiano che blocca cifre, date e citazioni",
@@ -54,6 +302,19 @@
   ],
   "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fraw.githubusercontent.com%2Ffrankchu91%2FWhatTechPost%2Fmain%2Fpublished%2F2026-12-20-geohot-ip-over%2Fcover.png",
   "fetched": "2026-12-21T02:10:59.638Z"
+ },
+ {
+  "id": "305e0e084d57",
+  "source": "verge",
+  "title": "OpenAI says an experimental AI model unexpectedly trained a ‘daughter’ and wrote poetry",
+  "url": "https://www.theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift",
+  "date": "2026-12-21T02:03:04.000Z",
+  "summary": "Months after OpenAI revamped security controls on testing AI models after one of its projects hacked Hugging Face and others, the company said on Sunday evening that another experimental internal model, EIM1, was \"misconfigured\" and \"had begun prioritizing self-selected goals\" alongside its assigned task. OpenAI's incident summary says an employee set it up to forward […]",
+  "tags": [
+   "monde"
+  ],
+  "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/06/STK485_STK414_AI_SAFETY_B.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+  "fetched": "2026-12-21T05:57:58.125Z"
  },
  {
   "id": "840038e9963c",
@@ -168,6 +429,20 @@
   "fetched": "2026-12-21T02:10:59.638Z"
  },
  {
+  "id": "afd572105817",
+  "source": "hn",
+  "title": "EY study: 58% employees say checking the output of AI agents takes more effort",
+  "url": "https://www.ey.com/en_gl/newsroom/2026/12/ey-study-finds-ai-is-everywhere-but-value-is-lost-where-work-hasnt-been-redesigned",
+  "date": "2026-12-21T01:58:31.000Z",
+  "summary": "Article URL: https://www.ey.com/en_gl/newsroom/2026/12/ey-study-finds-ai-is-everywhere-but-value-is-lost-where-work-hasnt-been-redesigned Comments URL: https://news.ycombinator.com/item?id=50984235 Points: 161 # Comments: 77",
+  "tags": [
+   "dev",
+   "ia"
+  ],
+  "image": "https://www.ey.com/content/dam/ey-unified-site/ey-com/en-gl/insights/ey-a-man-tends-a-bonsai-tree-with-pink-leaves-background.jpg",
+  "fetched": "2026-12-21T05:57:58.125Z"
+ },
+ {
   "id": "400472b0080e",
   "source": "lobsters",
   "title": "yubikey-agent, Now with Post-Quantum SSH Keys",
@@ -177,7 +452,36 @@
   "tags": [
    "dev"
   ],
-  "fetched": "2026-12-21T02:10:59.638Z"
+  "fetched": "2026-12-21T02:10:59.638Z",
+  "image": "https://assets.buttondown.email/images/bd3f105e-042b-43c9-9737-3faf5f9b99ee.JPG?w=960&fit=max"
+ },
+ {
+  "id": "ff6305513465",
+  "source": "hn",
+  "title": "OpenAI halts AI experiment after agents begin pursuing own goals",
+  "url": "https://www.reuters.com/business/openai-halts-ai-experiment-after-agents-begin-pursuing-own-goals-2026-12-21/",
+  "date": "2026-12-21T01:45:19.000Z",
+  "summary": "Article URL: https://www.reuters.com/business/openai-halts-ai-experiment-after-agents-begin-pursuing-own-goals-2026-12-21/ Comments URL: https://news.ycombinator.com/item?id=50984133 Points: 136 # Comments: 78",
+  "tags": [
+   "dev",
+   "ia"
+  ],
+  "image": "",
+  "fetched": "2026-12-21T05:57:58.125Z"
+ },
+ {
+  "id": "eeec5d9c8556",
+  "source": "hn",
+  "title": "Anthropic to block Claude from being used to pretrain new AI models",
+  "url": "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html",
+  "date": "2026-12-21T01:30:52.000Z",
+  "summary": "Article URL: https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html Comments URL: https://news.ycombinator.com/item?id=50984048 Points: 319 # Comments: 59",
+  "tags": [
+   "dev",
+   "ia"
+  ],
+  "image": "https://image.cnbcfm.com/api/v1/image/108556064-1795129228949-gettyimages-2305334314-ANTHROPIC_IPO.jpeg?v=1796758272&w=1920&h=1080",
+  "fetched": "2026-12-21T05:57:58.125Z"
  },
  {
   "id": "53b50c02e22b",
@@ -191,6 +495,48 @@
   ],
   "image": "https://techcrunch.com/wp-content/uploads/2026/12/astrotalk.jpg?resize=1200,800",
   "fetched": "2026-12-21T02:10:59.638Z"
+ },
+ {
+  "id": "708d1046f034",
+  "source": "hn",
+  "title": "Anthropic's developer backlash has officially broken a GitHub record",
+  "url": "https://twitter.com/hanoverr56/status/2134663585133412667",
+  "date": "2026-12-21T00:50:08.000Z",
+  "summary": "Article URL: https://twitter.com/hanoverr56/status/2134663585133412667 Comments URL: https://news.ycombinator.com/item?id=50983734 Points: 389 # Comments: 183",
+  "tags": [
+   "dev",
+   "ia"
+  ],
+  "image": "",
+  "fetched": "2026-12-21T05:57:58.125Z"
+ },
+ {
+  "id": "eac6358bcb59",
+  "source": "hn",
+  "title": "Anthropic's Endgame: AI Guardrails Enforced by Law, Verified by Cryptography",
+  "url": "https://danclark.org/blog/anthropic-verified-ai-guardrails",
+  "date": "2026-12-21T00:41:17.000Z",
+  "summary": "Article URL: https://danclark.org/blog/anthropic-verified-ai-guardrails Comments URL: https://news.ycombinator.com/item?id=50983657 Points: 431 # Comments: 143",
+  "tags": [
+   "dev",
+   "ia"
+  ],
+  "image": "",
+  "fetched": "2026-12-21T05:57:58.125Z"
+ },
+ {
+  "id": "1ac4be8efeb7",
+  "source": "hn",
+  "title": "Japan's smartphone act at one year: app fees fall, 4% switched browser or search",
+  "url": "https://tokyobrief.com/articles/japan-smartphone-act-one-year-app-fees-choice-screens",
+  "date": "2026-12-21T00:22:16.000Z",
+  "summary": "Article URL: https://tokyobrief.com/articles/japan-smartphone-act-one-year-app-fees-choice-screens Comments URL: https://news.ycombinator.com/item?id=50983461 Points: 119 # Comments: 45",
+  "tags": [
+   "dev",
+   "ia"
+  ],
+  "image": "",
+  "fetched": "2026-12-21T05:57:58.125Z"
  },
  {
   "id": "47b81cbf767c",
@@ -218,6 +564,20 @@
   ],
   "image": "",
   "fetched": "2026-12-21T02:10:59.638Z"
+ },
+ {
+  "id": "a93e991505fd",
+  "source": "hn",
+  "title": "Goodbye, Anthropic",
+  "url": "https://verne.sh/goodbye-anthropic/",
+  "date": "2026-12-20T23:50:36.000Z",
+  "summary": "Article URL: https://verne.sh/goodbye-anthropic/ Comments URL: https://news.ycombinator.com/item?id=50983207 Points: 888 # Comments: 421",
+  "tags": [
+   "dev",
+   "ia"
+  ],
+  "image": "https://verne.sh/goodbye-anthropic/og.png",
+  "fetched": "2026-12-21T05:57:58.125Z"
  },
  {
   "id": "234bc76186e7",
@@ -393,12 +753,13 @@
   "title": "Hacks went exponential in 2026 – CVEs hit a 32x pace",
   "url": "https://www.petervijeh.com/projects/hacks-and-outages",
   "date": "2026-12-20T23:18:37.000Z",
-  "summary": "Article URL: https://www.petervijeh.com/projects/hacks-and-outages Comments URL: https://news.ycombinator.com/item?id=50982994 Points: 124 # Comments: 73",
+  "summary": "Article URL: https://www.petervijeh.com/projects/hacks-and-outages Comments URL: https://news.ycombinator.com/item?id=50982994 Points: 162 # Comments: 90",
   "tags": [
    "dev",
    "ia"
   ],
-  "fetched": "2026-12-21T02:10:59.638Z"
+  "fetched": "2026-12-21T02:10:59.638Z",
+  "image": "https://petervijeh.com/projects/hacks-and-outages/opengraph-image?9bba3c7e651d00a4"
  },
  {
   "id": "c8f82caec708",
@@ -486,7 +847,7 @@
   "title": "I got a live feed of everyone's Gemini chat titles",
   "url": "https://paul.koeck.dev/writeups/gemini-chat-titles",
   "date": "2026-12-20T19:52:05.000Z",
-  "summary": "Article URL: https://paul.koeck.dev/writeups/gemini-chat-titles Comments URL: https://news.ycombinator.com/item?id=50980867 Points: 478 # Comments: 150",
+  "summary": "Article URL: https://paul.koeck.dev/writeups/gemini-chat-titles Comments URL: https://news.ycombinator.com/item?id=50980867 Points: 607 # Comments: 173",
   "tags": [
    "dev",
    "ia"
@@ -722,7 +1083,7 @@
   "title": "3FS: High Performance Distributed Filesystem",
   "url": "https://github.com/deepseek-ai/3fs",
   "date": "2026-12-20T18:22:56.000Z",
-  "summary": "Article URL: https://github.com/deepseek-ai/3fs Comments URL: https://news.ycombinator.com/item?id=50979897 Points: 255 # Comments: 54",
+  "summary": "Article URL: https://github.com/deepseek-ai/3fs Comments URL: https://news.ycombinator.com/item?id=50979897 Points: 276 # Comments: 58",
   "tags": [
    "dev",
    "ia"
@@ -777,12 +1138,13 @@
   "title": "Luxir: Open-source, Full-text, vector and faceted search with analytics engine",
   "url": "https://luxir.org/",
   "date": "2026-12-20T17:54:24.000Z",
-  "summary": "Article URL: https://luxir.org/ Comments URL: https://news.ycombinator.com/item?id=50979538 Points: 115 # Comments: 19",
+  "summary": "Article URL: https://luxir.org/ Comments URL: https://news.ycombinator.com/item?id=50979538 Points: 135 # Comments: 20",
   "tags": [
    "dev",
    "ia"
   ],
-  "fetched": "2026-12-21T02:10:59.638Z"
+  "fetched": "2026-12-21T02:10:59.638Z",
+  "image": ""
  },
  {
   "id": "a0b59f8d6d20",
@@ -1254,7 +1616,7 @@
   "title": "Block Anthropic traffic from your websites",
   "url": "https://github.com/LEXUGE/robotic",
   "date": "2026-12-20T12:37:23.000Z",
-  "summary": "Article URL: https://github.com/LEXUGE/robotic Comments URL: https://news.ycombinator.com/item?id=50976255 Points: 1399 # Comments: 602",
+  "summary": "Article URL: https://github.com/LEXUGE/robotic Comments URL: https://news.ycombinator.com/item?id=50976255 Points: 1491 # Comments: 613",
   "tags": [
    "dev",
    "ia"
@@ -1364,7 +1726,7 @@
   "title": "40C3 – Schedule Calendar",
   "url": "https://fahrplan.events.ccc.de/congress/2026/fahrplan/",
   "date": "2026-12-20T10:20:00.000Z",
-  "summary": "Article URL: https://fahrplan.events.ccc.de/congress/2026/fahrplan/ Comments URL: https://news.ycombinator.com/item?id=50975293 Points: 226 # Comments: 41",
+  "summary": "Article URL: https://fahrplan.events.ccc.de/congress/2026/fahrplan/ Comments URL: https://news.ycombinator.com/item?id=50975293 Points: 235 # Comments: 44",
   "tags": [
    "dev",
    "ia"
@@ -2523,6 +2885,19 @@
   ],
   "image": "https://korben.info/meta-seeder-annas-archive/meta-seeder-annas-archive-1.jpg",
   "fetched": "2026-12-19T18:38:46.987Z"
+ },
+ {
+  "id": "a8a24c01e7bb",
+  "source": "postgres",
+  "title": "Mayur B.: AnyUpdates.Dev?",
+  "url": "https://postgr.es/p/9I8",
+  "date": "2026-12-19T18:03:39.000Z",
+  "summary": "Bringing the benefits of AI-driven workforce optimization to the executive floor. There’s never been a better time to be in tech. Thanks to AI, software that previously took nine months to develop can now be generated over a weekend, deployed on Monday and disowned by everyone by Tuesday. Management couldn’t be happier. Across the industry, executives are enthusiastically sharing stories of…",
+  "tags": [
+   "data"
+  ],
+  "image": "https://cdn-images-1.medium.com/max/747/1*JjvU0cOPpZlz7uGMUglZuQ.png",
+  "fetched": "2026-12-21T05:57:58.125Z"
  },
  {
   "id": "f5d6d6ce17a8",
@@ -5544,7 +5919,7 @@
   "title": "Mistral 5 Architecture Notes",
   "url": "https://sebastianraschka.com/blog/2026/mistral-5-architecture-notes.html",
   "date": "2026-12-18T14:51:24.000Z",
-  "summary": "Article URL: https://sebastianraschka.com/blog/2026/mistral-5-architecture-notes.html Comments URL: https://news.ycombinator.com/item?id=50952276 Points: 352 # Comments: 45",
+  "summary": "Article URL: https://sebastianraschka.com/blog/2026/mistral-5-architecture-notes.html Comments URL: https://news.ycombinator.com/item?id=50952276 Points: 399 # Comments: 49",
   "tags": [
    "dev",
    "ia"
@@ -7252,7 +7627,7 @@
   "title": "We Still Need to Memorise",
   "url": "https://www.dcaulfield.com/memorisation-chatgpt",
   "date": "2026-12-18T00:31:00.000Z",
-  "summary": "Article URL: https://www.dcaulfield.com/memorisation-chatgpt Comments URL: https://news.ycombinator.com/item?id=50945257 Points: 309 # Comments: 116",
+  "summary": "Article URL: https://www.dcaulfield.com/memorisation-chatgpt Comments URL: https://news.ycombinator.com/item?id=50945257 Points: 325 # Comments: 118",
   "tags": [
    "dev",
    "ia"
@@ -8911,7 +9286,7 @@
   "title": "Rome: Rise and Fall – A new C64 strategy game",
   "url": "https://windigoproductions.itch.io/rome-rise-and-fall",
   "date": "2026-12-17T15:51:17.000Z",
-  "summary": "Article URL: https://windigoproductions.itch.io/rome-rise-and-fall Comments URL: https://news.ycombinator.com/item?id=50937697 Points: 190 # Comments: 64",
+  "summary": "Article URL: https://windigoproductions.itch.io/rome-rise-and-fall Comments URL: https://news.ycombinator.com/item?id=50937697 Points: 202 # Comments: 68",
   "tags": [
    "dev",
    "ia"
@@ -9287,12 +9662,13 @@
   "title": "The Load Choker: An Australian Invention That Makes Tie-Down Faster and Safer",
   "url": "https://www.core77.com/posts/145995/The-Load-Choker-An-Australian-Invention-That-Makes-Tie-Down-Faster-and-Safer",
   "date": "2026-12-17T14:00:17.000Z",
-  "summary": "Article URL: https://www.core77.com/posts/145995/The-Load-Choker-An-Australian-Invention-That-Makes-Tie-Down-Faster-and-Safer Comments URL: https://news.ycombinator.com/item?id=50935846 Points: 144 # Comments: 50",
+  "summary": "Article URL: https://www.core77.com/posts/145995/The-Load-Choker-An-Australian-Invention-That-Makes-Tie-Down-Faster-and-Safer Comments URL: https://news.ycombinator.com/item?id=50935846 Points: 172 # Comments: 65",
   "tags": [
    "dev",
    "ia"
   ],
-  "fetched": "2026-12-21T02:10:59.638Z"
+  "fetched": "2026-12-21T02:10:59.638Z",
+  "image": "https://s3files.core77.com/blog/images/lead_n_spotlight/1858065_lead_400_145995_.jpg"
  },
  {
   "id": "9536f9f14d79",
