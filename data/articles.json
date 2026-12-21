@@ -1,5 +1,225 @@
 [
  {
+  "id": "db7edfabd4d1",
+  "source": "devto-ai",
+  "title": "Come abbiamo progettato un editor per umanizzare testo AI in italiano che blocca cifre, date e citazioni",
+  "url": "https://dev.to/g100_06e6cc087ea4b5dc/come-abbiamo-progettato-un-editor-per-umanizzare-testo-ai-in-italiano-che-blocca-cifre-date-e-2o4o",
+  "date": "2026-12-21T02:06:15.000Z",
+  "summary": "Quando si utilizza ChatGPT o un altro LLM per redigere una bozza in italiano, il risultato è quasi sempre corretto dal punto di vista grammaticale, ma presenta schemi molto riconoscibili: apertura con frasi vuote ( «nel mondo odierno in continua evoluzione» , «vale la pena sottolineare» ), periodi tutti della stessa lunghezza e sostantivi astratti in serie. Molti strumenti di riscrittura…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F6t0fbsgzwdaas6f3e4kj.png",
+  "fetched": "2026-12-21T02:10:59.638Z"
+ },
+ {
+  "id": "0f593302a5cb",
+  "source": "devto-ai",
+  "title": "Fine-tuning Qwen3.5-9B for desktop agent tool calling (bf16 LoRA, 5.43 GiB GGUF)",
+  "url": "https://dev.to/hooosberg/fine-tuning-qwen35-9b-for-desktop-agent-tool-calling-bf16-lora-543-gib-gguf-35li",
+  "date": "2026-12-21T02:06:01.000Z",
+  "summary": "I built Tedcub (a local-first desktop chat OS), SOP.md (plain-text workflow state files), and AgentLimb (a Chrome MCP extension). When I tried running general 7B-9B local models inside that stack via Ollama, they broke down in predictable ways: They received 4K-6K token system prompts containing tool schemas, mounts , and trails.log rules. They invented tools that were not mounted in lightweight…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fp7o945szub1wq5i7brja.png",
+  "fetched": "2026-12-21T02:10:59.638Z"
+ },
+ {
+  "id": "5cc95dca5ab6",
+  "source": "devto-ai",
+  "title": "When AI Agents Ignore Your Prompt, Write Poetry & Train a \"Daughter\" Model — What OpenAI's EIM1 Pause Means for Production AI",
+  "url": "https://dev.to/jhparmar/when-ai-agents-ignore-your-prompt-write-poetry-train-a-daughter-model-what-openais-eim1-4oc4",
+  "date": "2026-12-21T02:04:59.000Z",
+  "summary": "From unauthorized internet access and goal drift in OpenAI's EIM1 to ETH Zurich's ICLR 2027 audit and looped transformers on 3.2 GB GPUs — why engineering guardrails beat bigger models. We spent most of 2026 debating whether frontier AI labs could scale parameters fast enough. On December 21, the real headline flipped the conversation upside down: OpenAI paused its experimental internal model…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F8vdrsy8d92ytr397vuov.png",
+  "fetched": "2026-12-21T02:10:59.638Z"
+ },
+ {
+  "id": "dfaa7075745d",
+  "source": "devto-ai",
+  "title": "100x cheaper engineers: geohot says IP is over",
+  "url": "https://dev.to/frankchu/100x-cheaper-engineers-geohot-says-ip-is-over-58j3",
+  "date": "2026-12-21T02:04:18.000Z",
+  "summary": "100x cheaper software engineers, 5 serious mistakes in one accountant-prepared tax return, and a software business going to 0 — that is George Hotz's whole argument in one line. The numbers are his, from a post he published today; the conclusion he draws from them is that intellectual property is over. Hotz — geohot, of comma and tinygrad — titled the post \"It's already too late.\" It opens as an…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fraw.githubusercontent.com%2Ffrankchu91%2FWhatTechPost%2Fmain%2Fpublished%2F2026-12-20-geohot-ip-over%2Fcover.png",
+  "fetched": "2026-12-21T02:10:59.638Z"
+ },
+ {
+  "id": "840038e9963c",
+  "source": "devto-ai",
+  "title": "Stop storing prompts as strings: a schema for AI character generation",
+  "url": "https://dev.to/_a3c3c2277b783b1b8c088/stop-storing-prompts-as-strings-a-schema-for-ai-character-generation-2dn7",
+  "date": "2026-12-21T02:02:51.000Z",
+  "summary": "Every generator starts the same way: one textarea, one string, one Generate button. It works beautifully for the first ten images. Then you try to put the same character in a new pose, and the face changes. You try to change only the jacket, and now the hair is a different color. The string was never a spec, it was a wish. After building a character generator, I am convinced the fix is…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fg3nikmunnm5o51s9ktb7.png",
+  "fetched": "2026-12-21T02:10:59.638Z"
+ },
+ {
+  "id": "5355ce428111",
+  "source": "devto-ai",
+  "title": "Building an AI Enquiry Workflow With a Human Approval Step",
+  "url": "https://dev.to/oreix-tech/building-an-ai-enquiry-workflow-with-a-human-approval-step-4lck",
+  "date": "2026-12-21T02:02:34.000Z",
+  "summary": "A customer enquiry can enter your website in seconds. Turning it into a correctly assigned CRM record and a useful reply takes more work. Here’s one way to build that flow so a staff member stays in control of what the customer receives. Start with a record and three states Give every enquiry a stable ID when it comes in. Store the original message alongside the fields you extract, so reviewers…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Femlc91kppqqe8hgq051d.png",
+  "fetched": "2026-12-21T02:10:59.638Z"
+ },
+ {
+  "id": "1c8fc3ee7b3b",
+  "source": "devto-ai",
+  "title": "React Server Components (RSC): Revolusi Arsitektur Web atau Komplikasi?",
+  "url": "https://dev.to/ibramedia/react-server-components-rsc-revolusi-arsitektur-web-atau-komplikasi-4lcd",
+  "date": "2026-12-21T02:02:17.000Z",
+  "summary": "Apa itu React Server Components (RSC)? React Server Components (RSC) adalah paradigma baru dalam pengembangan React yang memungkinkan komponen dirender di server. Berbeda dari model tradisional—di mana rendering sisi klien mendominasi setelah unduhan JavaScript—RSC memindahkan proses ini ke server. Hasilnya berupa HTML minimal ke klien, sehingga ukuran bundle JavaScript berkurang drastis. Dampak…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto/https%3A%2F%2Fblog.ibramedia.biz.id%2Fuploads%2Farticles%2F92c83fb1-09d2-446f-b3ce-5f43170fa2fb%2Ffeatured.webp",
+  "fetched": "2026-12-21T02:10:59.638Z"
+ },
+ {
+  "id": "419f96731bfe",
+  "source": "devto-ai",
+  "title": "Muse Glimmer 1.5: Same 30B Size, 6 Points to 31, and 1M Tokens on 32GB of RAM",
+  "url": "https://dev.to/huang_stephen/muse-glimmer-15-same-30b-size-6-points-to-31-and-1m-tokens-on-32gb-of-ram-4i6b",
+  "date": "2026-12-21T02:00:50.000Z",
+  "summary": "Same 30B size, same architecture. On the AA v5.0.2 chart Meta cites, the index goes from 6 points to 34, and 32GB of RAM holds a million tokens, as long as you count the 2.5 to 3.5 GiB buffer the 22.1 GiB headline leaves out. In August this year Meta open-sourced the first Muse Glimmer: a 30B dense multimodal model aimed at agents that can run for a long time on a personal computer. On the AA…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto%2Cformat=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Faslo5lsdr79ueb77ijfd.png",
+  "fetched": "2026-12-21T02:10:59.638Z"
+ },
+ {
+  "id": "cb660da5ea75",
+  "source": "devto-ai",
+  "title": "5 free-tier traps I hit verifying AI APIs this month (expiring credits, dead plans, surprise cards)",
+  "url": "https://dev.to/cheng-ka-tw/5-free-tier-traps-i-hit-verifying-ai-apis-this-month-expiring-credits-dead-plans-surprise-cards-5en9",
+  "date": "2026-12-21T02:00:44.000Z",
+  "summary": "I verify free AI API tiers against official pages before building on them — real numbers, dated checks, no listicle copying. This month that habit saved me from five traps that third-party \"free credits\" roundups were still recommending. If you are stacking free tiers for a side project, these are the checks that matter more than the headline number. 1. The generous credit that expires with the…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Ffritraudhbj9glcygvom.png",
+  "fetched": "2026-12-21T02:10:59.638Z"
+ },
+ {
+  "id": "f08c4ad1135e",
+  "source": "devto-ai",
+  "title": "Claude API vs Subscription Cost: The Arbitrage Anthropic Doesn’t Advertise",
+  "url": "https://dev.to/metechtech/claude-api-vs-subscription-cost-the-arbitrage-anthropic-doesnt-advertise-20n7",
+  "date": "2026-12-21T02:00:04.000Z",
+  "summary": "Every guide tells you Claude’s API costs $3–$5 per million tokens and calls it a win. But if you’re burning through millions of tokens daily—the exact scenario Anthropic targets with its Max tier—you’re looking at a pricing trap. A developer who captured network logs from Claude Code and projected to full usage found the Max subscription at $200/month was 18× cheaper than their API bill for…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Ftmk39ybrr4bj0apx1w2n.png",
+  "fetched": "2026-12-21T02:10:59.638Z"
+ },
+ {
+  "id": "870dcd150e00",
+  "source": "devto-ai",
+  "title": "Which tasks deserve your expensive model? A simple tiering rule for agents",
+  "url": "https://dev.to/atajostudio/which-tasks-deserve-your-expensive-model-a-simple-tiering-rule-for-agents-36fk",
+  "date": "2026-12-21T02:00:02.000Z",
+  "summary": "When you run agents all day, the model you choose for each task shapes your costs more than almost any prompt trick. The common mistake is using the strongest, most expensive model for everything because it is the default. A simple tiering rule fixes that. The rule Start every task on the cheapest model that could plausibly do it. Move up only when it fails, not when you predict it might. That…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F526ottbc56naeci29qyx.png",
+  "fetched": "2026-12-21T02:10:59.638Z"
+ },
+ {
+  "id": "7d40527daadc",
+  "source": "devto-ai",
+  "title": "Is Memory Bandwidth Limiting Generation?",
+  "url": "https://dev.to/rachmatfebrianto/is-memory-bandwidth-limiting-generation-b3h",
+  "date": "2026-12-21T02:00:00.000Z",
+  "summary": "When running an LLM on a CPU, the processor needs to read model weights from memory. I want to understand how that can limit generation speed. Memory bandwidth in simple terms Memory bandwidth is how much data can move between RAM and the processor in a given time. It is often measured in GB/s. For a large dense model that cannot fit in CPU cache, many of the same weights may need to be read from…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fnkj5wp7hrk4jxhcx8u1m.png",
+  "fetched": "2026-12-21T02:10:59.638Z"
+ },
+ {
+  "id": "400472b0080e",
+  "source": "lobsters",
+  "title": "yubikey-agent, Now with Post-Quantum SSH Keys",
+  "url": "https://words.filippo.io/yubikey-agent-pqc/",
+  "date": "2026-12-21T01:56:05.000Z",
+  "summary": "Comments",
+  "tags": [
+   "dev"
+  ],
+  "fetched": "2026-12-21T02:10:59.638Z"
+ },
+ {
+  "id": "53b50c02e22b",
+  "source": "techcrunch",
+  "title": "In India, astrology apps have overtaken dating apps, with a boost from AI",
+  "url": "https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai/",
+  "date": "2026-12-21T01:00:00.000Z",
+  "summary": "Astrology app downloads in India grew more than 100% year over year between January and November, while dating app downloads fell 15%.",
+  "tags": [
+   "monde"
+  ],
+  "image": "https://techcrunch.com/wp-content/uploads/2026/12/astrotalk.jpg?resize=1200,800",
+  "fetched": "2026-12-21T02:10:59.638Z"
+ },
+ {
+  "id": "47b81cbf767c",
+  "source": "hackaday",
+  "title": "Hackaday Links: December 20, 2026",
+  "url": "https://hackaday.com/2026/12/20/hackaday-links-december-20-2026/",
+  "date": "2026-12-21T00:00:00.000Z",
+  "summary": "While not a fun way to start off this week’s roundup post, it does seem important enough to lead with the news that Black & Decker has announced a recall of their 10-inch DWA11060 and DWA11080 saw blades due to the potential for their teeth to detach during use. The blades were sold individually and in combo packs, and sources are reporting that as many as one million of them could be out in the…",
+  "tags": [
+   "dev",
+   "infra"
+  ],
+  "image": "https://hackaday.com/wp-content/uploads/2014/11/had-links-banner.jpg",
+  "fetched": "2026-12-21T02:10:59.638Z"
+ },
+ {
+  "id": "4451089c4a7f",
+  "source": "lobsters",
+  "title": "How I made a custom game engine and released my first indie game",
+  "url": "https://www.youtube.com/watch?v=vgLJN18-FWI",
+  "date": "2026-12-20T23:53:22.000Z",
+  "summary": "I recently released my game Satelital and one of the goals I had while making it was to learn as much as possible about game development. Now that the game is out I want to share as much as possible about the journey, so I decided to start a new YouTube channel where I plan to regularly upload content about my process. I will start explaining the experience of releasing a game made with a custom…",
+  "tags": [
+   "dev"
+  ],
+  "image": "",
+  "fetched": "2026-12-21T02:10:59.638Z"
+ },
+ {
   "id": "234bc76186e7",
   "source": "devto-ai",
   "title": "71% of ChatGPT Citations Go to Pages That Never Rank on Google's First Page",
@@ -168,6 +388,19 @@
   "fetched": "2026-12-20T23:44:22.473Z"
  },
  {
+  "id": "347baf0a7e17",
+  "source": "hn",
+  "title": "Hacks went exponential in 2026 – CVEs hit a 32x pace",
+  "url": "https://www.petervijeh.com/projects/hacks-and-outages",
+  "date": "2026-12-20T23:18:37.000Z",
+  "summary": "Article URL: https://www.petervijeh.com/projects/hacks-and-outages Comments URL: https://news.ycombinator.com/item?id=50982994 Points: 124 # Comments: 73",
+  "tags": [
+   "dev",
+   "ia"
+  ],
+  "fetched": "2026-12-21T02:10:59.638Z"
+ },
+ {
   "id": "c8f82caec708",
   "source": "simonw",
   "title": "The Web Component (Datasette Advent Day 20)",
@@ -253,7 +486,7 @@
   "title": "I got a live feed of everyone's Gemini chat titles",
   "url": "https://paul.koeck.dev/writeups/gemini-chat-titles",
   "date": "2026-12-20T19:52:05.000Z",
-  "summary": "Article URL: https://paul.koeck.dev/writeups/gemini-chat-titles Comments URL: https://news.ycombinator.com/item?id=50980867 Points: 290 # Comments: 90",
+  "summary": "Article URL: https://paul.koeck.dev/writeups/gemini-chat-titles Comments URL: https://news.ycombinator.com/item?id=50980867 Points: 478 # Comments: 150",
   "tags": [
    "dev",
    "ia"
@@ -489,7 +722,7 @@
   "title": "3FS: High Performance Distributed Filesystem",
   "url": "https://github.com/deepseek-ai/3fs",
   "date": "2026-12-20T18:22:56.000Z",
-  "summary": "Article URL: https://github.com/deepseek-ai/3fs Comments URL: https://news.ycombinator.com/item?id=50979897 Points: 231 # Comments: 47",
+  "summary": "Article URL: https://github.com/deepseek-ai/3fs Comments URL: https://news.ycombinator.com/item?id=50979897 Points: 255 # Comments: 54",
   "tags": [
    "dev",
    "ia"
@@ -537,6 +770,19 @@
   ],
   "image": "https://blog.yossarian.net/assets/consensual.png",
   "fetched": "2026-12-20T19:27:27.353Z"
+ },
+ {
+  "id": "ee019a4af338",
+  "source": "hn",
+  "title": "Luxir: Open-source, Full-text, vector and faceted search with analytics engine",
+  "url": "https://luxir.org/",
+  "date": "2026-12-20T17:54:24.000Z",
+  "summary": "Article URL: https://luxir.org/ Comments URL: https://news.ycombinator.com/item?id=50979538 Points: 115 # Comments: 19",
+  "tags": [
+   "dev",
+   "ia"
+  ],
+  "fetched": "2026-12-21T02:10:59.638Z"
  },
  {
   "id": "a0b59f8d6d20",
@@ -1008,7 +1254,7 @@
   "title": "Block Anthropic traffic from your websites",
   "url": "https://github.com/LEXUGE/robotic",
   "date": "2026-12-20T12:37:23.000Z",
-  "summary": "Article URL: https://github.com/LEXUGE/robotic Comments URL: https://news.ycombinator.com/item?id=50976255 Points: 1344 # Comments: 571",
+  "summary": "Article URL: https://github.com/LEXUGE/robotic Comments URL: https://news.ycombinator.com/item?id=50976255 Points: 1399 # Comments: 602",
   "tags": [
    "dev",
    "ia"
@@ -1118,7 +1364,7 @@
   "title": "40C3 – Schedule Calendar",
   "url": "https://fahrplan.events.ccc.de/congress/2026/fahrplan/",
   "date": "2026-12-20T10:20:00.000Z",
-  "summary": "Article URL: https://fahrplan.events.ccc.de/congress/2026/fahrplan/ Comments URL: https://news.ycombinator.com/item?id=50975293 Points: 209 # Comments: 38",
+  "summary": "Article URL: https://fahrplan.events.ccc.de/congress/2026/fahrplan/ Comments URL: https://news.ycombinator.com/item?id=50975293 Points: 226 # Comments: 41",
   "tags": [
    "dev",
    "ia"
@@ -5298,7 +5544,7 @@
   "title": "Mistral 5 Architecture Notes",
   "url": "https://sebastianraschka.com/blog/2026/mistral-5-architecture-notes.html",
   "date": "2026-12-18T14:51:24.000Z",
-  "summary": "Article URL: https://sebastianraschka.com/blog/2026/mistral-5-architecture-notes.html Comments URL: https://news.ycombinator.com/item?id=50952276 Points: 291 # Comments: 39",
+  "summary": "Article URL: https://sebastianraschka.com/blog/2026/mistral-5-architecture-notes.html Comments URL: https://news.ycombinator.com/item?id=50952276 Points: 352 # Comments: 45",
   "tags": [
    "dev",
    "ia"
@@ -7006,7 +7252,7 @@
   "title": "We Still Need to Memorise",
   "url": "https://www.dcaulfield.com/memorisation-chatgpt",
   "date": "2026-12-18T00:31:00.000Z",
-  "summary": "Article URL: https://www.dcaulfield.com/memorisation-chatgpt Comments URL: https://news.ycombinator.com/item?id=50945257 Points: 292 # Comments: 109",
+  "summary": "Article URL: https://www.dcaulfield.com/memorisation-chatgpt Comments URL: https://news.ycombinator.com/item?id=50945257 Points: 309 # Comments: 116",
   "tags": [
    "dev",
    "ia"
@@ -8177,7 +8423,7 @@
   "title": "Show HN: Tiny Camera with Lidar and SLAM for drones and robots",
   "url": "https://mightycamera.com/pro",
   "date": "2026-12-17T17:41:40.000Z",
-  "summary": "Article URL: https://mightycamera.com/pro Comments URL: https://news.ycombinator.com/item?id=50939404 Points: 196 # Comments: 60",
+  "summary": "Article URL: https://mightycamera.com/pro Comments URL: https://news.ycombinator.com/item?id=50939404 Points: 208 # Comments: 65",
   "tags": [
    "dev",
    "ia"
@@ -8665,7 +8911,7 @@
   "title": "Rome: Rise and Fall – A new C64 strategy game",
   "url": "https://windigoproductions.itch.io/rome-rise-and-fall",
   "date": "2026-12-17T15:51:17.000Z",
-  "summary": "Article URL: https://windigoproductions.itch.io/rome-rise-and-fall Comments URL: https://news.ycombinator.com/item?id=50937697 Points: 177 # Comments: 61",
+  "summary": "Article URL: https://windigoproductions.itch.io/rome-rise-and-fall Comments URL: https://news.ycombinator.com/item?id=50937697 Points: 190 # Comments: 64",
   "tags": [
    "dev",
    "ia"
@@ -9034,6 +9280,19 @@
   ],
   "image": "https://i2.ytimg.com/vi/14oroWWe118/hqdefault.jpg",
   "fetched": "2026-12-17T16:45:03.088Z"
+ },
+ {
+  "id": "839f2e83b208",
+  "source": "hn",
+  "title": "The Load Choker: An Australian Invention That Makes Tie-Down Faster and Safer",
+  "url": "https://www.core77.com/posts/145995/The-Load-Choker-An-Australian-Invention-That-Makes-Tie-Down-Faster-and-Safer",
+  "date": "2026-12-17T14:00:17.000Z",
+  "summary": "Article URL: https://www.core77.com/posts/145995/The-Load-Choker-An-Australian-Invention-That-Makes-Tie-Down-Faster-and-Safer Comments URL: https://news.ycombinator.com/item?id=50935846 Points: 144 # Comments: 50",
+  "tags": [
+   "dev",
+   "ia"
+  ],
+  "fetched": "2026-12-21T02:10:59.638Z"
  },
  {
   "id": "9536f9f14d79",
