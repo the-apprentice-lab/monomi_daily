@@ -1,5 +1,601 @@
 [
  {
+  "id": "3b0584128471",
+  "source": "devto-ai",
+  "title": "Best AI Video Tools I Use as an AI Filmmaker in 2026",
+  "url": "https://dev.to/olanase_abdulmaleek/best-ai-video-tools-i-use-as-an-ai-filmmaker-in-2026-1aho",
+  "date": "2026-12-22T11:46:21.000Z",
+  "summary": "Affiliate disclosure: This article contains affiliate links. If you sign up or buy through them, I may earn a commission at no extra cost to you. I only recommend tools that fit the workflow described below, and you should compare alternatives before paying for any plan. This article was drafted with AI assistance from my notes and tool choices. By Abdulmalik Olalekan Olanase (OAMAL) , an AI…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fbftqqvep2ggy3969hx02.png",
+  "fetched": "2026-12-22T11:52:31.644Z"
+ },
+ {
+  "id": "e8438db64489",
+  "source": "devto-ai",
+  "title": "How I turn a podcast feed into SRT subtitles without a GPU",
+  "url": "https://dev.to/karantes/how-i-turn-a-podcast-feed-into-srt-subtitles-without-a-gpu-c00",
+  "date": "2026-12-22T11:46:09.000Z",
+  "summary": "Recently, I started a personal project to see how far I could get with audio transcription and subtitle generation using only CPU resources. The idea was to build something that didn't depend on expensive infrastructure or external transcription APIs. I used Claude Code to assist with development, testing and optimization. The current implementation combines Parakeet, sherpa-onnx, FFmpeg and…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F47v7h34v61gq2czndymd.png",
+  "fetched": "2026-12-22T11:52:31.644Z"
+ },
+ {
+  "id": "f0c4a5f1ee10",
+  "source": "devto-ai",
+  "title": "Why Data Engineering Is the Foundation of Successful Enterprise AI",
+  "url": "https://dev.to/alex_sebastian/why-data-engineering-is-the-foundation-of-successful-enterprise-ai-hf9",
+  "date": "2026-12-22T11:46:03.000Z",
+  "summary": "Why Data Engineering Is the Foundation of Successful Enterprise AI Artificial intelligence is becoming an important part of enterprise operations. Businesses are using AI to improve decision-making and automate daily tasks while finding new ways to serve customers. However, successful AI adoption depends on something that often receives less attention: data engineering. Even the most advanced AI…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F5gin2opgmd03qvj97jlr.jpg",
+  "fetched": "2026-12-22T11:52:31.644Z"
+ },
+ {
+  "id": "46f0484f663a",
+  "source": "devto-ai",
+  "title": "Best Usage-Based Billing Software for AI Startups (2026): Lago OSS vs Metronome vs Stripe Meters",
+  "url": "https://dev.to/99plug/best-usage-based-billing-software-for-ai-startups-2026-lago-oss-vs-metronome-vs-stripe-meters-1inh",
+  "date": "2026-12-22T11:42:51.000Z",
+  "summary": "BLUF (Direct FinOps Verdict): AI startups metering token consumption, GPU seconds, or agent resolutions often get quoted $2,000–$3,500/mo in custom enterprise minimums by Metronome or $1,500/mo by Orb , while Stripe Billing Meters takes a flat 0.7% of billed GMV on top of payment processing. Running self-hosted Lago ( getlago/lago , AGPL-3.0) on a modest Docker VPS costs ~$24/mo — a 98.8%…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fvr5mctijsd3hu4n50kle.png",
+  "fetched": "2026-12-22T11:52:31.644Z"
+ },
+ {
+  "id": "d621c95b0228",
+  "source": "devto-ai",
+  "title": "Why We Stopped Letting Our Load Balancer Shuffle Paid Image Models",
+  "url": "https://dev.to/goodesign/why-we-stopped-letting-our-load-balancer-shuffle-paid-image-models-10b4",
+  "date": "2026-12-22T11:41:31.000Z",
+  "summary": "Disclosure: Parts of the drafting and editing of this post were assisted by AI; every file path, constant, SQL query, and production incident below is taken directly from our Next.js codebase. Running multiple upstream image-generation providers looks clean on a whiteboard: throw all healthy channels into a weighted load balancer, sort by priority, and fail over down the list when one times out…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto/https%3A%2F%2Fwww.goodesign.io%2Fgallery%2Fafter%2Fhome-livingroom-v2.webp",
+  "fetched": "2026-12-22T11:52:31.644Z"
+ },
+ {
+  "id": "cac274dfe2eb",
+  "source": "devto-ai",
+  "title": "Two versions of the same knowledge base entry. Which one will an AI agent read once the branches merge?",
+  "url": "https://dev.to/dmitrilunevski/two-versions-of-the-same-knowledge-base-entry-which-one-will-an-ai-agent-read-once-the-branches-1pn5",
+  "date": "2026-12-22T11:41:13.000Z",
+  "summary": "At KUB3, we're building AI Council, a project memory for AI agents. Git shows you how the team changed the code. The reasons behind that choice come up when a developer discusses the implementation with an agent. The agent records the reasoning in AI Council and links the entry to the project files. When an agent opens a file in a later session, an AI Council hook picks out the entries linked to…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto%2Cformat=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fz6aczq9fssuwhvitpit7.png",
+  "fetched": "2026-12-22T11:52:31.644Z"
+ },
+ {
+  "id": "6755de4ceb59",
+  "source": "devto-ai",
+  "title": "Cline's Message History Sanitizer Keeps Inserting Placeholders It Never Removes, Permanently Breaking Resumed Tasks",
+  "url": "https://dev.to/ramdai_bista/clines-message-history-sanitizer-keeps-inserting-placeholders-it-never-removes-permanently-hja",
+  "date": "2026-12-22T11:40:03.000Z",
+  "summary": "Cline was running a routine agentic coding session when a transient network error interrupted a turn right after two tool calls went out. What Cline's own history sanitizer did on resume turned a recoverable hiccup into a task that could never be used again. What the source says GitHub issue #16066 against cline/cline , filed by reporter mazzyler on December 10, 2026: running Cline 4.1.28 in VS…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fv8mk4b5azjfdhfdgy2nx.png",
+  "fetched": "2026-12-22T11:52:31.644Z"
+ },
+ {
+  "id": "faeede8f098e",
+  "source": "devto-ai",
+  "title": "Streaming with sliding window",
+  "url": "https://dev.to/beanstechbr/streaming-with-sliding-window-4ne0",
+  "date": "2026-12-22T11:40:00.000Z",
+  "summary": "Short answer Streaming with sliding window is a real-time inference optimization technique that processes sequential data in overlapping, fixed-size chunks to balance latency, memory use, and context coherence—widely adopted in LLM guardrail systems for continuous input monitoring. TL;DR Sliding window streaming reduces memory footprint by up to 60% compared to full-context caching, per IBM…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fndh87u2ynz2kus600c8g.png",
+  "fetched": "2026-12-22T11:52:31.644Z"
+ },
+ {
+  "id": "6f57a13fc45b",
+  "source": "devto-ai",
+  "title": "Same Model, Less Waste: How Open-Source LAST7 Trims Oversized Coding-Agent Outputs With SHA-256 Recovery",
+  "url": "https://dev.to/meir_horwitz/same-model-less-waste-how-open-source-last7-trims-oversized-coding-agent-outputs-with-sha-256-2oc",
+  "date": "2026-12-22T11:39:51.000Z",
+  "summary": "Every developer who relies heavily on AI coding agents such as Claude Code eventually hits the same quiet economic bottleneck: a straightforward engineering fix balloons into an expensive context-management problem. Oversized git diff outputs, repeated file reads, and sprawling pytest logs can burn tens of thousands of tokens without moving the task forward—often pressuring teams to downgrade…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto%2Cformat=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fs2c5e6fnyapy86aune86.png",
+  "fetched": "2026-12-22T11:52:31.644Z"
+ },
+ {
+  "id": "fbe9a30a8eb5",
+  "source": "devto-ai",
+  "title": "Halfturn vs Tripo 3D: Scene Assembly vs Asset Generation in a 3D Pipeline",
+  "url": "https://dev.to/geogenius/halfturn-vs-tripo-3d-scene-assembly-vs-asset-generation-in-a-3d-pipeline-3l39",
+  "date": "2026-12-22T11:39:24.000Z",
+  "summary": "Almost every comparison of these tools fails at the first step, because it compares output quality on a single subject. Quality is not the interesting variable. The interesting variable is the primitive each tool operates on. Tripo 3D operates on a mesh. Halfturn operates on a scene graph that happens to contain meshes, materials, a camera and a light setup. Once you state it that way, the…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto%2Cformat=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fqjvadvaeffksxqe0a85c.jpg",
+  "fetched": "2026-12-22T11:52:31.644Z"
+ },
+ {
+  "id": "22ad3ef71050",
+  "source": "devto-ai",
+  "title": "How Do You Know an Online Job Opportunity Is Genuine?",
+  "url": "https://dev.to/preferme/how-do-you-know-an-online-job-opportunity-is-genuine-1i38",
+  "date": "2026-12-22T11:38:57.000Z",
+  "summary": "How Do You Know an Online Job Opportunity Is Genuine? An attractive salary, flexible hours and work-from-home benefits may sound exciting. But how can you tell whether an online job offer is genuine or a scam? As job searching moves online, fake job advertisements and fraudulent recruiters have become increasingly common. Knowing how to identify legitimate opportunities is essential for safe job…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fmnot0pp1n92ydxun6tts.png",
+  "fetched": "2026-12-22T11:52:31.644Z"
+ },
+ {
+  "id": "fe57541b6882",
+  "source": "devto-ai",
+  "title": "An Agent Isn't Disobedient — It Just Has Too Much Permission",
+  "url": "https://dev.to/weiwuji/an-agent-isnt-disobedient-it-just-has-too-much-permission-4ag8",
+  "date": "2026-12-22T11:38:36.000Z",
+  "summary": "The Pain : You're deciding whether to let an agent touch your inbox, your database, your publishing backend. Capability isn't the question any more. The question is whether it will do things you didn't ask for. What You'll Learn : what really happened in OpenAI's \"wedding\"; a least-privilege checklist you can run today; how to put a lock on your own agent. AI Organisational Disease Watch · Issue…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto%2Cformat=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fdgq3f91iil9i9gujqze3.png",
+  "fetched": "2026-12-22T11:52:31.644Z"
+ },
+ {
+  "id": "606e80952839",
+  "source": "lobsters",
+  "title": "AI in programming languages theory: a position paper",
+  "url": "https://www.irif.fr/~scherer/ai/position-paper/ai-position-paper.pdf",
+  "date": "2026-12-22T10:59:44.000Z",
+  "summary": "Comments",
+  "tags": [
+   "dev"
+  ],
+  "image": "",
+  "fetched": "2026-12-22T11:52:31.644Z"
+ },
+ {
+  "id": "ea13722bb676",
+  "source": "verge",
+  "title": "Meta Muses can now talk to each other",
+  "url": "https://www.theverge.com/tech/1060822/meta-muse-agent-network-shared-spaces",
+  "date": "2026-12-22T10:41:22.000Z",
+  "summary": "Meta has given its Muse agents the ability to communicate and collaborate with each other on shared goals. The newly announced Muse Network lets your personal Muse connect with Muses owned by family, friends, and colleagues, allowing the agents to coordinate in the background and exchange information so both parties are on the same page […]",
+  "tags": [
+   "monde"
+  ],
+  "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Meta-Muse-Network-hero.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+  "fetched": "2026-12-22T11:52:31.644Z"
+ },
+ {
+  "id": "29c437d621ba",
+  "source": "lobsters",
+  "title": "Investigating Pangram's false positives and building my own AI detector",
+  "url": "https://www.xda-developers.com/spent-three-months-investigating-pangram-building-own-ai-detector/",
+  "date": "2026-12-22T10:13:44.000Z",
+  "summary": "Comments",
+  "tags": [
+   "dev"
+  ],
+  "image": "https://static0.xdaimages.com/wordpress/wp-content/uploads/wm/2026/12/pangram-feature-image.jpg?w=1600&h=900&fit=crop",
+  "fetched": "2026-12-22T11:52:31.644Z"
+ },
+ {
+  "id": "454545459dca",
+  "source": "mit-tr",
+  "title": "AI in science: 5 existential questions, answered",
+  "url": "https://www.technologyreview.com/2026/12/22/1151371/ai-science-5-existential-questions-answered/",
+  "date": "2026-12-22T10:00:00.000Z",
+  "summary": "The first robot designed to perform scientific research all on its own was called Adam. Not exactly an android with a fig leaf, it had three mechanical arms, a centrifuge, and an AI brain loaded with scientific facts. Back in the mid-aughts, asked to study unknown facets of yeast genetics, Adam performed admirably : It generated and proved 19 hypotheses, 12 of which had not been posed before…",
+  "tags": [
+   "monde",
+   "ia"
+  ],
+  "image": "https://wp.technologyreview.com/wp-content/uploads/2026/12/rosenfeld.png",
+  "fetched": "2026-12-22T11:52:31.644Z"
+ },
+ {
+  "id": "02c4ee198c41",
+  "source": "mit-tr",
+  "title": "MIT Technology Review’s most popular stories of 2026",
+  "url": "https://www.technologyreview.com/2026/12/22/1154348/mit-technology-reviews-most-popular-stories-2026/",
+  "date": "2026-12-22T10:00:00.000Z",
+  "summary": "As a newsroom covering emerging technology, we were relentlessly busy in 2026. We published magazine issues on innovation , crime , nature , engineering , kids , and impossible ideas . We hosted 13 exclusive virtual conversations with reporters and editors in our subscriber-only series, Roundtables, and hosted two events on MIT’s campus. Before we dive into whatever 2027 may hold, let’s take a…",
+  "tags": [
+   "monde",
+   "ia"
+  ],
+  "image": "https://wp.technologyreview.com/wp-content/uploads/2026/12/261216_MostRead.jpg?resize=1200,600",
+  "fetched": "2026-12-22T11:52:31.644Z"
+ },
+ {
+  "id": "ccdf9b2dc230",
+  "source": "techcabal",
+  "title": "Why local AI tools must earn the trust of newsrooms",
+  "url": "https://techcabal.com/2026/12/22/nigerian-newsrooms-need-reliable-ai-tools/",
+  "date": "2026-12-22T10:00:00.000Z",
+  "summary": "Researchers tested four local tools with 15 trained journalists and found uneven results. Reliability is now the product that newsrooms will buy. ChatJourno, Dubawa Chatbot, ChatVE, and MyAIFactChecker are AI tools designed by Nigerian developers specifically for journalists. A team of researchers asked 15 trained journalists to test all four platforms and evaluate their performance against the…",
+  "tags": [
+   "monde"
+  ],
+  "image": "",
+  "fetched": "2026-12-22T11:52:31.644Z"
+ },
+ {
+  "id": "2bf7e41bbc35",
+  "source": "pod-sedaily",
+  "title": "Leading Engineering Teams Through AI Adoption",
+  "url": "https://softwareengineeringdaily.com/podcasts/leading-engineering-teams-through-ai-adoption/",
+  "date": "2026-12-22T10:00:00.000Z",
+  "summary": "For many companies adopting AI, the instinct is to treat it as a tooling problem, where it’s a matter of buying the right assistant and switching it on. However, in a large engineering organization, a view is emerging that the real challenge with AI is managing how people use it. Teams move through the AI shift at wildly different paces and keep colliding with questions no tool can answer, such…",
+  "tags": [
+   "dev",
+   "podcast"
+  ],
+  "image": "https://softwareengineeringdaily.com/wp-content/uploads/2026/12/2026-12-22-Leading-Engineering-Teams-Through-AI-Adoption.png",
+  "fetched": "2026-12-22T11:52:31.644Z"
+ },
+ {
+  "id": "a8abb35f4269",
+  "source": "frenchweb",
+  "title": "Comment PIGMENT a construit sa valeur en sept ans",
+  "url": "https://www.frenchweb.fr/comment-pigment-a-construit-sa-valeur-en-sept-ans/900000127?utm_source=rss&utm_medium=syndication&utm_campaign=flux_general&utm_content=article",
+  "date": "2026-12-22T09:50:11.000Z",
+  "summary": "AI FIRST · Richard Menneveux · 22/12/2026 Crédit : FRENCHWEB.FR Accès réservé — consultez les conditions sur FrenchWeb De la planification financière à l’intelligence artificielle agentique, Eléonore Crespo et Romain Niccoli ont porté PIGMENT au-delà des 100 millions de dollars de revenus récurrents annuels. Le projet de rachat par SAP permet de revenir sur les choix technologiques, commerciaux…",
+  "tags": [
+   "french",
+   "monde",
+   "fr"
+  ],
+  "image": "https://www.frenchweb.fr/wp-content/uploads/editorial/420d3a0205625a0d9ad1182fbf0135daa8fcef6d625df93fe07e753d89e5dbbc.png",
+  "fetched": "2026-12-22T11:52:31.644Z"
+ },
+ {
+  "id": "9759cb1e849f",
+  "source": "korben",
+  "title": "Le lecteur AVI de Windows NT 4.0 cachait un secret",
+  "url": "https://korben.info/easter-egg-windows-nt4-pilote-avi.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+  "date": "2026-12-22T09:49:11.000Z",
+  "summary": "Personne ne s'en doutait mais le pilote qui lit les vidéos AVI dans Windows NT 4.0 cachait un générique de fin. C'est Bienestre, un internaute qui vient de partager sa découverte sur Hacker News. En analysant mciavi32.dll, le pilote MCI de Video for Windows qui fait tourner mplay32.exe, il a remarqué que celui-ci embarquait un écran de crédits qu'il n'a trouvé dans aucun des index d'Easter eggs…",
+  "tags": [
+   "dev",
+   "fr"
+  ],
+  "image": "https://korben.info/easter-egg-windows-nt4-pilote-avi/easter-egg-windows-nt4-pilote-avi-1-936ff44c.jpg",
+  "fetched": "2026-12-22T11:52:31.644Z"
+ },
+ {
+  "id": "1d334f1fc6a5",
+  "source": "hn",
+  "title": "Ask HN: Any way we could have an additional, non-AI frontpage?",
+  "url": "https://news.ycombinator.com/item?id=51004044",
+  "date": "2026-12-22T09:36:14.000Z",
+  "summary": "Just to filter AI-related discussions off and go back to the variety we used to enjoy on this site. Comments URL: https://news.ycombinator.com/item?id=51004044 Points: 291 # Comments: 123",
+  "tags": [
+   "dev",
+   "ia"
+  ],
+  "image": "",
+  "fetched": "2026-12-22T11:52:31.644Z"
+ },
+ {
+  "id": "9897315e911c",
+  "source": "korben",
+  "title": "GPT-6.2 Cyber retrouve les failles corrigées",
+  "url": "https://korben.info/openai-gpt-6-2-cyber-binaires.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+  "date": "2026-12-22T09:30:55.000Z",
+  "summary": "OpenAI a ouvert ce 21 décembre à quelques clients triés sur le volet, GPT-6.2 Cyber , un modèle taillé pour trouver non seulement des failles mais aussi rédiger et coder l'attaque qui va bien avec et surtout réparer le problème. Et pas besoin du code source de l'app testée pour ça... Suffit de lui donner un logiciel compilé et lui se démerde avec. Ouille ça va faire mal ^^. Le test le plus…",
+  "tags": [
+   "dev",
+   "fr"
+  ],
+  "image": "https://korben.info/openai-gpt-6-2-cyber-binaires/openai-gpt-6-2-cyber-binaires-1-8940b9cb.jpg",
+  "fetched": "2026-12-22T11:52:31.644Z"
+ },
+ {
+  "id": "8086d41c8128",
+  "source": "maddyness",
+  "title": "Deux mois après sa série E, la licorne Pigment en passe d’être rachetée par SAP",
+  "url": "https://www.maddyness.com/2026/12/22/deux-mois-apres-sa-serie-e-la-licorne-pigment-en-passe-detre-rachetee-par-sap/",
+  "date": "2026-12-22T09:28:09.000Z",
+  "summary": "L’article Deux mois après sa série E, la licorne Pigment en passe d’être rachetée par SAP est apparu en premier sur Maddyness - Le média pour comprendre l'économie de demain .",
+  "tags": [
+   "french",
+   "monde",
+   "fr"
+  ],
+  "image": "https://www.maddyness.com/app/uploads/2025/09/Eleonore-Crespo-Pigment.jpg",
+  "fetched": "2026-12-22T11:52:31.644Z"
+ },
+ {
+  "id": "c52866c83fda",
+  "source": "yt-mlst",
+  "title": "Why the brain would need a mirror circuit — Jeffrey Seely",
+  "url": "https://www.youtube.com/shorts/2IjJ5gmhqQI",
+  "date": "2026-12-22T09:19:46.000Z",
+  "summary": "",
+  "tags": [
+   "ia",
+   "video"
+  ],
+  "image": "https://i3.ytimg.com/vi/2IjJ5gmhqQI/hqdefault.jpg",
+  "fetched": "2026-12-22T11:52:31.644Z"
+ },
+ {
+  "id": "4a123f8b0cb6",
+  "source": "korben",
+  "title": "Une balade virtuelle dans les vieux bureaux d'Apple",
+  "url": "https://korben.info/apple-premiers-bureaux-3d.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+  "date": "2026-12-22T09:11:36.000Z",
+  "summary": "Est-ce que vous saviez que du bureau de Steve Jobs à celui de Steve Wozniak, il y avait à peu près 45 secondes de marche ? Enfin, ça c'est dans la version 3D de Bandley 1, le bâtiment où Apple a emménagé en janvier 1978 et que vous pouvez confortablement visiter dans votre navigateur grâce à Apple's First Offices . Et dire que l'année d'avant, les deux bossaient juste côte à côte... Derrière…",
+  "tags": [
+   "dev",
+   "fr"
+  ],
+  "image": "https://korben.info/apple-premiers-bureaux-3d/apple-premiers-bureaux-3d-1-2f60b1d0.jpg",
+  "fetched": "2026-12-22T11:52:31.644Z"
+ },
+ {
+  "id": "e3405a01ee82",
+  "source": "hackaday",
+  "title": "Bicycle Provides Power for Thresher",
+  "url": "https://hackaday.com/2026/12/22/bicycle-provides-power-for-thresher/",
+  "date": "2026-12-22T09:00:32.000Z",
+  "summary": "For the bulk of human history, most people spent a large portion of their time finding and preparing food or producing textiles from plants. Even after the agricultural revolution, a huge amount of effort went into tedious tasks like ginning, milling, spinning, carding, and plenty of other specialized tasks. For things like grain this can be an exceptionally labor-intensive process without the…",
+  "tags": [
+   "dev",
+   "infra"
+  ],
+  "image": "https://hackaday.com/wp-content/uploads/2026/12/bike-thresher-main.png",
+  "fetched": "2026-12-22T11:52:31.644Z"
+ },
+ {
+  "id": "3ec45425176d",
+  "source": "lobsters",
+  "title": "The Small Website Discoverability Crisis",
+  "url": "https://www.marginalia.nu/log/19-website-discoverability-crisis",
+  "date": "2026-12-22T08:52:51.000Z",
+  "summary": "Comments",
+  "tags": [
+   "dev"
+  ],
+  "image": "",
+  "fetched": "2026-12-22T11:52:31.644Z"
+ },
+ {
+  "id": "4313ec5699b3",
+  "source": "frenchweb",
+  "title": "SAP en discussions exclusives pour racheter PIGMENT, deux mois après sa levée de 223 millions d’euros",
+  "url": "https://www.frenchweb.fr/breaking-news/sap-en-discussions-exclusives-pour-racheter-pigment-deux-mois-apres-sa-levee-de-223-millions-d-euros/03470cb9-5e8d-4244-bf1d-a60f6b12a495?utm_source=rss&utm_medium=syndication&utm_campaign=flux_general&utm_content=breaking_news",
+  "date": "2026-12-22T08:42:36.000Z",
+  "summary": "SAP en discussions exclusives pour racheter PIGMENT, deux mois après sa levée de 223 millions d’euros",
+  "tags": [
+   "french",
+   "monde",
+   "fr"
+  ],
+  "image": "https://www.frenchweb.fr/breaking-news/images/r23/general.jpg",
+  "fetched": "2026-12-22T11:52:31.644Z"
+ },
+ {
+  "id": "f4872b99e547",
+  "source": "newstack",
+  "title": "Inference providers were caught exposing user prompts. So OpenRouter is now planting canary credentials to catch leaks.",
+  "url": "https://thenewstack.io/openrouter-canary-tokens-zdr/",
+  "date": "2026-12-22T08:00:56.000Z",
+  "summary": "OpenRouter has revealed that it’s now sending test prompts containing trackable credentials and links to all 1,436 inference endpoints on The post Inference providers were caught exposing user prompts. So OpenRouter is now planting canary credentials to catch leaks. appeared first on The New Stack .",
+  "tags": [
+   "devops",
+   "infra"
+  ],
+  "image": "https://cdn.thenewstack.io/media/2026/12/94a4146f-naila-conita-_enl-oaqx7u-unsplash-1024x576.png",
+  "fetched": "2026-12-22T11:52:31.644Z"
+ },
+ {
+  "id": "b3c4d3f3fc94",
+  "source": "maddyness",
+  "title": "Du consultant à l’architecte de solutions : comment l’Asset-Based Consulting permet aux ESN de devenir des plateformes Tech-Enabled et de briser le plafond de verre de la rentabilité",
+  "url": "https://www.maddyness.com/2026/12/22/asset-based-consulting-esn-modele-economique/",
+  "date": "2026-12-22T08:00:55.000Z",
+  "summary": "L’article Du consultant à l’architecte de solutions : comment l’Asset-Based Consulting permet aux ESN de devenir des plateformes Tech-Enabled et de briser le plafond de verre de la rentabilité est apparu en premier sur Maddyness - Le média pour comprendre l'économie de demain .",
+  "tags": [
+   "french",
+   "monde",
+   "fr"
+  ],
+  "image": "https://www.maddyness.com/app/uploads/2026/12/Illus-V5-2026-12-20T181905.758.png",
+  "fetched": "2026-12-22T11:52:31.644Z"
+ },
+ {
+  "id": "5c7a8691e888",
+  "source": "techcabal",
+  "title": "Why Nigerian receiving banks are blind to active scams today",
+  "url": "https://techcabal.com/2026/12/22/fixing-nigeria-real-time-banking-fraud/",
+  "date": "2026-12-22T08:00:00.000Z",
+  "summary": "On May 6, 2026, Kingdombeauty Odafe, a Delta State designer, paid ₦20,000 (~$15) to a WhatsApp advertiser who failed to deliver. She reported the incident on X (formerly Twitter), where customers are routinely directed to contact the bank for support. Shortly after, a fraudulent Zenith Bank support agent contacted her and manipulated her into sharing a one-time password (OTP), resulting in…",
+  "tags": [
+   "monde"
+  ],
+  "image": "",
+  "fetched": "2026-12-22T11:52:31.644Z"
+ },
+ {
+  "id": "b1f42930bc8a",
+  "source": "hn",
+  "title": "ASML Statement on Match Act",
+  "url": "https://investor.asml.com/news-releases/news-release-details/asml-statement-match-act",
+  "date": "2026-12-22T07:36:41.000Z",
+  "summary": "Article URL: https://investor.asml.com/news-releases/news-release-details/asml-statement-match-act Comments URL: https://news.ycombinator.com/item?id=51002999 Points: 124 # Comments: 100",
+  "tags": [
+   "dev",
+   "ia"
+  ],
+  "image": "",
+  "fetched": "2026-12-22T11:52:31.644Z"
+ },
+ {
+  "id": "b441cd3bb972",
+  "source": "hn",
+  "title": "I'm canceling my Anthropic Max subscription",
+  "url": "https://news.ycombinator.com/item?id=51002983",
+  "date": "2026-12-22T07:34:38.000Z",
+  "summary": "In light of Anthropic’s recent restrictions on mathematics, research, biology, and security, I’ve decided I can no longer contribute to its revenue. Comments URL: https://news.ycombinator.com/item?id=51002983 Points: 466 # Comments: 117",
+  "tags": [
+   "dev",
+   "ia"
+  ],
+  "image": "",
+  "fetched": "2026-12-22T11:52:31.644Z"
+ },
+ {
+  "id": "4df21df891e2",
+  "source": "hn",
+  "title": "Ask HN: Where did you move to from Claude Code",
+  "url": "https://news.ycombinator.com/item?id=51002896",
+  "date": "2026-12-22T07:21:28.000Z",
+  "summary": "For the past year I’ve been paying Anthropic for a max subscription, and was very happy with the results. With the recent guardrails changes, I no longer trust the model to write secure code. Where did you move your agentic coding to? Do you pay subscription or per token? What harness do you use? Thanks! Comments URL: https://news.ycombinator.com/item?id=51002896 Points: 443 # Comments: 223",
+  "tags": [
+   "dev",
+   "ia"
+  ],
+  "image": "",
+  "fetched": "2026-12-22T11:52:31.644Z"
+ },
+ {
+  "id": "ed0fbfbb1600",
+  "source": "lobsters",
+  "title": "How to search documents we can’t read",
+  "url": "https://confer.to/blog/2026/08/private-ai-document-search/",
+  "date": "2026-12-22T06:41:05.000Z",
+  "summary": "Comments",
+  "tags": [
+   "dev"
+  ],
+  "image": "https://confer.to/blog/assets/images/posts/generated/encrypted-documents-1200-28905bdae.png",
+  "fetched": "2026-12-22T11:52:31.644Z"
+ },
+ {
+  "id": "690298a7a5e8",
+  "source": "yt-mlst",
+  "title": "Can two learners chase each other forever? — Jeffrey Seely",
+  "url": "https://www.youtube.com/shorts/1THNTrZ7KyA",
+  "date": "2026-12-22T06:20:02.000Z",
+  "summary": "",
+  "tags": [
+   "ia",
+   "video"
+  ],
+  "image": "https://i2.ytimg.com/vi/1THNTrZ7KyA/hqdefault.jpg",
+  "fetched": "2026-12-22T11:52:31.644Z"
+ },
+ {
+  "id": "c20d3e997716",
+  "source": "hn",
+  "title": "Claude won't finish an XSS audit on my own website without “Defense Access”",
+  "url": "https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27",
+  "date": "2026-12-22T06:05:14.000Z",
+  "summary": "Article URL: https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27 Comments URL: https://news.ycombinator.com/item?id=51002442 Points: 750 # Comments: 194",
+  "tags": [
+   "dev",
+   "ia"
+  ],
+  "image": "https://cdn.comentr.com/0150CPNGZR000000000C0MENTR/media/content_image/v1/42b92f4df503695e83c2046ac09566a3631b23db4276c2da5c6fb2dbefc01442.0H5NSXXKV3874VHFJTTPR4B631/p1-s4012x736/w1080.webp",
+  "fetched": "2026-12-22T11:52:31.644Z"
+ },
+ {
+  "id": "47bd1f375972",
+  "source": "hackaday",
+  "title": "Used Motor Oil Is not an Ideal Fuel, But It Works",
+  "url": "https://hackaday.com/2026/12/21/used-motor-oil-is-not-an-ideal-fuel-but-it-works/",
+  "date": "2026-12-22T06:00:01.000Z",
+  "summary": "Diesel fuel is made of oil. Motor oil is oil. Can you run a diesel car on motor oil? That seems like one of those silly questions you get from a kid and then can’t explain why not. They’re not exactly the same, but it’s not as obviously wrong as trying to burn gasoline is. Well, as it turns out, with an old and perhaps disposable engine, you can– but not very well, as [James Cooperider]…",
+  "tags": [
+   "dev",
+   "infra"
+  ],
+  "image": "https://hackaday.com/wp-content/uploads/2026/12/motor-oil-burning-car.jpg",
+  "fetched": "2026-12-22T11:52:31.644Z"
+ },
+ {
+  "id": "27b1f68b201b",
+  "source": "claude-code",
+  "title": "v2.1.355",
+  "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.355",
+  "date": "2026-12-22T05:55:45.000Z",
+  "summary": "What's changed Bug fixes and reliability improvements",
+  "tags": [
+   "ia",
+   "release"
+  ],
+  "image": "https://avatars.githubusercontent.com/u/76263028?s=60&v=4",
+  "fetched": "2026-12-22T11:52:31.644Z"
+ },
+ {
+  "id": "0153cdd5bc0f",
+  "source": "lobsters",
+  "title": "The Joy of Missing Out",
+  "url": "https://luminousmen.com/post/the-joy-of-missing-out/",
+  "date": "2026-12-22T05:42:17.000Z",
+  "summary": "Comments",
+  "tags": [
+   "dev"
+  ],
+  "image": "https://iamluminousmen-media.s3.amazonaws.com/static/img/og/the-joy-of-missing-out.png?v=8a208b8a",
+  "fetched": "2026-12-22T11:52:31.644Z"
+ },
+ {
+  "id": "a78db28c1263",
+  "source": "lobsters",
+  "title": "rammux: Why We Wrote Our Own TCP Multiplexer",
+  "url": "https://metalbear.com/blog/rammux/",
+  "date": "2026-12-22T04:54:52.000Z",
+  "summary": "Comments",
+  "tags": [
+   "dev"
+  ],
+  "image": "https://metalbear.com/blog/rammux/thumbnail.png",
+  "fetched": "2026-12-22T11:52:31.644Z"
+ },
+ {
+  "id": "b2f3281bda36",
+  "source": "lobsters",
+  "title": "Curl 2026 unwrapped with graphs",
+  "url": "https://daniel.haxx.se/blog/2026/12/21/curl-2026-unwrapped-with-graphs/",
+  "date": "2026-12-22T04:35:02.000Z",
+  "summary": "Comments",
+  "tags": [
+   "dev"
+  ],
+  "image": "https://daniel.haxx.se/blog/wp-content/uploads/2026/12/curl-as-doom.jpg",
+  "fetched": "2026-12-22T11:52:31.644Z"
+ },
+ {
   "id": "856664da8ae1",
   "source": "devto-ai",
   "title": "KeyAPI.si: What Should Developers See in a Credential Ownership Catalog?",
@@ -234,12 +830,26 @@
   "fetched": "2026-12-22T03:59:53.322Z"
  },
  {
+  "id": "beabcd4d735e",
+  "source": "hn",
+  "title": "Anthropic and Opus 5.6 safeguards block researching your own family tree",
+  "url": "https://news.ycombinator.com/item?id=51000903",
+  "date": "2026-12-22T02:25:42.000Z",
+  "summary": "Ran this gist verbatim for my family tree: https://gist.github.com/steveruizok/9741dbc3726334adbc037f7316aa1914 \"Opus 5.6's safeguards stopped the response above\" Comments URL: https://news.ycombinator.com/item?id=51000903 Points: 527 # Comments: 81",
+  "tags": [
+   "dev",
+   "ia"
+  ],
+  "image": "",
+  "fetched": "2026-12-22T11:52:31.644Z"
+ },
+ {
   "id": "139e0500aea2",
   "source": "hn",
   "title": "DeepSeek prices may be causing Anthropic to influence government regulations",
   "url": "https://mutable.cc/blog/deepseek-is-crushing-anthropic/",
   "date": "2026-12-22T02:18:16.000Z",
-  "summary": "Article URL: https://mutable.cc/blog/deepseek-is-crushing-anthropic/ Comments URL: https://news.ycombinator.com/item?id=51000839 Points: 133 # Comments: 63",
+  "summary": "Article URL: https://mutable.cc/blog/deepseek-is-crushing-anthropic/ Comments URL: https://news.ycombinator.com/item?id=51000839 Points: 761 # Comments: 338",
   "tags": [
    "dev",
    "ia"
@@ -253,7 +863,7 @@
   "title": "Kimi K3.2 Flash",
   "url": "https://www.kimi.ai/blog/kimi-k3-2-flash",
   "date": "2026-12-22T02:10:43.000Z",
-  "summary": "Article URL: https://www.kimi.ai/blog/kimi-k3-2-flash Comments URL: https://news.ycombinator.com/item?id=51000756 Points: 211 # Comments: 64",
+  "summary": "Article URL: https://www.kimi.ai/blog/kimi-k3-2-flash Comments URL: https://news.ycombinator.com/item?id=51000756 Points: 660 # Comments: 129",
   "tags": [
    "dev",
    "ia"
@@ -430,6 +1040,20 @@
   "fetched": "2026-12-22T02:10:58.758Z"
  },
  {
+  "id": "433a2deb9b90",
+  "source": "hn",
+  "title": "Show HN: 600-1200x realtime TTS, 0.7 MB. Distilled KokoroTTS",
+  "url": "https://mesmer.tools/free-tools/tts-generator",
+  "date": "2026-12-22T00:48:53.000Z",
+  "summary": "Article URL: https://mesmer.tools/free-tools/tts-generator Comments URL: https://news.ycombinator.com/item?id=51000025 Points: 178 # Comments: 38",
+  "tags": [
+   "dev",
+   "ia"
+  ],
+  "image": "",
+  "fetched": "2026-12-22T11:52:31.644Z"
+ },
+ {
   "id": "a5c2323b88d1",
   "source": "lobsters",
   "title": "Apple has a private CSS property to add Liquid Glass effects to web content",
@@ -476,7 +1100,7 @@
   "title": "Opus 5.6 blocks any research in number theory and algebraic geometry",
   "url": "https://twitter.com/littmath/status/2135122318204526837",
   "date": "2026-12-21T23:59:00.000Z",
-  "summary": "Article URL: https://twitter.com/littmath/status/2135122318204526837 Comments URL: https://news.ycombinator.com/item?id=50999499 Points: 221 # Comments: 59",
+  "summary": "Article URL: https://twitter.com/littmath/status/2135122318204526837 Comments URL: https://news.ycombinator.com/item?id=50999499 Points: 609 # Comments: 112",
   "tags": [
    "dev",
    "ia"
@@ -504,7 +1128,7 @@
   "title": "Apple Container (2025)",
   "url": "https://github.com/apple/container",
   "date": "2026-12-21T23:42:42.000Z",
-  "summary": "Article URL: https://github.com/apple/container Comments URL: https://news.ycombinator.com/item?id=50999318 Points: 147 # Comments: 24",
+  "summary": "Article URL: https://github.com/apple/container Comments URL: https://news.ycombinator.com/item?id=50999318 Points: 226 # Comments: 51",
   "tags": [
    "dev",
    "ia"
@@ -515,10 +1139,10 @@
  {
   "id": "93b81fb35a5e",
   "source": "hn",
-  "title": "Opus 5.6 can't write a tokenizer",
+  "title": "\"I can't give you that tokenizer\"",
   "url": "https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1",
   "date": "2026-12-21T23:34:20.000Z",
-  "summary": "Article URL: https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1 Comments URL: https://news.ycombinator.com/item?id=50999227 Points: 1117 # Comments: 347",
+  "summary": "Article URL: https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1 Comments URL: https://news.ycombinator.com/item?id=50999227 Points: 2231 # Comments: 642",
   "tags": [
    "dev",
    "ia"
@@ -1129,7 +1753,7 @@
   "title": "Upload your agent logs to accelerate open-source LLM research",
   "url": "https://commontraces.org/",
   "date": "2026-12-21T19:52:37.000Z",
-  "summary": "Article URL: https://commontraces.org/ Comments URL: https://news.ycombinator.com/item?id=50996047 Points: 530 # Comments: 68",
+  "summary": "See also https://www.jonat.li/writing/share-your-traces Comments URL: https://news.ycombinator.com/item?id=50996047 Points: 785 # Comments: 252",
   "tags": [
    "dev",
    "ia"
@@ -1374,7 +1998,7 @@
   "title": "Google Antigravity on Android and iOS",
   "url": "https://antigravity.google/blog/antigravity-mobile/",
   "date": "2026-12-21T17:48:14.000Z",
-  "summary": "Article URL: https://antigravity.google/blog/antigravity-mobile/ Comments URL: https://news.ycombinator.com/item?id=50994007 Points: 403 # Comments: 143",
+  "summary": "Article URL: https://antigravity.google/blog/antigravity-mobile/ Comments URL: https://news.ycombinator.com/item?id=50994007 Points: 495 # Comments: 163",
   "tags": [
    "dev",
    "ia"
@@ -1440,7 +2064,7 @@
   "title": "Pi Roam",
   "url": "https://pi.dev/roam",
   "date": "2026-12-21T17:05:56.000Z",
-  "summary": "Article URL: https://pi.dev/roam Comments URL: https://news.ycombinator.com/item?id=50993391 Points: 734 # Comments: 211",
+  "summary": "Article URL: https://pi.dev/roam Comments URL: https://news.ycombinator.com/item?id=50993391 Points: 849 # Comments: 234",
   "tags": [
    "dev",
    "ia"
@@ -2536,6 +3160,20 @@
   "fetched": "2026-12-21T15:53:11.421Z"
  },
  {
+  "id": "c195794ec2eb",
+  "source": "hn",
+  "title": "Show HN: Free EU stock prices API thanks to EU reg. MiFID II",
+  "url": "https://sparcero.com/apis/eu-uk-exchanges/",
+  "date": "2026-12-21T08:55:01.000Z",
+  "summary": "This is a project I started building in mid 2025 and I believe could be of interest for people building stock related apps or do backtesting on EU and UK stock market data. Under MiFIR and the older MiFID II rules stock exchanges in the EU and the UK are required to publish free of charge post-trade stock data. One example here: dmd.lseg.com/dmd/TurquoiseUKPost-TradeDocuments The catch is that…",
+  "tags": [
+   "dev",
+   "ia"
+  ],
+  "image": "",
+  "fetched": "2026-12-22T11:52:31.644Z"
+ },
+ {
   "id": "7c4af007e9f6",
   "source": "techcabal",
   "title": "The money, exits and rules that will test African tech in 2027",
@@ -3353,7 +3991,7 @@
   "title": "Piloting a speed limit on AI self-improvement",
   "url": "https://www.anthropic.com/news/piloting-a-speed-limit",
   "date": "2026-12-21T00:00:00.000Z",
-  "summary": "Comments",
+  "summary": "What we learned from holding a new frontier model back from capabilities research for 14 days.",
   "tags": [
    "ia"
   ],
@@ -6903,6 +7541,20 @@
   ],
   "image": "https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto%2Cformat=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Frczxsa0jtjc08htee1md.png",
   "fetched": "2026-12-19T02:11:01.240Z"
+ },
+ {
+  "id": "4f978f281ed6",
+  "source": "hn",
+  "title": "Vending-Bench 3",
+  "url": "https://andonlabs.com/evals/vending-bench-3",
+  "date": "2026-12-19T02:07:57.000Z",
+  "summary": "Hi HN! I'm Lukas from Andon Labs. We just posted Vending-Bench 3 where teams of AI agents run a vending enterprise, buying and selling machines and writing their own business software. Vending-Bench was created to measure long-term coherence during a time when most AIs were terrible at this. The pace at which models have improved on this dimension in the last few months is staggering. The best…",
+  "tags": [
+   "dev",
+   "ia"
+  ],
+  "image": "https://andonlabs.com/og_vend_3.webp",
+  "fetched": "2026-12-22T11:52:31.644Z"
  },
  {
   "id": "1e81f7a864f1",
