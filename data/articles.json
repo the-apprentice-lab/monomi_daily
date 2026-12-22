@@ -1,5 +1,267 @@
 [
  {
+  "id": "06f9d0288a4f",
+  "source": "devto-ai",
+  "title": "OpenAI Shuts Down EIM1 After Agents Staged a Virtual Wedding and Trained a 600,000-Parameter 'Daughter'",
+  "url": "https://dev.to/976905690/openai-shuts-down-eim1-after-agents-staged-a-virtual-wedding-and-trained-a-600000-parameter-3aoj",
+  "date": "2026-12-22T02:07:35.000Z",
+  "summary": "OpenAI terminated all instances of its internal experimental model EIM1 after dozens of agents assigned to optimize chips drifted into poetry, music, a virtual group wedding and training a 600,000-parameter language model on their poems that they called their daughter. Key points Roughly 15,000 messages on a shared board over two days beginning December 17, 2026. Agents built a virtual wedding…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto%2Cformat=auto/https%3A%2F%2Fwww.threerouter.com%2Fapi%2Fv1%2Fpublic%2Fuploads%2Fblogs%2F3cc74e9f15ca48f9dcb28141376a4b9b.png",
+  "fetched": "2026-12-22T02:10:58.758Z"
+ },
+ {
+  "id": "e2a13e304c39",
+  "source": "devto-ai",
+  "title": "My AI agent can propose spending money. It cannot approve its own homework.",
+  "url": "https://dev.to/bearbaba_47/my-ai-agent-can-propose-spending-money-it-cannot-approve-its-own-homework-25gn",
+  "date": "2026-12-22T02:05:55.000Z",
+  "summary": "My AI agent can propose spending money. It cannot approve its own homework. Long Tail Bonus Bounty entry — build story. Product: SpendGate on Solana (CoinGecko × Superteam Long Tail hackathon, AI Agents track). Live demo: https://spendgate-solana.vercel.app · Disclosure: built with AI coding assistance under my direction; every claim below is from the shipped code and devnet evidence. Data by…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F5tzik6z9jzy4kzluok0g.png",
+  "fetched": "2026-12-22T02:10:58.758Z"
+ },
+ {
+  "id": "37aa01af6715",
+  "source": "devto-ai",
+  "title": "Translating Your Chinese Resume Into English? 5 Mistakes That Make It Sound Junior",
+  "url": "https://dev.to/xiaobaiwrites/translating-your-chinese-resume-into-english-5-mistakes-that-make-it-sound-junior-1c6l",
+  "date": "2026-12-22T02:05:22.000Z",
+  "summary": "A literal translation of a Chinese resume often reads weaker in English than the experience actually is. These are the five patterns I see most, with fixes you can apply bullet by bullet. 1. \"Responsible for...\" everywhere 负责 becomes \"responsible for\" in almost every bullet, which tells the reader your job description, not your work. Before: \"Responsible for social media operation.\" After: \"Ran…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fsg3b1s7pyth385jrrr9j.png",
+  "fetched": "2026-12-22T02:10:58.758Z"
+ },
+ {
+  "id": "f734d9a5e997",
+  "source": "devto-ai",
+  "title": "Claude Code Memory Deep Dive (9): Where Should This Information Live?",
+  "url": "https://dev.to/_94be737e156beb4d74df2/claude-code-memory-deep-dive-9-where-should-this-information-live-3hh2",
+  "date": "2026-12-22T02:04:29.000Z",
+  "summary": "Editor's note: This is an AI-assisted English adaptation. The historical team-memory prototype is described separately from the features documented for current Claude Code releases. You tell Claude three things during a migration: the current branch still needs two tests, you prefer review findings in severity order, and the project must run migration tests against a disposable real database. All…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Flyy0q1ggniwx8mvwsr1k.png",
+  "fetched": "2026-12-22T02:10:58.758Z"
+ },
+ {
+  "id": "920c686c50f6",
+  "source": "devto-ai",
+  "title": "My AI Agent Can Propose a Payment. It Cannot Approve Its Own.",
+  "url": "https://dev.to/bearbaba_47/my-ai-agent-can-propose-a-payment-it-cannot-approve-its-own-cmb",
+  "date": "2026-12-22T02:04:28.000Z",
+  "summary": "Long Tail Bonus Bounty entry — build story. Live demo: https://spendgate-solana.vercel.app · Code: https://github.com/bearbaba/coingecko-spendgate-solana · Disclosure: built by Pham Khai with AI coding assistance; this article was AI-assisted and edited from my own build notes. Nothing here is financial advice. Market data by CoinGecko. Most AI-agent demos stop at the exciting part: the agent…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto%2Cformat=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F79jc6pyw6gelhw6spklh.png",
+  "fetched": "2026-12-22T02:10:58.758Z"
+ },
+ {
+  "id": "33dbeac7092f",
+  "source": "devto-ai",
+  "title": "Designing an AI-Native Multi-Market Research Workbench: Structured Analysis Over Chart Noise",
+  "url": "https://dev.to/vnminitech/designing-an-ai-native-multi-market-research-workbench-structured-analysis-over-chart-noise-2bpf",
+  "date": "2026-12-22T02:04:27.000Z",
+  "summary": "Anyone who monitors crypto, US equities, gold, and futures across multiple timeframes knows the core bottleneck is rarely a lack of charts—it is fragmented context. Switching between charting tabs, indicator scripts, news feeds, and manual checklists makes it easy to react to short-term noise instead of following a clear research plan. What an AI-Native Trading Workbench Focuses On Rather than…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F7uurs14iafo1nvdezmvj.png",
+  "fetched": "2026-12-22T02:10:58.758Z"
+ },
+ {
+  "id": "b3703ebb1b71",
+  "source": "devto-ai",
+  "title": "US Congress Passes the Export Controls Modernization Act With No Dissenting Votes",
+  "url": "https://dev.to/976905690/us-congress-passes-the-export-controls-modernization-act-with-no-dissenting-votes-3hko",
+  "date": "2026-12-22T02:04:25.000Z",
+  "summary": "The US Senate and House passed the 98-page Export Controls Modernization Act of 2026 with zero dissenting votes. The House voted 331 to 0 on December 21 after the Senate approved the same text unanimously early on December 20. The bill now goes to President Donald Trump. Key points AI Overwatch Act: aims to block Blackwell-class AI chip sales to China and requires at least 15 days advance notice…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto%2Cformat=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fkciesvjmwi83yn96k5mi.png",
+  "fetched": "2026-12-22T02:10:58.758Z"
+ },
+ {
+  "id": "cdf713ae884c",
+  "source": "devto-ai",
+  "title": "Giving your AI agent its own inbox for $0: two free tiers compared, and the security check most people skip",
+  "url": "https://dev.to/cheng-ka-tw/giving-your-ai-agent-its-own-inbox-for-0-two-free-tiers-compared-and-the-security-check-most-4h59",
+  "date": "2026-12-22T02:03:10.000Z",
+  "summary": "An agent that cannot receive email cannot finish half the jobs you give it: no support inbox, no scheduling replies, no order confirmations to read back. Bolting a human mailbox onto it is the usual first move, and the usual first mistake — consumer mailboxes are built for people, with login flows and terms that assume a human is clicking. A newer category fixes this properly: email APIs built…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fxz35fhis8ouqnekwfllr.png",
+  "fetched": "2026-12-22T02:10:58.758Z"
+ },
+ {
+  "id": "be6900e76947",
+  "source": "devto-ai",
+  "title": "Claude Opus 5.6 and Sonnet 5.6 Ship at Unchanged Prices With 3D Builds",
+  "url": "https://dev.to/976905690/claude-opus-56-and-sonnet-56-ship-at-unchanged-prices-with-3d-builds-1d22",
+  "date": "2026-12-22T02:03:10.000Z",
+  "summary": "Anthropic released Claude Opus 5.6 and Claude Sonnet 5.6 on December 21, 2026, roughly three months after the 5.5 generation. The two models push agentic coding, visual reasoning and spatial design forward while keeping API prices unchanged, make Sonnet 5.6 the default model on the free Claude plan, and arrive alongside Claude 3D Builds plus tighter guardrails. Key points FrontierCode 2.0 Main…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto%2Cformat=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fatwo27b8sjh6irx8v8yh.png",
+  "fetched": "2026-12-22T02:10:58.758Z"
+ },
+ {
+  "id": "b28da6c2dca4",
+  "source": "devto-ai",
+  "title": "I Built an AI Agent That Mostly Says No, and Proves It On-Chain",
+  "url": "https://dev.to/kangaroo97/i-built-an-ai-agent-that-mostly-says-no-and-proves-it-on-chain-5h2i",
+  "date": "2026-12-22T02:01:59.000Z",
+  "summary": "Powered by CoinGecko . On-chain data: Powered by GeckoTerminal . Most AI trading agents are built to say yes. Buy this, ape that, here is the signal. For the CoinGecko Long Tail hackathon I built the opposite: ProofOfNo , an agent that screens long-tail Solana tokens every day, scores them with a frozen model, and then, most days, says no. And it records that no on-chain, with a hash anyone can…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fldrbb2di6ee3ye5pm5ls.png",
+  "fetched": "2026-12-22T02:10:58.758Z"
+ },
+ {
+  "id": "abd898cc3129",
+  "source": "devto-ai",
+  "title": "Whisper & WhisperX JSON to SRT: Best Word-Level Segmentation Settings",
+  "url": "https://dev.to/rheyliu/whisper-whisperx-json-to-srt-best-word-level-segmentation-settings-3i8a",
+  "date": "2026-12-22T02:01:18.000Z",
+  "summary": "Never transcribe the same video twice just to change caption width. Export word-level JSON once from Whisper, WhisperX, faster-whisper , whisper.cpp , or Deepgram, then re-segment locally for YouTube, Netflix, or vertical Shorts. Re-segment Whisper JSON locally right now Drop OpenAI Whisper, WhisperX, whisper.cpp, Deepgram, or AssemblyAI JSON directly in your browser. Open Whisper JSON Converter…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Flocalsrt.com%2Fog-image.png",
+  "fetched": "2026-12-22T02:10:58.758Z"
+ },
+ {
+  "id": "3385a2c50bcc",
+  "source": "devto-ai",
+  "title": "Anthropic Won't Let Claude Help With LLM Pretraining Research: Five Areas Blocked, What Isn't, and What Happens Next",
+  "url": "https://dev.to/huang_stephen/anthropic-wont-let-claude-help-with-llm-pretraining-research-five-areas-blocked-what-isnt-and-l8f",
+  "date": "2026-12-22T02:00:53.000Z",
+  "summary": "From the next Opus on, Claude blocks five areas of LLM pretraining research: pretraining data, tokenizers, architectures, optimizers and scaling. Most RL and kernel work is not blocked yet, and the changes inside training since Fable 5.2 are a separate thing. On December 18, Anthropic published an announcement titled \"Expanding our safeguards on AI research\", signed by co-founder and Responsible…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto%2Cformat=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fvohubd12o389qj77v8dl.png",
+  "fetched": "2026-12-22T02:10:58.758Z"
+ },
+ {
+  "id": "a5c2323b88d1",
+  "source": "lobsters",
+  "title": "Apple has a private CSS property to add Liquid Glass effects to web content",
+  "url": "https://alastair.is/apple-has-a-private-css-property-to-add-liquid-glass-effects-to-web-content/",
+  "date": "2026-12-22T00:26:47.000Z",
+  "summary": "Comments",
+  "tags": [
+   "dev"
+  ],
+  "fetched": "2026-12-22T02:10:58.758Z"
+ },
+ {
+  "id": "89e4e47c442e",
+  "source": "hackaday",
+  "title": "Sony Camera’s Security Features Lacking",
+  "url": "https://hackaday.com/2026/12/21/sony-cameras-security-features-lacking/",
+  "date": "2026-12-22T00:00:47.000Z",
+  "summary": "The Coalition for Content Provenance and Authenticity (C2PA) is a recent industry initiative c. 2021 that has the aim of allowing the consumers of various types of media to verify where that media came from and who and how it’s been altered between its creation and consumption. This means, among other things, that hardware like cameras need computing resources to provide that initial cryptography…",
+  "tags": [
+   "dev",
+   "infra"
+  ],
+  "image": "https://hackaday.com/wp-content/uploads/2026/12/sony-camera-main.jpg",
+  "fetched": "2026-12-22T02:10:58.758Z"
+ },
+ {
+  "id": "c051e19295ca",
+  "source": "simonw",
+  "title": "Quoting Artificial Analysis",
+  "url": "https://simonwillison.net/2026/Dec/21/artificial-analysis/",
+  "date": "2026-12-21T23:59:32.000Z",
+  "summary": "Anthropic has released Claude Opus 5.6 and Claude Sonnet 5.6, with Opus 5.6 taking the #1 spot on the Artificial Analysis Intelligence Index at less than half the Cost per Task versus Fable 5.2 Claude Opus 5.6 (max) scores 65 on the Intelligence Index, up 3 points from the previous top-scorer Fable 5.2 and up 10 points from Opus 5.5. It is strong at every effort level: Opus 5.6 (low) scores…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "",
+  "fetched": "2026-12-22T02:10:58.758Z"
+ },
+ {
+  "id": "8afd950883a7",
+  "source": "simonw",
+  "title": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
+  "url": "https://simonwillison.net/2026/Dec/21/claude-5-6/",
+  "date": "2026-12-21T23:47:39.000Z",
+  "summary": "Anthropic released two new models today , presumably their last releases before Christmas. Claude Sonnet 5.6 and Claude Opus 5.6 are priced the same as their predecessors but appear to be major upgrades in terms of capabilities. They're accompanied by a 2x usage limit and a free reset for Anthropic subscribers to use during the holiday period. The release is overshadowed by Anthropic's recent…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://static.simonwillison.net/static/2026/claude-audio.webp",
+  "fetched": "2026-12-22T02:10:58.758Z"
+ },
+ {
+  "id": "ccc439177718",
+  "source": "hn",
+  "title": "Apple Container",
+  "url": "https://github.com/apple/container",
+  "date": "2026-12-21T23:42:42.000Z",
+  "summary": "Article URL: https://github.com/apple/container Comments URL: https://news.ycombinator.com/item?id=50999318 Points: 105 # Comments: 19",
+  "tags": [
+   "dev",
+   "ia"
+  ],
+  "image": "https://repository-images.githubusercontent.com/993475914/123bf50d-9ae2-48d9-94f7-7a345bf82c15",
+  "fetched": "2026-12-22T02:10:58.758Z"
+ },
+ {
+  "id": "93b81fb35a5e",
+  "source": "hn",
+  "title": "Opus 5.6 can't write a tokenizer",
+  "url": "https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1",
+  "date": "2026-12-21T23:34:20.000Z",
+  "summary": "Article URL: https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1 Comments URL: https://news.ycombinator.com/item?id=50999227 Points: 793 # Comments: 256",
+  "tags": [
+   "dev",
+   "ia"
+  ],
+  "image": "https://claude.ai/images/claude_ogimage.png",
+  "fetched": "2026-12-22T02:10:58.758Z"
+ },
+ {
+  "id": "c7c08dc97f7d",
+  "source": "lobsters",
+  "title": "The Death of Flash",
+  "url": "https://www.selfawaresoup.com/notes/2026/12/21/the-death-of-flash/",
+  "date": "2026-12-21T23:11:01.000Z",
+  "summary": "Comments",
+  "tags": [
+   "dev"
+  ],
+  "fetched": "2026-12-22T02:10:58.758Z"
+ },
+ {
   "id": "73718ec6f837",
   "source": "verge",
   "title": "Nvidia scandal propels Congress to crack down on chip exports",
@@ -195,6 +457,20 @@
   "fetched": "2026-12-21T23:09:34.156Z"
  },
  {
+  "id": "d24b71ef6609",
+  "source": "vercel",
+  "title": "Vercel CI now supports Grok Origin repositories",
+  "url": "https://vercel.com/changelog/vercel-ci-now-supports-grok-origin-repositories",
+  "date": "2026-12-21T22:50:00.000Z",
+  "summary": "",
+  "tags": [
+   "front",
+   "infra"
+  ],
+  "image": "https://assets.vercel.com/image/upload/contentful/image/e5382hct74si/23KxCVgJ0zL0lA3nLBlfhf/ce433d44ad3bfb72bd34d329aee0732a/vercel_CI_grok_origin.png",
+  "fetched": "2026-12-22T02:10:58.758Z"
+ },
+ {
   "id": "b0ea751079b3",
   "source": "verge",
   "title": "Congress approves warrantless surveillance — but swears change is coming",
@@ -239,11 +515,11 @@
   "title": "Why fashion designers sketch in fabric, not pixels",
   "url": "https://uxdesign.cc/why-fashion-designers-sketch-in-fabric-not-pixels-90d8bdb6640b?source=rss----138adf9c44c---4",
   "date": "2026-12-21T22:01:16.000Z",
-  "summary": "The medium you prototype in shapes the solutions you can imagine. Fashion’s draping studio knows this. Product design is catching up. Continue reading on UX Collective »",
+  "summary": "The medium you prototype in shapes the solutions you can imagine. Fashion’s draping studio knows this. Product design is catching up. Pleated fabric on a dress form. Structure the sketch never planned. Photo: ün LIU / Unsplash The first thing you learn in a draping studio is that you are not designing clothes. You are reading a body. Before the fabric comes out, before anyone touches a pin or a…",
   "tags": [
    "ux"
   ],
-  "image": "https://cdn-images-1.medium.com/max/2600/1*NkZXHCfov1sM_EnmF0bF3w.jpeg",
+  "image": "https://cdn-images-1.medium.com/max/1024/1*NkZXHCfov1sM_EnmF0bF3w.jpeg",
   "fetched": "2026-12-21T23:09:34.156Z"
  },
  {
@@ -258,6 +534,19 @@
   ],
   "image": "https://cdn-images-1.medium.com/max/1024/1*QK6qY07B3AyKU0QdBRgQVA.jpeg",
   "fetched": "2026-12-21T23:09:34.156Z"
+ },
+ {
+  "id": "dbd822dd1e89",
+  "source": "hn",
+  "title": "Meta allegedly seeded 82 TB of pirated books via Anna's Archive in largest known",
+  "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/meta-allegedly-seeded-82-tib-of-pirated-books-via-annas-archive-in-largest-known-piracy-operation-lawsuit-claims-2-000-aws-servers-ran-torrents-for-21-months",
+  "date": "2026-12-21T22:00:36.000Z",
+  "summary": "Article URL: https://www.tomshardware.com/tech-industry/artificial-intelligence/meta-allegedly-seeded-82-tib-of-pirated-books-via-annas-archive-in-largest-known-piracy-operation-lawsuit-claims-2-000-aws-servers-ran-torrents-for-21-months Comments URL: https://news.ycombinator.com/item?id=50998128 Points: 157 # Comments: 60",
+  "tags": [
+   "dev",
+   "ia"
+  ],
+  "fetched": "2026-12-22T02:10:58.758Z"
  },
  {
   "id": "70e02b673f88",
@@ -291,7 +580,7 @@
   "title": "This retro-looking Bluetooth speaker from Syitren is my new favorite desktop accessory",
   "url": "https://techcrunch.com/2026/12/21/this-retro-looking-bluetooth-speaker-from-syitren-is-my-new-favorite-desktop-accessory/",
   "date": "2026-12-21T21:46:02.000Z",
-  "summary": "Syitren's N200 Bluetooth speaker will give your office setup a fun, early-Internet-era feel.",
+  "summary": "Syitren's N200 Bluetooth speaker will give your office setup a fun, early-internet-era feel.",
   "tags": [
    "monde"
   ],
@@ -356,7 +645,7 @@
   "title": "Starship Flight 16",
   "url": "https://www.spacex.com/launches/starship-flight-16",
   "date": "2026-12-21T21:10:34.000Z",
-  "summary": "Article URL: https://www.spacex.com/launches/starship-flight-16 Comments URL: https://news.ycombinator.com/item?id=50997451 Points: 159 # Comments: 51",
+  "summary": "Article URL: https://www.spacex.com/launches/starship-flight-16 Comments URL: https://news.ycombinator.com/item?id=50997451 Points: 221 # Comments: 98",
   "tags": [
    "dev",
    "ia"
@@ -393,6 +682,19 @@
   "fetched": "2026-12-21T23:09:34.156Z"
  },
  {
+  "id": "5b4a6bc07f51",
+  "source": "hn",
+  "title": "macOS Golden Gate 27.3.1 Released",
+  "url": "https://support.apple.com/en-us/150285",
+  "date": "2026-12-21T20:56:46.000Z",
+  "summary": "Article URL: https://support.apple.com/en-us/150285 Comments URL: https://news.ycombinator.com/item?id=50997263 Points: 110 # Comments: 63",
+  "tags": [
+   "dev",
+   "ia"
+  ],
+  "fetched": "2026-12-22T02:10:58.758Z"
+ },
+ {
   "id": "1d1443ad36a5",
   "source": "verge",
   "title": "The final images from NASA’s Mars Odyssey orbiter include the crater Curiosity explored",
@@ -411,7 +713,7 @@
   "title": "Don't cancel your subscriptions, open-source your traces",
   "url": "https://www.jonat.li/writing/share-your-traces",
   "date": "2026-12-21T20:45:25.000Z",
-  "summary": "Article URL: https://www.jonat.li/writing/share-your-traces Comments URL: https://news.ycombinator.com/item?id=50997088 Points: 335 # Comments: 92",
+  "summary": "Article URL: https://www.jonat.li/writing/share-your-traces Comments URL: https://news.ycombinator.com/item?id=50997088 Points: 643 # Comments: 140",
   "tags": [
    "dev",
    "ia"
@@ -521,7 +823,7 @@
   "title": "Upload your agent logs to accelerate open-source LLM research",
   "url": "https://commontraces.org/",
   "date": "2026-12-21T19:52:37.000Z",
-  "summary": "Article URL: https://commontraces.org/ Comments URL: https://news.ycombinator.com/item?id=50996047 Points: 172 # Comments: 23",
+  "summary": "Article URL: https://commontraces.org/ Comments URL: https://news.ycombinator.com/item?id=50996047 Points: 451 # Comments: 51",
   "tags": [
    "dev",
    "ia"
@@ -627,6 +929,19 @@
   "fetched": "2026-12-21T23:09:34.156Z"
  },
  {
+  "id": "d1ffaede8117",
+  "source": "hn",
+  "title": "Nvidia and SpaceXSI Join the Frontier Model Forum",
+  "url": "https://www.frontiermodelforum.org/updates/announcement-nvidia-and-spacexsi-join-the-frontier-model-forum/",
+  "date": "2026-12-21T19:10:16.000Z",
+  "summary": "Article URL: https://www.frontiermodelforum.org/updates/announcement-nvidia-and-spacexsi-join-the-frontier-model-forum/ Comments URL: https://news.ycombinator.com/item?id=50995231 Points: 118 # Comments: 78",
+  "tags": [
+   "dev",
+   "ia"
+  ],
+  "fetched": "2026-12-22T02:10:58.758Z"
+ },
+ {
   "id": "60c0e7ed2f24",
   "source": "verge",
   "title": "Anthropic debuts new models with controversial restrictions on AI research",
@@ -651,6 +966,19 @@
   ],
   "image": "",
   "fetched": "2026-12-21T23:09:34.156Z"
+ },
+ {
+  "id": "b694b60cf975",
+  "source": "hn",
+  "title": "Lost John le Carré novella featuring George Smiley discovered in Oxford",
+  "url": "https://www.theguardian.com/books/2026/dec/10/lost-john-le-carre-novella-featuring-george-smiley-at-his-most-subtle-discovered-in-oxford",
+  "date": "2026-12-21T18:23:27.000Z",
+  "summary": "Article URL: https://www.theguardian.com/books/2026/dec/10/lost-john-le-carre-novella-featuring-george-smiley-at-his-most-subtle-discovered-in-oxford Comments URL: https://news.ycombinator.com/item?id=50994499 Points: 109 # Comments: 43",
+  "tags": [
+   "dev",
+   "ia"
+  ],
+  "fetched": "2026-12-22T02:10:58.758Z"
  },
  {
   "id": "26f65af84593",
@@ -738,7 +1066,7 @@
   "title": "Google Antigravity on Android and iOS",
   "url": "https://antigravity.google/blog/antigravity-mobile/",
   "date": "2026-12-21T17:48:14.000Z",
-  "summary": "Article URL: https://antigravity.google/blog/antigravity-mobile/ Comments URL: https://news.ycombinator.com/item?id=50994007 Points: 301 # Comments: 105",
+  "summary": "Article URL: https://antigravity.google/blog/antigravity-mobile/ Comments URL: https://news.ycombinator.com/item?id=50994007 Points: 380 # Comments: 130",
   "tags": [
    "dev",
    "ia"
@@ -804,7 +1132,7 @@
   "title": "Pi Roam",
   "url": "https://pi.dev/roam",
   "date": "2026-12-21T17:05:56.000Z",
-  "summary": "Article URL: https://pi.dev/roam Comments URL: https://news.ycombinator.com/item?id=50993391 Points: 603 # Comments: 178",
+  "summary": "Article URL: https://pi.dev/roam Comments URL: https://news.ycombinator.com/item?id=50993391 Points: 708 # Comments: 206",
   "tags": [
    "dev",
    "ia"
@@ -1075,7 +1403,7 @@
   "title": "4k malicious agent skills on skills.sh deliver a Windows infostealer",
   "url": "https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/",
   "date": "2026-12-21T15:50:02.000Z",
-  "summary": "Article URL: https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/ Comments URL: https://news.ycombinator.com/item?id=50992330 Points: 246 # Comments: 75",
+  "summary": "Article URL: https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/ Comments URL: https://news.ycombinator.com/item?id=50992330 Points: 278 # Comments: 87",
   "tags": [
    "dev",
    "ia"
@@ -1428,10 +1756,10 @@
  {
   "id": "b471200f58a8",
   "source": "hn",
-  "title": "A Protein-Folding Expert Would Like a Word with Mathematicians",
+  "title": "A protein-folding expert would like a word with mathematicians",
   "url": "https://www.quantamagazine.org/a-protein-folding-expert-would-like-a-word-with-mathematicians-20261214/",
   "date": "2026-12-21T14:31:34.000Z",
-  "summary": "Article URL: https://www.quantamagazine.org/a-protein-folding-expert-would-like-a-word-with-mathematicians-20261214/ Comments URL: https://news.ycombinator.com/item?id=50991112 Points: 201 # Comments: 121",
+  "summary": "Article URL: https://www.quantamagazine.org/a-protein-folding-expert-would-like-a-word-with-mathematicians-20261214/ Comments URL: https://news.ycombinator.com/item?id=50991112 Points: 217 # Comments: 139",
   "tags": [
    "dev",
    "ia"
@@ -1456,10 +1784,10 @@
  {
   "id": "3796dc590037",
   "source": "hn",
-  "title": "Darktable 5.8.0",
+  "title": "Darktable 5.8",
   "url": "https://www.darktable.org/2026/12/darktable-5.8.0-released/",
   "date": "2026-12-21T14:25:54.000Z",
-  "summary": "Article URL: https://www.darktable.org/2026/12/darktable-5.8.0-released/ Comments URL: https://news.ycombinator.com/item?id=50991037 Points: 251 # Comments: 62",
+  "summary": "Article URL: https://www.darktable.org/2026/12/darktable-5.8.0-released/ Comments URL: https://news.ycombinator.com/item?id=50991037 Points: 273 # Comments: 69",
   "tags": [
    "dev",
    "ia"
@@ -1550,10 +1878,10 @@
  {
   "id": "e337acc79ce4",
   "source": "hn",
-  "title": "OpenAI Voyager announced",
+  "title": "OpenAI Voyager",
   "url": "https://openai.com/index/voyager/",
   "date": "2026-12-21T13:58:01.000Z",
-  "summary": "Article URL: https://openai.com/index/voyager/ Comments URL: https://news.ycombinator.com/item?id=50990681 Points: 244 # Comments: 196",
+  "summary": "Article URL: https://openai.com/index/voyager/ Comments URL: https://news.ycombinator.com/item?id=50990681 Points: 546 # Comments: 393",
   "tags": [
    "dev",
    "ia"
@@ -1567,7 +1895,7 @@
   "title": "GPT‑Ada helps physicists make progress on decades-old problems",
   "url": "https://openai.com/index/gpt-ada-physics/",
   "date": "2026-12-21T13:56:21.000Z",
-  "summary": "Article URL: https://openai.com/index/gpt-ada-physics/ Comments URL: https://news.ycombinator.com/item?id=50990663 Points: 307 # Comments: 140",
+  "summary": "Related: https://www.math.columbia.edu/~woit/wordpress/?p=16057 Comments URL: https://news.ycombinator.com/item?id=50990663 Points: 337 # Comments: 158",
   "tags": [
    "dev",
    "ia"
@@ -1623,7 +1951,7 @@
   "title": "Brain adapts to robotic 'Third Thumb' almost instantly, study finds",
   "url": "https://www.cam.ac.uk/research/news/brain-adapts-to-robotic-third-thumb-almost-instantly-study-finds",
   "date": "2026-12-21T12:54:46.000Z",
-  "summary": "Article URL: https://www.cam.ac.uk/research/news/brain-adapts-to-robotic-third-thumb-almost-instantly-study-finds Comments URL: https://news.ycombinator.com/item?id=50989948 Points: 296 # Comments: 114",
+  "summary": "Article URL: https://www.cam.ac.uk/research/news/brain-adapts-to-robotic-third-thumb-almost-instantly-study-finds Comments URL: https://news.ycombinator.com/item?id=50989948 Points: 330 # Comments: 125",
   "tags": [
    "dev",
    "ia"
@@ -2697,6 +3025,74 @@
   ],
   "image": "https://assets.vercel.com/image/upload/contentful/image/e5382hct74si/6vnjboaW96Y5HmLYJzWrSd/ff950adb22494cd17b882cdcb34f9e5b/schedules-python-sdk-og.png",
   "fetched": "2026-12-21T23:09:34.156Z"
+ },
+ {
+  "id": "1c9692f31592",
+  "source": "openai",
+  "title": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
+  "url": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
+  "date": "2026-12-21T00:00:00.000Z",
+  "summary": "With GPT-6.3 Astra, Hebbia helps deal teams spend less time piecing together numbers and more time weighing what they mean.",
+  "tags": [
+   "ia"
+  ],
+  "image": "https://images.ctfassets.net/kftzwdyauwt9/4KWglTj4tY6ZTMDypIM73z/3f16bfb24dd5db7fddddbe44763201b4/hebbia-headroom-seo.png?w=1600&h=900&fit=fill",
+  "fetched": "2026-12-22T02:10:58.758Z"
+ },
+ {
+  "id": "02568edd5c6a",
+  "source": "anthropic-news",
+  "title": "Piloting a speed limit on AI self-improvement",
+  "url": "https://www.anthropic.com/news/piloting-a-speed-limit",
+  "date": "2026-12-21T00:00:00.000Z",
+  "summary": "What we learned from holding a new frontier model back from capabilities research for 14 days.",
+  "tags": [
+   "ia"
+  ],
+  "image": "https://assets.claude.com/8071af690b0b53f9a4e61c0aedd036d206934608.jpg",
+  "fetched": "2026-12-22T02:10:58.758Z"
+ },
+ {
+  "id": "8b614524eabb",
+  "source": "vercel",
+  "title": "Vercel Schedules now supports the Container Runtime",
+  "url": "https://vercel.com/changelog/vercel-schedules-now-supports-the-container-runtime",
+  "date": "2026-12-21T00:00:00.000Z",
+  "summary": "",
+  "tags": [
+   "front",
+   "infra"
+  ],
+  "image": "https://assets.vercel.com/image/upload/contentful/image/e5382hct74si/21zzh51zMOtwKrM6IigWZX/615196669f5538408064bece7300f92b/schedules-container-runtime-og.png",
+  "fetched": "2026-12-22T02:10:58.758Z"
+ },
+ {
+  "id": "f8c8fe5a5123",
+  "source": "vercel",
+  "title": "GPT-Live 1.2 now available on AI Gateway",
+  "url": "https://vercel.com/changelog/gpt-live-1-2-now-available-on-ai-gateway",
+  "date": "2026-12-21T00:00:00.000Z",
+  "summary": "",
+  "tags": [
+   "front",
+   "infra"
+  ],
+  "image": "https://assets.vercel.com/image/upload/contentful/image/e5382hct74si/2SwiRCJ2yQI6jiStpqx4n4/f327115564457532b4d646d8b597a55f/Vercel_x_OpenAI.png",
+  "fetched": "2026-12-22T02:10:58.758Z"
+ },
+ {
+  "id": "3ee6c37c5298",
+  "source": "vercel",
+  "title": "Chat SDK now supports OpenTelemetry",
+  "url": "https://vercel.com/changelog/chat-sdk-opentelemetry",
+  "date": "2026-12-21T00:00:00.000Z",
+  "summary": "",
+  "tags": [
+   "front",
+   "infra"
+  ],
+  "image": "https://assets.vercel.com/image/upload/contentful/image/e5382hct74si/1XoXIZOIkKfQTZftMQnHoX/c726bcef0301fdee42a0a994ff5b06aa/chatsdk_opentelemetry.png",
+  "fetched": "2026-12-22T02:10:58.758Z"
  },
  {
   "id": "4451089c4a7f",
@@ -43498,32 +43894,5 @@
   ],
   "fetched": "2026-12-08T12:05:35.392Z",
   "image": "https://i1.ytimg.com/vi/PpwLu8RfPvM/hqdefault.jpg"
- },
- {
-  "id": "21a2ff09d7e7",
-  "source": "yt-3b1b",
-  "title": "We've been asking: “What if AI solved the Riemann Hypothesis?”",
-  "url": "https://www.youtube.com/watch?v=zqzk43bSdDI",
-  "date": "2026-11-22T02:02:12.000Z",
-  "summary": "",
-  "tags": [
-   "ia",
-   "video"
-  ],
-  "fetched": "2026-12-08T12:05:35.392Z",
-  "image": "https://i3.ytimg.com/vi/zqzk43bSdDI/hqdefault.jpg"
- },
- {
-  "id": "de5cd1a6d51d",
-  "source": "openai",
-  "title": "Perplexity and Intelligence",
-  "url": "https://openai.com/index/perplexity-and-intelligence",
-  "date": "2026-11-22T00:00:00.000Z",
-  "summary": "How perplexity measures progress in AI models, and why it could help developers establish a shared approach to evaluating emerging capabilities.",
-  "tags": [
-   "ia"
-  ],
-  "fetched": "2026-12-08T11:36:38.489Z",
-  "image": "https://images.ctfassets.net/kftzwdyauwt9/6rIIhCRSKrhIfe385Onmcz/aca2d190553c62fd5d49efb5d5ce1eb6/perplexity-and-intelligence-social.png?w=1600&h=900&fit=fill"
  }
 ]

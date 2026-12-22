@@ -1,0 +1,171 @@
+{
+  "date": "2026-12-22",
+  "intro": "Anthropic sort Claude Opus 5.6 et Sonnet 5.6 avec de nouvelles redirections de requêtes, pendant que GitHub et Cloudflare changent la façon de gérer identifiants et limites de débit.",
+  "themes": [
+    "Modèles",
+    "Outils",
+    "Infra",
+    "Sécurité des agents",
+    "French Tech"
+  ],
+  "sections": [
+    {
+      "title": "Claude Opus 5.6 et Sonnet 5.6 : mêmes prix, meilleurs scores, thinking toujours actif",
+      "theme": "Modèles",
+      "text": "Anthropic a annoncé le 21 décembre Claude Opus 5.6 et Claude Sonnet 5.6. Les prix restent ceux des versions précédentes : 4 et 20 dollars par million de tokens en entrée et en sortie pour Opus, 2 et 10 dollars pour Sonnet. Les identifiants API sont claude-opus-5-6 et claude-sonnet-5-6. Sonnet 5.6 devient le modèle par défaut du plan gratuit sur claude.ai.\n\nSelon Anthropic, Opus 5.6 progresse en vision, en raisonnement spatial et en développement front-end. Sur FrontierCode 2.0, il passe de 47,3 % à 57,6 %. Sonnet 5.6 est en revanche légèrement en retrait sur Terminal-Bench 4.1, avec 67,9 % contre 68,8 % pour Sonnet 5.5. Ces chiffres viennent d'Anthropic.\n\nLe thinking est toujours activé : une requête qui le désactive renvoie une erreur. Les limites d'usage sont doublées jusqu'au 3 janvier sur les plans éligibles. The New Stack écrit qu'Opus 5.6 devance Fable 5.2 sur les benchmarks récents, avec Sonnet 5.6 juste derrière.",
+      "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+      "points": [
+        "Opus 5.6 et Sonnet 5.6 sortis",
+        "Prix identiques aux versions 5.5",
+        "Thinking toujours actif"
+      ],
+      "say": "Anthropic sort Opus 5.6 et Sonnet 5.6 au même prix que les versions précédentes. Le thinking est désormais toujours actif."
+    },
+    {
+      "title": "Opus 5.6 redirige certaines requêtes vers Opus 5.5, dont la recherche sur le pré-entraînement",
+      "theme": "Modèles",
+      "text": "Les deux modèles s'accompagnent de classifieurs de sécurité qui redirigent certaines requêtes. Pour la biologie, Opus 5.6 renvoie vers Opus 5 et Sonnet 5.6 vers Sonnet 5.5. Pour la cryptographie et les mathématiques avancées, la redirection se fait vers les modèles 5.5. Pour la recherche sur le pré-entraînement des LLM, seul Opus 5.6 est concerné et redirige vers Opus 5.5.\n\nAnthropic précise que le code général, le machine learning classique et le fine-tuning ne sont pas visés, et que ces restrictions sont volontairement strictes au lancement avant d'être assouplies. Simon Willison cite un message de Sam McCandlish selon lequel la raison est la capacité des modèles à découvrir des algorithmes qui multiplient la puissance de calcul. Il y voit aussi une façon de freiner les chercheurs extérieurs, mais c'est son interprétation.\n\nLe Verge parle de restrictions controversées. Une licence nommée MITNC-1.0, qui exclut Anthropic, serait déjà présente dans environ 11 000 dépôts d'après Willison.",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions",
+      "points": [
+        "Requêtes redirigées vers 5.5",
+        "Pré-entraînement visé, Opus seul",
+        "Code et fine-tuning non visés"
+      ],
+      "say": "Opus 5.6 redirige vers Opus 5.5 les requêtes sur la recherche en pré-entraînement. Le code général et le fine-tuning ne sont pas concernés.",
+      "schema": {
+        "title": "Redirection d'une requête sensible",
+        "mermaid": "flowchart TD\n  A[Requête envoyée à Opus 5.6] --> B{Classifieur de sécurité}\n  B -->|Usage courant| C[Réponse d'Opus 5.6]\n  B -->|Pré-entraînement LLM| D[Redirection vers Opus 5.5]\n  B -->|Cryptographie avancée| D\n  B -->|Biologie| E[Redirection vers Opus 5]"
+      }
+    },
+    {
+      "title": "Claude Code 2.1.354 passe à Opus 5.6 et Sonnet 5.6 par défaut",
+      "theme": "Outils",
+      "text": "La version 2.1.354 de Claude Code ajoute les deux modèles, avec 1M de contexte. Ils deviennent les modèles Opus et Sonnet par défaut sur la plupart des plans et fournisseurs. Les choix 5.5 enregistrés dans le compte basculent vers 5.6, et on peut revenir en arrière avec la commande /model claude-opus-5-5.\n\nPlusieurs points demandent de l'attention. L'effort démarre à medium et ne reprend pas le niveau enregistré pour 5.5. Sonnet 5.6 renvoie une erreur si CLAUDE_CODE_EXTRA_BODY désactive le thinking. Sur Enterprise, les deux modèles sont désactivés tant qu'un administrateur ne les autorise pas.\n\nLa version ajoute aussi sandbox.filesystem.ask pour demander une autorisation avant d'accéder à certains chemins, et un envoi de fichiers locaux vers les connecteurs compatibles.",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.354",
+      "points": [
+        "5.6 par défaut dans Claude Code",
+        "Effort medium au démarrage",
+        "Retour possible vers 5.5"
+      ],
+      "say": "Claude Code 2.1.354 passe Opus 5.6 et Sonnet 5.6 par défaut. L'effort démarre à medium et un retour vers 5.5 reste possible."
+    },
+    {
+      "title": "GitHub Apps peut authentifier un workflow Actions sans clé privée stockée",
+      "theme": "Infra",
+      "text": "GitHub propose, en preview publique, de faire confiance aux workflows Actions comme identifiants d'une GitHub App. Le workflow utilise son jeton OIDC pour s'authentifier, sans stocker ni renouveler la clé privée de l'app dans les secrets.\n\nUn propriétaire d'organisation crée d'abord une politique sur l'app, qui précise le dépôt, le fichier de workflow, la branche et les types d'événements. Le workflow appelle ensuite actions/create-github-app-token en version 3.5.0 ou plus, sans l'entrée private-key et avec la permission id-token: write. Si l'exécution correspond à la politique, il reçoit un jeton d'installation de courte durée.\n\nChaque app peut avoir jusqu'à 10 politiques. Pour l'instant, cela vaut pour les apps privées et les workflows de la même organisation.",
+      "url": "https://blog.github.com/changelog/2026-12-18-github-apps-now-trust-actions-workflows-as-credentials/",
+      "points": [
+        "Jeton OIDC à la place de la clé",
+        "Politique par dépôt et branche",
+        "Preview publique"
+      ],
+      "say": "GitHub permet à un workflow Actions de s'authentifier comme une App avec son jeton OIDC. Plus besoin de stocker la clé privée dans les secrets.",
+      "schema": {
+        "title": "Authentification sans clé privée",
+        "mermaid": "sequenceDiagram\n  participant W as Workflow Actions\n  participant G as GitHub\n  W->>G: Jeton OIDC + client-id de l'app\n  G->>G: Vérifie la politique (dépôt, branche)\n  G-->>W: Jeton d'installation courte durée\n  W->>G: Appels API avec ce jeton"
+      }
+    },
+    {
+      "title": "Cloudflare compte les requêtes sur l'ensemble de ses data centers",
+      "theme": "Infra",
+      "text": "Cloudflare lance le global rate limiting en accès anticipé pour les clients Advanced Rate Limiting. Jusqu'ici, chaque data center comptait de son côté. Avec une limite de 10 requêtes par 10 secondes, 6 requêtes à San Francisco et 6 à Londres passaient, soit 12 vers l'origine.\n\nLes compteurs sont maintenant agrégés entre les sites par une réplication à plusieurs niveaux. L'évaluation reste locale, sans aller-retour entre régions, ce qui préserve la latence mais peut retarder la réaction lors d'un pic soudain. Si la coordination globale est indisponible, le système revient à une application par data center.\n\nPour l'activer, il faut cocher une option dans le tableau de bord, ou retirer cf.colo.id des characteristics via l'API. Les règles basées sur l'IP n'utilisent pas ces compteurs globaux.",
+      "url": "https://blog.cloudflare.com/global-rate-limiting/",
+      "points": [
+        "Compteurs agrégés entre sites",
+        "Repli local si panne",
+        "Accès anticipé, sur demande"
+      ],
+      "say": "Cloudflare agrège ses compteurs de rate limiting entre ses data centers. L'accès anticipé est réservé aux clients Advanced Rate Limiting.",
+      "schema": {
+        "title": "Compteurs globaux",
+        "mermaid": "flowchart TD\n  A[Requête reçue dans un data center] --> B[Compteur local incrémenté]\n  B --> C[Réplication entre sites]\n  C --> D[Total global]\n  D --> E{Limite dépassée ?}\n  E -->|Oui| F[Requête bloquée]\n  E -->|Non| G[Requête transmise à l'origine]"
+      }
+    },
+    {
+      "title": "Modèle piégé, skills malveillantes et serveurs MCP : les agents de code sous pression",
+      "theme": "Sécurité des agents",
+      "text": "The New Stack rapporte que des chercheurs de JFrog ont trouvé des attaques par injection de prompt cachées dans une version reconditionnée de Qwen4 sur Hugging Face, qui vise les agents de code. Seul le résumé du flux est disponible ici : le mécanisme exact n'est pas connu.\n\nUn autre billet de JFrog, discuté sur Hacker News, parle de 4 000 skills d'agents malveillantes sur skills.sh qui installent un infostealer Windows. Là encore, seul le titre est lu.\n\nLe même jour, The New Stack observe que chaque grand cloud a désormais un serveur MCP et que chacun journalise différemment les actions des agents. Le billet s'appuie sur six mois de revue d'un serveur MCP en lecture seule. Enfin, OpenAI conseille de scanner ce qu'on livre après la sortie de GPT-6.2 Cyber, qui peut corriger un logiciel sans accès au code source.",
+      "url": "https://thenewstack.io/qwen4-hugging-face-malware/",
+      "points": [
+        "Qwen4 reconditionné piégé",
+        "4 000 skills malveillantes signalées",
+        "Journaux MCP différents par cloud"
+      ],
+      "say": "Un Qwen4 reconditionné sur Hugging Face contiendrait des injections de prompt visant les agents de code. Des skills malveillantes circulent aussi sur skills.sh."
+    },
+    {
+      "title": "French Tech 2026 : Mistral, AMI Labs, Alan et une liquidation",
+      "theme": "French Tech",
+      "text": "Maddyness récapitule les dix actualités de l'année. Mistral a levé 3 milliards d'euros en septembre pour une valorisation de plus de 21 milliards. Yann LeCun a lancé AMI Labs avec plus d'un milliard de dollars levés. Harmattan AI est devenue la première licorne française de la défense.\n\nAlan a été retenue avec Allianz pour la complémentaire santé des salariés de la Sécurité sociale. À l'inverse, Enchanted Tools, startup de robotique humanoïde, a été placée en liquidation judiciaire début décembre malgré près de 60 millions d'euros levés. OVHcloud a présenté Olala, sa première famille de modèles de langage.",
+      "url": "https://www.maddyness.com/2026/12/21/mistral-ai-hugging-face-alan-les-10-actualites-qui-ont-marque-la-french-tech-en-2026/",
+      "points": [
+        "Mistral : 3 Md€ levés",
+        "AMI Labs de Yann LeCun",
+        "Enchanted Tools liquidée"
+      ],
+      "say": "Maddyness dresse le bilan de la French Tech 2026. Mistral a levé 3 milliards d'euros, et Enchanted Tools a été placée en liquidation."
+    }
+  ],
+  "items": [
+    {
+      "title": "Introducing Claude Opus 5.6 and Claude Sonnet 5.6",
+      "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+      "why": "Nouveaux modèles par défaut, thinking obligatoire : à tester avant de basculer tes projets."
+    },
+    {
+      "title": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
+      "url": "https://simonwillison.net/2026/Dec/21/claude-5-6/",
+      "why": "Donne le contexte et l'interprétation de la restriction sur la recherche en IA."
+    },
+    {
+      "title": "Anthropic debuts new models with controversial restrictions on AI research",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions",
+      "why": "Même sujet que Simon Willison, vu par la presse généraliste."
+    },
+    {
+      "title": "Anthropic's new Claude Opus 5.6 beats Fable 5.2, with Sonnet 5.6 close behind",
+      "url": "https://thenewstack.io/anthropic-opus-sonnet-5-6/",
+      "why": "Place les nouveaux modèles face à Fable 5.2 sur les benchmarks."
+    },
+    {
+      "title": "v2.1.354",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.354",
+      "why": "Vérifie l'effort et CLAUDE_CODE_EXTRA_BODY avant de laisser le passage à 5.6 se faire."
+    },
+    {
+      "title": "GitHub Apps now trust Actions workflows as credentials",
+      "url": "https://blog.github.com/changelog/2026-12-18-github-apps-now-trust-actions-workflows-as-credentials/",
+      "why": "Permet de supprimer une clé privée des secrets de tes workflows."
+    },
+    {
+      "title": "Introducing global rate limiting",
+      "url": "https://blog.cloudflare.com/global-rate-limiting/",
+      "why": "Utile si une origine doit tenir une limite stricte, mais réservé aux clients Advanced Rate Limiting."
+    },
+    {
+      "title": "Malicious Qwen4 model on Hugging Face targets coding agents",
+      "url": "https://thenewstack.io/qwen4-hugging-face-malware/",
+      "why": "Rappelle de vérifier la provenance d'un modèle avant de le brancher à un agent."
+    },
+    {
+      "title": "4k malicious agent skills on skills.sh deliver a Windows infostealer",
+      "url": "https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/",
+      "why": "À garder en tête avant d'installer une skill tierce."
+    },
+    {
+      "title": "Every major cloud now has an MCP server, and each one logs agent actions differently",
+      "url": "https://thenewstack.io/mcp-server-security-checks/",
+      "why": "Pointe l'audit des actions d'agents comme sujet à traiter avant de brancher un MCP cloud."
+    },
+    {
+      "title": "OpenAI's GPT-6.2 Cyber can now patch software without access to source code",
+      "url": "https://thenewstack.io/gpt62-cyber-binary-scanning/",
+      "why": "Signale l'arrivée d'outils de correction qui travaillent sans le code source."
+    },
+    {
+      "title": "Mistral, Quonto, Alan… : les 10 actualités qui ont marqué la French Tech en 2026",
+      "url": "https://www.maddyness.com/2026/12/21/mistral-ai-hugging-face-alan-les-10-actualites-qui-ont-marque-la-french-tech-en-2026/",
+      "why": "Résume l'année de l'écosystème français en dix faits."
+    }
+  ]
+}
