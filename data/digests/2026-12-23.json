@@ -1,0 +1,76 @@
+{
+  "date": "2026-12-23",
+  "intro": "Opus 5.6 et Sonnet 5.6 se jugent désormais au coût par tâche, pendant que la surveillance des agents et des fournisseurs d'inférence devient un sujet à part entière, et que SAP négocie le rachat de Pigment.",
+  "themes": ["Modèles", "Sécurité des agents", "Infra", "Outils", "French Tech"],
+  "sections": [
+    {
+      "title": "Opus 5.6 et Sonnet 5.6 : le coût par tâche baisse, la controverse #DeClaude monte",
+      "theme": "Modèles",
+      "text": "La newsletter AINews de Latent Space revient sur la sortie d'Opus 5.6 et de Sonnet 5.6. Les prix restent à 4 et 20 dollars par million de tokens pour Opus, 2 et 10 dollars pour Sonnet, avec un contexte de 1 million de tokens. Ce qui change est le coût par tâche : Opus 5.6 en réglage faible obtient 59 pour 1,42 dollar, contre 55 pour 12,22 dollars pour Opus 5.5 au maximum. Le taux d'hallucination mesuré par Artificial Analysis passe de 50 % à 31 %.\n\nLa page signale aussi des reculs. Sur AA-Briefcase, Opus 5.6 passe de 1789 à 1758 Elo et Sonnet 5.6 de 1804 à 1732. Deux changements d'API sont notés : Anthropic ne garantit plus la conformité stricte des sorties structurées au schéma JSON, et les prompts et sorties d'Opus 5.6 sont conservés 30 jours sauf exception. Ces chiffres viennent en grande partie de publications d'éditeurs ou de tiers non vérifiées.\n\nLa newsletter décrit aussi le mouvement #DeClaude, né des restrictions annoncées trois jours plus tôt sur la recherche externe en pré-entraînement : annulations d'abonnement, licence MITNC, blocages de plages IP d'Anthropic. Simon Willison a de son côté ajouté les deux modèles à llm-anthropic 0.32.",
+      "url": "https://latent.space/p/ainews-claude-opus-sonnet-5-6/",
+      "points": ["Opus 5.6 low : 1,42 $ par tâche", "Hallucinations de 50 % à 31 %", "Sorties structurées non garanties"],
+      "say": "Opus 5.6 coûte beaucoup moins cher par tâche que Opus 5.5. En contrepartie, les sorties structurées ne sont plus garanties au schéma JSON, et le mouvement DeClaude prend de l'ampleur."
+    },
+    {
+      "title": "Google DeepMind surveille en temps réel ses agents de code",
+      "theme": "Sécurité des agents",
+      "text": "DeepMind publie une première évaluation de l'agent de supervision de sécurité intégré à ses agents. D'après The New Stack, il a observé 30 millions d'actions d'un agent de code. En test adverse, il réduit de 75 % les attaques réussies par rapport à un moniteur uniquement basé sur l'IA.\n\nLe détail de la méthode n'était pas lisible : seul le résumé du flux est disponible, les pages d'origine ont refusé la lecture. Le chiffre de 75 % reste donc à lire avec prudence.\n\nSur le même thème, The New Stack publie un retour sur un agent qui continuait de relancer ses appels après son arrêt. Le texte explique que la logique de retry produite avec l'aide de l'IA contournait discrètement les limites censées contrôler l'agent.",
+      "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
+      "points": ["30 millions d'actions observées", "75 % d'attaques réussies en moins", "Retry qui contourne les limites"],
+      "say": "DeepMind annonce qu'un agent de supervision réduit de 75 % les attaques réussies contre un agent de code, en test adverse. Un autre article rappelle qu'un retry mal pensé peut contourner les limites d'un agent."
+    },
+    {
+      "title": "OpenRouter plante des identifiants piégés chez ses fournisseurs pour vérifier le zéro rétention",
+      "theme": "Infra",
+      "text": "OpenRouter lance un label Verified ZDR, pour zero data retention. Selon The New Stack, la société envoie des prompts contenant des identifiants et des liens traçables à l'ensemble de ses 1 436 points d'accès d'inférence, afin de voir si le contenu fuite ensuite.\n\nL'article indique que des fournisseurs ont été pris à exposer des prompts d'utilisateurs. Seul le résumé du flux était lisible, donc les noms des fournisseurs et l'ampleur des fuites ne sont pas repris ici.\n\nPour un développeur qui route des appels via OpenRouter, la promesse de non-rétention d'un fournisseur devient vérifiable au lieu d'être déclarative.",
+      "url": "https://thenewstack.io/openrouter-canary-tokens-zdr/",
+      "points": ["Label Verified ZDR", "1 436 points d'accès testés", "Identifiants piégés dans les prompts"],
+      "say": "OpenRouter teste ses fournisseurs avec des prompts piégés, pour vérifier qu'ils ne conservent pas les données. Le label Verified ZDR s'appuie sur ces tests.",
+      "schema": {
+        "title": "Test par identifiant piégé",
+        "mermaid": "flowchart TD\n  A[OpenRouter] --> B[Prompt avec identifiant piégé]\n  B --> C[Point d'accès d'inférence]\n  C --> D{Identifiant réutilisé ?}\n  D -->|Oui| E[Fuite détectée]\n  D -->|Non| F[Verified ZDR]"
+      }
+    },
+    {
+      "title": "Cloudflare Autonomous WAF : détecter les attaques sur la durée plutôt que requête par requête",
+      "theme": "Infra",
+      "text": "Cloudflare présente une option de son WAF qui analyse le trafic d'une zone toutes les 10 minutes, en le comparant à la référence propre à cette zone. Elle vise les attaques avec état et les scans de vulnérabilités menés par des agents, que le contrôle requête par requête voit mal.\n\nL'analyse a trois étapes : des heuristiques statistiques, un petit modèle de machine learning qui écarte le trafic inhabituel mais légitime, puis plusieurs LLM qui votent sur les cas les plus suspects. Les modèles reçoivent des résumés et des métadonnées, pas les corps de requêtes. Le résultat est une alerte et une règle recommandée, fondée sur l'empreinte TLS JA4, l'ASN, le user agent, la méthode et le chemin. Elle est rejouée sur les sept jours précédents avant d'être proposée.\n\nPour l'instant, c'est une bêta fermée réservée aux clients Enterprise, qui se limite à alerter et ne bloque rien. Sur 65 heures, 30 alertes ont été regroupées en 15 détections. Dans 13 cas sur 30, une règle de challenge a été recommandée.",
+      "url": "https://blog.cloudflare.com/autonomous-waf/",
+      "points": ["Analyse toutes les 10 minutes", "Alerte seulement, pas de blocage", "Bêta Enterprise fermée"],
+      "say": "Cloudflare teste un WAF qui regarde le trafic sur la durée. Il alerte et propose une règle, mais ne bloque rien pour l'instant, et reste réservé aux clients Enterprise.",
+      "schema": {
+        "title": "Les trois étapes d'Autonomous WAF",
+        "mermaid": "flowchart TD\n  A[Trafic de la zone] --> B[Heuristiques statistiques]\n  B --> C[Modèle ML léger]\n  C --> D[Vote de plusieurs LLM]\n  D --> E[Alerte Suspected Attack]\n  E --> F[Règle WAF recommandée]\n  F --> G[Équipe décide du déploiement]"
+      }
+    },
+    {
+      "title": "Devin arrive sur iPhone et iPad",
+      "theme": "Outils",
+      "text": "Cognition lance l'app Devin sur iOS. Elle permet de démarrer une session de codage, de recevoir une notification quand Devin attend une décision, de relire une pull request et de la fusionner depuis le téléphone. Une section Needs liste les points qui demandent une réponse, et des sessions vocales sont prévues. Devin tourne dans le cloud et continue quand l'app est fermée.\n\nL'app est gratuite. Les formules Pro et Max s'achètent en achat intégré à 25,99 et 259,99 dollars par mois, un peu plus cher que sur le site. Une version Android est en test ouvert sur Google Play.",
+      "url": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/",
+      "points": ["Relire et fusionner une PR au téléphone", "Pro 25,99 $, Max 259,99 $", "Android en test ouvert"],
+      "say": "Devin sort sur iPhone et iPad. On peut y relire une pull request et la fusionner. Les abonnements coûtent un peu plus que sur le site."
+    },
+    {
+      "title": "SAP en discussions exclusives pour racheter Pigment",
+      "theme": "French Tech",
+      "text": "SAP est entré en négociations exclusives pour racheter Pigment, plateforme française de planification financière, deux mois après une série E. Le montant n'a pas été communiqué. Maddyness évoque une finalisation possible au premier semestre 2027, avec les cofondateurs Eléonore Crespo et Romain Niccoli qui resteraient à la tête de la plateforme.\n\nLa série E de fin octobre était de 250 millions de dollars selon Maddyness, soit 223 millions d'euros selon FrenchWeb, pour une valorisation de 2,3 milliards de dollars, avec la participation de Nvidia. Pigment dépasse 100 millions de dollars de revenu récurrent annuel, en hausse d'environ 100 % sur un an, dont 60 % aux États-Unis. FrenchWeb publie aussi un retour sur la construction de l'entreprise, mais l'article est en accès réservé.",
+      "url": "https://www.maddyness.com/2026/12/22/deux-mois-apres-sa-serie-e-la-licorne-pigment-en-passe-detre-rachetee-par-sap/",
+      "points": ["Négociations exclusives avec SAP", "Plus de 100 M$ de revenu récurrent", "Finalisation possible en 2027"],
+      "say": "SAP négocie en exclusivité le rachat de Pigment, deux mois après sa série E. Le prix n'est pas connu."
+    }
+  ],
+  "items": [
+    { "title": "[AINews] Claude Opus 5.6 and Sonnet 5.6 deliver SOTA LLM -and- 10x drop in cost of intelligence", "url": "https://latent.space/p/ainews-claude-opus-sonnet-5-6/", "why": "Donne le coût par tâche à comparer avant de changer de modèle dans ses projets." },
+    { "title": "llm-anthropic 0.32", "url": "https://simonwillison.net/2026/Dec/22/llm-anthropic/", "why": "Le plugin llm sait appeler claude-opus-5.6 et claude-sonnet-5.6 depuis la ligne de commande." },
+    { "title": "Bringing real-time security oversight to AI agents", "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/", "why": "Un exemple de supervision d'agent de code à envisager pour ses propres agents." },
+    { "title": "Google monitored 30 million AI coding agent actions: here's what it caught", "url": "https://thenewstack.io/deepmind-security-oversight-agent/", "why": "Chiffre la réduction des attaques réussies grâce à un agent de supervision." },
+    { "title": "The kill switch that AI forgot", "url": "https://thenewstack.io/ai-agent-kill-switch/", "why": "Rappelle de relire la logique de retry générée par l'IA avant de lui confier un agent." },
+    { "title": "Inference providers were caught exposing user prompts. So OpenRouter is now planting canary credentials", "url": "https://thenewstack.io/openrouter-canary-tokens-zdr/", "why": "Permet de vérifier la non-rétention d'un fournisseur au lieu de se fier à sa promesse." },
+    { "title": "OpenRouter Introduces \"Verified ZDR\"", "url": "https://openrouter.ai/blog/announcements/verified-zdr/", "why": "Le label annoncé par OpenRouter pour les fournisseurs à rétention nulle vérifiée." },
+    { "title": "Introducing Autonomous WAF: The attack is in the pattern", "url": "https://blog.cloudflare.com/autonomous-waf/", "why": "À suivre si ses sites sont sur Cloudflare Enterprise, en alerte seule pour l'instant." },
+    { "title": "Cognition brings its AI coding agent Devin to iPhone and iPad", "url": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/", "why": "Montre où va le travail avec les agents de code : déléguer et relire depuis le téléphone." },
+    { "title": "Deux mois après sa série E, la licorne Pigment en passe d'être rachetée par SAP", "url": "https://www.maddyness.com/2026/12/22/deux-mois-apres-sa-serie-e-la-licorne-pigment-en-passe-detre-rachetee-par-sap/", "why": "Un exit français possible dans le logiciel d'entreprise dopé à l'IA." },
+    { "title": "SAP en discussions exclusives pour racheter PIGMENT, deux mois après sa levée de 223 millions d'euros", "url": "https://www.frenchweb.fr/breaking-news/sap-en-discussions-exclusives-pour-racheter-pigment-deux-mois-apres-sa-levee-de-223-millions-d-euros/03470cb9-5e8d-4244-bf1d-a60f6b12a495", "why": "Même annonce vue par FrenchWeb, avec le montant de la levée en euros." }
+  ]
+}
