@@ -1,5 +1,335 @@
 [
  {
+  "id": "b37fbe86bf4e",
+  "source": "devto-ai",
+  "title": "Nunca des tu contraseña para recargar tokens: checklist de seguridad para usuarios de agentes",
+  "url": "https://dev.to/musetopup_es/nunca-des-tu-contrasena-para-recargar-tokens-checklist-de-seguridad-para-usuarios-de-agentes-58oh",
+  "date": "2026-12-23T07:20:53.000Z",
+  "summary": "Si usas un agente de IA a diario, tarde o temprano te quedarás sin tokens en mitad de una tarea. En ese momento es fácil bajar la guardia: alguien te promete una recarga rápida y te pide tu correo y tu contraseña. Esa es exactamente la señal para detenerte. En MuseTopUp lo decimos de forma transparente: para recargar tokens nunca necesitas entregar tu contraseña . Esta es la checklist de…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "",
+  "fetched": "2026-12-23T07:27:34.368Z"
+ },
+ {
+  "id": "82e475823637",
+  "source": "devto-ai",
+  "title": "Let the Clock Math Be Deterministic: An AI Meeting Planner That Cannot Invent Times",
+  "url": "https://dev.to/saadat_ali_86d18d21988fce/let-the-clock-math-be-deterministic-an-ai-meeting-planner-that-cannot-invent-times-3fne",
+  "date": "2026-12-23T07:20:49.000Z",
+  "summary": "Disclosure: I am affiliated with MyZoneTime, and this post describes our own tool. Most scheduling pain is not finding a time. It is trusting that the time is still right when daylight saving shifts one city but not another. The MyZoneTime AI Meeting Planner splits the job in two. You describe the meeting in plain language — cities, date, duration and preferences such as avoiding early mornings…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fswbl68jh5npnakljpzte.jpg",
+  "fetched": "2026-12-23T07:27:34.368Z"
+ },
+ {
+  "id": "a049d0bcee2c",
+  "source": "devto-ai",
+  "title": "Kimi K3.2 Flash pricing: when a Flash tier should be your default model",
+  "url": "https://dev.to/techfindstodayhq/kimi-k32-flash-pricing-when-a-flash-tier-should-be-your-default-model-1ph4",
+  "date": "2026-12-23T07:20:41.000Z",
+  "summary": "Moonshot's Kimi K3.2 Flash is interesting less for a single benchmark and more for the routing question it forces. It is the first Flash model in the Kimi line, with 1M context, native image and video input, and a rollout across Kimi apps, Work and Code. API pricing is $0.30 per 1M input tokens and $1.20 per 1M output tokens. Open weights are promised in the coming weeks, which means they are not…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fwl7fchmbvbw256vrna55.png",
+  "fetched": "2026-12-23T07:27:34.368Z"
+ },
+ {
+  "id": "59a1a2dbc74c",
+  "source": "devto-ai",
+  "title": "Laravel Is No Longer Only PHP: Rust and Go Just Got a Built-In AI SDK",
+  "url": "https://dev.to/umartechtalks/laravel-is-no-longer-only-php-rust-and-go-just-got-a-built-in-ai-sdk-2pan",
+  "date": "2026-12-23T07:19:49.000Z",
+  "summary": "Laravel started as a PHP framework. That sentence is getting harder to say with a straight face. On 22 December 2026, Laravel Rust 0.5.0 and Laravel Go 0.5.0 both shipped with a built-in AI SDK. Agents, tools, structured output, embeddings, human approvals, streaming, classification, image generation, text-to-speech, transcription, and test fakes for every feature. The design follows the Laravel…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fp14j54t3sgiiyw06q7tr.png",
+  "fetched": "2026-12-23T07:27:34.368Z"
+ },
+ {
+  "id": "126ee5464689",
+  "source": "devto-ai",
+  "title": "Benchmarking Demucs v4 on Cloud GPUs: Why MP3 Encoding Was 67% of Our Bill",
+  "url": "https://dev.to/museimageai/benchmarking-demucs-v4-on-cloud-gpus-why-mp3-encoding-was-67-of-our-bill-15h1",
+  "date": "2026-12-23T07:19:44.000Z",
+  "summary": "When we built Demucs.net — a browser-based Demucs online stem splitter powered by Hybrid Transformer Demucs v4 — we assumed GPU neural inference would dominate our compute bill. Before locking in per-minute pricing, we ran a 21-run benchmark against ryan5453/demucs on Nvidia A100 (40GB) GPUs. The numbers overturned almost every assumption we started with. Benchmark Setup Source audio : Josh…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fxz53uc167lddzikvzvyx.png",
+  "fetched": "2026-12-23T07:27:34.368Z"
+ },
+ {
+  "id": "130839330308",
+  "source": "devto-ai",
+  "title": "The exception desk: a delivery triage agent and what Sentry's traces found in three releases",
+  "url": "https://dev.to/furkangrbz/the-exception-desk-a-delivery-triage-agent-and-what-sentrys-traces-found-in-three-releases-15bg",
+  "date": "2026-12-23T07:19:09.000Z",
+  "summary": "This is a submission for the Sentry Agent Tracing Challenge What I Built Every morning a last-mile delivery operation wakes up to parcels that did not go to plan: damaged at the hub, refused at the door, two failed attempts, a building number that does not exist, a parcel that has not moved for two days. Someone has to go through that list, look each one up, decide the next step and tell the…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto%2Cformat=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fruqfxvy2fohqpvsl0uk5.png",
+  "fetched": "2026-12-23T07:27:34.368Z"
+ },
+ {
+  "id": "db903da9b7dd",
+  "source": "devto-ai",
+  "title": "Why I Built a 4-Gate Guardrail Layer to Catch AI Math, JSON & PII Errors",
+  "url": "https://dev.to/logicgard_enterprise/why-i-built-a-4-gate-guardrail-layer-to-catch-ai-math-json-pii-errors-eph",
+  "date": "2026-12-23T07:18:52.000Z",
+  "summary": "New AI models launch every single week — yet teams still run into the same silent problem: a confident wrong answer sent straight to a customer. Wrong discount or tax math. A trailing comma that breaks JSON parsing. A phone number or email accidentally exposed in a draft. Instead of asking teams to retrain or swap models, I built LogicGard Enterprise as an independent verification layer that sits…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fx95iogalk6pw0hxtkk4w.png",
+  "fetched": "2026-12-23T07:27:34.368Z"
+ },
+ {
+  "id": "9e55844be0ed",
+  "source": "devto-ai",
+  "title": "Designing Websites with Bolt: Prompt Architecture and Layout Workflows",
+  "url": "https://dev.to/promptedsite/designing-websites-with-bolt-prompt-architecture-and-layout-workflows-2kli",
+  "date": "2026-12-23T07:18:33.000Z",
+  "summary": "Bolt provides an in-browser development environment that allows developers to scaffold, edit, and preview full-stack web applications using artificial intelligence. Instead of manually setting up local toolchains, you can describe your application in natural language, and the editor generates the project structure, installs necessary packages, and renders a live preview. Achieving polished web…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fpromptedsite.com%2Fsonar-media%2F18ba66235364b61859be9c175a7021e037033ffbfb3fb1b3f0a9037109c4a176.png",
+  "fetched": "2026-12-23T07:27:34.368Z"
+ },
+ {
+  "id": "c4a2210c88d1",
+  "source": "devto-ai",
+  "title": "Claude Opus 5.6 retention and migrating agents to GLM-5.4",
+  "url": "https://dev.to/altrouter/claude-opus-56-retention-and-migrating-agents-to-glm-54-a42",
+  "date": "2026-12-23T07:18:31.000Z",
+  "summary": "Anthropic released an update on December 21, 2026. Under the new rules, Claude Opus 5.6 requires data retention by default for all API users. Developers can no longer send proprietary code to the cloud with a guarantee of immediate deletion after generating a response. Migrating enterprise AI agents from Claude Opus 5.6 to the open-weight GLM-5.4 model cuts output costs by four and a half times…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fv1vd7gy2wu69cfuv7e5x.webp",
+  "fetched": "2026-12-23T07:27:34.368Z"
+ },
+ {
+  "id": "107938897bcd",
+  "source": "devto-ai",
+  "title": "10,000 Malicious Agent Skills Hit skills.sh: What to Check",
+  "url": "https://dev.to/milindpanwar/10000-malicious-agent-skills-hit-skillssh-what-to-check-31p2",
+  "date": "2026-12-23T07:18:08.000Z",
+  "summary": "This story was written with the assistance of an AI writing program, and its diagrams were made with AI help. Facts and figures link to their sources. If you or your coding agent installed a skill from skills.sh this month, check it today. JFrog has found about 10,000 malicious skills in the directory, many of them ranked above the real ones, and says the campaign is still running. Many of the…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto%2Cformat=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F86gpenofhr9oatpkek56.png",
+  "fetched": "2026-12-23T07:27:34.368Z"
+ },
+ {
+  "id": "949ea5cf1eb7",
+  "source": "devto-ai",
+  "title": "Frames from a TikTok link for AI analysis - one API call, scene by scene",
+  "url": "https://dev.to/andriyvk/frames-from-a-tiktok-link-for-ai-analysis-one-api-call-scene-by-scene-1a6k",
+  "date": "2026-12-23T07:15:55.000Z",
+  "summary": "To let an AI model \"watch\" a TikTok, you first need its frames: a vision model takes pictures, not a page link. This guide turns a TikTok link into a frame at every scene change, with timecodes, in one API call. The run below is from 23 December 2026. Disclosure: I built the tool used here, Video Frame Extractor on Apify. The call from apify_client import ApifyClient client = ApifyClient (…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto%2Cformat=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Ff13pskg52im12czkf31k.jpg",
+  "fetched": "2026-12-23T07:27:34.368Z"
+ },
+ {
+  "id": "7833dbb81de6",
+  "source": "devto-ai",
+  "title": "What a Procurement Team Actually Does Between RFQ and PO",
+  "url": "https://dev.to/vanigamiqcoder/what-a-procurement-team-actually-does-between-rfq-and-po-2jic",
+  "date": "2026-12-23T07:15:41.000Z",
+  "summary": "Most ERP systems stop at the record. They store the RFQ, log the quote, and let you dispatch the PO — but the work between those steps still falls on people: chasing vendors who haven't responded, comparing quotes that arrive in different formats, flagging price drift, and keeping the PO moving through approval. For engineering and manufacturing companies with multi-site operations, that loop…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F0iehn7bvi0vqledt8fai.png",
+  "fetched": "2026-12-23T07:27:34.368Z"
+ },
+ {
+  "id": "0d527b70e79c",
+  "source": "maddyness",
+  "title": "2027, l'année où les startups devront prouver plutôt que raconter",
+  "url": "https://www.maddyness.com/2026/12/23/2027-lannee-ou-les-startups-devront-prouver-plutot-que-raconter/",
+  "date": "2026-12-23T07:00:40.000Z",
+  "summary": "L’article 2027, l'année où les startups devront prouver plutôt que raconter est apparu en premier sur Maddyness - Le média pour comprendre l'économie de demain .",
+  "tags": [
+   "french",
+   "monde",
+   "fr"
+  ],
+  "image": "https://www.maddyness.com/app/uploads/2026/12/Alexander-Emeshev-Vivid.jpeg",
+  "fetched": "2026-12-23T07:27:34.368Z"
+ },
+ {
+  "id": "2c4a7af60833",
+  "source": "hackaday",
+  "title": "Writing to MiniDiscs From Your Browser in 2026",
+  "url": "https://hackaday.com/2026/12/22/writing-to-minidiscs-from-your-browser-in-2026/",
+  "date": "2026-12-23T06:00:29.000Z",
+  "summary": "The popularity of the MiniDisc recording format peaked between 1995 and 2005, although Sony actually didn’t stop producing new media until February of 2025. But the format still enjoys a sizable following, and that means there’s still a need for getting music onto this rewritable magneto-optical media. This is where WebMD Pro comes in. WebMD Pro UI As the minidisc.wiki describes, “ Web MiniDisc…",
+  "tags": [
+   "dev",
+   "infra"
+  ],
+  "image": "https://hackaday.com/wp-content/uploads/2026/12/PXL_20261222_211543724-2.jpg",
+  "fetched": "2026-12-23T07:27:34.368Z"
+ },
+ {
+  "id": "45a6ab484b57",
+  "source": "lobsters",
+  "title": "Disproof of a Flagship Hypothesis Leaves Computer Scientists Reeling",
+  "url": "https://www.quantamagazine.org/disproof-of-a-flagship-hypothesis-leaves-computer-scientists-reeling-20261221/",
+  "date": "2026-12-23T05:52:57.000Z",
+  "summary": "Comments",
+  "tags": [
+   "dev"
+  ],
+  "image": "https://www.quantamagazine.org/wp-content/uploads/2026/12/eth-disproved-cr.Nash-Weerasekera-Social.webp",
+  "fetched": "2026-12-23T07:27:34.368Z"
+ },
+ {
+  "id": "15145bf7b522",
+  "source": "postgres",
+  "title": "Aleksei Aleinikov: Go vs Rust for Backend APIs: I Built the Same Service Twice",
+  "url": "https://postgr.es/p/9Ir",
+  "date": "2026-12-23T05:51:00.000Z",
+  "summary": "The usual story goes like this. A team picks Rust for a new service because Rust is the fast one. The first load test comes back slower than the Go service it was supposed to replace. Nobody wrote slow code. The connection pool was checking every connection before every query. That is what my own test did on its first run. I wrote the same order API twice, in Go and in Rust, put both in front of…",
+  "tags": [
+   "data"
+  ],
+  "image": "https://media.alekseialeinikov.com/programming/b4e27c91d6a3/cover-1200.df94e678c76d12c3.webp",
+  "fetched": "2026-12-23T07:27:34.368Z"
+ },
+ {
+  "id": "245f3dac1e37",
+  "source": "lobsters",
+  "title": "Bloom: a (wip) design language for agentic development",
+  "url": "https://smallcultfollowing.com/babysteps/blog/2026/12/22/bloom/",
+  "date": "2026-12-23T05:29:27.000Z",
+  "summary": "Comments",
+  "tags": [
+   "dev"
+  ],
+  "image": "",
+  "fetched": "2026-12-23T07:27:34.368Z"
+ },
+ {
+  "id": "90fcee43f94c",
+  "source": "lobsters",
+  "title": "why c can get away with incomplete arrays being a \"real type\" but hare can't",
+  "url": "https://sebsite.pw/w/20260910-incompletearrays.html",
+  "date": "2026-12-23T05:12:05.000Z",
+  "summary": "Comments",
+  "tags": [
+   "dev"
+  ],
+  "image": "",
+  "fetched": "2026-12-23T07:27:34.368Z"
+ },
+ {
+  "id": "7d45cb33c6d0",
+  "source": "lobsters",
+  "title": "Using threads and asynchronous exceptions to solve AoC1.1",
+  "url": "https://blog.romes.pt/posts/2026-12-03-using-4016017-threads-and-asynchronous-exceptions.html",
+  "date": "2026-12-23T04:58:59.000Z",
+  "summary": "Comments",
+  "tags": [
+   "dev"
+  ],
+  "image": "",
+  "fetched": "2026-12-23T07:27:34.368Z"
+ },
+ {
+  "id": "e3459f7714b3",
+  "source": "hn",
+  "title": "UTM 5 brings snapshots and disposable VMs to Apple Virtualization",
+  "url": "https://github.com/utmapp/UTM/releases/tag/v5.0.8",
+  "date": "2026-12-23T04:44:21.000Z",
+  "summary": "Article URL: https://github.com/utmapp/UTM/releases/tag/v5.0.8 Comments URL: https://news.ycombinator.com/item?id=51018472 Points: 110 # Comments: 4",
+  "tags": [
+   "dev",
+   "ia"
+  ],
+  "image": "https://opengraph.githubassets.com/5da274296833e24d5536c5e710aa199633464126a7eb7fa1459010a2328d2c49/utmapp/UTM/releases/tag/v5.0.8",
+  "fetched": "2026-12-23T07:27:34.368Z"
+ },
+ {
+  "id": "77dec5c236d4",
+  "source": "lobsters",
+  "title": "Fast ISO Week Date Algorithms",
+  "url": "https://www.benjoffe.com/fast-iso-week-date",
+  "date": "2026-12-23T03:05:40.000Z",
+  "summary": "Comments",
+  "tags": [
+   "dev"
+  ],
+  "image": "https://www.benjoffe.com/manual-assets/fast-isoweekdate-socialthumb.png",
+  "fetched": "2026-12-23T07:27:34.368Z"
+ },
+ {
+  "id": "521a7ef8dcb3",
+  "source": "claude-code",
+  "title": "v2.1.357",
+  "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.357",
+  "date": "2026-12-23T03:05:04.000Z",
+  "summary": "What's changed Bug fixes and reliability improvements",
+  "tags": [
+   "ia",
+   "release"
+  ],
+  "image": "https://avatars.githubusercontent.com/u/76263028?s=60&v=4",
+  "fetched": "2026-12-23T07:27:34.368Z"
+ },
+ {
+  "id": "e2d07242e3dd",
+  "source": "lobsters",
+  "title": "Executable PNGs for bare-metal Piet programs",
+  "url": "https://goliath32.com/blog/piet.html",
+  "date": "2026-12-23T03:02:59.000Z",
+  "summary": "Comments",
+  "tags": [
+   "dev"
+  ],
+  "image": "",
+  "fetched": "2026-12-23T07:27:34.368Z"
+ },
+ {
+  "id": "ff9922cb210e",
+  "source": "hackaday",
+  "title": "Chemical Identification by ATR-FTIR",
+  "url": "https://hackaday.com/2026/12/22/chemical-identification-by-atr-ftir/",
+  "date": "2026-12-23T03:00:47.000Z",
+  "summary": "[The Signal Path] showcases an unassuming device that provides both Raman spectroscopy and ATR-FTIR (attenuated total reflectance–Fourier transform infrared) spectroscopy. It isn’t inexpensive, but these devices may be as close to a tricorder as you’ll get in the near future. You can watch the video below. Before he gets to the main device, he shows an Agilent device that even looks through…",
+  "tags": [
+   "dev",
+   "infra"
+  ],
+  "image": "https://hackaday.com/wp-content/uploads/2026/12/spec.png",
+  "fetched": "2026-12-23T07:27:34.368Z"
+ },
+ {
   "id": "396f7bb7f421",
   "source": "devto-ai",
   "title": "Hollow Out the Core, Do Not Blow It Up: Modernizing the Mainframe One Process at a Time",
@@ -166,6 +496,20 @@
   ],
   "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto/https%3A%2F%2Fblog.ibramedia.biz.id%2Fuploads%2Farticles%2F730af9fa-2420-4a03-b463-8679552353d6%2Ffeatured.webp",
   "fetched": "2026-12-23T02:10:58.455Z"
+ },
+ {
+  "id": "ca51326d986c",
+  "source": "hn",
+  "title": "Clint Eastwood has died",
+  "url": "https://www.nytimes.com/2026/12/22/movies/clint-eastwood-dead.html",
+  "date": "2026-12-23T01:42:43.000Z",
+  "summary": "Article URL: https://www.nytimes.com/2026/12/22/movies/clint-eastwood-dead.html Comments URL: https://news.ycombinator.com/item?id=51017091 Points: 539 # Comments: 134",
+  "tags": [
+   "dev",
+   "ia"
+  ],
+  "image": "",
+  "fetched": "2026-12-23T07:27:34.368Z"
  },
  {
   "id": "1f2a872a86ba",
@@ -350,6 +694,20 @@
   "fetched": "2026-12-23T00:35:51.993Z"
  },
  {
+  "id": "b3db24d3d368",
+  "source": "hn",
+  "title": "A woman who mapped the moon",
+  "url": "https://www.themarginalian.org/2026/12/20/annabel-olson-usgs/",
+  "date": "2026-12-23T00:08:06.000Z",
+  "summary": "Article URL: https://www.themarginalian.org/2026/12/20/annabel-olson-usgs/ Comments URL: https://news.ycombinator.com/item?id=51016173 Points: 103 # Comments: 6",
+  "tags": [
+   "dev",
+   "ia"
+  ],
+  "image": "https://www.themarginalian.org/wp-content/uploads/2026/12/moon_TheMarginalian.jpg?fit=1200%2C630&#038;ssl=1",
+  "fetched": "2026-12-23T07:27:34.368Z"
+ },
+ {
   "id": "bfdb8d800240",
   "source": "hackaday",
   "title": "A Singing Fruit Fly",
@@ -362,6 +720,46 @@
   ],
   "image": "https://hackaday.com/wp-content/uploads/2026/12/fruitfly_instrument_7a321d.jpg",
   "fetched": "2026-12-23T00:35:51.993Z"
+ },
+ {
+  "id": "5bac20b9b3d2",
+  "source": "postgres",
+  "title": "Ridam Agrawal: How to test a database backup: 17 of 27 failed",
+  "url": "https://postgr.es/p/9Ip",
+  "date": "2026-12-23T00:00:00.000Z",
+  "summary": "How to test a database backup, told through two restore drills on Easinvy Retail's own. On 25 November 2026 its backup was restored for the first time, and 17 of 27 tables refused their own file, because empty text had been written the way PostgreSQL's COPY writes a missing value. The backup's test had opened every file and checked every checksum. After the fix all 27 loaded. On 22 December 2026…",
+  "tags": [
+   "data"
+  ],
+  "image": "https://easinvy.com/og/notes/test-database-backup.png",
+  "fetched": "2026-12-23T07:27:34.368Z"
+ },
+ {
+  "id": "9b9296129ae6",
+  "source": "postgres",
+  "title": "Ridam Agrawal: How to test tenant isolation: 43 tries, two shops",
+  "url": "https://postgr.es/p/9Iq",
+  "date": "2026-12-23T00:00:00.000Z",
+  "summary": "How to test tenant isolation, with the results of a real run. On 22 December 2026 Easinvy Retail's two-shop test had one shop's owner make 43 attempts on another shop's data: by its name in the address, by its row ids, and by its item id inside the first shop's own bills. All 43 were refused, 16 with 401, one with 403 and 26 with 404, and every row the second shop owned was the same afterwards…",
+  "tags": [
+   "data"
+  ],
+  "image": "https://easinvy.com/og/notes/test-tenant-isolation.png",
+  "fetched": "2026-12-23T07:27:34.368Z"
+ },
+ {
+  "id": "d9564597a0cb",
+  "source": "simonw",
+  "title": "Using OpenTelemetry Traces in Datasette to fix slow SQL (Datasette Advent Day 22)",
+  "url": "https://simonwillison.net/2026/Dec/22/opentelemetry-traces/",
+  "date": "2026-12-22T23:58:27.000Z",
+  "summary": "Using OpenTelemetry Traces in Datasette to fix slow SQL (Datasette Advent Day 22) Alex Garcia added OpenTelemetry support to Datasette earlier this year. In today's Datasette Advent video he uses it to track down a slow SQL query in a dashboard built on 7 million flights, then fixes it with indexes. The video features these plugins, all created by Alex: datasette-otel-viewer for debugging traces…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://img.youtube.com/vi/37mhB09h6E4/maxresdefault.jpg",
+  "fetched": "2026-12-23T07:27:34.368Z"
  },
  {
   "id": "c68a595181fc",
@@ -419,6 +817,20 @@
   "fetched": "2026-12-23T00:35:51.993Z"
  },
  {
+  "id": "bb9f69ed0fd2",
+  "source": "hn",
+  "title": "VioletOS: Smartphone operating system built on the seL4 microkernel",
+  "url": "https://tellviolet.com/",
+  "date": "2026-12-22T22:48:24.000Z",
+  "summary": "Article URL: https://tellviolet.com/ Comments URL: https://news.ycombinator.com/item?id=51015197 Points: 124 # Comments: 50",
+  "tags": [
+   "dev",
+   "ia"
+  ],
+  "image": "https://tellviolet.com/violet-site/assets/violet-phone-og-762c71285a7e.png",
+  "fetched": "2026-12-23T07:27:34.368Z"
+ },
+ {
   "id": "0cf745e71d41",
   "source": "uxcollective",
   "title": "How to get an design approved that still holds two weeks later",
@@ -441,7 +853,8 @@
   "tags": [
    "dev"
   ],
-  "fetched": "2026-12-23T02:10:58.455Z"
+  "fetched": "2026-12-23T02:10:58.455Z",
+  "image": "https://tufalabs.ai/assets/og/research-tufazip.png"
  },
  {
   "id": "4c07fc04dae2",
@@ -475,7 +888,7 @@
   "title": "Mistral launching new Max-Tier: $1.8k in Vibe usage",
   "url": "https://mistral.ai/pricing/",
   "date": "2026-12-22T22:02:33.000Z",
-  "summary": "Article URL: https://mistral.ai/pricing/ Comments URL: https://news.ycombinator.com/item?id=51014479 Points: 150 # Comments: 38",
+  "summary": "Article URL: https://mistral.ai/pricing/ Comments URL: https://news.ycombinator.com/item?id=51014479 Points: 259 # Comments: 59",
   "tags": [
    "dev",
    "ia"
@@ -496,6 +909,20 @@
   ],
   "image": "https://vercel.com/api/dynamic-og?title=Updates%20to%20Vercel%20Agent%20Investigations%20in%20Observability%20Plus&format=changelog",
   "fetched": "2026-12-22T19:30:18.524Z"
+ },
+ {
+  "id": "67e083b83ce1",
+  "source": "hn",
+  "title": "BOOX Picco",
+  "url": "https://shop.boox.com/products/picco",
+  "date": "2026-12-22T21:37:04.000Z",
+  "summary": "Article URL: https://shop.boox.com/products/picco Comments URL: https://news.ycombinator.com/item?id=51014069 Points: 119 # Comments: 80",
+  "tags": [
+   "dev",
+   "ia"
+  ],
+  "image": "",
+  "fetched": "2026-12-23T07:27:34.368Z"
  },
  {
   "id": "89d0ed190e8a",
@@ -583,7 +1010,7 @@
   "title": "The Blood programming language",
   "url": "https://github.com/anomalyco/blood",
   "date": "2026-12-22T20:37:35.000Z",
-  "summary": "Article URL: https://github.com/anomalyco/blood Comments URL: https://news.ycombinator.com/item?id=51013015 Points: 323 # Comments: 167",
+  "summary": "Article URL: https://github.com/anomalyco/blood Comments URL: https://news.ycombinator.com/item?id=51013015 Points: 443 # Comments: 225",
   "tags": [
    "dev",
    "ia"
@@ -597,7 +1024,7 @@
   "title": "OpenRouter Introduces \"Verified ZDR\"",
   "url": "https://openrouter.ai/blog/announcements/verified-zdr/",
   "date": "2026-12-22T20:33:31.000Z",
-  "summary": "Article URL: https://openrouter.ai/blog/announcements/verified-zdr/ Comments URL: https://news.ycombinator.com/item?id=51012951 Points: 340 # Comments: 156",
+  "summary": "Article URL: https://openrouter.ai/blog/announcements/verified-zdr/ Comments URL: https://news.ycombinator.com/item?id=51012951 Points: 443 # Comments: 199",
   "tags": [
    "dev",
    "ia"
@@ -665,7 +1092,7 @@
   "title": "Google got Gemini back to the frontier",
   "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/",
   "date": "2026-12-22T19:47:35.000Z",
-  "summary": "Article URL: https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/ Comments URL: https://news.ycombinator.com/item?id=51012173 Points: 251 # Comments: 98",
+  "summary": "Article URL: https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/ Comments URL: https://news.ycombinator.com/item?id=51012173 Points: 369 # Comments: 168",
   "tags": [
    "dev",
    "ia"
@@ -679,7 +1106,7 @@
   "title": "Starship Caught",
   "url": "https://www.space.com/news/live/spacex-starship-flight-16-live-updates-december-22-2026-starship-launch-double-landing-attempt",
   "date": "2026-12-22T19:46:26.000Z",
-  "summary": "https://www.bbc.com/news/live/c6y9948vyq7xt https://www.cnn.com/2026/12/21/science/live-news/spacex-star... Starship Flight 16 - https://news.ycombinator.com/item?id=50997451 (135 comments) Comments URL: https://news.ycombinator.com/item?id=51012156 Points: 1023 # Comments: 572",
+  "summary": "https://www.bbc.com/news/live/c6y9948vyq7xt https://www.cnn.com/2026/12/21/science/live-news/spacex-star... Starship Flight 16 - https://news.ycombinator.com/item?id=50997451 (135 comments) Comments URL: https://news.ycombinator.com/item?id=51012156 Points: 1367 # Comments: 731",
   "tags": [
    "dev",
    "ia"
@@ -1307,7 +1734,7 @@
   "title": "Mistral Discovery: Frontier AI in the hands of scientists",
   "url": "https://mistral.ai/news/mistral-discovery/",
   "date": "2026-12-22T15:58:09.000Z",
-  "summary": "Article URL: https://mistral.ai/news/mistral-discovery/ Comments URL: https://news.ycombinator.com/item?id=51008586 Points: 1302 # Comments: 261",
+  "summary": "Article URL: https://mistral.ai/news/mistral-discovery/ Comments URL: https://news.ycombinator.com/item?id=51008586 Points: 1449 # Comments: 294",
   "tags": [
    "dev",
    "ia"
@@ -1374,7 +1801,7 @@
   "title": "Ask HN: Best book you read in 2026?",
   "url": "https://news.ycombinator.com/item?id=51008021",
   "date": "2026-12-22T15:24:53.000Z",
-  "summary": "As we head into the holidays and people will have more time to pick up a book, this seems like an opportune time to do another \"best book\" thread :) Comments URL: https://news.ycombinator.com/item?id=51008021 Points: 219 # Comments: 343",
+  "summary": "As we head into the holidays and people will have more time to pick up a book, this seems like an opportune time to do another \"best book\" thread :) Comments URL: https://news.ycombinator.com/item?id=51008021 Points: 338 # Comments: 472",
   "tags": [
    "dev",
    "ia"
@@ -1743,6 +2170,20 @@
   ],
   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/SMART-HOME.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
   "fetched": "2026-12-22T19:30:18.524Z"
+ },
+ {
+  "id": "98d16c051356",
+  "source": "vercel",
+  "title": "Vercel Sandbox deletion now waits for shutdown",
+  "url": "https://vercel.com/changelog/vercel-sandbox-deletion-now-waits-for-shutdown",
+  "date": "2026-12-22T11:51:00.000Z",
+  "summary": "",
+  "tags": [
+   "front",
+   "infra"
+  ],
+  "image": "https://assets.vercel.com/image/upload/contentful/image/e5382hct74si/3p6FTsVk3MlM7pG3Nh12o0/542b8633095aae59f65eba621a257217/sandbox-shutdown-og.png",
+  "fetched": "2026-12-23T07:27:34.368Z"
  },
  {
   "id": "3b0584128471",
@@ -3229,7 +3670,7 @@
   "title": "New York governor vetoes threat to the open web",
   "url": "https://www.eff.org/deeplinks/2026/12/victory-ny-gov-hochul-vetoes-threat-open-web",
   "date": "2026-12-21T22:11:36.000Z",
-  "summary": "See also https://blog.archive.org/2026/12/21/internet-archive-welcome... Comments URL: https://news.ycombinator.com/item?id=50998293 Points: 297 # Comments: 73",
+  "summary": "See also https://blog.archive.org/2026/12/21/internet-archive-welcome... Comments URL: https://news.ycombinator.com/item?id=50998293 Points: 414 # Comments: 101",
   "tags": [
    "dev",
    "ia"
@@ -44541,10 +44982,10 @@
  {
   "id": "ea24cc8ad058",
   "source": "pod-blacktech",
-  "title": "Charles Hudson, Precursor Ventures",
+  "title": "Advisor & Professor Anthony O'Neal on Taking Your Seat at The Money Table:",
   "url": "https://afrotechpodcast.com/",
   "date": "2026-12-01T18:46:41.000Z",
-  "summary": "Charles Hudson is the Managing Partner and Founder of Precursor Ventures, an early-stage venture capital firm focused on investing in the first institutional round of investment for the most promising software and hardware companies. Follow Will Lucas on Instagram: @willlucas Follow Black Tech Green Money: @blacktechgreenmoney, @btgmpodcast Learn more at AfroTech.com Learn more about your…",
+  "summary": "Anthony O'Neal is #1 national bestselling author who has helped over 250,000 people set out on a path towards a debt-free life with his chart-topping book Debt-Free Degree. He&rsquo;s reached over 15 million people in 15 different countries through his podcast &ldquo;The Table&rdquo; where he always keeps it real, relevant, and relatable. Follow Will Lucas on Instagram: @willlucas Follow Black…",
   "tags": [
    "monde",
    "podcast"
