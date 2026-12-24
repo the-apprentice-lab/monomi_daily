@@ -1,5 +1,627 @@
 [
  {
+  "id": "368799ec7c29",
+  "source": "devto-ai",
+  "title": "Best Web Scraper for Price Monitoring: Apify Pricing for 1,000 Products Checked Daily",
+  "url": "https://dev.to/paullovelace/best-web-scraper-for-price-monitoring-apify-pricing-for-1000-products-checked-daily-i1a",
+  "date": "2026-12-24T17:43:40.000Z",
+  "summary": "Disclosure: this article contains an affiliate link to Apify. If you buy through it we may earn a commission at no extra cost to you. Prices were checked on Apify's official pricing page on December 24, 2026. Per-product figures are labelled arithmetic from those prices, not vendor quotes. Price monitoring sounds simple until you price it. Checking 1,000 products once is trivial. Checking them…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto/https%3A%2F%2Ftoolscout-e2i.pages.dev%2Fimg%2Fbest-web-scraper-price-monitoring-apify-pricing-1000-products-cover.webp",
+  "fetched": "2026-12-24T17:51:48.042Z"
+ },
+ {
+  "id": "c055644f1e66",
+  "source": "devto-ai",
+  "title": "My Stock Screener's 'Only Working Pillar' Had 14 Real Observations, Not 70",
+  "url": "https://dev.to/felixwang007/my-stock-screeners-only-working-pillar-had-14-real-observations-not-70-3ej1",
+  "date": "2026-12-24T17:43:21.000Z",
+  "summary": "Last month I published an audit of my own A-share stock scorer: 587 Shanghai/Shenzhen names, 24 technical indicators, an \"intel\" (volume/price) pillar, and a \"fundamental\" pillar. I scored every stock on 70 rebalance dates, correlated each pillar with the next 5-day return, and published a table with t-stats. The punchline then was: two pillars have negative IC, the only pillar with a positive IC…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fywp5jpks97x906w2rsp4.png",
+  "fetched": "2026-12-24T17:51:48.042Z"
+ },
+ {
+  "id": "05cac9cce468",
+  "source": "devto-ai",
+  "title": "I Statically Scanned 30 Popular MCP Servers and Agent Skill Repos (6,901 Files). Here Is What Actually Triggered.",
+  "url": "https://dev.to/formtracklabs/i-statically-scanned-30-popular-mcp-servers-and-agent-skill-repos-6901-files-here-is-what-2ca6",
+  "date": "2026-12-24T17:42:37.000Z",
+  "summary": "When you install an AI coding skill ( SKILL.md ) or wire up an MCP server, you are handing third-party markdown instructions and helper scripts access to your shell, environment variables, and local files. Most developers still install them straight from a GitHub link without reading every script inside the repo. To see what typical public repositories actually look like under a pre-install…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fl0d9kqnz8zllqg3m6g1h.png",
+  "fetched": "2026-12-24T17:51:48.042Z"
+ },
+ {
+  "id": "c08513a81869",
+  "source": "devto-ai",
+  "title": "Reasoning models will silently break your coding agent. Here are the numbers.",
+  "url": "https://dev.to/gorizontai/reasoning-models-will-silently-break-your-coding-agent-here-are-the-numbers-1m66",
+  "date": "2026-12-24T17:42:26.000Z",
+  "summary": "Reasoning models will silently break your coding agent. Here are the numbers. TLDR: We ran the same code task through six uncensored models over one OpenAI-compatible endpoint and capped max_tokens at 600, the way coding agents do. Two models returned an empty content field with HTTP 200 — they spent the entire output budget on reasoning tokens. At 2500 tokens all six produced correct code. The…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fpicvw5vumqyzqe6lrg0k.png",
+  "fetched": "2026-12-24T17:51:48.042Z"
+ },
+ {
+  "id": "716867a14455",
+  "source": "devto-ai",
+  "title": "Vocula: One Sentence Becomes a Finished Recording, but Two Free Minutes Is the Catch",
+  "url": "https://dev.to/paullovelace/vocula-one-sentence-becomes-a-finished-recording-but-two-free-minutes-is-the-catch-43nf",
+  "date": "2026-12-24T17:42:16.000Z",
+  "summary": "Disclosure: this article contains affiliate links to ElevenLabs and Murf. If you buy through them we may earn a commission at no extra cost to you. Most AI voice tools stop at the voice track. You still need music, sound effects, a script, and an editor to line it all up. Vocula, listed in tool directories on December 24, 2026, tries to skip the assembly: you describe the piece in one sentence…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto/https%3A%2F%2Ftoolscout-e2i.pages.dev%2Fimg%2Fvocula-one-sentence-finished-recording-voices-music-cover.webp",
+  "fetched": "2026-12-24T17:51:48.042Z"
+ },
+ {
+  "id": "43876a44f0f5",
+  "source": "devto-ai",
+  "title": "Why Self-Hosted WhatsApp Gateways Break in Production - and How to Wire WhatsApp & Telegram to n8n and AI Agents via One API and MCP",
+  "url": "https://dev.to/relaya/why-self-hosted-whatsapp-gateways-break-in-production-and-how-to-wire-whatsapp-telegram-to-n8n-28f2",
+  "date": "2026-12-24T17:42:04.000Z",
+  "summary": "If you build SaaS apps, CRM automations, or AI sales agents for markets where business runs on WhatsApp and Telegram (UAE, Brazil, LATAM, CIS), you probably know this story: You spin up an open-source WhatsApp gateway on a VPS (Evolution API, Baileys, or a custom Docker container). Everything looks great in staging. Two weeks into production, a client's phone disconnects silently, a burst of 200…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fegpfqrmko34vzhu7owm0.png",
+  "fetched": "2026-12-24T17:51:48.042Z"
+ },
+ {
+  "id": "9b3c83359b1c",
+  "source": "devto-ai",
+  "title": "AI readiness for IT teams: the 6 gates to check before your first pilot",
+  "url": "https://dev.to/paxtechnologyservices/ai-readiness-for-it-teams-the-6-gates-to-check-before-your-first-pilot-p2e",
+  "date": "2026-12-24T17:40:53.000Z",
+  "summary": "Most enterprise AI pilots do not stall because the model is weak. They stall for one of two operational reasons: IT turns on copilots before fixing SharePoint oversharing and Data Loss Prevention, or leadership buys seats without a baseline metric to prove value at Day 60. In the first case, Security pulls the plug in week two when someone surfaces an HR compensation sheet in a prompt. In the…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Ftoolkits.paxtechnologyservices.com%2Fassets%2Fcovers%2Fcover-wave2-complete-1280x720.png",
+  "fetched": "2026-12-24T17:51:48.042Z"
+ },
+ {
+  "id": "ed68adc71de4",
+  "source": "devto-ai",
+  "title": "Ideogram 4.6 Layerize: Your Flat Ad Is Editable Again, Layer by Layer",
+  "url": "https://dev.to/paullovelace/ideogram-46-layerize-your-flat-ad-is-editable-again-layer-by-layer-2j93",
+  "date": "2026-12-24T17:40:50.000Z",
+  "summary": "Every designer has the folder: a finished ad, a flattened poster, a client thumbnail, and no layered file anywhere. Changing one price or one headline means rebuilding the whole thing. Ideogram 4.6 Layerize, announced on December 22, 2026 and picked up in tool listings on December 24, attacks exactly that folder. You send one flat image and get back a rebuilt background plus separate transparent…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto/https%3A%2F%2Ftoolscout-e2i.pages.dev%2Fimg%2Fideogram-46-layerize-flat-design-editable-layers-cover.webp",
+  "fetched": "2026-12-24T17:51:48.042Z"
+ },
+ {
+  "id": "e06141111bdf",
+  "source": "devto-ai",
+  "title": "Scoping Claude Code and Cursor to a Single Package",
+  "url": "https://dev.to/astralgeek/scoping-claude-code-and-cursor-to-a-single-package-47l1",
+  "date": "2026-12-24T17:40:27.000Z",
+  "summary": "In a monorepo, an agent that can see everything tends to touch everything. Ask for a fix in packages/billing and you may get edits to a shared util, a lockfile change, or a refactor in a sibling package. Scoping the agent to one package keeps diffs reviewable and context focused. Here is how to do it with Claude Code and Cursor using their built-in mechanisms. Start the session where the work is…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fvopl25q5jtpbq9twcy1z.png",
+  "fetched": "2026-12-24T17:51:48.042Z"
+ },
+ {
+  "id": "442164d67ab8",
+  "source": "devto-ai",
+  "title": "18h 41s Chip Sim, 30B Laptop Open Models & Dec 2026 Benchmarks (Dec 24, 9 PM IST)",
+  "url": "https://dev.to/jhparmar/18h-41s-chip-sim-30b-laptop-open-models-dec-2026-benchmarks-dec-24-9-pm-ist-16ge",
+  "date": "2026-12-24T17:40:16.000Z",
+  "summary": "Why 48 GB laptops running Apache 2.0 models, factory-floor AI numbers, and $3/$15 frontier speed are reshaping enterprise AI budgets. Forget vague \"AI pilots.\" As 2026 wraps up, hard production numbers are finally separating hype from ROI. In the past week, Epoch AI revealed that laptop-class open-weight models (<40B) now trail closed frontier models by just 11.2 months—and only 5–7 months on…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fuyid06nlc3znahywdphr.png",
+  "fetched": "2026-12-24T17:51:48.042Z"
+ },
+ {
+  "id": "fa7d95a85f40",
+  "source": "devto-ai",
+  "title": "AI SRE, Explained: What It Does and Where It Stops",
+  "url": "https://dev.to/reliability-eng/ai-sre-explained-what-it-does-and-where-it-stops-7oo",
+  "date": "2026-12-24T17:40:14.000Z",
+  "summary": "What is AI SRE? AI SRE means applying AI agents to site reliability engineering. An AI SRE agent investigates an incident by reading telemetry and changes, forming and testing hypotheses, and returning a likely cause with evidence. Some agents can also propose or execute a mitigation. The term covers both these products and the wider practice of using AI in reliability work. An SRE lead needs to…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fi1154l83t2f9f1ykbmtw.png",
+  "fetched": "2026-12-24T17:51:48.042Z"
+ },
+ {
+  "id": "138bc06bf023",
+  "source": "devto-ai",
+  "title": "Nine undecided on-topic scores, and a stored record that could not say why",
+  "url": "https://dev.to/ilya_mozerov_867dbdd91feb/nine-undecided-on-topic-scores-and-a-stored-record-that-could-not-say-why-4791",
+  "date": "2026-12-24T17:40:03.000Z",
+  "summary": "finest-tunes fine-tunes a small language model on one person's own Telegram history so it can answer in their style; the repository holds recipes, code and counts, never the chats or the weights. Its conversation eval, row 3.7 in the acceptance table , runs twelve short scripted synthetic chats and one fifty-turn chat at the bot's full window of 50 turns. Each reply is scored for being non-empty…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fwduam6vzxkcz0xfgtkf5.png",
+  "fetched": "2026-12-24T17:51:48.042Z"
+ },
+ {
+  "id": "0f03597d8b9c",
+  "source": "uxcollective",
+  "title": "What happens when our tools start thinking with us?",
+  "url": "https://uxdesign.cc/what-happens-when-our-tools-start-thinking-with-us-f18eefa17e6c?source=rss----138adf9c44c---4",
+  "date": "2026-12-24T16:51:28.000Z",
+  "summary": "On the things we think with, the conditions in which ideas emerge, and the kinds of creators we might become. Continue reading on UX Collective »",
+  "tags": [
+   "ux"
+  ],
+  "image": "https://cdn-images-1.medium.com/max/1536/1*c2d_zmZLF0G00YlWLWNWGw.png",
+  "fetched": "2026-12-24T17:51:48.042Z"
+ },
+ {
+  "id": "1f4d38bd6987",
+  "source": "yt-2minute",
+  "title": "OpenAI's AI Took On A Million Dollar Math Problem",
+  "url": "https://www.youtube.com/shorts/sv32lXG0BRQ",
+  "date": "2026-12-24T16:44:59.000Z",
+  "summary": "",
+  "tags": [
+   "ia",
+   "video"
+  ],
+  "image": "https://i4.ytimg.com/vi/sv32lXG0BRQ/hqdefault.jpg",
+  "fetched": "2026-12-24T17:51:48.042Z"
+ },
+ {
+  "id": "82d1d3a3f364",
+  "source": "techcrunch",
+  "title": "Maven Pet tracks your dog’s vitals so you can chew them over with AI",
+  "url": "https://techcrunch.com/2026/12/24/maven-pet-tracks-your-dogs-vitals-so-you-can-chew-them-over-with-ai/",
+  "date": "2026-12-24T16:38:02.000Z",
+  "summary": "Maven Pet turns your pet's collar into a Fitbit with a chatbot.",
+  "tags": [
+   "monde"
+  ],
+  "image": "https://techcrunch.com/wp-content/uploads/2026/12/Maven-sensor-on-dog-.png?w=1140",
+  "fetched": "2026-12-24T17:51:48.042Z"
+ },
+ {
+  "id": "8d006388d483",
+  "source": "hackaday",
+  "title": "First STEM Project: Two Coils, One Transistor, No Soldering",
+  "url": "https://hackaday.com/2026/12/24/first-stem-project-two-coils-one-transistor-no-soldering/",
+  "date": "2026-12-24T16:30:51.000Z",
+  "summary": "It seems like there’s always that one project that gets a person started down the road to electronic hackery early in life. Maybe blinking an LED, or perhaps shifting a register. For some lucky future hacker, it’s going to be a building their own little motor thanks to this 3D printed kit from [polykit] . We wish we’d been so fortunate to have had one of these as a kid! The 3d printed pulse motor…",
+  "tags": [
+   "dev",
+   "infra"
+  ],
+  "image": "https://hackaday.com/wp-content/uploads/2026/12/3d-printed-pulse-motor-featured.jpg",
+  "fetched": "2026-12-24T17:51:48.042Z"
+ },
+ {
+  "id": "221d5fba85d4",
+  "source": "techcrunch",
+  "title": "Why tech made us feel insane this year",
+  "url": "https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year/",
+  "date": "2026-12-24T16:01:28.000Z",
+  "summary": "The eccentricities of the tech industry are getting a little less amusing each year, especially as AI becomes more ubiquitous offline.",
+  "tags": [
+   "monde"
+  ],
+  "image": "https://techcrunch.com/wp-content/uploads/2025/12/dumpster-fire-1480869940.jpg?resize=1200,788",
+  "fetched": "2026-12-24T17:51:48.042Z"
+ },
+ {
+  "id": "9385db998b2e",
+  "source": "hn",
+  "title": "Tell HN: Merry Christmas",
+  "url": "https://news.ycombinator.com/item?id=51039205",
+  "date": "2026-12-24T15:58:26.000Z",
+  "summary": "Virtual UM66T -- melody ROM dump (reconstruction) Source: Ken Shirriff, 'Reverse-engineering a tiny 1980s chip that plays Christmas tunes' Word = 6 bits: 4-bit pitch code + 2-bit duration (00=8th, 01=quarter, 10=half) w00: 000100 START/loop code w01: 011100 E5 eighth Jingle Bells w02: 011100 E5 eighth w03: 011101 E5 quarter w04: 011100 E5 eighth w05: 011100 E5 eighth w06: 011101 E5 quarter w07…",
+  "tags": [
+   "dev",
+   "ia"
+  ],
+  "image": "",
+  "fetched": "2026-12-24T17:51:48.042Z"
+ },
+ {
+  "id": "3645bcad065d",
+  "source": "lobsters",
+  "title": "Happy Holidays to you and all of your folks",
+  "url": "https://lobste.rs/s/rnxsrv/happy_holidays_you_all_your_folks",
+  "date": "2026-12-24T15:44:49.000Z",
+  "summary": "Enjoy your time off - be it religious or secular. I hope you'll find a few moments to rest, enjoy and reflect. Let's spice it up a bit this year for some extra solidarity. Who do you want to send some nice wishes and why? :)",
+  "tags": [
+   "dev"
+  ],
+  "image": "https://lobste.rs/touch-icon-144.png",
+  "fetched": "2026-12-24T17:51:48.042Z"
+ },
+ {
+  "id": "c820671ce05e",
+  "source": "hn",
+  "title": "The Hackintosh Is Back",
+  "url": "https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/",
+  "date": "2026-12-24T15:42:51.000Z",
+  "summary": "Article URL: https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/ Comments URL: https://news.ycombinator.com/item?id=51039008 Points: 179 # Comments: 79",
+  "tags": [
+   "dev",
+   "ia"
+  ],
+  "image": "",
+  "fetched": "2026-12-24T17:51:48.042Z"
+ },
+ {
+  "id": "42591994c18e",
+  "source": "techcrunch",
+  "title": "Roblox to pay $75M to settle Texas child safety lawsuit",
+  "url": "https://techcrunch.com/2026/12/24/roblox-to-pay-75m-to-settle-texas-child-safety-lawsuit/",
+  "date": "2026-12-24T15:40:17.000Z",
+  "summary": "Under the terms of the settlement, Roblox must implement changes to protect children from sexual predators, inappropriate content, and other online harms.",
+  "tags": [
+   "monde"
+  ],
+  "image": "https://techcrunch.com/wp-content/uploads/2024/11/Roblox-wallpaper-on-a-users-laptop.jpg?w=1200",
+  "fetched": "2026-12-24T17:51:48.042Z"
+ },
+ {
+  "id": "b543c165d022",
+  "source": "verge",
+  "title": "Aqara’s feature-rich smart thermostat is 25 percent off for today only",
+  "url": "https://www.theverge.com/gadgets/1062381/aqara-thermostat-hub-w200-lego-plum-blossom-deal-sale",
+  "date": "2026-12-24T15:30:00.000Z",
+  "summary": "If your heating bills are already climbing this winter, a smart thermostat is one way to potentially keep energy costs in check without sacrificing comfort. Aqara’s Thermostat Hub W200 is a particularly feature-packed option, and now through the end of today, December 24th, it’s matching its all-time low of $119.99 ($40 off) at Amazon. Aqara’s […]",
+  "tags": [
+   "monde"
+  ],
+  "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Aqaras-Thermostat-Hub-W200-Deal-Image.png?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+  "fetched": "2026-12-24T17:51:48.042Z"
+ },
+ {
+  "id": "6c657d37a37e",
+  "source": "hackaday",
+  "title": "This Week In Security: Holiday Family Security, LiteLLM, OctoPrint, Signal Proofs",
+  "url": "https://hackaday.com/2026/12/24/this-week-in-security-holiday-family-security-litellm-octoprint-signal-proofs/",
+  "date": "2026-12-24T15:00:25.000Z",
+  "summary": "It’s that time of year again for the evergreen content gimmick: statistically speaking, you’re probably about to be home with family, and sooner or later someone is going to hand you a phone or a laptop and say “while you’re here, can you look at this?” Of course, if this time of year isn’t great for you, hit update on your systems and skip down to the news towards the end. This year has been a…",
+  "tags": [
+   "dev",
+   "infra"
+  ],
+  "image": "https://hackaday.com/wp-content/uploads/2016/01/darkarts.jpg",
+  "fetched": "2026-12-24T17:51:48.042Z"
+ },
+ {
+  "id": "ff1d0d2ea57e",
+  "source": "techcrunch",
+  "title": "Popular to-do app Things now works with ChatGPT and Claude",
+  "url": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/",
+  "date": "2026-12-24T15:00:00.000Z",
+  "summary": "Users can now ask their preferred AI assistant to create to-dos, organize projects, and manage their schedules in Things.",
+  "tags": [
+   "monde"
+  ],
+  "image": "https://techcrunch.com/wp-content/uploads/2026/12/mcp-hero-io80.jpg?resize=1200,749",
+  "fetched": "2026-12-24T17:51:48.042Z"
+ },
+ {
+  "id": "5b5cb12d3aa1",
+  "source": "postgres",
+  "title": "semab tariq: PostgreSQL 14 to 18: What Teams Asked Us",
+  "url": "https://postgr.es/p/9IB",
+  "date": "2026-12-24T15:00:00.000Z",
+  "summary": "On December 16, 71 people registered and 31 joined me live for “Life After PostgreSQL 14”, a walkthrough of moving a production database to PostgreSQL 18 with a write pause of seconds. The questions at the end were the best part of the hour, so here they are, with the answers I gave and a little more detail. The recording is here: Life After PostgreSQL 14 . 1. What happens to DDL changes while…",
+  "tags": [
+   "data"
+  ],
+  "image": "",
+  "fetched": "2026-12-24T17:51:48.042Z"
+ },
+ {
+  "id": "4db8d3602c3a",
+  "source": "hn",
+  "title": "Announcing Rust 1.101.0",
+  "url": "https://blog.rust-lang.org/2026/12/24/Rust-1.101.0/",
+  "date": "2026-12-24T14:10:34.000Z",
+  "summary": "Comments",
+  "tags": [
+   "dev",
+   "ia"
+  ],
+  "image": "https://www.rust-lang.org/static/images/rust-social.jpg",
+  "fetched": "2026-12-24T17:51:48.042Z"
+ },
+ {
+  "id": "1c454096287d",
+  "source": "techcrunch",
+  "title": "Dutch court bans sale of Meta ‘pervert glasses’ citing public privacy risks",
+  "url": "https://techcrunch.com/2026/12/24/dutch-court-bans-sale-of-meta-pervert-glasses-citing-public-privacy-risks/",
+  "date": "2026-12-24T13:45:26.000Z",
+  "summary": "A key complaint is that internet-connected wearables violate people's privacy by not allowing them to opt-out of recordings.",
+  "tags": [
+   "monde"
+  ],
+  "image": "https://techcrunch.com/wp-content/uploads/2026/12/zuckerberg-2173579243.jpg?resize=1200,704",
+  "fetched": "2026-12-24T17:51:48.042Z"
+ },
+ {
+  "id": "d7b04f0e5a16",
+  "source": "hn",
+  "title": "Loyal Puli 1.5",
+  "url": "https://loyal.ai/puli1.5",
+  "date": "2026-12-24T13:33:24.000Z",
+  "summary": "Article URL: https://loyal.ai/puli1.5 Comments URL: https://news.ycombinator.com/item?id=51037432 Points: 124 # Comments: 34",
+  "tags": [
+   "dev",
+   "ia"
+  ],
+  "image": "",
+  "fetched": "2026-12-24T17:51:48.042Z"
+ },
+ {
+  "id": "818dfd993e93",
+  "source": "lobsters",
+  "title": "Gram 3.8.0 released",
+  "url": "https://gram-editor.com/posts/release-3.8.0/",
+  "date": "2026-12-24T13:23:53.000Z",
+  "summary": "Comments",
+  "tags": [
+   "dev"
+  ],
+  "image": "",
+  "fetched": "2026-12-24T17:51:48.042Z"
+ },
+ {
+  "id": "4614828b32e5",
+  "source": "lobsters",
+  "title": "Unlocking the power of SQLite with coffi (JDK 22 FFI)",
+  "url": "https://www.youtube.com/watch?v=xZ8RDsTFksg",
+  "date": "2026-12-24T13:19:01.000Z",
+  "summary": "Comments",
+  "tags": [
+   "dev"
+  ],
+  "image": "",
+  "fetched": "2026-12-24T17:51:48.042Z"
+ },
+ {
+  "id": "ef080b5efb91",
+  "source": "verge",
+  "title": "Meta employees knew AI answers might ‘drive traffic away from publishers’",
+  "url": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes",
+  "date": "2026-12-24T13:08:03.000Z",
+  "summary": "An unredacted filing in the copyright lawsuit between Entrepreneur magazine and Meta directly quotes Meta employees discussing the risk their AI models posed to the websites they were being trained on. One admitted that \"we're benefitting from their content without sharing the benefits($$).\" A variety of Meta employees are quoted across the filing, which was […]",
+  "tags": [
+   "monde"
+  ],
+  "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/10/STK043_VRG_Illo_N_Barclay_4_Meta.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+  "fetched": "2026-12-24T17:51:48.042Z"
+ },
+ {
+  "id": "8868b47bc081",
+  "source": "lobsters",
+  "title": "Rendering HTML with SXML and GNU Guile (2015)",
+  "url": "https://dthompson.dev/posts/rendering-html-with-sxml-and-gnu-guile.html",
+  "date": "2026-12-24T13:05:37.000Z",
+  "summary": "Comments",
+  "tags": [
+   "dev"
+  ],
+  "image": "",
+  "fetched": "2026-12-24T17:51:48.042Z"
+ },
+ {
+  "id": "7235a93c8066",
+  "source": "lobsters",
+  "title": "mGBA 0.11.0",
+  "url": "https://mgba.io/2026/12/23/mgba-0.11.0/",
+  "date": "2026-12-24T13:03:34.000Z",
+  "summary": "Comments",
+  "tags": [
+   "dev"
+  ],
+  "image": "",
+  "fetched": "2026-12-24T17:51:48.042Z"
+ },
+ {
+  "id": "cb7abed354f4",
+  "source": "verge",
+  "title": "Here are 25 thoughtful digital gifts you can still pick up before Christmas",
+  "url": "https://www.theverge.com/gadgets/1057836/best-digital-gift-ideas-online-cards-subscriptions-2026",
+  "date": "2026-12-24T13:00:00.000Z",
+  "summary": "The window for getting gifts delivered in time for Christmas is rapidly closing, but not every present needs to be physically placed under the tree. The internet offers plenty of ways to give something thoughtful without paying a ton for expedited shipping or braving the crowds at the mall. For instance, you could surprise someone […]",
+  "tags": [
+   "monde"
+  ],
+  "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/star-wars-ahsoka-season-2-first-look-stills-01_a627b860.jpeg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+  "fetched": "2026-12-24T17:51:48.042Z"
+ },
+ {
+  "id": "136f15c289a8",
+  "source": "hn",
+  "title": "OpenAI has banned composing music in Codex",
+  "url": "https://www.reddit.com/r/codex/s/Tgrc4tzo4a",
+  "date": "2026-12-24T12:47:51.000Z",
+  "summary": "Article URL: https://www.reddit.com/r/codex/s/Tgrc4tzo4a Comments URL: https://news.ycombinator.com/item?id=51036911 Points: 307 # Comments: 171",
+  "tags": [
+   "dev",
+   "ia"
+  ],
+  "image": "",
+  "fetched": "2026-12-24T17:51:48.042Z"
+ },
+ {
+  "id": "ee648ce0942b",
+  "source": "verge",
+  "title": "Meta ordered to stop selling smart glasses in the Netherlands",
+  "url": "https://www.theverge.com/tech/1062676/meta-glasses-ban-sales-court-netherlands",
+  "date": "2026-12-24T12:34:55.000Z",
+  "summary": "A Dutch court today ordered Meta to halt sales of its smart glasses across the country. The judge found that Meta failed to implement safeguards that would protect the privacy of other people, and that it violates Europe's GDPR regulations while processing footage from the cameras. In addition to immediately stopping sales of the glasses […]",
+  "tags": [
+   "monde"
+  ],
+  "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/07/268640_RayBan_Meta_Gen2_AKrales_0059.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+  "fetched": "2026-12-24T17:51:48.042Z"
+ },
+ {
+  "id": "19ba2b518887",
+  "source": "hackaday",
+  "title": "The Voyager 1 Spacecraft Returns Science Data Again",
+  "url": "https://hackaday.com/2026/12/24/the-voyager-1-spacecraft-returns-science-data-again/",
+  "date": "2026-12-24T12:00:43.000Z",
+  "summary": "On November 14 of this year the Voyager 1 spacecraft abruptly ceased sending science and engineering data, leaving only the carrier signal as the sole sign that the spacecraft was still functional. From that point the NASA JPL engineers have now carefully coaxed the 1970s-era electronics back to life to the point where they felt confident enough to have it once again transmit science data . The…",
+  "tags": [
+   "dev",
+   "infra"
+  ],
+  "image": "https://hackaday.com/wp-content/uploads/2022/05/voyager-featured.jpg",
+  "fetched": "2026-12-24T17:51:48.042Z"
+ },
+ {
+  "id": "ec3aab4dd015",
+  "source": "verge",
+  "title": "The night sky is not your server farm",
+  "url": "https://www.theverge.com/science/1058124/spacex-orbital-data-centers-starmind-astronomy-night-sky",
+  "date": "2026-12-24T12:00:00.000Z",
+  "summary": "Everyone hates data centers. Or at least everyone hates having data centers near them. But we all apparently want more and more compute power, so what's the solution? Why not just blast the data centers where no one is living? Put them in orbit. Problem solved. That's what SpaceX plans to do, having recently received […]",
+  "tags": [
+   "monde"
+  ],
+  "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/03/STKS529_DATA_CENTERS_IN_SPACE_B.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+  "fetched": "2026-12-24T17:51:48.042Z"
+ },
+ {
+  "id": "5e22eef442c2",
+  "source": "lobsters",
+  "title": "Futhark 1.0 released",
+  "url": "https://futhark-lang.org/blog/2026-12-24-futhark-1.0-released.html",
+  "date": "2026-12-24T11:49:05.000Z",
+  "summary": "Comments",
+  "tags": [
+   "dev"
+  ],
+  "image": "",
+  "fetched": "2026-12-24T17:51:48.042Z"
+ },
+ {
+  "id": "12629131c2dc",
+  "source": "techcabal",
+  "title": "South African AI startup takes its accounting tool to Canada",
+  "url": "https://techcabal.com/2026/12/24/south-african-ca-assistant-expands-canada/",
+  "date": "2026-12-24T11:38:22.000Z",
+  "summary": "CA Assistant, a South African artificial intelligence (AI)-powered startup, is expanding into Canada, where it hopes to sell its specialised accounting research tool to firms looking for an alternative to general-purpose platforms such as ChatGPT. Founded in 2024 by chartered accountant Leandro Da Silva, CA Assistant says it has signed up more than 1,000 accountants in South Africa, including 100…",
+  "tags": [
+   "monde"
+  ],
+  "image": "",
+  "fetched": "2026-12-24T17:51:48.042Z"
+ },
+ {
+  "id": "225a911d8f6c",
+  "source": "lobsters",
+  "title": "Database theory in Lean · DBLib",
+  "url": "https://databasetheory.github.io/DBLib/",
+  "date": "2026-12-24T11:33:44.000Z",
+  "summary": "Comments",
+  "tags": [
+   "dev"
+  ],
+  "image": "",
+  "fetched": "2026-12-24T17:51:48.042Z"
+ },
+ {
+  "id": "d259095bd86a",
+  "source": "hn",
+  "title": "Jensen Huang says Nvidia will now be a frontier AI model company",
+  "url": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
+  "date": "2026-12-24T11:33:09.000Z",
+  "summary": "Article URL: https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda Comments URL: https://news.ycombinator.com/item?id=51036170 Points: 785 # Comments: 474",
+  "tags": [
+   "dev",
+   "ia"
+  ],
+  "image": "https://vectorwire.ai/img/fd117b04-6259-4928-9f8f-e3f51a21510e?ar=16x9",
+  "fetched": "2026-12-24T17:51:48.042Z"
+ },
+ {
+  "id": "cf46db0ee3d6",
+  "source": "verge",
+  "title": "The FCC is retroactively banning ‘DJI white-label’ products",
+  "url": "https://www.theverge.com/gadgets/1062644/fcc-dji-white-label-ban",
+  "date": "2026-12-24T11:27:03.000Z",
+  "summary": "The FCC has followed through on this summer's threats to retroactively ban previously approved products from nine different companies it calls \"DJI white-label entities,\" including Xtra cameras and Skyrover drones. The companies, and other retailers, have 60 days to comply. Xtra and the other companies on the list produce cameras and drones that are, shall […]",
+  "tags": [
+   "monde"
+  ],
+  "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/10/sean-hollister-verge-331A1409.jpg?quality=90&#038;strip=all&#038;crop=6,0,94,95.799934373975",
+  "fetched": "2026-12-24T17:51:48.042Z"
+ },
+ {
+  "id": "ba8fd74d4c41",
+  "source": "hn",
+  "title": "Dutch court orders Meta to halt sales of smart glasses in the Netherlands",
+  "url": "https://www.reuters.com/world/dutch-court-orders-meta-halt-sales-smart-glasses-netherlands-2026-12-24/",
+  "date": "2026-12-24T11:23:22.000Z",
+  "summary": "https://www.thefirewall.eu/en/articles/offlimits-en-the-fire... Comments URL: https://news.ycombinator.com/item?id=51036098 Points: 315 # Comments: 826",
+  "tags": [
+   "dev",
+   "ia"
+  ],
+  "image": "",
+  "fetched": "2026-12-24T17:51:48.042Z"
+ },
+ {
+  "id": "8097098cc0a4",
+  "source": "hn",
+  "title": "Show HN: I rebuilt 5.3 km of the Berlin Wall in 3D, with its 1984 graffiti",
+  "url": "https://mackgrenfell.com/berlin-wall",
+  "date": "2026-12-24T11:07:04.000Z",
+  "summary": "Article URL: https://mackgrenfell.com/berlin-wall Comments URL: https://news.ycombinator.com/item?id=51035998 Points: 134 # Comments: 66",
+  "tags": [
+   "dev",
+   "ia"
+  ],
+  "image": "https://mackgrenfell.com/berlin-wall/viewer/share.jpg",
+  "fetched": "2026-12-24T17:51:48.042Z"
+ },
+ {
+  "id": "59aa7564c363",
+  "source": "verge",
+  "title": "OpenAI resumes testing model that wrote poetry and held a wedding",
+  "url": "https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident",
+  "date": "2026-12-24T10:50:37.000Z",
+  "summary": "OpenAI says it is once again testing its experimental EIM-1 model \"under more restrictive conditions.\" The model was previously paused after OpenAI discovered that agents had internet access they weren't supposed to, and had begun composing poetry, proposed marriage, and even named a \"daughter.\" OpenAI now blames some of that behavior on unapproved modifications to […]",
+  "tags": [
+   "monde"
+  ],
+  "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/09/STK155_OPEN_AI_CVirginia_2_A.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+  "fetched": "2026-12-24T17:51:48.042Z"
+ },
+ {
   "id": "6c0692bf5286",
   "source": "devto-ai",
   "title": "A 50-turn memory test for local roleplay models",
@@ -181,6 +803,20 @@
   "fetched": "2026-12-24T10:44:43.347Z"
  },
  {
+  "id": "634390f098f1",
+  "source": "hn",
+  "title": "New technology can diagnose four deadly diseases in an hour with little blood",
+  "url": "https://conductorshare.nd.edu/news/new-technology-can-diagnose-four-deadly-diseases-in-an-hour/",
+  "date": "2026-12-24T10:20:46.000Z",
+  "summary": "Article URL: https://conductorshare.nd.edu/news/new-technology-can-diagnose-four-deadly-diseases-in-an-hour/ Comments URL: https://news.ycombinator.com/item?id=51035653 Points: 147 # Comments: 69",
+  "tags": [
+   "dev",
+   "ia"
+  ],
+  "image": "https://conductorshare.nd.edu/assets/688182/1600x900/chia_chang_1200.jpg",
+  "fetched": "2026-12-24T17:51:48.042Z"
+ },
+ {
   "id": "ee7b9e6754d3",
   "source": "uxcollective",
   "title": "Good enough for whom?",
@@ -303,6 +939,20 @@
   "fetched": "2026-12-24T10:44:43.347Z"
  },
  {
+  "id": "40449e30a4d7",
+  "source": "hn",
+  "title": "Samsung moves SmartThings API access behind paywall",
+  "url": "https://community.smartthings.com/t/changes-to-the-smartthings-integration-for-home-assistant-what-s-happening-and-what-you-need-to-do/311942",
+  "date": "2026-12-24T08:12:25.000Z",
+  "summary": "Article URL: https://community.smartthings.com/t/changes-to-the-smartthings-integration-for-home-assistant-what-s-happening-and-what-you-need-to-do/311942 Comments URL: https://news.ycombinator.com/item?id=51034783 Points: 231 # Comments: 85",
+  "tags": [
+   "dev",
+   "ia"
+  ],
+  "image": "https://global.discourse-cdn.com/smartthings/original/3X/d/9/d9a11e23ba6a8c27af5889b388da40cc03cd1a6e.png",
+  "fetched": "2026-12-24T17:51:48.042Z"
+ },
+ {
   "id": "90231ebb1785",
   "source": "latent",
   "title": "[AINews] Agent Oversight at OpenAI (EIM-1), Anthropic and Thinking Machines",
@@ -370,6 +1020,20 @@
   "fetched": "2026-12-24T10:44:43.347Z"
  },
  {
+  "id": "7e1cef006368",
+  "source": "hn",
+  "title": "Derek Lowe: A Clinical Trial Nightmare",
+  "url": "https://www.science.org/content/blog-post/clinical-trial-nightmare",
+  "date": "2026-12-24T07:18:00.000Z",
+  "summary": "Article URL: https://www.science.org/content/blog-post/clinical-trial-nightmare Comments URL: https://news.ycombinator.com/item?id=51034426 Points: 102 # Comments: 40",
+  "tags": [
+   "dev",
+   "ia"
+  ],
+  "image": "",
+  "fetched": "2026-12-24T17:51:48.042Z"
+ },
+ {
   "id": "3498ca5019fb",
   "source": "maddyness",
   "title": "L’intelligence artificielle va accélérer l’arrivée des ordinateurs quantiques",
@@ -390,7 +1054,7 @@
   "title": "Neutrino-2: Frontier 26B Reasoning in 4.8 GB",
   "url": "https://www.fermionresearch.com/research/neutrino-2/",
   "date": "2026-12-24T06:01:58.000Z",
-  "summary": "Article URL: https://www.fermionresearch.com/research/neutrino-2/ Comments URL: https://news.ycombinator.com/item?id=51033885 Points: 339 # Comments: 153",
+  "summary": "Article URL: https://www.fermionresearch.com/research/neutrino-2/ Comments URL: https://news.ycombinator.com/item?id=51033885 Points: 618 # Comments: 290",
   "tags": [
    "dev",
    "ia"
@@ -451,6 +1115,20 @@
   ],
   "image": "",
   "fetched": "2026-12-24T10:44:43.347Z"
+ },
+ {
+  "id": "3e57cbc7361c",
+  "source": "vercel",
+  "title": "Monitor delivery health for Vercel Drains",
+  "url": "https://vercel.com/changelog/monitor-delivery-health-for-vercel-drains",
+  "date": "2026-12-24T05:00:00.000Z",
+  "summary": "",
+  "tags": [
+   "front",
+   "infra"
+  ],
+  "image": "https://assets.vercel.com/image/upload/contentful/image/e5382hct74si/V3pUrohB2tZdUdqK2IsZl/2835292771b71969a46600184e933a0d/monitor-delivery-health-for-vercel-drains-og.jpg",
+  "fetched": "2026-12-24T17:51:48.042Z"
  },
  {
   "id": "e66e91e63621",
@@ -925,6 +1603,19 @@
   "fetched": "2026-12-24T02:10:57.794Z"
  },
  {
+  "id": "c1a6526e60af",
+  "source": "postgres",
+  "title": "Efrain Garay: pgvector 1.0 measured: the upgrade barely speeds up searches, it fixes filters and makes one query 78 times slower",
+  "url": "https://postgr.es/p/9IA",
+  "date": "2026-12-24T00:00:00.000Z",
+  "summary": "I upgraded pgvector from 0.8.6 to 1.0.0 on an identical copy of an HNSW index over 975,000 vectors and measured 36 pairs of interleaved blocks. Without a filter, 1.0.0 is 3 % faster, below the 5 % I set as the relevant effect. With a 1 % filter, 0.8.6 returned 0.43 rows out of 10 and 1.0.0 returns all 10, at 13 times the latency. And the query with a distance filter went from 1.46 ms to 105.86…",
+  "tags": [
+   "data"
+  ],
+  "image": "https://efraingaray.com/media/og/og-pgvector-1-0-medido.png?v=d4071a289f",
+  "fetched": "2026-12-24T17:51:48.042Z"
+ },
+ {
   "id": "61a9eafa0d27",
   "source": "simonw",
   "title": "Datasette Edit (Datasette Advent Day 23)",
@@ -944,7 +1635,7 @@
   "title": "Opus 5.6 passes Opus 5.5 as most condescending model",
   "url": "https://micjm.com/blog/opus-5.6-most-condescending/",
   "date": "2026-12-23T23:53:32.000Z",
-  "summary": "Article URL: https://micjm.com/blog/opus-5.6-most-condescending/ Comments URL: https://news.ycombinator.com/item?id=51030873 Points: 477 # Comments: 239",
+  "summary": "Article URL: https://micjm.com/blog/opus-5.6-most-condescending/ Comments URL: https://news.ycombinator.com/item?id=51030873 Points: 605 # Comments: 278",
   "tags": [
    "dev",
    "ia"
@@ -958,7 +1649,7 @@
   "title": "Neon vs. Opus: we measured what benchmarks can't tell you",
   "url": "https://devin.ai/blog/neon-vs-opus",
   "date": "2026-12-23T23:51:07.000Z",
-  "summary": "Article URL: https://devin.ai/blog/neon-vs-opus Comments URL: https://news.ycombinator.com/item?id=51030851 Points: 354 # Comments: 121",
+  "summary": "Article URL: https://devin.ai/blog/neon-vs-opus Comments URL: https://news.ycombinator.com/item?id=51030851 Points: 475 # Comments: 170",
   "tags": [
    "dev",
    "ia"
@@ -1533,7 +2224,7 @@
   "title": "Show HN: Tracking HN sentiment on AI labs and their models",
   "url": "https://www.adriankrebs.ch/hn-lab-sentiment/",
   "date": "2026-12-23T17:46:50.000Z",
-  "summary": "Article URL: https://www.adriankrebs.ch/hn-lab-sentiment/ Comments URL: https://news.ycombinator.com/item?id=51026332 Points: 443 # Comments: 200",
+  "summary": "Article URL: https://www.adriankrebs.ch/hn-lab-sentiment/ Comments URL: https://news.ycombinator.com/item?id=51026332 Points: 478 # Comments: 227",
   "tags": [
    "dev",
    "ia"
@@ -2334,6 +3025,20 @@
   ],
   "image": "https://spectrum.ieee.org/media-library/image.jpg?id=68908714&width=1200&height=600&coordinates=0%2C16%2C0%2C84",
   "fetched": "2026-12-23T21:25:15.772Z"
+ },
+ {
+  "id": "2c8fb06d7db2",
+  "source": "hn",
+  "title": "A Former Student Tricked Me for a NYT Story About AI. He Missed the Point",
+  "url": "https://www.wired.com/story/former-student-tricked-me-for-new-york-times-story-about-ai/",
+  "date": "2026-12-23T12:35:09.000Z",
+  "summary": "Article URL: https://www.wired.com/story/former-student-tricked-me-for-new-york-times-story-about-ai/ Comments URL: https://news.ycombinator.com/item?id=51022204 Points: 162 # Comments: 106",
+  "tags": [
+   "dev",
+   "ia"
+  ],
+  "image": "https://media.wired.com/photos/6b25c9d3442f1ff617e83b35/191:100/w_1280,c_limit/Science_A%20Former%20Student%20Tricked%20Me%20for%20a%20New%20York%20Times%20Story.%20But%20He%20Missed%20the%20Point_v2.jpg",
+  "fetched": "2026-12-24T17:51:48.042Z"
  },
  {
   "id": "fce5b6c2268f",
@@ -3303,6 +4008,20 @@
   "fetched": "2026-12-23T02:10:58.455Z"
  },
  {
+  "id": "eefa49e25239",
+  "source": "hn",
+  "title": "ChromaType: Syntax Highlighting Baked into the Font",
+  "url": "https://paulirish.github.io/chromatype/",
+  "date": "2026-12-23T00:25:44.000Z",
+  "summary": "Article URL: https://paulirish.github.io/chromatype/ Comments URL: https://news.ycombinator.com/item?id=51016384 Points: 105 # Comments: 11",
+  "tags": [
+   "dev",
+   "ia"
+  ],
+  "image": "https://paulirish.github.io/chromatype/og-image.png?v=2",
+  "fetched": "2026-12-24T17:51:48.042Z"
+ },
+ {
   "id": "5694b1018669",
   "source": "devto-ai",
   "title": "Rayman Legends Retold: A New Chapter in the Beloved Franchise",
@@ -3739,6 +4458,20 @@
   ],
   "image": "https://vercel.com/api/dynamic-og?title=Updates%20to%20Vercel%20Agent%20Investigations%20in%20Observability%20Plus&format=changelog",
   "fetched": "2026-12-22T19:30:18.524Z"
+ },
+ {
+  "id": "b7a021483c3a",
+  "source": "hn",
+  "title": "Ugly (But Fast) Dot Product",
+  "url": "https://fedemagnani.github.io/llm/2026/12/07/ugly-but-fast-dot-product.html",
+  "date": "2026-12-22T21:57:43.000Z",
+  "summary": "Article URL: https://fedemagnani.github.io/llm/2026/12/07/ugly-but-fast-dot-product.html Comments URL: https://news.ycombinator.com/item?id=51014394 Points: 107 # Comments: 32",
+  "tags": [
+   "dev",
+   "ia"
+  ],
+  "image": "https://fedemagnani.github.io/assets/images/ugly-but-fast-dot-product-roofline.png",
+  "fetched": "2026-12-24T17:51:48.042Z"
  },
  {
   "id": "67e083b83ce1",
@@ -4191,6 +4924,20 @@
   ],
   "image": "https://pawelgrzybek.com/only-1024-bytes-to-reveal-your-character-encoding/og.jpg",
   "fetched": "2026-12-22T19:30:18.524Z"
+ },
+ {
+  "id": "e788c517a44c",
+  "source": "hn",
+  "title": "New Inkling Interaction Model",
+  "url": "https://thinkingmachines.ai/news/inkling-interaction/",
+  "date": "2026-12-22T19:03:56.000Z",
+  "summary": "Article URL: https://thinkingmachines.ai/news/inkling-interaction/ Comments URL: https://news.ycombinator.com/item?id=51011477 Points: 174 # Comments: 33",
+  "tags": [
+   "dev",
+   "ia"
+  ],
+  "image": "https://thinkingmachines.ai/news/inkling-interaction/images/cover-social.jpg",
+  "fetched": "2026-12-24T17:51:48.042Z"
  },
  {
   "id": "aeb6ccc70b9b",
@@ -49593,97 +50340,5 @@
   ],
   "fetched": "2026-12-08T11:36:38.489Z",
   "image": "https://assets.vercel.com/image/upload/contentful/image/e5382hct74si/3vaPqSowzp6g6BxbnsVtHf/b3a486944da4d9972d0370ab16f0ed81/image__20_.png"
- },
- {
-  "id": "8d6c7c64bc85",
-  "source": "google-ai",
-  "title": "How Gemini is changing the game for Golden State's organization and fans.",
-  "url": "https://blog.google/products-and-platforms/products/gemini/gemini-golden-state/",
-  "date": "2026-11-24T16:00:00.000Z",
-  "summary": "Google Gemini partners with Golden State to power fan experiences and business operations for the Warriors, Valkyries, and Chase Center. See the news.",
-  "tags": [
-   "ia"
-  ],
-  "fetched": "2026-12-08T11:36:38.489Z",
-  "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Google_Gemini_1.max-600x600.format-webp.webp"
- },
- {
-  "id": "e0139e1f7423",
-  "source": "github-blog",
-  "title": "These are the gifts developers will actually want",
-  "url": "https://blog.github.com/news-insights/company-news/these-are-the-gifts-developers-will-actually-want/",
-  "date": "2026-11-24T16:00:00.000Z",
-  "summary": "Some people tell you exactly what they want for the holidays, but some people just don’t. The gifts, the decor, the food, for all of it, you have to guess at what they might like. You trawl thousands of gift guide lists titled “the definitive gift guide for 2026,” but none of the guides are quite right for that special person. That is, until this one came along. As long as that person in your…",
-  "tags": [
-   "dev"
-  ],
-  "fetched": "2026-12-08T11:36:38.489Z",
-  "image": "https://blog.github.com/wp-content/uploads/2026/11/Universe-4-4.jpg"
- },
- {
-  "id": "21caf5978b45",
-  "source": "yt-nana",
-  "title": "She got promoted 3 times in 2.5 years. I asked her what made the difference",
-  "url": "https://www.youtube.com/watch?v=LSgHpOc_Yao",
-  "date": "2026-11-24T15:06:44.000Z",
-  "summary": "",
-  "tags": [
-   "devops",
-   "video"
-  ],
-  "fetched": "2026-12-08T12:05:35.392Z",
-  "image": "https://i1.ytimg.com/vi/LSgHpOc_Yao/hqdefault.jpg"
- },
- {
-  "id": "dd94f7af62fb",
-  "source": "deepmind",
-  "title": "From spectrum to structure: Identifying molecules with Mass Spec Skills for Google Antigravity",
-  "url": "https://deepmind.google/blog/interpreting-mass-spectra-with-google-antigravity/",
-  "date": "2026-11-24T13:07:53.000Z",
-  "summary": "Mass Spec Skills empowers scientists using Google Antigravity to interpret tandem mass spectra.",
-  "tags": [
-   "ia"
-  ],
-  "fetched": "2026-12-08T11:36:38.489Z",
-  "image": "https://lh3.googleusercontent.com/CtAfS_JWygw2R9cuDNty3xd0S4WFRzVew1vtNDiPaN1ZOGa88hCwTiCLxtgCtpSFER2t3jFO-moRkPnQYPjXziNgMvKHVc0wkOkzBTdGRoOYL3Ld=w528-h297-n-nu-rw-lo"
- },
- {
-  "id": "3c6728c1bfd1",
-  "source": "openai",
-  "title": "GPT-6 models demonstrate intrinsic protein-design capabilities",
-  "url": "https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities",
-  "date": "2026-11-24T13:00:00.000Z",
-  "summary": "GPT-6 models design protein structures and sequences using reasoning and code. Lab tests found evidence of binding across five targets.",
-  "tags": [
-   "ia"
-  ],
-  "fetched": "2026-12-08T11:36:38.489Z",
-  "image": "https://images.ctfassets.net/kftzwdyauwt9/Eg5mCwwaA3KqnznOVCh0n/8e6deaef25fd508d9853ff86a95187c1/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities-social.png?w=1600&h=900&fit=fill"
- },
- {
-  "id": "f3aa9260f109",
-  "source": "openai",
-  "title": "Searching for distant planets with Astra",
-  "url": "https://openai.com/index/searching-for-distant-planets-with-astra",
-  "date": "2026-11-24T11:00:00.000Z",
-  "summary": "See how two amateur astronomers used Codex and Astra to find potential exoplanets in public data from NASA’s Kepler and TESS space telescopes.",
-  "tags": [
-   "ia"
-  ],
-  "fetched": "2026-12-08T11:36:38.489Z",
-  "image": "https://images.ctfassets.net/kftzwdyauwt9/318YLaAKlMKQFzOdMutjeX/8b6e4e516fd1a7894c97318838f43a0f/searching-for-distant-planets-with-astra-social.png?w=1600&h=900&fit=fill"
- },
- {
-  "id": "008e5fd28b2c",
-  "source": "19th",
-  "title": "Schools and tribes are bringing Native foods and culture to the cafeteria",
-  "url": "https://19thnews.org/2026/11/native-foods-culture-schools/",
-  "date": "2026-11-24T11:00:00.000Z",
-  "summary": "This article originally appeared in The 74 , a non-profit, independent news organization focused on education in America. The tall, dense stalks of blue Hopi corn were a burst of green among the dry grassland of southeastern Wyoming. As the small patch of crops whipped in the wind, Lisa Ansell Frazier led the way into the rows and gently touched the leaves, tassels and budding silk. If you talk…",
-  "tags": [
-   "monde"
-  ],
-  "fetched": "2026-12-08T12:05:35.392Z",
-  "image": "https://19thnews.org/wp-content/uploads/2026/11/buffalo-youth-nation-project.jpg"
  }
 ]
