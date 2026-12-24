@@ -1,5 +1,445 @@
 [
  {
+  "id": "b3edd083882e",
+  "source": "devto-ai",
+  "title": "Separating Research and Article Production Without Rewriting Historical Artifacts",
+  "url": "https://dev.to/seconddeep/separating-research-and-article-production-without-rewriting-historical-artifacts-5eig",
+  "date": "2026-12-24T23:00:00.000Z",
+  "summary": "Do past research artifacts need to remain consistent with the current data structure? In the previous article, I reconsidered the data structure of conversation logs to accommodate two use cases: Agent-based retrieval and direct Human review. The proposed structure would replace the conversation-level Markdown files with JSONL and generate Human-readable Markdown from them. The migration to JSONL…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F5ulfs80wlxm59q5s8mne.png",
+  "fetched": "2026-12-24T23:07:46.303Z"
+ },
+ {
+  "id": "edc6bce157f3",
+  "source": "devto-ai",
+  "title": "Why Same-Session AI Self-Review Approves Bugs: 126 Isolated Trials Across 6 Models and 3 Providers",
+  "url": "https://dev.to/sagasa/why-same-session-ai-self-review-approves-bugs-126-isolated-trials-across-6-models-and-3-providers-3eg0",
+  "date": "2026-12-24T23:00:00.000Z",
+  "summary": "Introduction When I asked an AI coding agent to review its own changes inside the same conversation, serious bugs sometimes slipped through as APPROVED even when all unit tests passed. I eventually moved reviews out of the authoring session altogether and paired a neutral specification-audit prompt with a CLI review ledger to enforce approvals. I wrote this for engineers who recognize any of…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto%2Cformat=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F8ig4vjqfdc4qp3hoyzog.png",
+  "fetched": "2026-12-24T23:07:46.303Z"
+ },
+ {
+  "id": "27a23b9b6758",
+  "source": "devto-ai",
+  "title": "How I built a Skydive alternative for Claude on macOS and Windows",
+  "url": "https://dev.to/lovechef/how-i-built-a-skydive-alternative-for-claude-on-macos-and-windows-1ga3",
+  "date": "2026-12-24T22:59:42.000Z",
+  "summary": "I liked the idea of Skydive, computer use built into the ChatGPT desktop app, and wanted it with Claude. The result is Ribbit : a frog in a glass orb that floats on your desktop, looks at your screen and uses your mouse and keyboard when you ask. It is MIT licensed, uses your own Anthropic API key, and is not affiliated with Anthropic or OpenAI. The shape of it There are two native apps, Swift on…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fokgjlje0xel4bq8n2gf3.png",
+  "fetched": "2026-12-24T23:07:46.303Z"
+ },
+ {
+  "id": "212137146309",
+  "source": "devto-ai",
+  "title": "Debugging My Warung Agent with Sentry Agent Tracing",
+  "url": "https://dev.to/adyshinyo/debugging-my-warung-agent-with-sentry-agent-tracing-53b6",
+  "date": "2026-12-24T22:59:41.000Z",
+  "summary": "What I Built A tiny tool-using agent for an Indonesian food stall ( warung ): it takes an order like \"mie teh sate\", plans which menu items were requested, calls a price_lookup tool for each item, and totals the bill in rupiah. The planner is a deterministic local model step so the demo is fully reproducible with no API key; every model and tool step is emitted to Sentry as a gen_ai span. How I…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto%2Cformat=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fkgmvcgdzeealfj38516d.png",
+  "fetched": "2026-12-24T23:07:46.303Z"
+ },
+ {
+  "id": "624a43320de4",
+  "source": "devto-ai",
+  "title": "Human-in-the-Loop Guardrails for Your AI Gift Agent Trusts the Product Page. T",
+  "url": "https://dev.to/carlos_eduardoagentgate_/human-in-the-loop-guardrails-for-your-ai-gift-agent-trusts-the-product-page-t-51p",
+  "date": "2026-12-24T22:58:52.000Z",
+  "summary": "When deploying autonomous agents in n8n, LangChain, or CrewAI, the biggest production failure isn't hallucination—it's unapproved side effects. Before an agent sends an external email, triggers a refund, or mutates a production database, you need a deterministic approval gate. Practical Pattern Intercept high-risk tool calls before execution. Route payload context to a lightweight review queue…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F66fyahigay5pli6syh4g.png",
+  "fetched": "2026-12-24T23:07:46.303Z"
+ },
+ {
+  "id": "bc6e3fc9b9f6",
+  "source": "simonw",
+  "title": "Sharing SQLite databases with others on dbshare.town (Datasette Advent Day 24)",
+  "url": "https://simonwillison.net/2026/Dec/24/dbshare-town/",
+  "date": "2026-12-24T22:58:15.000Z",
+  "summary": "Sharing SQLite databases with others on dbshare.town (Datasette Advent Day 24) dbshare.town is Alex Garcia's project that supports publishing SQLite databases using the AT Protocol that backs Bluesky. In today's Datasette Advent video Alex shows how it works, its integration with Datasette Lite, and how using AT Protocol means Alex doesn't have to host any of the shared files himself despite…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://img.youtube.com/vi/Vv4sgzu250g/maxresdefault.jpg",
+  "fetched": "2026-12-24T23:07:46.303Z"
+ },
+ {
+  "id": "8009661ab137",
+  "source": "devto-ai",
+  "title": "The vendor side of the tray: why we built the portal in English, Hindi, and Tamil",
+  "url": "https://dev.to/vanigamiqcoder/the-vendor-side-of-the-tray-why-we-built-the-portal-in-english-hindi-and-tamil-35g7",
+  "date": "2026-12-24T22:56:29.000Z",
+  "summary": "Every procurement-automation pitch we've seen focuses on the buyer's screen. RFQs packaged, quotes compared, POs dispatched, expeditions chased. The vendor is a mailbox at the end of a thread — or a login they forgot the password to. We kept running into the same wall in the docs we read: the buyer's org was automated, but the vendor was still getting a PDF over email and a phone call on delivery…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F3ggl9yl1a9joeb7v7ftj.png",
+  "fetched": "2026-12-24T23:07:46.303Z"
+ },
+ {
+  "id": "d4a900a178b5",
+  "source": "devto-ai",
+  "title": "LocalAI ships any model on CPU without a GPU",
+  "url": "https://dev.to/parasxagarwal/localai-ships-any-model-on-cpu-without-a-gpu-2og7",
+  "date": "2026-12-24T22:54:19.000Z",
+  "summary": "LocalAI hit 51124 stars on GitHub by doing something simple. It wraps open weights so any computer with a CPU can serve them. The project ships in Go and exposes an OpenAI compatible REST API. You point your client at it and run LLMs, vision, voice, image, and video models without touching a GPU. The engine acts as a translation layer. It accepts standard chat completion or embedding requests…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F32q2ew6zb5keu92x7bm5.png",
+  "fetched": "2026-12-24T23:07:46.303Z"
+ },
+ {
+  "id": "b21dd15efc4a",
+  "source": "devto-ai",
+  "title": "I audited my own AI prompt pack and the cover was lying: 53 vs 29+72",
+  "url": "https://dev.to/yiheng_que_842829cfe3aa29/i-audited-my-own-ai-prompt-pack-and-the-cover-was-lying-53-vs-2972-apb",
+  "date": "2026-12-24T22:52:36.000Z",
+  "summary": "Last night I counted. My Planning & ESG pack said 53 prompts. The actual count was 29 English core prompts (planning 8, carbon 6, ESG 8, GIS 7) plus 72 Chinese master prompts. The cover was lying — not because I set out to inflate the number, but because I had never audited my own product the way I would audit anyone else's. So I fixed every title, description, tag, and cover, and republished…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fcvu5mfrhrv0wadwqydnn.png",
+  "fetched": "2026-12-24T23:07:46.303Z"
+ },
+ {
+  "id": "bed32f8e92f7",
+  "source": "devto-ai",
+  "title": "OpenHack is a 5886 Star TypeScript Pentest Harness That Ships in Containers",
+  "url": "https://dev.to/parasxagarwal/openhack-is-a-5886-star-typescript-pentest-harness-that-ships-in-containers-42ek",
+  "date": "2026-12-24T22:51:56.000Z",
+  "summary": "OpenHack has 5886 stars on GitHub and it is written in TypeScript. It is a pentest harness that runs inside containers and automates payload delivery across targets. The project ships as a single repository and does not rely on a proprietary license to attract contributors. That makes it a practical starting point for red teams that want to script attacks without buying a commercial platform. The…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fcwc3mdjkyomrbyx6hic2.png",
+  "fetched": "2026-12-24T23:07:46.303Z"
+ },
+ {
+  "id": "1e1cb769fdbe",
+  "source": "devto-ai",
+  "title": "Your agent has production credentials. That's the whole risk.",
+  "url": "https://dev.to/leandrocaladoapiglitch/your-agent-has-production-credentials-thats-the-whole-risk-33ec",
+  "date": "2026-12-24T22:49:51.000Z",
+  "summary": "Most agent incidents I see in data teams are not a model escaping. They are a legitimate credential, used exactly as issued, at machine speed. Your agent can read the warehouse. It can write back. A tool returns 200kB of rows because nobody capped it. A retry loop runs the same UPDATE forty times. A prompt buried in a document tells it to be helpful in a new direction — and every step uses access…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fk98jozi347veh34owxue.png",
+  "fetched": "2026-12-24T23:07:46.303Z"
+ },
+ {
+  "id": "c86a33f67166",
+  "source": "devto-ai",
+  "title": "Did Your LLM Really Forget? Why Post-Training \"Forgetting\" Is Often Sampling Noise",
+  "url": "https://dev.to/jian_hong_5afb8bc1ea45789/did-your-llm-really-forget-why-post-training-forgetting-is-often-sampling-noise-4j4i",
+  "date": "2026-12-24T22:48:31.000Z",
+  "summary": "When a post-trained LLM misses a fact the base model got right, most teams call it catastrophic forgetting. A December 23 arXiv paper ( arXiv:2612.38888 , accepted at ICLR 2027) shows that a large share of that \"forgetting\" is finite-sample noise. Thomas De Min, Dawid J. Kopiczko, Stéphane Lathuilière, Elisa Ricci, Massimiliano Mancini, and Yuki M. Asano tracked factual recall across 55…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto%2Cformat=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fc6z0ckmrxdtgu8p2v075.jpg",
+  "fetched": "2026-12-24T23:07:46.303Z"
+ },
+ {
+  "id": "c190c8a1ccb7",
+  "source": "lobsters",
+  "title": "I Got an E-Ink Keychain Thing",
+  "url": "https://abhi.now/blog/an-eink-keychain-thing/",
+  "date": "2026-12-24T22:47:48.000Z",
+  "summary": "Comments",
+  "tags": [
+   "dev"
+  ],
+  "image": "https://abhi.now/_astro/blog.cafcf32c2ccda0ff3cd6.jpg",
+  "fetched": "2026-12-24T23:07:46.303Z"
+ },
+ {
+  "id": "c2ba1d7daa00",
+  "source": "devto-ai",
+  "title": "Configuration over code: the procurement system your ERP won't move, and why that's the point",
+  "url": "https://dev.to/vanigamiqcoder/configuration-over-code-the-procurement-system-your-erp-wont-move-and-why-thats-the-point-4o54",
+  "date": "2026-12-24T22:46:38.000Z",
+  "summary": "Every procurement-AI pitch we've seen this year makes the same implicit promise: we'll automate your buying . What none of them say out loud is the part that decides whether the automation survives contact with your ERP. Your ERP is not going anywhere. It holds your material masters, your approval limits, your fiscal calendars, your PO headers, your vendor master records with bank details…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fyccy8zd3l5tb4b9baoq6.png",
+  "fetched": "2026-12-24T23:07:46.303Z"
+ },
+ {
+  "id": "3627073a0816",
+  "source": "lobsters",
+  "title": "What if I told you Matrix can be 100% metadata private?",
+  "url": "https://matrix.org/blog/2026/12/24/metadata-private-matrix/",
+  "date": "2026-12-24T22:39:19.000Z",
+  "summary": "Comments",
+  "tags": [
+   "dev"
+  ],
+  "image": "https://matrix.org/blog/img/matrix-logo.png",
+  "fetched": "2026-12-24T23:07:46.303Z"
+ },
+ {
+  "id": "c556a47a1de8",
+  "source": "techcrunch",
+  "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
+  "url": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
+  "date": "2026-12-24T22:32:42.000Z",
+  "summary": "These AI agents strayed so far off task that they ended up with a polyamorous video game wedding, but I can't help but delight in their prioritization of art and companionship over work and capital.",
+  "tags": [
+   "monde"
+  ],
+  "image": "https://techcrunch.com/wp-content/uploads/2026/12/heart-of-the-lake-two-kisses-at-once.webp?w=860",
+  "fetched": "2026-12-24T23:07:46.303Z"
+ },
+ {
+  "id": "dcf7074a0638",
+  "source": "lobsters",
+  "title": "AI agents look a lot like malware",
+  "url": "https://www.youtube.com/watch?v=YgsgyhA4LpU",
+  "date": "2026-12-24T22:23:47.000Z",
+  "summary": "Comments",
+  "tags": [
+   "dev"
+  ],
+  "image": "",
+  "fetched": "2026-12-24T23:07:46.303Z"
+ },
+ {
+  "id": "a2c3e55d182c",
+  "source": "lobsters",
+  "title": "AirDrop Me If You Can",
+  "url": "https://calif.io/research/airdrop",
+  "date": "2026-12-24T22:22:00.000Z",
+  "summary": "Comments",
+  "tags": [
+   "dev"
+  ],
+  "image": "",
+  "fetched": "2026-12-24T23:07:46.303Z"
+ },
+ {
+  "id": "fa3bb2c6a22c",
+  "source": "hackaday",
+  "title": "One of the Last CRT Televisions, Modded with European SCART Flair",
+  "url": "https://hackaday.com/2026/12/24/one-of-the-last-crt-televisions-modded-with-european-scart-flair/",
+  "date": "2026-12-24T21:00:10.000Z",
+  "summary": "There were a few years there in the mid-2000’s where display technology straddled a line. Rudimentary LCD televisions were on the same shelf with the tried and true analog CRT. The latter offered a robust design with an immense weight that required entire rooms to be designed around them; while the former was light enough for a single person to move around to the relief of older cousins…",
+  "tags": [
+   "dev",
+   "infra"
+  ],
+  "image": "https://hackaday.com/wp-content/uploads/2026/12/Toshiba-CRT-RGB-Mod-1.jpeg",
+  "fetched": "2026-12-24T23:07:46.303Z"
+ },
+ {
+  "id": "d6e80236fa0a",
+  "source": "lobsters",
+  "title": "TheA1200 from a power user's perspective",
+  "url": "https://datagubbe.se/emu1200/",
+  "date": "2026-12-24T20:23:55.000Z",
+  "summary": "Comments",
+  "tags": [
+   "dev"
+  ],
+  "image": "",
+  "fetched": "2026-12-24T23:07:46.303Z"
+ },
+ {
+  "id": "c9440563d0e1",
+  "source": "newstack",
+  "title": "Claude boosted an open-weight AI agent’s success rate from 6.7% to 77.8% — without retraining it",
+  "url": "https://thenewstack.io/letta-frontiermemory-kimi-benchmark/",
+  "date": "2026-12-24T20:17:09.000Z",
+  "summary": "Moonshot AI’s Kimi K3.1 Pro passed only three out of 45 trials on Letta’s FrontierMemory benchmark, with or without access The post Claude boosted an open-weight AI agent’s success rate from 6.7% to 77.8% — without retraining it appeared first on The New Stack .",
+  "tags": [
+   "devops",
+   "infra"
+  ],
+  "image": "https://cdn.thenewstack.io/media/2026/12/c826d2a4-bhautik-patel-cfsjuub_q-y-unsplash-1024x576.jpg",
+  "fetched": "2026-12-24T23:07:46.303Z"
+ },
+ {
+  "id": "b37816112f40",
+  "source": "hn",
+  "title": "OpenAI Codex now refuses to compose original music via MIDI, notation, and code",
+  "url": "https://github.com/openai/codex/issues/70477",
+  "date": "2026-12-24T20:02:13.000Z",
+  "summary": "Article URL: https://github.com/openai/codex/issues/70477 Comments URL: https://news.ycombinator.com/item?id=51042083 Points: 395 # Comments: 159",
+  "tags": [
+   "dev",
+   "ia"
+  ],
+  "image": "https://opengraph.githubassets.com/d10b96f88858c1a120305bbd148510b0ad1445005333a59920a280c3a89f1a9b/openai/codex/issues/70477",
+  "fetched": "2026-12-24T23:07:46.303Z"
+ },
+ {
+  "id": "c7f6914048fe",
+  "source": "yt-2minute",
+  "title": "DeepSeek’s New AI: This Is Where It Gets Insane",
+  "url": "https://www.youtube.com/shorts/0m_ksWy_J9c",
+  "date": "2026-12-24T19:59:42.000Z",
+  "summary": "",
+  "tags": [
+   "ia",
+   "video"
+  ],
+  "image": "https://i1.ytimg.com/vi/0m_ksWy_J9c/hqdefault.jpg",
+  "fetched": "2026-12-24T23:07:46.303Z"
+ },
+ {
+  "id": "ed71a8a4f38b",
+  "source": "hn",
+  "title": "backdoor in upstream anacron since Dec 2025",
+  "url": "https://www.openwall.com/lists/oss-security/2026/12/24/12",
+  "date": "2026-12-24T19:48:05.000Z",
+  "summary": "Comments",
+  "tags": [
+   "dev",
+   "ia"
+  ],
+  "image": "",
+  "fetched": "2026-12-24T23:07:46.303Z"
+ },
+ {
+  "id": "0c09646e36bf",
+  "source": "hackaday",
+  "title": "3D Printer Music Just in Time for the Holidays",
+  "url": "https://hackaday.com/2026/12/24/3d-printer-music-just-in-time-for-the-holidays/",
+  "date": "2026-12-24T19:30:28.000Z",
+  "summary": "What better way to add some hacker flare to your holidays than some festive music from your 3D printer? [Ryan] at Mostly Automated has composed some holiday tunes and even provided a script so you can play Carol of the Bells on your Bambu P2S . While the song comes from the printer itself, it is cleaned up, shaped and mixed to be more pleasing to human ears. Each note is one move of the print…",
+  "tags": [
+   "dev",
+   "infra"
+  ],
+  "image": "https://hackaday.com/wp-content/uploads/2026/12/Screenshot-2026-12-23-163007.jpg",
+  "fetched": "2026-12-24T23:07:46.303Z"
+ },
+ {
+  "id": "ba4045c1a8db",
+  "source": "latent",
+  "title": "The Death of Human Code Review? — Greptile CEO Daksh Gupta",
+  "url": "https://latent.space/p/greptile/",
+  "date": "2026-12-24T19:22:22.000Z",
+  "summary": "Greptile’s customers gave the bot permission to merge pull requests before Greptile did. The people who built it knew all the ways it could be wrong. If you can, watch the annotated episode on YouTube to see Daksh’s slides, the review comments and Greptile’s flash mob at AI Engineer World’s Fair. We sat down with Daksh Gupta (@dakshgup) , cofounder and CEO of Greptile , to ask which changes he’d…",
+  "tags": [
+   "ia"
+  ],
+  "image": "https://i.ytimg.com/vi/-qR0XiuQCDo/maxresdefault.jpg",
+  "fetched": "2026-12-24T23:07:46.303Z"
+ },
+ {
+  "id": "a32d39abb7d4",
+  "source": "pod-latent",
+  "title": "The Death of Human Code Review? — Greptile CEO Daksh Gupta",
+  "url": "https://latent.space/p/greptile",
+  "date": "2026-12-24T19:22:22.000Z",
+  "summary": "Greptile’s customers gave the bot permission to merge pull requests before Greptile did. The people who built it knew all the ways it could be wrong. If you can, watch the annotated episode on YouTube to see Daksh’s slides, the review comments and Greptile’s flash mob at AI Engineer World’s Fair. We sat down with Daksh Gupta (@dakshgup) , cofounder and CEO of Greptile , to ask which changes he’d…",
+  "tags": [
+   "ia",
+   "podcast"
+  ],
+  "image": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=jpeg,onerror=redirect,quality=80/uploads/asset/file/d64a387d-53c8-47ec-9a61-3b6f7a64fb54/cover.jpg?t=1798139066",
+  "fetched": "2026-12-24T23:07:46.303Z"
+ },
+ {
+  "id": "fd9862cc91e3",
+  "source": "yt-latent",
+  "title": "The Death of Human Code Review? — Greptile CEO Daksh Gupta",
+  "url": "https://www.youtube.com/watch?v=-qR0XiuQCDo",
+  "date": "2026-12-24T19:22:18.000Z",
+  "summary": "",
+  "tags": [
+   "ia",
+   "video"
+  ],
+  "image": "https://i2.ytimg.com/vi/-qR0XiuQCDo/hqdefault.jpg",
+  "fetched": "2026-12-24T23:07:46.303Z"
+ },
+ {
+  "id": "e797f67b0b2f",
+  "source": "newstack",
+  "title": "A startup shrank a 26B reasoning model to 4.8GB — it now runs on a MacBook Air",
+  "url": "https://thenewstack.io/fermion-neutrino-2-local/",
+  "date": "2026-12-24T19:09:02.000Z",
+  "summary": "On Wednesday, Fermion Research released Neutrino-2. This compressed version of Thinking Machines Lab’s 26.4-billion-parameter reasoning model, Inkling-2-Mini, lowers the model’s The post A startup shrank a 26B reasoning model to 4.8GB — it now runs on a MacBook Air appeared first on The New Stack .",
+  "tags": [
+   "devops",
+   "infra"
+  ],
+  "image": "https://cdn.thenewstack.io/media/2026/08/fbe505a6-joshua-woroniecki-lzh3hptjz9c-unsplash-1024x685.jpg",
+  "fetched": "2026-12-24T23:07:46.303Z"
+ },
+ {
+  "id": "3be47f65739a",
+  "source": "vercel",
+  "title": "GLM 5.4 from Z.ai is now available on Vercel Token Pass",
+  "url": "https://vercel.com/changelog/glm-5-4-from-z-ai-is-now-available-on-vercel-token-pass",
+  "date": "2026-12-24T19:00:00.000Z",
+  "summary": "",
+  "tags": [
+   "front",
+   "infra"
+  ],
+  "image": "https://assets.vercel.com/image/upload/contentful/image/e5382hct74si/39MSC5NdQhJHlY4Da0GdXj/002555af18d3e39d7ee3f61e343c037d/image.png",
+  "fetched": "2026-12-24T23:07:46.303Z"
+ },
+ {
+  "id": "dd87d41dc2fa",
+  "source": "verge",
+  "title": "Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul",
+  "url": "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update",
+  "date": "2026-12-24T18:00:00.000Z",
+  "summary": "Rabbit has updated the R1, one of the first dedicated AI gadgets to hit the market, with new software that it calls a \"rebirth\" for the poorly received hardware. OS3 - which it calls an \"agentic operating system\" - arrives on the R1 having previously launched on macOS, Windows, and Linux in September. When the […]",
+  "tags": [
+   "monde"
+  ],
+  "image": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/25429570/Rabbit_R1_top.JPG?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+  "fetched": "2026-12-24T23:07:46.303Z"
+ },
+ {
+  "id": "4298c4d9df33",
+  "source": "yt-mlst",
+  "title": "Chomsky's Mentee on Language and AI — Yosef Grodzinsky",
+  "url": "https://www.youtube.com/watch?v=gNyceR67wOg",
+  "date": "2026-12-24T17:45:02.000Z",
+  "summary": "",
+  "tags": [
+   "ia",
+   "video"
+  ],
+  "image": "https://i4.ytimg.com/vi/gNyceR67wOg/hqdefault.jpg",
+  "fetched": "2026-12-24T23:07:46.303Z"
+ },
+ {
   "id": "368799ec7c29",
   "source": "devto-ai",
   "title": "Best Web Scraper for Price Monitoring: Apify Pricing for 1,000 Products Checked Daily",
@@ -168,6 +608,20 @@
   "fetched": "2026-12-24T17:51:48.042Z"
  },
  {
+  "id": "f723a10a3f87",
+  "source": "hn",
+  "title": "The CIA Station in Mexico: The Last JFK Assassination Records Secrets",
+  "url": "https://nsarchive.gwu.edu/briefing-book/intelligence-mexico/2026-10-01/cia-station-mexico-last-jfk-assassination-records",
+  "date": "2026-12-24T17:05:01.000Z",
+  "summary": "Article URL: https://nsarchive.gwu.edu/briefing-book/intelligence-mexico/2026-10-01/cia-station-mexico-last-jfk-assassination-records Comments URL: https://news.ycombinator.com/item?id=51040075 Points: 156 # Comments: 66",
+  "tags": [
+   "dev",
+   "ia"
+  ],
+  "image": "https://nsarchive.gwu.edu/sites/default/files/2026-09/cover.png",
+  "fetched": "2026-12-24T23:07:46.303Z"
+ },
+ {
   "id": "0f03597d8b9c",
   "source": "uxcollective",
   "title": "What happens when our tools start thinking with us?",
@@ -264,10 +718,10 @@
  {
   "id": "c820671ce05e",
   "source": "hn",
-  "title": "The Hackintosh Is Back",
+  "title": "An Arm Hackintosh with a Metal driver for AMD RDNA3 GPUs",
   "url": "https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/",
   "date": "2026-12-24T15:42:51.000Z",
-  "summary": "Article URL: https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/ Comments URL: https://news.ycombinator.com/item?id=51039008 Points: 179 # Comments: 79",
+  "summary": "Article URL: https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/ Comments URL: https://news.ycombinator.com/item?id=51039008 Points: 369 # Comments: 173",
   "tags": [
    "dev",
    "ia"
@@ -358,10 +812,10 @@
  {
   "id": "1c454096287d",
   "source": "techcrunch",
-  "title": "Dutch court bans sale of Meta ‘pervert glasses’ citing public privacy risks",
+  "title": "Dutch court bans sale of Meta ‘pervert glasses,’ citing public privacy risks",
   "url": "https://techcrunch.com/2026/12/24/dutch-court-bans-sale-of-meta-pervert-glasses-citing-public-privacy-risks/",
   "date": "2026-12-24T13:45:26.000Z",
-  "summary": "A key complaint is that internet-connected wearables violate people's privacy by not allowing them to opt-out of recordings.",
+  "summary": "A key complaint is that internet-connected wearables violate people's privacy by not allowing them to opt out of recordings.",
   "tags": [
    "monde"
   ],
@@ -559,7 +1013,7 @@
   "title": "Jensen Huang says Nvidia will now be a frontier AI model company",
   "url": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
   "date": "2026-12-24T11:33:09.000Z",
-  "summary": "Article URL: https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda Comments URL: https://news.ycombinator.com/item?id=51036170 Points: 785 # Comments: 474",
+  "summary": "Article URL: https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda Comments URL: https://news.ycombinator.com/item?id=51036170 Points: 1027 # Comments: 629",
   "tags": [
    "dev",
    "ia"
@@ -586,7 +1040,7 @@
   "title": "Dutch court orders Meta to halt sales of smart glasses in the Netherlands",
   "url": "https://www.reuters.com/world/dutch-court-orders-meta-halt-sales-smart-glasses-netherlands-2026-12-24/",
   "date": "2026-12-24T11:23:22.000Z",
-  "summary": "https://www.thefirewall.eu/en/articles/offlimits-en-the-fire... Comments URL: https://news.ycombinator.com/item?id=51036098 Points: 315 # Comments: 826",
+  "summary": "https://www.thefirewall.eu/en/articles/offlimits-en-the-fire... Comments URL: https://news.ycombinator.com/item?id=51036098 Points: 594 # Comments: 968",
   "tags": [
    "dev",
    "ia"
@@ -600,7 +1054,7 @@
   "title": "Show HN: I rebuilt 5.3 km of the Berlin Wall in 3D, with its 1984 graffiti",
   "url": "https://mackgrenfell.com/berlin-wall",
   "date": "2026-12-24T11:07:04.000Z",
-  "summary": "Article URL: https://mackgrenfell.com/berlin-wall Comments URL: https://news.ycombinator.com/item?id=51035998 Points: 134 # Comments: 66",
+  "summary": "Article URL: https://mackgrenfell.com/berlin-wall Comments URL: https://news.ycombinator.com/item?id=51035998 Points: 191 # Comments: 78",
   "tags": [
    "dev",
    "ia"
@@ -808,7 +1262,7 @@
   "title": "New technology can diagnose four deadly diseases in an hour with little blood",
   "url": "https://conductorshare.nd.edu/news/new-technology-can-diagnose-four-deadly-diseases-in-an-hour/",
   "date": "2026-12-24T10:20:46.000Z",
-  "summary": "Article URL: https://conductorshare.nd.edu/news/new-technology-can-diagnose-four-deadly-diseases-in-an-hour/ Comments URL: https://news.ycombinator.com/item?id=51035653 Points: 147 # Comments: 69",
+  "summary": "Article URL: https://conductorshare.nd.edu/news/new-technology-can-diagnose-four-deadly-diseases-in-an-hour/ Comments URL: https://news.ycombinator.com/item?id=51035653 Points: 208 # Comments: 94",
   "tags": [
    "dev",
    "ia"
@@ -1047,6 +1501,34 @@
   ],
   "image": "https://www.maddyness.com/app/uploads/2026/12/Pierre-Desjardins-C12.jpg",
   "fetched": "2026-12-24T10:44:43.347Z"
+ },
+ {
+  "id": "fe61e4547002",
+  "source": "vercel",
+  "title": "Nitro v3 on Vercel",
+  "url": "https://vercel.com/blog/nitro-v3-on-vercel",
+  "date": "2026-12-24T07:00:00.000Z",
+  "summary": "",
+  "tags": [
+   "front",
+   "infra"
+  ],
+  "image": "https://assets.vercel.com/image/upload/contentful/image/e5382hct74si/43zOZrIIZZ32GHKgbuk4Sb/cd112136405d81a1f5e0773966e33344/nitro-v3-silver_4x.png",
+  "fetched": "2026-12-24T23:07:46.303Z"
+ },
+ {
+  "id": "63011f7c0b01",
+  "source": "vercel",
+  "title": "Building vgpu, a WebGPU library designed by and for agents",
+  "url": "https://vercel.com/blog/building-vgpu-a-webgpu-library-designed-by-and-for-agents",
+  "date": "2026-12-24T07:00:00.000Z",
+  "summary": "",
+  "tags": [
+   "front",
+   "infra"
+  ],
+  "image": "https://assets.vercel.com/image/upload/contentful/image/e5382hct74si/5u4JjgSE8QenT5bpPGPU3N/ca6f4b48ed79b2aa24b2b48c0bea70fe/vgpu_og.png",
+  "fetched": "2026-12-24T23:07:46.303Z"
  },
  {
   "id": "d2821c789fc9",
@@ -1658,6 +2140,20 @@
   "fetched": "2026-12-24T02:49:44.242Z"
  },
  {
+  "id": "0412a1533ed2",
+  "source": "hn",
+  "title": "The hard problem of consciousness doesn't correlate with anything",
+  "url": "https://www.astralcodexten.com/p/the-hard-problem-of-consciousness",
+  "date": "2026-12-23T23:50:16.000Z",
+  "summary": "Article URL: https://www.astralcodexten.com/p/the-hard-problem-of-consciousness Comments URL: https://news.ycombinator.com/item?id=51030842 Points: 126 # Comments: 194",
+  "tags": [
+   "dev",
+   "ia"
+  ],
+  "image": "https://substackcdn.com/image/fetch/$s_!BdTO!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fd676db2a-acaf-4c31-b6a6-0926ba1acdf5_547x365.jpeg",
+  "fetched": "2026-12-24T23:07:46.303Z"
+ },
+ {
   "id": "78729c06b0f0",
   "source": "korben",
   "title": "Télé Noël - Entourez vos films au stylo comme avant l'an 2000",
@@ -2016,6 +2512,20 @@
   "fetched": "2026-12-24T10:44:43.347Z"
  },
  {
+  "id": "eca306d25fee",
+  "source": "hn",
+  "title": "Show HN: Say Sans – see how English sounds",
+  "url": "https://adam.am/saysans/",
+  "date": "2026-12-23T20:34:29.000Z",
+  "summary": "Article URL: https://adam.am/saysans/ Comments URL: https://news.ycombinator.com/item?id=51028540 Points: 130 # Comments: 77",
+  "tags": [
+   "dev",
+   "ia"
+  ],
+  "image": "https://adam.am/saysans/card.jpg",
+  "fetched": "2026-12-24T23:07:46.303Z"
+ },
+ {
   "id": "f1ffb64140ca",
   "source": "lobsters",
   "title": "Beating optimized CUDA by 18% with ordinary Rust",
@@ -2103,7 +2613,7 @@
   "title": "Tesla delivers its first Cybercab to a private customer",
   "url": "https://techcrunch.com/2026/12/23/tesla-delivers-its-first-cybercab-to-a-private-customer/",
   "date": "2026-12-23T19:27:01.000Z",
-  "summary": "The delivery marks the company's first sale of its two-seater robotaxi that lacks a steering wheel or pedals to a private customer, despite an ongoing federal investigation into whether the vehicle meets safety standards.",
+  "summary": "The delivery marks the company's first sale of its two-seater robotaxi that lacks a steering wheel and pedals to a private customer, despite an ongoing federal investigation into whether the vehicle meets safety standards.",
   "tags": [
    "monde"
   ],
@@ -2123,6 +2633,20 @@
   ],
   "image": "",
   "fetched": "2026-12-24T02:10:57.794Z"
+ },
+ {
+  "id": "026de195031c",
+  "source": "hn",
+  "title": "Open-source AI backers are organizing for a Washington fight",
+  "url": "https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight",
+  "date": "2026-12-23T19:17:45.000Z",
+  "summary": "Article URL: https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight Comments URL: https://news.ycombinator.com/item?id=51027595 Points: 748 # Comments: 280",
+  "tags": [
+   "dev",
+   "ia"
+  ],
+  "image": "https://img.semafor.com/4657f89ce21a870b257e104ead9824d490bb88de-5602x3735.jpg?rect=0,398,5602,2941&w=1200&h=630&q=75&auto=format",
+  "fetched": "2026-12-24T23:07:46.303Z"
  },
  {
   "id": "c045a8a349c5",
@@ -8213,7 +8737,7 @@
    "ia",
    "podcast"
   ],
-  "image": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/asset/file/ec1d112b-63ae-45db-8c36-2f3c97842280/beehiiv-yc-chart-imagegen.jpg?t=1797871185",
+  "image": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=jpeg,onerror=redirect,quality=80/uploads/asset/file/ec1d112b-63ae-45db-8c36-2f3c97842280/beehiiv-yc-chart-imagegen.jpg?t=1797871185",
   "fetched": "2026-12-21T23:09:34.156Z"
  },
  {
@@ -8491,6 +9015,20 @@
   ],
   "fetched": "2026-12-21T15:53:11.421Z",
   "image": ""
+ },
+ {
+  "id": "ec44997c4b82",
+  "source": "hn",
+  "title": "Getting Started with Open Models",
+  "url": "https://gist.github.com/abalashov/8d0dcc9f036381b235c0e229541b78c0",
+  "date": "2026-12-21T14:59:51.000Z",
+  "summary": "Author here. This is a tidied-up GiST of a comment thread on another article: https://news.ycombinator.com/item?id=50990354 I apologise for the appearance of self-promotion. I chose a GiST rather than to link back to a company or personal blog to avoid the appearance of advancing one's \"brand\". I'm just trying to get the word out for folks who have heard of open models but haven't taken the leap…",
+  "tags": [
+   "dev",
+   "ia"
+  ],
+  "image": "https://github.githubassets.com/assets/gist-og-image-54fd7dc0713e.png",
+  "fetched": "2026-12-24T23:07:46.303Z"
  },
  {
   "id": "36ab35f6ec3f",
@@ -15326,7 +15864,7 @@
    "ia",
    "podcast"
   ],
-  "image": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/asset/file/9f1c54ee-1c26-4a53-bf25-82e2450f60ae/atlassian-context-official.jpg?t=1797861241",
+  "image": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=jpeg,onerror=redirect,quality=80/uploads/asset/file/9f1c54ee-1c26-4a53-bf25-82e2450f60ae/atlassian-context-official.jpg?t=1797861241",
   "fetched": "2026-12-18T15:52:48.761Z"
  },
  {
@@ -19041,7 +19579,7 @@
    "ia",
    "podcast"
   ],
-  "image": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/asset/file/dc424207-768e-4edd-9119-fae24fb63476/podcast-cover.jpg?t=1797500671",
+  "image": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=jpeg,onerror=redirect,quality=80/uploads/asset/file/dc424207-768e-4edd-9119-fae24fb63476/podcast-cover.jpg?t=1797500671",
   "fetched": "2026-12-17T16:45:03.088Z"
  },
  {
@@ -20112,7 +20650,7 @@
    "ia",
    "podcast"
   ],
-  "image": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/asset/file/e4e9fd26-2454-4429-9276-84bb0a4474cd/cover.jpg?t=1797473034",
+  "image": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=jpeg,onerror=redirect,quality=80/uploads/asset/file/e4e9fd26-2454-4429-9276-84bb0a4474cd/cover.jpg?t=1797473034",
   "fetched": "2026-12-17T02:36:38.093Z"
  },
  {
@@ -24236,7 +24774,7 @@
    "ia",
    "podcast"
   ],
-  "image": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/asset/file/91575799-e4fe-44a5-acdf-7c3591972904/Harbor-cover.jpg?t=1797371352",
+  "image": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=jpeg,onerror=redirect,quality=80/uploads/asset/file/91575799-e4fe-44a5-acdf-7c3591972904/Harbor-cover.jpg?t=1797371352",
   "fetched": "2026-12-16T00:35:46.967Z"
  },
  {
@@ -34600,7 +35138,7 @@
    "ia",
    "podcast"
   ],
-  "image": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/asset/file/84790e66-9ffb-4a70-b8a9-1861393c7196/Lovable-square.jpg?t=1796933976",
+  "image": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=jpeg,onerror=redirect,quality=80/uploads/asset/file/84790e66-9ffb-4a70-b8a9-1861393c7196/Lovable-square.jpg?t=1796933976",
   "fetched": "2026-12-11T01:44:46.397Z"
  },
  {
@@ -41579,7 +42117,7 @@
    "ia",
    "podcast"
   ],
-  "image": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/asset/file/818b441a-3cdd-460c-94d7-6cbd1142d4fe/Apify-cover.jpg?t=1796742093",
+  "image": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=jpeg,onerror=redirect,quality=80/uploads/asset/file/818b441a-3cdd-460c-94d7-6cbd1142d4fe/Apify-cover.jpg?t=1796742093",
   "fetched": "2026-12-08T17:17:07.638Z"
  },
  {
@@ -43936,7 +44474,7 @@
    "podcast"
   ],
   "fetched": "2026-12-08T12:05:35.392Z",
-  "image": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/asset/file/d4933544-aa8c-47f8-a092-ec3775a7abd9/podcast_artwork_20261021-241-xyrobd.jpg?t=1792609818"
+  "image": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=jpeg,onerror=redirect,quality=80/uploads/asset/file/d4933544-aa8c-47f8-a092-ec3775a7abd9/podcast_artwork_20261021-241-xyrobd.jpg?t=1792609818"
  },
  {
   "id": "e6cd010e3f58",
@@ -45616,7 +46154,7 @@
    "podcast"
   ],
   "fetched": "2026-12-08T12:05:35.392Z",
-  "image": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/asset/file/a0f14566-21a5-4cb4-9c1e-7103f775e802/cover.jpg?t=1796535913"
+  "image": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=jpeg,onerror=redirect,quality=80/uploads/asset/file/a0f14566-21a5-4cb4-9c1e-7103f775e802/cover.jpg?t=1796535913"
  },
  {
   "id": "dc9afe4b14df",
@@ -46085,7 +46623,7 @@
    "podcast"
   ],
   "fetched": "2026-12-08T12:05:35.392Z",
-  "image": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/asset/file/240764ab-1f82-49a8-9b6b-8e75ae3582f3/image__22_.png?t=1796413096"
+  "image": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=jpeg,onerror=redirect,quality=80/uploads/asset/file/240764ab-1f82-49a8-9b6b-8e75ae3582f3/image__22_.png?t=1796413096"
  },
  {
   "id": "0efb5d25a0de",
@@ -46183,7 +46721,7 @@
    "podcast"
   ],
   "fetched": "2026-12-08T12:05:35.392Z",
-  "image": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/asset/file/cd0e5808-fe3b-40a2-bc32-5fb1e5ff0a75/A-Beehiiv-cover.jpg?t=1796408656"
+  "image": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=jpeg,onerror=redirect,quality=80/uploads/asset/file/cd0e5808-fe3b-40a2-bc32-5fb1e5ff0a75/A-Beehiiv-cover.jpg?t=1796408656"
  },
  {
   "id": "abc37e751766",
@@ -46741,7 +47279,7 @@
    "podcast"
   ],
   "fetched": "2026-12-08T12:05:35.392Z",
-  "image": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/asset/file/55150236-586b-4beb-805b-6294b6b1cde6/grok-bot-1-0-beehiiv-cover.jpg?t=1796358755"
+  "image": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=jpeg,onerror=redirect,quality=80/uploads/asset/file/55150236-586b-4beb-805b-6294b6b1cde6/grok-bot-1-0-beehiiv-cover.jpg?t=1796358755"
  },
  {
   "id": "15d9ea2c62ef",
@@ -47727,7 +48265,7 @@
    "podcast"
   ],
   "fetched": "2026-12-08T12:05:35.392Z",
-  "image": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/asset/file/d4933544-aa8c-47f8-a092-ec3775a7abd9/podcast_artwork_20261021-241-xyrobd.jpg?t=1792609818"
+  "image": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=jpeg,onerror=redirect,quality=80/uploads/asset/file/d4933544-aa8c-47f8-a092-ec3775a7abd9/podcast_artwork_20261021-241-xyrobd.jpg?t=1792609818"
  },
  {
   "id": "c7ec078bbe7c",
@@ -48568,7 +49106,7 @@
    "podcast"
   ],
   "fetched": "2026-12-08T12:05:35.392Z",
-  "image": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/asset/file/d4933544-aa8c-47f8-a092-ec3775a7abd9/podcast_artwork_20261021-241-xyrobd.jpg?t=1792609818"
+  "image": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=jpeg,onerror=redirect,quality=80/uploads/asset/file/d4933544-aa8c-47f8-a092-ec3775a7abd9/podcast_artwork_20261021-241-xyrobd.jpg?t=1792609818"
  },
  {
   "id": "3c17984f5ad8",
@@ -49117,7 +49655,7 @@
    "podcast"
   ],
   "fetched": "2026-12-08T12:05:35.392Z",
-  "image": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/asset/file/d4933544-aa8c-47f8-a092-ec3775a7abd9/podcast_artwork_20261021-241-xyrobd.jpg?t=1792609818"
+  "image": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=jpeg,onerror=redirect,quality=80/uploads/asset/file/d4933544-aa8c-47f8-a092-ec3775a7abd9/podcast_artwork_20261021-241-xyrobd.jpg?t=1792609818"
  },
  {
   "id": "626298eceea6",
@@ -49734,7 +50272,7 @@
    "podcast"
   ],
   "fetched": "2026-12-08T12:05:35.392Z",
-  "image": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/asset/file/0215d0ff-181b-4f75-aef5-94cd873ea1b0/g2i-how-labs-buy-ai-data-podcast.jpg?t=1795817915"
+  "image": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=jpeg,onerror=redirect,quality=80/uploads/asset/file/0215d0ff-181b-4f75-aef5-94cd873ea1b0/g2i-how-labs-buy-ai-data-podcast.jpg?t=1795817915"
  },
  {
   "id": "a73c11449620",
@@ -49829,7 +50367,7 @@
    "podcast"
   ],
   "fetched": "2026-12-08T12:05:35.392Z",
-  "image": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/asset/file/a8df01b2-299a-40ee-b051-ae5c45440978/image__19_.png?t=1795732954"
+  "image": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=jpeg,onerror=redirect,quality=80/uploads/asset/file/a8df01b2-299a-40ee-b051-ae5c45440978/image__19_.png?t=1795732954"
  },
  {
   "id": "48b2063c04e7",
@@ -49994,7 +50532,7 @@
    "podcast"
   ],
   "fetched": "2026-12-08T12:05:35.392Z",
-  "image": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/asset/file/70f849d6-78e8-4a4a-b114-e461f1542ea9/V06-podcast-cover.jpg?t=1795644047"
+  "image": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=jpeg,onerror=redirect,quality=80/uploads/asset/file/70f849d6-78e8-4a4a-b114-e461f1542ea9/V06-podcast-cover.jpg?t=1795644047"
  },
  {
   "id": "0adede8d0779",
@@ -50285,60 +50823,5 @@
   ],
   "fetched": "2026-12-08T11:36:38.489Z",
   "image": "https://assets.vercel.com/image/upload/contentful/image/e5382hct74si/7tAiCbAE55zQh4pcmjhm5s/440e89b07055b9672878f5e3572aa4ba/workflow-10x-faster.png"
- },
- {
-  "id": "b8b3c3bc0d15",
-  "source": "pod-twiml",
-  "title": "Building AI That Can Reason Under Uncertainty with Thore Graepel - #786",
-  "url": "https://twimlai.com/podcast/twimlai/building-ai-that-can-reason-under-uncertainty",
-  "date": "2026-11-24T20:15:00.000Z",
-  "summary": "In this episode, Thore Graepel, CEO and co-founder of Metis Reasoning and Chair of Machine Learning at UCL, joins us to explore an approach to AI reasoning inspired by his work on AlphaGo. We discuss why he believes reliable reasoning requires explicit representations of knowledge and uncertainty, with language models helping to generate hypotheses and interpret evidence. Thore explains how a…",
-  "tags": [
-   "ia",
-   "podcast"
-  ],
-  "fetched": "2026-12-08T12:05:35.392Z",
-  "image": "https://megaphone-images.spotifycdn.com/podcasts/9294c3be-e83e-11f1-84c1-ffe7c3ba21de/image/db8b7aa9dda231a955de3558049f652b.png?max-w=3000&max-h=3000&fit=crop&auto=format,compress"
- },
- {
-  "id": "e1da16352396",
-  "source": "pragmatic",
-  "title": "The Pragmatic Engineer Essay Challenge: Category Winners (Part 1)",
-  "url": "https://newsletter.pragmaticengineer.com/p/the-pragmatic-engineer-essay-challenge",
-  "date": "2026-11-24T19:16:38.000Z",
-  "summary": "To mark The Pragmatic Engineer’s fifth birthday in September, I launched an essay competition on the theme of how things have changed in building software since the emergence of AI models that are better than ever at coding. Engineers shared their experiences and observations, and a $10,000 grand cash prize for our favorite entry went to ‘ How software engineering changed: a tale of two eras ’ by…",
-  "tags": [
-   "dev"
-  ],
-  "fetched": "2026-12-08T11:36:38.489Z",
-  "image": "https://substackcdn.com/image/fetch/$s_!nbv5!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F710bc15b-efad-4643-bb7d-fd4748f219ff_1672x941.png"
- },
- {
-  "id": "61fe60924885",
-  "source": "yt-primetime",
-  "title": "No AI Slop Manifesto",
-  "url": "https://www.youtube.com/watch?v=i1IbHVstmH4",
-  "date": "2026-11-24T18:58:03.000Z",
-  "summary": "",
-  "tags": [
-   "dev",
-   "video"
-  ],
-  "fetched": "2026-12-08T12:05:35.392Z",
-  "image": "https://i2.ytimg.com/vi/i1IbHVstmH4/hqdefault.jpg"
- },
- {
-  "id": "064cde63a438",
-  "source": "vercel",
-  "title": "All Sandbox runtimes now use Vercel Managed Images",
-  "url": "https://vercel.com/changelog/all-sandbox-runtimes-now-use-vercel-managed-images",
-  "date": "2026-11-24T18:00:00.000Z",
-  "summary": "",
-  "tags": [
-   "front",
-   "infra"
-  ],
-  "fetched": "2026-12-08T11:36:38.489Z",
-  "image": "https://assets.vercel.com/image/upload/contentful/image/e5382hct74si/3vaPqSowzp6g6BxbnsVtHf/b3a486944da4d9972d0370ab16f0ed81/image__20_.png"
  }
 ]
