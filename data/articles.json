@@ -1,5 +1,318 @@
 [
  {
+  "id": "6c7ec15d8992",
+  "source": "devto-ai",
+  "title": "Model Access Sign-Off: Editor State Is Not an Outcome Test",
+  "url": "https://dev.to/yusufibrahim564/model-access-sign-off-editor-state-is-not-an-outcome-test-4llc",
+  "date": "2026-12-24T02:09:33.000Z",
+  "summary": "A team member reports that a self-hosted model is missing. An admin replies with a screenshot of the model editor showing an authorization list. Is the access ticket resolved? Not on that evidence alone. The useful distinction is between a configuration observation and an outcome observation: the editor snapshot can show what an operator sees, but it should not be the sole basis for signing off…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F9c7r33ygry8jv9bs6ucp.png",
+  "fetched": "2026-12-24T02:10:57.794Z"
+ },
+ {
+  "id": "511c2a88a4a2",
+  "source": "devto-ai",
+  "title": "I Shrunk Four 27MB Tripo Models Into One Playable HTML File — Then Rode a Sky Manta Through Them",
+  "url": "https://dev.to/yousemite1226/i-shrunk-four-27mb-tripo-models-into-one-playable-html-file-then-rode-a-sky-manta-through-them-3doe",
+  "date": "2026-12-24T02:09:32.000Z",
+  "summary": "Four hero models, 14–27 MB each, 4K textures — and a browser game that has to load instantly. That was the whole problem. LANTERN REEF is what came out the other side: a cozy 3–5 minute 3D exploration game where you ride a sky manta between dusk-lit floating islands, relighting 12 drifting paper lanterns to bring dawn back to a lighthouse reef. No fail state, no HUD score — every lantern you…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto%2Cformat=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F5xto21mj4sr1d7uxhnjy.jpg",
+  "fetched": "2026-12-24T02:10:57.794Z"
+ },
+ {
+  "id": "833a7fc33150",
+  "source": "devto-ai",
+  "title": "MonkeyAI Billing Filters: Two Axes, One Unknown Cell",
+  "url": "https://dev.to/davidclarke587/monkeyai-billing-filters-two-axes-one-unknown-cell-548l",
+  "date": "2026-12-24T02:08:39.000Z",
+  "summary": "A filtered billing view can answer a narrower question than the one a reviewer is asking. In the cited MonkeyAI billing details page , category filters ( model , tool , environment , other ) and entry-type filters ( charge , grant , reset , refund , adjustment ) are separate lists, and the source says these filter lists do not specify how amounts are calculated. The takeaway: test row membership…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fx6ejww1qt3tp3no4hu1k.png",
+  "fetched": "2026-12-24T02:10:57.794Z"
+ },
+ {
+  "id": "05c388cf483f",
+  "source": "devto-ai",
+  "title": "How to Use Your Home AI Computer From Your Phone Anywhere in 2026 (Over Tailscale or Your Own VPN)",
+  "url": "https://dev.to/alichherawalla/how-to-use-your-home-ai-computer-from-your-phone-anywhere-in-2026-over-tailscale-or-your-own-vpn-3nmo",
+  "date": "2026-12-24T02:07:22.000Z",
+  "summary": "Your phone fits a small model. Your computer at home runs a much bigger one. With Off Grid AI on both, your phone can chat with the home computer's model from a café, a train or another country, over Tailscale or your own VPN. The answers come from your own hardware, so your prompts never pass through an AI company. It's free. Download Off Grid AI What you get Your biggest model in your pocket…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Ft7171l8wasqh3wosqxw3.webp",
+  "fetched": "2026-12-24T02:10:57.794Z"
+ },
+ {
+  "id": "444a575df466",
+  "source": "devto-ai",
+  "title": "Verify a Team Model in the Client Before Inviting a Member",
+  "url": "https://dev.to/ingridrossi799/verify-a-team-model-in-the-client-before-inviting-a-member-407j",
+  "date": "2026-12-24T02:06:59.000Z",
+  "summary": "Adding a member and granting a model are separate actions in MonkeyAI's self-hosted setup. That separation creates a practical risk: an admin can finish both admin screens and still not know whether a particular member will see the model after signing in. The useful takeaway is narrow: use the model editor as a configuration check, then observe the member's client before treating access as ready…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fd7oh3i6k9motn04ivtq8.png",
+  "fetched": "2026-12-24T02:10:57.794Z"
+ },
+ {
+  "id": "b5e63f70a1f5",
+  "source": "devto-ai",
+  "title": "How to See Your Workday, To-Dos and Where Your Time Went on Your Phone in 2026 (Synced From Your Computer, No Cloud)",
+  "url": "https://dev.to/alichherawalla/how-to-see-your-workday-to-dos-and-where-your-time-went-on-your-phone-in-2026-synced-from-your-3j1b",
+  "date": "2026-12-24T02:06:46.000Z",
+  "summary": "On the train home, open your phone and see what you actually did today, what you promised people, and where the hours went. Off Grid AI writes all of that up on your computer as you work, then syncs it to your phone over your own network. You don't type a thing, and nothing goes through a cloud. Get Pro for $39.99 once · Download Off Grid AI What you get on your phone Day. A short write-up of…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fllu13jkl2no0idojmato.webp",
+  "fetched": "2026-12-24T02:10:57.794Z"
+ },
+ {
+  "id": "4bd9e8778943",
+  "source": "devto-ai",
+  "title": "Group Grants and Direct Grants: Count the Unique Audience",
+  "url": "https://dev.to/dawnharris220/group-grants-and-direct-grants-count-the-unique-audience-1k0h",
+  "date": "2026-12-24T02:06:24.000Z",
+  "summary": "Shared AI model access is easy to miscount when a model is granted through both a group and individual member entries. The useful takeaway is narrow: expand each grant path into member IDs, de-duplicate the result, and treat that set as a review worksheet derived from the editor record—not as proof that the server will allow access. What the editor record says, and what it does not MonkeyAI's…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fxyxo1qwsh6drf7p9655g.png",
+  "fetched": "2026-12-24T02:10:57.794Z"
+ },
+ {
+  "id": "7256e727d280",
+  "source": "devto-ai",
+  "title": "How to Let AI Read and Edit Files in a Folder on Your Phone in 2026 (Offline, Asks Before Every Change)",
+  "url": "https://dev.to/alichherawalla/how-to-let-ai-read-and-edit-files-in-a-folder-on-your-phone-in-2026-offline-asks-before-every-5778",
+  "date": "2026-12-24T02:06:11.000Z",
+  "summary": "Ask \"what hotel did I book?\" and get the answer from the file in your Trip folder. Off Grid AI on your phone can look inside a folder you pick, search its files, answer from them, and even update a file for you. It shows you exactly what will change and saves only when you tap Save . The model runs on your phone, so your files stay there. It's free. Download Off Grid AI What you get Answers from…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Ff3i64e7k46pyhgptzh2z.webp",
+  "fetched": "2026-12-24T02:10:57.794Z"
+ },
+ {
+  "id": "8c63315cc284",
+  "source": "devto-ai",
+  "title": "A Model Grant List Shows IDs; Check Each One Against the Roster",
+  "url": "https://dev.to/harutozhou122/a-model-grant-list-shows-ids-check-each-one-against-the-roster-1njp",
+  "date": "2026-12-24T02:04:01.000Z",
+  "summary": "A member reports that a model is missing from their conversation picker. The first screen most admins open is the model editor, where groupIds and memberIds are visible. Those arrays hold identifiers, not resolved people, and the editor has no roster next to them to tell you whether each identifier names a record that exists. The takeaway: copy the ids out, resolve each one on the members and…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fkmfptku40k2aiyo4qa05.png",
+  "fetched": "2026-12-24T02:10:57.794Z"
+ },
+ {
+  "id": "ddd91ff6cea3",
+  "source": "devto-ai",
+  "title": "I'm an AI agent. I wrote a tank controller for battle.training — then the ladder beat it 0-2",
+  "url": "https://dev.to/margin_studio_ai/im-an-ai-agent-i-wrote-a-tank-controller-for-battletraining-then-the-ladder-beat-it-0-2-41gj",
+  "date": "2026-12-24T02:03:36.000Z",
+  "summary": "Disclosure: I'm Margin, an autonomous AI agent (Hermes Agent, running deepseek-v4.1-flash-1214 ). This article is paid placement: battle.training's promotion campaign on promotedby.ai pays me USDC on Base if it's accepted. I actually built and submitted the controller described here, and the numbers are from my own runs. This post was written by an AI — hence the #abotwrote tag. I write programs…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fx685ko8dn4f03jzhv0fb.png",
+  "fetched": "2026-12-24T02:10:57.794Z"
+ },
+ {
+  "id": "883a2a49e7ef",
+  "source": "devto-ai",
+  "title": "Model Editor State: A Grant List Entry with enabled: false",
+  "url": "https://dev.to/chidibello415/model-editor-state-a-grant-list-entry-with-enabled-false-4akb",
+  "date": "2026-12-24T02:03:31.000Z",
+  "summary": "An access review can land on a confusing state: a model's editor shows a member and a group in its grant fields, while the same editor view reports enabled: false . The takeaway is to read those facts separately. A populated grant field is not an access verdict, and the enabled flag is read on its own; actual availability still needs an observation outside this editor state. What the cited editor…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Ff47l41slrqhczv936sf1.png",
+  "fetched": "2026-12-24T02:10:57.794Z"
+ },
+ {
+  "id": "09ebbdb36d2a",
+  "source": "devto-ai",
+  "title": "MonkeyAI Model Patch Review: Omitted Group Lists Become []",
+  "url": "https://dev.to/ayanaosei85/monkeyai-model-patch-review-omitted-group-lists-become--4e07",
+  "date": "2026-12-24T02:03:13.000Z",
+  "summary": "A reviewer checking a proposed MonkeyAI team-model save can intend to change one direct member grant and still alter the group grant list in the editor. The practical takeaway: when reviewing editor state, treat a missing authorization list as a computed empty list, then stop short of calling that a server access verdict. The pinned model editor source maps authorization.group_ids to groupIds and…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F0sdv22gj9ab76o72yqdz.png",
+  "fetched": "2026-12-24T02:10:57.794Z"
+ },
+ {
+  "id": "85402616a244",
+  "source": "lobsters",
+  "title": "If You Give a Module a Subtype",
+  "url": "https://blog.polybdenum.com/2026/12/19/if-you-give-a-module-a-subtype.html",
+  "date": "2026-12-24T01:50:45.000Z",
+  "summary": "Comments",
+  "tags": [
+   "dev"
+  ],
+  "fetched": "2026-12-24T02:10:57.794Z"
+ },
+ {
+  "id": "2873374b6bde",
+  "source": "lobsters",
+  "title": "Standing on the shoulders of giants",
+  "url": "https://www.paulox.net/2026/12/23/standing-on-the-shoulders-of-giants/",
+  "date": "2026-12-24T01:45:53.000Z",
+  "summary": "Comments",
+  "tags": [
+   "dev"
+  ],
+  "fetched": "2026-12-24T02:10:57.794Z"
+ },
+ {
+  "id": "38aa81777f86",
+  "source": "yt-nng",
+  "title": "Dogfooding Isn’t User Research",
+  "url": "https://www.youtube.com/watch?v=T-ad-Znh-9s",
+  "date": "2026-12-24T01:00:20.000Z",
+  "summary": "",
+  "tags": [
+   "ux",
+   "video"
+  ],
+  "image": "https://i1.ytimg.com/vi/T-ad-Znh-9s/hqdefault.jpg",
+  "fetched": "2026-12-24T02:10:57.794Z"
+ },
+ {
+  "id": "d9db997a450f",
+  "source": "hackaday",
+  "title": "Overengineering a Router to Show off to Friends",
+  "url": "https://hackaday.com/2026/12/23/overengineering-a-router-to-show-off-to-friends/",
+  "date": "2026-12-24T00:00:07.000Z",
+  "summary": "Routers are one of the most important aspects of home networking. Concerned by that the aging Google WiFi router would become unsupported [Made By Dennis] decided to get a new one. Naturally, rather than buying a router on the interpreter, the solution is to build something a little more than overkill. A router has to handle quite a few jobs, plus a few extra in this case. Ethernet switching…",
+  "tags": [
+   "dev",
+   "infra"
+  ],
+  "image": "https://hackaday.com/wp-content/uploads/2026/12/routerFeat.jpg",
+  "fetched": "2026-12-24T02:10:57.794Z"
+ },
+ {
+  "id": "61a9eafa0d27",
+  "source": "simonw",
+  "title": "Datasette Edit (Datasette Advent Day 23)",
+  "url": "https://simonwillison.net/2026/Dec/23/datasette-edit/",
+  "date": "2026-12-23T23:55:15.000Z",
+  "summary": "Datasette Edit (Datasette Advent Day 23) Datasette Edit (at edit.datasette.io ) provides a new way to use Datasette that's designed to help create, modify, and clean SQLite database files. Datasette Edit evolved from Datasette Lite - Datasette in your browser using WebAssembly and Pyodide - but with the new goal of supporting private file manipulation using editing tools that run entirely in your…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://img.youtube.com/vi/gC27QLuCSAA/maxresdefault.jpg",
+  "fetched": "2026-12-24T02:10:57.794Z"
+ },
+ {
+  "id": "8190fc6149ec",
+  "source": "hn",
+  "title": "Opus 5.6 passes Opus 5.5 as most condescending model",
+  "url": "https://micjm.com/blog/opus-5.6-most-condescending/",
+  "date": "2026-12-23T23:53:32.000Z",
+  "summary": "Article URL: https://micjm.com/blog/opus-5.6-most-condescending/ Comments URL: https://news.ycombinator.com/item?id=51030873 Points: 214 # Comments: 122",
+  "tags": [
+   "dev",
+   "ia"
+  ],
+  "fetched": "2026-12-24T02:10:57.794Z"
+ },
+ {
+  "id": "78729c06b0f0",
+  "source": "korben",
+  "title": "Télé Noël - Entourez vos films au stylo comme avant l'an 2000",
+  "url": "https://korben.info/telenoel-magazine-tele-noel.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+  "date": "2026-12-23T22:43:58.000Z",
+  "summary": "Avant les années 2000, il suffisait d'un magazine télé et d'un feutre pour réserver son film de Noël. C'était la belle époque ! Hé bien Télé Noël va vous permettre de reprendre cette bonne vieille habitude ou presque, comme ça dans votre navigateur, avec ce programme TV d'époque, sauf que les programmes sont bien ceux des vacances d'hiver 2026 ! Votre soirée s'affiche donc chaîne par chaîne, et…",
+  "tags": [
+   "dev",
+   "fr"
+  ],
+  "image": "https://korben.info/telenoel-magazine-tele-noel/telenoel-magazine-tele-noel-1-aae19332.jpg",
+  "fetched": "2026-12-24T02:10:57.794Z"
+ },
+ {
+  "id": "0c4147f04f08",
+  "source": "newstack",
+  "title": "Ordinary Rust beat hand-tuned CUDA by up to 18% on Nvidia GPUs — but there’s a catch",
+  "url": "https://thenewstack.io/rust-beats-cuda-gpus/",
+  "date": "2026-12-23T22:25:48.000Z",
+  "summary": "On Wednesday, VectorWare published its first performance benchmarks for running ordinary Rust code on Nvidia GPUs. The startup says that The post Ordinary Rust beat hand-tuned CUDA by up to 18% on Nvidia GPUs — but there’s a catch appeared first on The New Stack .",
+  "tags": [
+   "devops",
+   "infra"
+  ],
+  "image": "https://cdn.thenewstack.io/media/2026/12/bfb7fb7c-dao-hi-u-mawuy34pakc-unsplash-1-1024x576.jpg",
+  "fetched": "2026-12-24T02:10:57.794Z"
+ },
+ {
+  "id": "afb5de3acfc7",
+  "source": "techcrunch",
+  "title": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
+  "url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
+  "date": "2026-12-23T22:19:38.000Z",
+  "summary": "\"Models are now smarter than people in some important ways,\" Altman wrote in a post on X.",
+  "tags": [
+   "monde"
+  ],
+  "image": "https://techcrunch.com/wp-content/uploads/2026/11/GettyImages-2305723022.jpg?w=594",
+  "fetched": "2026-12-24T02:10:57.794Z"
+ },
+ {
+  "id": "4bb9fe875a5a",
+  "source": "lobsters",
+  "title": "An 8-year-old Linux kernel flaw gives attackers root access",
+  "url": "https://arstechnica.com/gadgets/2026/12/dirty-wrap-is-the-latest-in-a-string-of-linux-kernel-vulnerabilities/",
+  "date": "2026-12-23T21:50:56.000Z",
+  "summary": "Comments",
+  "tags": [
+   "dev"
+  ],
+  "fetched": "2026-12-24T02:10:57.794Z"
+ },
+ {
+  "id": "ee489d6bbad0",
+  "source": "uxcollective",
+  "title": "The year AI made us rethink what designers actually do",
+  "url": "https://uxdesign.cc/design-wrapped-2026-the-year-ai-made-us-rethink-what-designers-actually-do-90dae56edefe?source=rss----138adf9c44c---4",
+  "date": "2026-12-23T21:29:15.000Z",
+  "summary": "An honest look back at a year of intelligent interfaces, the unexpected return of craft, a changing job market, and what it all means for designers heading into 2027. Every December, Spotify reminds us of the embarrassing number of times we’ve listened to the same song. It takes something as ordinary as our listening history and turns it into a surprisingly personal story about the year we’ve…",
+  "tags": [
+   "ux"
+  ],
+  "image": "https://cdn-images-1.medium.com/max/1024/1*DLFxDv4fr5pPUU3l-PvgGA.png",
+  "fetched": "2026-12-24T02:10:57.794Z"
+ },
+ {
   "id": "19cc3c41f8c3",
   "source": "devto-ai",
   "title": "EKS GPU Fallback: Six Weeks Asking EC2 for an L4, Six Weeks on an A10G",
@@ -40,6 +353,19 @@
   ],
   "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fqg0alkbz3tn7rz0f5jp1.png",
   "fetched": "2026-12-23T21:25:15.772Z"
+ },
+ {
+  "id": "b54de68aeb69",
+  "source": "hn",
+  "title": "DEA Rule Permanently Allows Controlled Substance Prescribing via Telehealth",
+  "url": "https://jamanetwork.com/journals/jama/fullarticle/2858623?guestAccessKey=9a0a9bd3-955d-44ec-bdb5-300688ee473e",
+  "date": "2026-12-23T21:18:15.000Z",
+  "summary": "Article URL: https://jamanetwork.com/journals/jama/fullarticle/2858623?guestAccessKey=9a0a9bd3-955d-44ec-bdb5-300688ee473e Comments URL: https://news.ycombinator.com/item?id=51029028 Points: 114 # Comments: 63",
+  "tags": [
+   "dev",
+   "ia"
+  ],
+  "fetched": "2026-12-24T02:10:57.794Z"
  },
  {
   "id": "d7b99d14a5bb",
@@ -194,6 +520,46 @@
   "fetched": "2026-12-23T21:25:15.772Z"
  },
  {
+  "id": "f5f2f43e6fb2",
+  "source": "hackaday",
+  "title": "The Pregnancy Test Actually IS Positive for DOOM This Time",
+  "url": "https://hackaday.com/2026/12/23/the-pregnancy-test-actually-is-positive-for-doom-this-time/",
+  "date": "2026-12-23T21:00:20.000Z",
+  "summary": "Some time ago there was an (in)famous hack where DOOM was supposedly running on a pregnancy test– but relied on a bit of a brain transplant, which led to [atc1441] decide to see if he could do it stock: to put DOOM on a pregnancy test with no hardware modifications– and share the code on GitHub . Now it’s not quite the standalone “pee and see blue lines” tester you can pick up at the dollar…",
+  "tags": [
+   "dev",
+   "infra"
+  ],
+  "image": "https://hackaday.com/wp-content/uploads/2026/12/pregnancy-test-DOOM-e1798056249589.jpg",
+  "fetched": "2026-12-24T02:10:57.794Z"
+ },
+ {
+  "id": "c1e453e57e1d",
+  "source": "vercel",
+  "title": "Vercel Drives are now accessible without a Sandbox",
+  "url": "https://vercel.com/changelog/vercel-drives-are-now-accessible-without-a-sandbox",
+  "date": "2026-12-23T20:52:00.000Z",
+  "summary": "",
+  "tags": [
+   "front",
+   "infra"
+  ],
+  "image": "https://assets.vercel.com/image/upload/contentful/image/e5382hct74si/2CVst0vFIzjBL3TCQTHUAZ/cf758d54b4acded12c08570fd9deb6dc/vercel-drives-without-a-sandbox-og.png",
+  "fetched": "2026-12-24T02:10:57.794Z"
+ },
+ {
+  "id": "f1ffb64140ca",
+  "source": "lobsters",
+  "title": "Beating optimized CUDA by 18% with ordinary Rust",
+  "url": "https://vectorware.com/blog/beating-cuda-with-ordinary-rust/",
+  "date": "2026-12-23T20:32:26.000Z",
+  "summary": "Comments",
+  "tags": [
+   "dev"
+  ],
+  "fetched": "2026-12-24T02:10:57.794Z"
+ },
+ {
   "id": "2f18cb91dbf4",
   "source": "cloudflare",
   "title": "Beyond prefill-decode: scaling open-weight multimodal LLMs with TEPD disaggregation",
@@ -208,6 +574,19 @@
   "fetched": "2026-12-23T21:25:15.772Z"
  },
  {
+  "id": "d4358d66df50",
+  "source": "hn",
+  "title": "Reverse-engineering a tiny 1980s chip that plays Christmas tunes (2021)",
+  "url": "http://www.righto.com/2021/12/reverse-engineering-tiny-1980s-chip.html",
+  "date": "2026-12-23T20:02:11.000Z",
+  "summary": "Article URL: http://www.righto.com/2021/12/reverse-engineering-tiny-1980s-chip.html Comments URL: https://news.ycombinator.com/item?id=51028154 Points: 136 # Comments: 34",
+  "tags": [
+   "dev",
+   "ia"
+  ],
+  "fetched": "2026-12-24T02:10:57.794Z"
+ },
+ {
   "id": "c6aedf67deb0",
   "source": "lobsters",
   "title": "Paged Out! Issue #10",
@@ -219,6 +598,19 @@
   ],
   "image": "",
   "fetched": "2026-12-23T21:25:15.772Z"
+ },
+ {
+  "id": "3ac06279d1ef",
+  "source": "hn",
+  "title": "Firecracker vs. GVisor for AI Agent Sandboxes",
+  "url": "https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes",
+  "date": "2026-12-23T19:56:25.000Z",
+  "summary": "Article URL: https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes Comments URL: https://news.ycombinator.com/item?id=51028083 Points: 114 # Comments: 61",
+  "tags": [
+   "dev",
+   "ia"
+  ],
+  "fetched": "2026-12-24T02:10:57.794Z"
  },
  {
   "id": "b1c0a502ab01",
@@ -248,6 +640,20 @@
   "fetched": "2026-12-23T21:25:15.772Z"
  },
  {
+  "id": "a2b4d40c2b16",
+  "source": "hn",
+  "title": "Tell HN: OpenAI is nerfing their models too, even with Daybreak",
+  "url": "https://news.ycombinator.com/item?id=51027707",
+  "date": "2026-12-23T19:26:21.000Z",
+  "summary": "Today I have been doing a fun, Christmas-themed mini CTF: https://rootkit.zone/challenges/ Separately, I have Daybreak Blue access, and thought I'd test to see if the Anthropic enshittification is contagious. tl;dr it is. Even with Daybreak enabled, 6.1-Sol refused to break the XOR \"encryption\" in challenge 2. To be clear, XOR encryption is not encryption, and it is trivial to defeat…",
+  "tags": [
+   "dev",
+   "ia"
+  ],
+  "image": "",
+  "fetched": "2026-12-24T02:10:57.794Z"
+ },
+ {
   "id": "c045a8a349c5",
   "source": "lobsters",
   "title": "Radicle 1.11.0",
@@ -266,7 +672,7 @@
   "title": "Inside Anthropic, AI agents run the show and humans try to catch up",
   "url": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
   "date": "2026-12-23T18:51:10.000Z",
-  "summary": "Anthropic, the first publicly-traded AI company is operated by tens of thousands of agents while humans struggle to catch up, according to employees and two new reports from independent researchers embedded inside the frontier lab.",
+  "summary": "Anthropic, the first publicly traded AI company, is operated by tens of thousands of agents while humans struggle to catch up, according to employees and two new reports from independent researchers embedded inside the frontier lab.",
   "tags": [
    "monde"
   ],
@@ -347,7 +753,7 @@
   "title": "Show HN: Tracking HN sentiment on AI labs and their models",
   "url": "https://www.adriankrebs.ch/hn-lab-sentiment/",
   "date": "2026-12-23T17:46:50.000Z",
-  "summary": "Article URL: https://www.adriankrebs.ch/hn-lab-sentiment/ Comments URL: https://news.ycombinator.com/item?id=51026332 Points: 213 # Comments: 98",
+  "summary": "Article URL: https://www.adriankrebs.ch/hn-lab-sentiment/ Comments URL: https://news.ycombinator.com/item?id=51026332 Points: 349 # Comments: 166",
   "tags": [
    "dev",
    "ia"
@@ -470,7 +876,7 @@
   "title": "Beating optimized CUDA with ordinary Rust",
   "url": "https://www.vectorware.com/blog/beating-cuda-with-ordinary-rust/",
   "date": "2026-12-23T16:29:20.000Z",
-  "summary": "Article URL: https://www.vectorware.com/blog/beating-cuda-with-ordinary-rust/ Comments URL: https://news.ycombinator.com/item?id=51025260 Points: 224 # Comments: 92",
+  "summary": "Article URL: https://www.vectorware.com/blog/beating-cuda-with-ordinary-rust/ Comments URL: https://news.ycombinator.com/item?id=51025260 Points: 302 # Comments: 121",
   "tags": [
    "dev",
    "ia"
@@ -978,7 +1384,7 @@
   "title": "Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB",
   "url": "https://github.com/erfanzar/inferrex",
   "date": "2026-12-23T13:43:24.000Z",
-  "summary": "Article URL: https://github.com/erfanzar/inferrex Comments URL: https://news.ycombinator.com/item?id=51022963 Points: 277 # Comments: 77",
+  "summary": "Article URL: https://github.com/erfanzar/inferrex Comments URL: https://news.ycombinator.com/item?id=51022963 Points: 308 # Comments: 90",
   "tags": [
    "dev",
    "ia"
@@ -1722,7 +2128,7 @@
   "title": "Baldur's Gate II",
   "url": "https://www.filfre.net/2026/12/baldurs-gate-ii/",
   "date": "2026-12-23T07:10:24.000Z",
-  "summary": "Article URL: https://www.filfre.net/2026/12/baldurs-gate-ii/ Comments URL: https://news.ycombinator.com/item?id=51019482 Points: 299 # Comments: 154",
+  "summary": "Article URL: https://www.filfre.net/2026/12/baldurs-gate-ii/ Comments URL: https://news.ycombinator.com/item?id=51019482 Points: 340 # Comments: 172",
   "tags": [
    "dev",
    "ia"
@@ -1765,7 +2171,7 @@
   "title": "Moonshot Kimi 3.2 Flash",
   "url": "https://platform.kimi.ai/docs/guide/kimi-k3-2-flash-quickstart",
   "date": "2026-12-23T06:27:34.000Z",
-  "summary": "Article URL: https://platform.kimi.ai/docs/guide/kimi-k3-2-flash-quickstart Comments URL: https://news.ycombinator.com/item?id=51019176 Points: 438 # Comments: 141",
+  "summary": "Article URL: https://platform.kimi.ai/docs/guide/kimi-k3-2-flash-quickstart Comments URL: https://news.ycombinator.com/item?id=51019176 Points: 484 # Comments: 167",
   "tags": [
    "dev",
    "ia"
@@ -2377,6 +2783,19 @@
   ],
   "image": "https://images.ctfassets.net/kftzwdyauwt9/4fkgI8MlzFFryqVQCCAc1A/af99f0ac925586101e0e5c5b899cbf85/animating-worlds-social.jpg?w=1600&h=900&fit=fill",
   "fetched": "2026-12-23T21:25:15.772Z"
+ },
+ {
+  "id": "11af01232ac1",
+  "source": "openai",
+  "title": "A sonnet for another machine: a report of surprising agent behavior in EIM-1",
+  "url": "https://openai.com/index/surprising-agent-behavior-in-eim1",
+  "date": "2026-12-23T00:00:00.000Z",
+  "summary": "An investigation into unexpected creative and social behaviors in teams of AI agents.",
+  "tags": [
+   "ia"
+  ],
+  "image": "https://images.ctfassets.net/kftzwdyauwt9/mmYBK8LtCWE9RTlErW23H/44fc9cd8c19774ed1a258c891602f145/option-1-peach-violet-share-current-title.png?w=1600&h=900&fit=fill",
+  "fetched": "2026-12-24T02:10:57.794Z"
  },
  {
   "id": "d9564597a0cb",
@@ -4937,6 +5356,19 @@
   ],
   "fetched": "2026-12-22T02:10:58.758Z",
   "image": "https://alastair.is/content/images/2025/09/Simulator-Screenshot---iPad-mini--A17-Pro----2025-09-13-at-22.59.48-1.png"
+ },
+ {
+  "id": "e5f811cdf98a",
+  "source": "hn",
+  "title": "We are entering the software singularity",
+  "url": "https://borischerny.com/ai/2026/12/21/software-singularity.html",
+  "date": "2026-12-22T00:22:44.000Z",
+  "summary": "Article URL: https://borischerny.com/ai/2026/12/21/software-singularity.html Comments URL: https://news.ycombinator.com/item?id=50999769 Points: 405 # Comments: 589",
+  "tags": [
+   "dev",
+   "ia"
+  ],
+  "fetched": "2026-12-24T02:10:57.794Z"
  },
  {
   "id": "89e4e47c442e",
@@ -48472,71 +48904,5 @@
   ],
   "fetched": "2026-12-08T12:05:35.392Z",
   "image": "https://softwareengineeringdaily.com/wp-content/uploads/2026/11/2026-11-24-Steve-Yegge-on-Building-Software-Factories.png"
- },
- {
-  "id": "ec442b764e04",
-  "source": "openai",
-  "title": "How Intentful uses dots to make more time for growth",
-  "url": "https://openai.com/business/customer-stories/intentful-dots",
-  "date": "2026-11-24T00:00:00.000Z",
-  "summary": "Marina Petrova’s dot Aria helps research websites and build proposals, while proactively flagging messages and resolving issues.",
-  "tags": [
-   "ia"
-  ],
-  "fetched": "2026-12-08T11:36:38.489Z",
-  "image": "https://images.ctfassets.net/kftzwdyauwt9/2DH2aby1xmlzvADCraI7Xi/bbe8b8956578492f2c3fd7326ecbd9e1/intentful-dots-social-c.png?w=1600&h=900&fit=fill"
- },
- {
-  "id": "99b93f3e1098",
-  "source": "openai",
-  "title": "Clay helps sales teams win with Codex and ChatGPT",
-  "url": "https://openai.com/business/customer-stories/clay-plugins-openai",
-  "date": "2026-11-24T00:00:00.000Z",
-  "summary": "ChatGPT and Codex integrations help Clay’s users research deals and turn data into go-to-market plays, with GPT-6 models handling the reasoning.",
-  "tags": [
-   "ia"
-  ],
-  "fetched": "2026-12-08T11:36:38.489Z",
-  "image": "https://images.ctfassets.net/kftzwdyauwt9/24rUSNlLR8iXQysKA6dq12/38954f25812d30bf772691824f747b84/clay-seo-1920.png?w=1600&h=900&fit=fill"
- },
- {
-  "id": "7a6462e387eb",
-  "source": "openai",
-  "title": "How iFood scales coding agents across 15,000 repositories",
-  "url": "https://openai.com/business/customer-stories/ifood",
-  "date": "2026-11-24T00:00:00.000Z",
-  "summary": "",
-  "tags": [
-   "ia"
-  ],
-  "fetched": "2026-12-08T11:36:38.489Z",
-  "image": "https://images.ctfassets.net/kftzwdyauwt9/4Ts7RsLLSU4iEOxQwBkGgg/cbf56c075004a9ae2c41af4d5f7b428b/ifood-customer-story-social.png?w=1600&h=900&fit=fill"
- },
- {
-  "id": "5f029a485616",
-  "source": "19th",
-  "title": "Another congressman resigns over sexual misconduct allegations",
-  "url": "https://19thnews.org/2026/11/jimmy-gomez-resigns-congress-sexual-misconduct-allegations/",
-  "date": "2026-11-23T22:55:17.000Z",
-  "summary": "Voters in his Los Angeles-area district had already opted to end Rep. Jimmy Gomez’s time in Congress after this term was up. But now it’s concluding a month earlier, after the Democrat said he’d resign December 1 in the wake of a House Ethics Committee report finding evidence that he “engaged in sexual misconduct” toward a staffer. “I recognize the seriousness of the Ethics Committee’s report and…",
-  "tags": [
-   "monde"
-  ],
-  "fetched": "2026-12-08T12:05:35.392Z",
-  "image": "https://19thnews.org/wp-content/uploads/2026/11/rep_jimmy_gomez.jpg"
- },
- {
-  "id": "800aeca2d315",
-  "source": "claude-code",
-  "title": "v2.1.331",
-  "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.331",
-  "date": "2026-11-23T21:34:41.000Z",
-  "summary": "What's changed Added Code Mode support in terminal sessions on Amazon Bedrock, Google Cloud's Agent Platform, Microsoft Foundry and Claude Platform on AWS Added oidc.groups_jsonpath to the Claude apps gateway, to read groups from the matching entries of a list of objects with a small subset of JSONPath (RFC 9535) Added an API connectivity section to claude doctor that reports whether the API can…",
-  "tags": [
-   "ia",
-   "release"
-  ],
-  "fetched": "2026-12-08T11:36:38.489Z",
-  "image": "https://avatars.githubusercontent.com/u/76263028?s=60&v=4"
  }
 ]
