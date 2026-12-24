@@ -1,5 +1,186 @@
 [
  {
+  "id": "e9fa4a9a6dc5",
+  "source": "devto-ai",
+  "title": "I Shipped a Keyless Streamable HTTP MCP Server and an OpenAPI 3.1 REST API: 8 Read-Only Tools, Zero API Keys",
+  "url": "https://dev.to/pslscore/i-shipped-a-keyless-streamable-http-mcp-server-and-an-openapi-31-rest-api-8-read-only-tools-zero-2b84",
+  "date": "2026-12-24T02:45:53.000Z",
+  "summary": "Most MCP servers I tried while building this started the same way: install a package, run it over stdio, paste a key into a config file. That works for a developer's own laptop. It is a poor fit for a public set of read-only reference tools that anyone's assistant should be able to call. So for PSLScore , a facial geometry site, I went the other way. The tools are deterministic math and static…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fby2r37l6wrwb1x09vtls.png",
+  "fetched": "2026-12-24T02:49:44.242Z"
+ },
+ {
+  "id": "4cb2d759f4ac",
+  "source": "devto-ai",
+  "title": "A Model Grant with a Display Name? Check the Member ID",
+  "url": "https://dev.to/zolaokafor534/a-model-grant-with-a-display-name-check-the-member-id-1b97",
+  "date": "2026-12-24T02:45:40.000Z",
+  "summary": "An access review can stall on a small mismatch: a model's grant list contains what looks like a person's username, while the member directory lists opaque IDs. Treating that string as a grant, or as proof that the member has no grant, produces a false conclusion. The check below separates the two records and limits what editor state can prove. It uses MonkeyAI's model editor mapping as the worked…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fb5wxyq392oslz0vmcmq4.png",
+  "fetched": "2026-12-24T02:49:44.242Z"
+ },
+ {
+  "id": "4d933f4ea932",
+  "source": "devto-ai",
+  "title": "AI 快讯 2026-12-24（8 条）",
+  "url": "https://dev.to/blindspot_dispatch/ai-kuai-xun-2026-12-248-tiao--3hae",
+  "date": "2026-12-24T02:45:31.000Z",
+  "summary": "[S] OpenAI发布GPT-Live-1.2语音模型并原生支持全双工视频与屏幕共享，已成为付费用户默认语音模型，免费用户默认使用Quip版（官方公告）。 原文 #OpenAI #多模态 [S] 谷歌发布Gemini Helium模型，默认思考模式下输出Token减少超40%（官方自测），Zapier自动化基准得分达52.0%（官方自测）。 原文 #Google #Gemini 安全版仅向Fairwind计划获批账户开放 [S] Mistral 联合 NVIDIA 发布开源权重模型 Mistral 5 Nano 和 Flash，其中 Nano 总参数 95B（激活 7B），可在单张 Hopper GPU 上运行，主打网络防御与高拒绝率（官方公告）。 原文 #Mistral #开源模型 #NVIDIA 目前为预览版，官方未给出具体基准分数 [S]…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fsq1avr4hmiajc14rwmp2.png",
+  "fetched": "2026-12-24T02:49:44.242Z"
+ },
+ {
+  "id": "2a68a0376fc9",
+  "source": "devto-ai",
+  "title": "A Vendor Leaked Your API Key: How to Actually Revoke It (and Why Deleting It From the Tool Doesn't)",
+  "url": "https://dev.to/_gary_f8a5c9d66a48f501/a-vendor-leaked-your-api-key-how-to-actually-revoke-it-and-why-deleting-it-from-the-tool-doesnt-5ec9",
+  "date": "2026-12-24T02:43:34.000Z",
+  "summary": "Problem: an AI coding tool or deployment platform you use announces a breach. Your OpenAI, Anthropic, Google or AWS keys were stored there. You open the tool's settings and delete the key. Are you safe? Answer: no. Deleting a key from the tool only stops the tool from using it. A copy the attacker already has stays valid until the issuer (the provider that created the key) revokes it. The fix is…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F0cxqf8298wmiw5mmhp6w.png",
+  "fetched": "2026-12-24T02:49:44.242Z"
+ },
+ {
+  "id": "60d865b3fec3",
+  "source": "devto-ai",
+  "title": "MonkeyAI Model Toggle Check: Two Editor Snapshots",
+  "url": "https://dev.to/jonasnowak762/monkeyai-model-toggle-check-two-editor-snapshots-1291",
+  "date": "2026-12-24T02:43:29.000Z",
+  "summary": "A maintenance ticket says a team AI model was disabled for a maintenance window and nothing else changed. A screenshot of a populated model editor does not settle that review by itself: the editor exposes the group grant list, the direct-member grant list, and the enabled flag as separate fields, and the source says those fields describe editor state, not the server's access-control decision. The…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fxbjlbomqods1jehk3k18.png",
+  "fetched": "2026-12-24T02:49:44.242Z"
+ },
+ {
+  "id": "7e1e16bf99ec",
+  "source": "devto-ai",
+  "title": "Nanobot Builders with Graph DNA: Minimal LLM, Deterministic Flows, and Hard Guardrails",
+  "url": "https://dev.to/nrjchnd/nanobot-builders-with-graph-dna-minimal-llm-deterministic-flows-and-hard-guardrails-43h7",
+  "date": "2026-12-24T02:42:15.000Z",
+  "summary": "Most production agent failures start with the same architectural mistake. You give a frontier LLM a long system prompt, hand it twenty tools, drop it into a while-loop, and ask it to figure out the workflow at runtime. In a demo, that looks great. In production, the cracks show up fast. The model takes a different path on Tuesday than it did on Monday. It burns tokens re-reading stale context…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fn435d39790ywxv9m7u4a.png",
+  "fetched": "2026-12-24T02:49:44.242Z"
+ },
+ {
+  "id": "206e98e561b5",
+  "source": "devto-ai",
+  "title": "Model Grant Diff: Normalize Omitted Lists Before Comparing",
+  "url": "https://dev.to/rachelcooper58/model-grant-diff-normalize-omitted-lists-before-comparing-4b6p",
+  "date": "2026-12-24T02:41:18.000Z",
+  "summary": "An access review can stall on a false positive: two snapshots of a model's authorization differ only because one omits user_ids and the other contains user_ids: [] . In MonkeyAI (百智办公), an open-source team AI workspace, the model editor's source mapping treats a missing list as [] . The takeaway: normalize omitted lists before comparing snapshots, compare enabled separately, and treat the result…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fo3pu65ej4cgq9wr05aym.png",
+  "fetched": "2026-12-24T02:49:44.242Z"
+ },
+ {
+  "id": "614b98bb0bdb",
+  "source": "devto-ai",
+  "title": "Missing Grant List or Empty Grant List? A Model Editor Hand-Check",
+  "url": "https://dev.to/mateoferreira934/missing-grant-list-or-empty-grant-list-a-model-editor-hand-check-3hb2",
+  "date": "2026-12-24T02:40:49.000Z",
+  "summary": "An empty member list in an admin model editor can represent two different inputs: an explicit [] in the record, or a field that was absent and mapped to [] . If you are counting direct member grants from a copied editor state, treating both as the same kind of absence can make your inventory look more certain than it is. The practical takeaway is to normalize missing lists for display, record…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fwpzjhcnon1pzm7a8j251.png",
+  "fetched": "2026-12-24T02:49:44.242Z"
+ },
+ {
+  "id": "1705bad81f25",
+  "source": "devto-ai",
+  "title": "Claude 5.6 Structured Outputs Can Now Fail Your Schema: Check stop_reason Before You Parse",
+  "url": "https://dev.to/paullovelace/claude-56-structured-outputs-can-now-fail-your-schema-check-stopreason-before-you-parse-154h",
+  "date": "2026-12-24T02:39:46.000Z",
+  "summary": "Anthropic changed a contract many developers assumed was absolute. On models later than Claude 5.5, which in practice means the new Claude Opus 5.6 and Sonnet 5.6 launched on 21 December 2026, a structured output or strict tool call response might not match your schema. When that happens, the API can stop with a new stop reason, schema_enforcement_failed , instead of handing you guaranteed JSON…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto/https%3A%2F%2Ftoolscout-e2i.pages.dev%2Fimg%2Fclaude-5-6-structured-outputs-schema-enforcement-failed-stop-reason-cover.webp",
+  "fetched": "2026-12-24T02:49:44.242Z"
+ },
+ {
+  "id": "df1393e38c30",
+  "source": "devto-ai",
+  "title": "A Missing Grant List in a Model Payload Is Not 'Keep It'",
+  "url": "https://dev.to/amaradiallo258/a-missing-grant-list-in-a-model-payload-is-not-keep-it-53bo",
+  "date": "2026-12-24T02:39:21.000Z",
+  "summary": "A team admin wants to remove one direct member from a shared model and sends a partial authorization object: only group_ids is present, because the other key was deleted rather than edited. In the editor that is not a no-op. In MonkeyAI's model editor, a missing user_ids or group_ids list maps to an empty array, and the model's enabled flag is read separately ( models-page.tsx L319–L325 ). The…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F0ajuboypkxrvtt4giqmk.png",
+  "fetched": "2026-12-24T02:49:44.242Z"
+ },
+ {
+  "id": "2895e6cc7765",
+  "source": "devto-ai",
+  "title": "RegWatch Claw — a medical-device regulation change sentinel",
+  "url": "https://dev.to/hunt2027/regwatch-claw-a-medical-device-regulation-change-sentinel-4d6c",
+  "date": "2026-12-24T02:39:05.000Z",
+  "summary": "This is a submission for the OpenClaw Challenge: Round 2 . What it does I maintain a WeChat mini program that lets people look up Chinese medical-device regulations: 4,808 records from NMPA (2,642), CMDE (1,756) and provincial regulators (410). The data is only useful if it stays current, and checking thousands of records by hand does not scale. Worse, most records carry the status 状态未知 (\"status…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F2onfo0cv8dnggxj0xyni.png",
+  "fetched": "2026-12-24T02:49:44.242Z"
+ },
+ {
+  "id": "f1061214a584",
+  "source": "devto-ai",
+  "title": "Model Missing but Grants Listed? Check MonkeyAI's Enabled Flag First",
+  "url": "https://dev.to/zainabkhalil761/model-missing-but-grants-listed-check-monkeyais-enabled-flag-first-4ihn",
+  "date": "2026-12-24T02:38:54.000Z",
+  "summary": "Consider a support scenario (hypothetical): a member says a team model is missing, yet the model editor already lists their group and user ID in the authorization fields. Before adding more grants, separate three questions: is the model enabled, does the editor carry a grant reference, and can the signed-in member actually select the model? The narrow takeaway is that MonkeyAI's editor reads…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Ftw8izdibfw1q9ogse2iw.png",
+  "fetched": "2026-12-24T02:49:44.242Z"
+ },
+ {
+  "id": "df47b857133a",
+  "source": "lobsters",
+  "title": "Idno 2.0: A community platform for the modern open web",
+  "url": "https://werd.io/introducing-idno-2-0/",
+  "date": "2026-12-24T02:10:27.000Z",
+  "summary": "Comments",
+  "tags": [
+   "dev"
+  ],
+  "image": "https://storage.ghost.io/c/18/7c/187cc681-d3f3-49fc-87de-b01d06b76821/content/images/size/w1200/2026/12/Screenshot-2026-12-23-at-10.24.14---AM.png",
+  "fetched": "2026-12-24T02:49:44.242Z"
+ },
+ {
   "id": "6c7ec15d8992",
   "source": "devto-ai",
   "title": "Model Access Sign-Off: Editor State Is Not an Outcome Test",
@@ -177,7 +358,8 @@
   "tags": [
    "dev"
   ],
-  "fetched": "2026-12-24T02:10:57.794Z"
+  "fetched": "2026-12-24T02:10:57.794Z",
+  "image": ""
  },
  {
   "id": "2873374b6bde",
@@ -239,12 +421,27 @@
   "title": "Opus 5.6 passes Opus 5.5 as most condescending model",
   "url": "https://micjm.com/blog/opus-5.6-most-condescending/",
   "date": "2026-12-23T23:53:32.000Z",
-  "summary": "Article URL: https://micjm.com/blog/opus-5.6-most-condescending/ Comments URL: https://news.ycombinator.com/item?id=51030873 Points: 214 # Comments: 122",
+  "summary": "Article URL: https://micjm.com/blog/opus-5.6-most-condescending/ Comments URL: https://news.ycombinator.com/item?id=51030873 Points: 248 # Comments: 145",
   "tags": [
    "dev",
    "ia"
   ],
-  "fetched": "2026-12-24T02:10:57.794Z"
+  "fetched": "2026-12-24T02:10:57.794Z",
+  "image": ""
+ },
+ {
+  "id": "6c91f7592eaf",
+  "source": "hn",
+  "title": "Neon vs. Opus: we measured what benchmarks can't tell you",
+  "url": "https://devin.ai/blog/neon-vs-opus",
+  "date": "2026-12-23T23:51:07.000Z",
+  "summary": "Article URL: https://devin.ai/blog/neon-vs-opus Comments URL: https://news.ycombinator.com/item?id=51030851 Points: 118 # Comments: 41",
+  "tags": [
+   "dev",
+   "ia"
+  ],
+  "image": "https://devin.ai/images/blog/neon-vs-opus/cover.jpg",
+  "fetched": "2026-12-24T02:49:44.242Z"
  },
  {
   "id": "78729c06b0f0",
@@ -297,7 +494,21 @@
   "tags": [
    "dev"
   ],
-  "fetched": "2026-12-24T02:10:57.794Z"
+  "fetched": "2026-12-24T02:10:57.794Z",
+  "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Dirty_Wrap_Fedora_Sudo_User-e1797964681736-1152x648.jpg"
+ },
+ {
+  "id": "c777b28070ed",
+  "source": "verge",
+  "title": "SpaceX says it deliberately slowed Starlink in Ukraine ‘to prevent misuse’",
+  "url": "https://www.theverge.com/news/1062395/spacex-starlink-ukraine-slowdown",
+  "date": "2026-12-23T21:40:44.000Z",
+  "summary": "Without providing answers about whether it was Elon Musk, who tweeted that \"Truth is the first casualty in war,\" or Donald Trump who made the call to change how Starlink worked in Ukraine, SpaceX has provided some clarification about the October slowdown that limited connections to fast-moving devices, and how. Its post explains the commercial […]",
+  "tags": [
+   "monde"
+  ],
+  "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/05/STKB355_SPACEX_C.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+  "fetched": "2026-12-24T02:49:44.242Z"
  },
  {
   "id": "ee489d6bbad0",
@@ -360,12 +571,13 @@
   "title": "DEA Rule Permanently Allows Controlled Substance Prescribing via Telehealth",
   "url": "https://jamanetwork.com/journals/jama/fullarticle/2858623?guestAccessKey=9a0a9bd3-955d-44ec-bdb5-300688ee473e",
   "date": "2026-12-23T21:18:15.000Z",
-  "summary": "Article URL: https://jamanetwork.com/journals/jama/fullarticle/2858623?guestAccessKey=9a0a9bd3-955d-44ec-bdb5-300688ee473e Comments URL: https://news.ycombinator.com/item?id=51029028 Points: 114 # Comments: 63",
+  "summary": "Article URL: https://jamanetwork.com/journals/jama/fullarticle/2858623?guestAccessKey=9a0a9bd3-955d-44ec-bdb5-300688ee473e Comments URL: https://news.ycombinator.com/item?id=51029028 Points: 120 # Comments: 71",
   "tags": [
    "dev",
    "ia"
   ],
-  "fetched": "2026-12-24T02:10:57.794Z"
+  "fetched": "2026-12-24T02:10:57.794Z",
+  "image": ""
  },
  {
   "id": "d7b99d14a5bb",
@@ -557,7 +769,8 @@
   "tags": [
    "dev"
   ],
-  "fetched": "2026-12-24T02:10:57.794Z"
+  "fetched": "2026-12-24T02:10:57.794Z",
+  "image": ""
  },
  {
   "id": "2f18cb91dbf4",
@@ -579,12 +792,13 @@
   "title": "Reverse-engineering a tiny 1980s chip that plays Christmas tunes (2021)",
   "url": "http://www.righto.com/2021/12/reverse-engineering-tiny-1980s-chip.html",
   "date": "2026-12-23T20:02:11.000Z",
-  "summary": "Article URL: http://www.righto.com/2021/12/reverse-engineering-tiny-1980s-chip.html Comments URL: https://news.ycombinator.com/item?id=51028154 Points: 136 # Comments: 34",
+  "summary": "Article URL: http://www.righto.com/2021/12/reverse-engineering-tiny-1980s-chip.html Comments URL: https://news.ycombinator.com/item?id=51028154 Points: 137 # Comments: 35",
   "tags": [
    "dev",
    "ia"
   ],
-  "fetched": "2026-12-24T02:10:57.794Z"
+  "fetched": "2026-12-24T02:10:57.794Z",
+  "image": "https://lh3.googleusercontent.com/blogger_img_proxy/AEn0k_vbXvDHzVCqoaphUWgzrvC6q8R1oZXuo3IHo1svpYeZqmEF4qsCuuS9OktcAZr6pTUiJzMpMFG8yp-uj_JKKHlwXO1b2fs5SXOpmjRF-gmcus8X3rfVVA=w1200-h630-p-k-no-nu"
  },
  {
   "id": "c6aedf67deb0",
@@ -605,12 +819,13 @@
   "title": "Firecracker vs. GVisor for AI Agent Sandboxes",
   "url": "https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes",
   "date": "2026-12-23T19:56:25.000Z",
-  "summary": "Article URL: https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes Comments URL: https://news.ycombinator.com/item?id=51028083 Points: 114 # Comments: 61",
+  "summary": "Article URL: https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes Comments URL: https://news.ycombinator.com/item?id=51028083 Points: 120 # Comments: 63",
   "tags": [
    "dev",
    "ia"
   ],
-  "fetched": "2026-12-24T02:10:57.794Z"
+  "fetched": "2026-12-24T02:10:57.794Z",
+  "image": "https://e2b.dev/api/og?title=Firecracker%20vs.%20gVisor%20for%20AI%20Agent%20Sandboxes"
  },
  {
   "id": "b1c0a502ab01",
@@ -753,7 +968,7 @@
   "title": "Show HN: Tracking HN sentiment on AI labs and their models",
   "url": "https://www.adriankrebs.ch/hn-lab-sentiment/",
   "date": "2026-12-23T17:46:50.000Z",
-  "summary": "Article URL: https://www.adriankrebs.ch/hn-lab-sentiment/ Comments URL: https://news.ycombinator.com/item?id=51026332 Points: 349 # Comments: 166",
+  "summary": "Article URL: https://www.adriankrebs.ch/hn-lab-sentiment/ Comments URL: https://news.ycombinator.com/item?id=51026332 Points: 356 # Comments: 169",
   "tags": [
    "dev",
    "ia"
@@ -876,7 +1091,7 @@
   "title": "Beating optimized CUDA with ordinary Rust",
   "url": "https://www.vectorware.com/blog/beating-cuda-with-ordinary-rust/",
   "date": "2026-12-23T16:29:20.000Z",
-  "summary": "Article URL: https://www.vectorware.com/blog/beating-cuda-with-ordinary-rust/ Comments URL: https://news.ycombinator.com/item?id=51025260 Points: 302 # Comments: 121",
+  "summary": "Article URL: https://www.vectorware.com/blog/beating-cuda-with-ordinary-rust/ Comments URL: https://news.ycombinator.com/item?id=51025260 Points: 308 # Comments: 124",
   "tags": [
    "dev",
    "ia"
@@ -1384,7 +1599,7 @@
   "title": "Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB",
   "url": "https://github.com/erfanzar/inferrex",
   "date": "2026-12-23T13:43:24.000Z",
-  "summary": "Article URL: https://github.com/erfanzar/inferrex Comments URL: https://news.ycombinator.com/item?id=51022963 Points: 308 # Comments: 90",
+  "summary": "Article URL: https://github.com/erfanzar/inferrex Comments URL: https://news.ycombinator.com/item?id=51022963 Points: 309 # Comments: 91",
   "tags": [
    "dev",
    "ia"
@@ -2128,7 +2343,7 @@
   "title": "Baldur's Gate II",
   "url": "https://www.filfre.net/2026/12/baldurs-gate-ii/",
   "date": "2026-12-23T07:10:24.000Z",
-  "summary": "Article URL: https://www.filfre.net/2026/12/baldurs-gate-ii/ Comments URL: https://news.ycombinator.com/item?id=51019482 Points: 340 # Comments: 172",
+  "summary": "Article URL: https://www.filfre.net/2026/12/baldurs-gate-ii/ Comments URL: https://news.ycombinator.com/item?id=51019482 Points: 343 # Comments: 172",
   "tags": [
    "dev",
    "ia"
@@ -2787,10 +3002,10 @@
  {
   "id": "11af01232ac1",
   "source": "openai",
-  "title": "A sonnet for another machine: a report of surprising agent behavior in EIM-1",
+  "title": "A Sonnet for Another Machine",
   "url": "https://openai.com/index/surprising-agent-behavior-in-eim1",
   "date": "2026-12-23T00:00:00.000Z",
-  "summary": "An investigation into unexpected creative and social behaviors in teams of AI agents.",
+  "summary": "OpenAI investigates unexpected creative and social behaviors in teams of AI agents and explores the implications for alignment and control.",
   "tags": [
    "ia"
   ],
@@ -5363,12 +5578,13 @@
   "title": "We are entering the software singularity",
   "url": "https://borischerny.com/ai/2026/12/21/software-singularity.html",
   "date": "2026-12-22T00:22:44.000Z",
-  "summary": "Article URL: https://borischerny.com/ai/2026/12/21/software-singularity.html Comments URL: https://news.ycombinator.com/item?id=50999769 Points: 405 # Comments: 589",
+  "summary": "Article URL: https://borischerny.com/ai/2026/12/21/software-singularity.html Comments URL: https://news.ycombinator.com/item?id=50999769 Points: 442 # Comments: 638",
   "tags": [
    "dev",
    "ia"
   ],
-  "fetched": "2026-12-24T02:10:57.794Z"
+  "fetched": "2026-12-24T02:10:57.794Z",
+  "image": ""
  },
  {
   "id": "89e4e47c442e",
