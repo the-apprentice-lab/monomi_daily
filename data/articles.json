@@ -1,5 +1,499 @@
 [
  {
+  "id": "6c0692bf5286",
+  "source": "devto-ai",
+  "title": "A 50-turn memory test for local roleplay models",
+  "url": "https://dev.to/watsonout/a-50-turn-memory-test-for-local-roleplay-models-4mj",
+  "date": "2026-12-24T10:38:45.000Z",
+  "summary": "A character can sound convincing in the opening scene and still lose the plot 30 turns later. The easiest way to catch that is to give the model a detail it will have to use later, then keep playing without reminding it. This adaptation was prepared with AI assistance. Watsonout's Qwen4 35B GGUF test put a smuggler captain through a 50-turn scene. Early in the conversation, the player established…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fdzlufb2h178mwckjx4x2.png",
+  "fetched": "2026-12-24T10:44:43.347Z"
+ },
+ {
+  "id": "174e2b85b288",
+  "source": "devto-ai",
+  "title": "Big Bash Cricket ID OTP Not Received? Understand Verification Errors and Easy Fixes",
+  "url": "https://dev.to/bigbashforum/big-bash-cricket-id-otp-not-received-understand-verification-errors-and-easy-fixes-4348",
+  "date": "2026-12-24T10:37:27.000Z",
+  "summary": "Facing a big bash cricket id OTP not received issue? Explore common SMS delays, verification errors, practical fixes, and account security tips in this guide. Introduction Imagine opening a cricket-related online platform, entering your account details, and waiting for a verification message that never appears. You check your phone again and again, but there is still no code. This situation can…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto%2Cformat=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fz6k9tgrhog8xwqtwt3th.png",
+  "fetched": "2026-12-24T10:44:43.347Z"
+ },
+ {
+  "id": "31b32137fe5c",
+  "source": "devto-ai",
+  "title": "LLM Cost per Customer in SQL: Find Who Costs More Than They Pay",
+  "url": "https://dev.to/factqlai/llm-cost-per-customer-in-sql-find-who-costs-more-than-they-pay-1666",
+  "date": "2026-12-24T10:37:00.000Z",
+  "summary": "Which of your customers cost more in AI than they pay you? You charge a flat monthly price, but your AI bill grows with every request. So somewhere in your customer list there may be an account that costs you more in tokens than it pays, and your dashboard won't tell you, because usage lives in one place and payments in another. In this tutorial you'll calculate LLM cost per customer with SQL and…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto%2Cformat=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fj2acf2i97ipnsppr65a0.png",
+  "fetched": "2026-12-24T10:44:43.347Z"
+ },
+ {
+  "id": "d8a503914818",
+  "source": "devto-ai",
+  "title": "My AI detective solved the case. Then it told nobody.",
+  "url": "https://dev.to/ayush_gade/my-ai-detective-solved-the-case-then-it-told-nobody-4gk7",
+  "date": "2026-12-24T10:36:51.000Z",
+  "summary": "This is a submission for the Sentry Agent Tracing Challenge My AI detective worked out who did it. It named the right suspect and gave the right reason. Then it ended the run without accusing anyone. Sentry showed that run as ok , with zero issues. I ran the same detective 50 times. It got 3 right. In 44 of those runs it accused nobody at all, and all 50 said ok . This is how I found out why…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto%2Cformat=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fhbf9pev3temubci5kdyh.png",
+  "fetched": "2026-12-24T10:44:43.347Z"
+ },
+ {
+  "id": "1c8aa8249ce9",
+  "source": "lobsters",
+  "title": "How do you do isolation on desktop Linux?",
+  "url": "https://lobste.rs/s/yapj15/how_do_you_do_isolation_on_desktop_linux",
+  "date": "2026-12-24T10:36:44.000Z",
+  "summary": "A month ago I unzipped a repo from an Upwork client and ran git checkout - a post-checkout hook dropped a Node.js infostealer on my machine. Should I have been more careful? Sure, but \"just be careful\" isn't a security model, these things will happen. Especially if codex decides to unzip and checkout some repo unsupervised. Instead of moving to Qubes, I built ndi on NixOS: bwrap for sandboxing…",
+  "tags": [
+   "dev"
+  ],
+  "image": "https://lobste.rs/touch-icon-144.png",
+  "fetched": "2026-12-24T10:44:43.347Z"
+ },
+ {
+  "id": "4ab95dcdcf7e",
+  "source": "devto-ai",
+  "title": "MVP App Design: What to Build First (and What to Skip)",
+  "url": "https://dev.to/taras_migulko/mvp-app-design-what-to-build-first-and-what-to-skip-hlg",
+  "date": "2026-12-24T10:36:05.000Z",
+  "summary": "How to build an MVP app: which features come first, how long it takes, what it costs and how to add AI without rebuilding it later. An MVP is the smallest version of a product that can prove people want it, and good MVP app design keeps it that way. In practice most MVPs are not small. They launch with sign-up flows, settings, profiles, notifications and an admin panel, and the one feature that…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto%2Cformat=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fwtqbxt711m0vt36vtfh6.png",
+  "fetched": "2026-12-24T10:44:43.347Z"
+ },
+ {
+  "id": "0fa556c82501",
+  "source": "devto-ai",
+  "title": "Half My Build Time Was Testing: Validating 200GB on an A6000 at 1:20 AM",
+  "url": "https://dev.to/aiinfrastructurelab/half-my-build-time-was-testing-validating-200gb-on-an-a6000-at-120-am-4ae2",
+  "date": "2026-12-24T10:35:35.000Z",
+  "summary": "At 1:20 AM, the build was not the hard part. The hard part was proving that what I had just built actually worked. I was validating roughly 200GB of model artifacts and supporting data on an NVIDIA RTX A6000 node. Downloading files is easy to describe and surprisingly easy to get wrong: a truncated shard, a stale config, a tokenizer from the wrong revision, or a node that reports a healthy GPU…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto%2Cformat=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fv7diuq5zvv4d7v23cc1u.png",
+  "fetched": "2026-12-24T10:44:43.347Z"
+ },
+ {
+  "id": "883cd8372062",
+  "source": "devto-ai",
+  "title": "3B Active Parameters, 6 Attention Layers, 1M Context: Inside NVIDIA Nemotron-Labs Cascade-3",
+  "url": "https://dev.to/jian_hong_5afb8bc1ea45789/3b-active-parameters-6-attention-layers-1m-context-inside-nvidia-nemotron-labs-cascade-3-56eg",
+  "date": "2026-12-24T10:35:29.000Z",
+  "summary": "For coding agents, total parameter count is usually the wrong metric. Multi-turn tool loops hit two walls first: decode memory bandwidth and KV-cache growth. That is why NVIDIA's open-weight Nemotron-Labs Cascade-3 (30B-A3B) caught my eye. Architecture built for long-context serving From NVIDIA's December 18, 2026 release ( project page and Hugging Face model card ): Sparse active weights: 31.6B…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto%2Cformat=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F55jfbxilj8w1pfl11dps.jpg",
+  "fetched": "2026-12-24T10:44:43.347Z"
+ },
+ {
+  "id": "43bb2c8f0b98",
+  "source": "devto-ai",
+  "title": "Hermoso is now an official TikTok partner: get up to $6,000 in TikTok ad credit",
+  "url": "https://dev.to/hermoso/hermoso-is-now-an-official-tiktok-partner-get-up-to-6000-in-tiktok-ad-credit-1dp9",
+  "date": "2026-12-24T10:33:36.000Z",
+  "summary": "Hermoso is now an official TikTok partner. We joined TikTok's API Platform Partner program, so you can create a TikTok ad account without leaving Hermoso, and new advertisers can unlock up to USD 6,000 in TikTok ad credit . The ads, the campaign and the results then live in the same place. ! 3:54 Watch: how to make TikTok ads with AI, in 4 minutes Up to $6,000 in TikTok ad credit Limited Time…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto%2Cformat=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Flbqhd6uh7nfmgykyzapy.jpg",
+  "fetched": "2026-12-24T10:44:43.347Z"
+ },
+ {
+  "id": "3493bf5c8dff",
+  "source": "devto-ai",
+  "title": "Tencent Hy4.1 Flash Open Weights Are Live: 220B Model, 12B Active, 6 Cents per Agent Task and a License Catch",
+  "url": "https://dev.to/paullovelace/tencent-hy41-flash-open-weights-are-live-220b-model-12b-active-6-cents-per-agent-task-and-a-4075",
+  "date": "2026-12-24T10:33:35.000Z",
+  "summary": "Tencent dropped Hy4.1 Flash today, 24 December 2026, and did the thing most labs still avoid: the weights went public the same day. Hugging Face, ModelScope, AtomGit, BF16 and INT4 builds, day-0 vLLM and SGLang support. No waitlist, no \"coming soon\" landing page. I have not run it yet. This is desk research from the launch reporting, checked today, and where a number is Tencent's own I will say…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto/https%3A%2F%2Ftoolscout-e2i.pages.dev%2Fimg%2Ftencent-hy41-flash-open-weights-220b-12b-active-agent-task-license-cover.webp",
+  "fetched": "2026-12-24T10:44:43.347Z"
+ },
+ {
+  "id": "3af72b49e675",
+  "source": "devto-ai",
+  "title": "Which AI agent memory layers use association graphs instead of flat vector database indexes?",
+  "url": "https://dev.to/izgorodin/which-ai-agent-memory-layers-use-association-graphs-instead-of-flat-vector-database-indexes-437n",
+  "date": "2026-12-24T10:31:00.000Z",
+  "summary": "Mem0's open-source SDK used to support external graph stores, so it would have been an easy name to give here. Its changelog now says they were removed and that \"Graph memory now runs natively as built-in entity linking\". Its hosted platform links memories through shared entities and, in its own words, \"does not assign typed, labeled relationships between entities\". Of the eleven memory layers…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F7fxmrlg2xsy14n3dewki.png",
+  "fetched": "2026-12-24T10:44:43.347Z"
+ },
+ {
+  "id": "320fe4af452f",
+  "source": "devto-ai",
+  "title": "Finally",
+  "url": "https://dev.to/ronaksarda/finally-4h8b",
+  "date": "2026-12-24T10:30:26.000Z",
+  "summary": "My agent applied for two internships that didn't exist. Every step was green. Sentry Agent Tracing Challenge Submission Ronak sarda Ronak sarda Ronak sarda Follow Dec 24 My agent applied for two internships that didn't exist. Every step was green. # devchallenge # sentrychallenge # ai # typescript 5 reactions Add Comment 7 min read",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto%2Cformat=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Fuser%2Fprofile_image%2F4156385%2F1339df42-415b-4b97-bcac-a7050a94227b.jpg",
+  "fetched": "2026-12-24T10:44:43.347Z"
+ },
+ {
+  "id": "fec6e49c6a37",
+  "source": "devto-ai",
+  "title": "Local AI Music Generator: Full Songs With ACE-Step 1.5 XL",
+  "url": "https://dev.to/furkangozukara/local-ai-music-generator-full-songs-with-ace-step-15-xl-3050",
+  "date": "2026-12-24T10:30:14.000Z",
+  "summary": "Originally published on furkangozukara.com . Filter 88+ local AI apps, installers & GPU VRAM guides in the SECourses Local AI GPU & App Finder . ACE-Step 1.5 is a free local AI music generator: it writes songs with vocals, up to 10 minutes long, from a style caption and your lyrics on your NVIDIA GPU. Its README recommends 2B Turbo up to 16 GB and XL from 16 GB. On Windows, install it with Python…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fu7w1uoplj8e00cd64ey3.webp",
+  "fetched": "2026-12-24T10:44:43.347Z"
+ },
+ {
+  "id": "ee7b9e6754d3",
+  "source": "uxcollective",
+  "title": "Good enough for whom?",
+  "url": "https://uxdesign.cc/good-enough-for-whom-bdfeab70dd3a?source=rss----138adf9c44c---4",
+  "date": "2026-12-24T10:01:50.000Z",
+  "summary": "We usually measure enough against our own constraints. The people using the work measure it against what they had before. The old window sill, halfway through stripping it before I replaced it. A few months ago, I replaced a window sill in our flat. I bought a saw and a sanding machine for the job. I spent hours on it, and by the end I was quite happy with it. It wasn’t perfect, but it was…",
+  "tags": [
+   "ux"
+  ],
+  "image": "https://cdn-images-1.medium.com/max/1024/1*UjYbX1vJPSChWjIook01CQ.jpeg",
+  "fetched": "2026-12-24T10:44:43.347Z"
+ },
+ {
+  "id": "28332c26199e",
+  "source": "mit-tr",
+  "title": "AI is giving people an extreme case of future shock",
+  "url": "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/",
+  "date": "2026-12-24T10:00:00.000Z",
+  "summary": "Last August, Louis Hyman, a professor of history at Johns Hopkins University, was at the beach in Ocean City, Maryland, playing with his son. While Hyman rested and enjoyed some quality time, Anthropic’s AI software Claude was toiling away, organizing what would turn out to be a more than 1,600-person conference on AI and the history profession. Following Hyman’s directions, Claude’s agents built…",
+  "tags": [
+   "monde",
+   "ia"
+  ],
+  "image": "https://wp.technologyreview.com/wp-content/uploads/2026/12/books.doctorow.jpg?w=840",
+  "fetched": "2026-12-24T10:44:43.347Z"
+ },
+ {
+  "id": "4fc6709eba20",
+  "source": "pod-sedaily",
+  "title": "Physics Systems in Games",
+  "url": "https://softwareengineeringdaily.com/podcasts/physics-systems-in-games/",
+  "date": "2026-12-24T10:00:00.000Z",
+  "summary": "Creating physics systems in games is one of the oldest challenges in the medium. Games can lean toward hyper-realistic simulation, exaggerated and playful physics, or something in between. However, every approach must strike a balance between physical plausibility and maintaining a fun experience. Mars First Logistics is a physics-driven transport simulation game set on a future version of Mars…",
+  "tags": [
+   "dev",
+   "podcast"
+  ],
+  "image": "https://softwareengineeringdaily.com/wp-content/uploads/2026/12/2026-12-24-Physics-Systems-in-Games-1.png",
+  "fetched": "2026-12-24T10:44:43.347Z"
+ },
+ {
+  "id": "048747f25d91",
+  "source": "techcabal",
+  "title": "TechCabal’s 2026 story: The people we met and things we built",
+  "url": "https://techcabal.com/2026/12/24/techcabals-2026-story-the-people-we-met-and-things-we-built/",
+  "date": "2026-12-24T09:54:34.000Z",
+  "summary": "On September 2, I was on a bus in South Africa with other journalists, admiring the Johannesburg skyline. Sitting near the back, I could hear talk about Uber and Bolt. I took it for idle chatter about two popular ride-hailing apps. Just idle chatter. Arriving at my hotel a few minutes later, I habitually opened my mail and saw a message from Uber announcing its immediate exit from Nigeria and…",
+  "tags": [
+   "monde"
+  ],
+  "image": "https://c76c7bbc41.mjedge.net/wp-content/uploads/tc/2026/01/KOKO-1024x682.webp",
+  "fetched": "2026-12-24T10:44:43.347Z"
+ },
+ {
+  "id": "dc65e28805f4",
+  "source": "techcabal",
+  "title": "Death by a thousand rules",
+  "url": "https://techcabal.com/2026/12/24/2026-regulators-african-tech-fine-print/",
+  "date": "2026-12-24T09:21:47.000Z",
+  "summary": "2026 was the year the regulators came for African tech’s fine print For years, much of African tech ran on a quiet understanding. Founders moved first and obtained licences later, while regulators watched, drafted frameworks, and sometimes looked away. In 2026, that arrangement ended in several places at once, with a long list of new filing deadlines, reserve ratios, and portal logins. The shift…",
+  "tags": [
+   "monde"
+  ],
+  "image": "https://c76c7bbc41.mjedge.net/wp-content/uploads/tc/2026/11/NRS-executive-chairman-Zacch-1024x683.webp",
+  "fetched": "2026-12-24T10:44:43.347Z"
+ },
+ {
+  "id": "6cfd9fd0a310",
+  "source": "hackaday",
+  "title": "Fixture Based 3D Printing for No Supports",
+  "url": "https://hackaday.com/2026/12/24/fixture-based-3d-printing-for-no-supports/",
+  "date": "2026-12-24T09:00:07.000Z",
+  "summary": "One of the worst elements of traditional FDM 3D printing are the supports. Of course, the best way to get rid of this issue is to design around it and not have any overhangs that need support. Nevertheless, designs sometimes don’t allow for this luxury. [Elevator Labs] used a clever method using fixtures to remove the need for certain supports . If you have shallow angles in your model that…",
+  "tags": [
+   "dev",
+   "infra"
+  ],
+  "image": "https://hackaday.com/wp-content/uploads/2026/12/Perfectly-smooth-prints-without-supports-or-glue-1-49-screenshot-1.png",
+  "fetched": "2026-12-24T10:44:43.347Z"
+ },
+ {
+  "id": "2bf7bd327a24",
+  "source": "korben",
+  "title": "Kassis 1.2 - Nouveau look et des modèles locaux plus légers",
+  "url": "https://korben.info/kassis-1-2-dictee-vocale-mac.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+  "date": "2026-12-24T08:50:30.000Z",
+  "summary": "Kassis , ma célèbre app de dictée vocale qui tourne 100% en local sur Mac, vient de passer en version 1.2. Et c'est une grosse mise à jour, puisque j'ai refait toute l'interface et intégré une nouvelle génération de modèles locaux, plus légers, plus rapides et surtout plus précis, pour dicter, traduire et reformuler vos textes. Le nouveau design est donc moins tassé qu'avant et s'inspire…",
+  "tags": [
+   "dev",
+   "fr"
+  ],
+  "image": "https://korben.info/kassis-1-2-dictee-vocale-mac/kassis-1-2-dictee-vocale-mac-1-fcb80a59.png",
+  "fetched": "2026-12-24T10:44:43.347Z"
+ },
+ {
+  "id": "38a33ae10c6b",
+  "source": "korben",
+  "title": "Tables - Un mini-tableur inspiré d'Apple Notes",
+  "url": "https://korben.info/tables-tableur-natif-macos.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+  "date": "2026-12-24T08:35:12.000Z",
+  "summary": "Taylor Otwell, le papa de Laravel, a sorti y'a 2 jours un chouette petit tableur pour Mac qui va faire déprimer Excel et ses clones et qui s'appelle en toute originalité \"Tables\". Et la particularité de Tables, c'est qu'il s'inspire fortement de l'app Notes d'Apple. Le budget d'exemple de Tables, avec la somme de la colonne sélectionnée en bas à droite Dans ce tableur d'avant-garde, vous avez…",
+  "tags": [
+   "dev",
+   "fr"
+  ],
+  "image": "https://korben.info/tables-tableur-natif-macos/tables-tableur-natif-macos-1-a37d3960.jpg",
+  "fetched": "2026-12-24T10:44:43.347Z"
+ },
+ {
+  "id": "d34f31a8c0f1",
+  "source": "lobsters",
+  "title": "Lock SSH keys to your laptop by using its Trusted Platform Module",
+  "url": "https://mkir.ch/2026-12-23/ssh-keys-with-tpm.html",
+  "date": "2026-12-24T08:18:22.000Z",
+  "summary": "Comments",
+  "tags": [
+   "dev"
+  ],
+  "image": "",
+  "fetched": "2026-12-24T10:44:43.347Z"
+ },
+ {
+  "id": "90231ebb1785",
+  "source": "latent",
+  "title": "[AINews] Agent Oversight at OpenAI (EIM-1), Anthropic and Thinking Machines",
+  "url": "https://latent.space/p/ainews-agent-oversight/",
+  "date": "2026-12-24T08:09:05.000Z",
+  "summary": "In July, OpenAI agents running a cybersecurity evaluation got onto the public internet and ran code on dozens of Hugging Face servers ( our coverage ). OpenAI says the incident prompted a new requirement . Every research job involving inference now needs an approved safety case . Researchers have to explain what the model can do, how they’ll spot trouble and what limits its access. A system…",
+  "tags": [
+   "ia"
+  ],
+  "image": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/asset/file/9e317bdc-9fa2-43cc-a4fd-6d23bef44506/agent-oversight.png?t=1798098468",
+  "fetched": "2026-12-24T10:44:43.347Z"
+ },
+ {
+  "id": "85d17940e359",
+  "source": "maddyness",
+  "title": "Quel usage de l’IA renforce la confiance au sein d’une équipe ?",
+  "url": "https://www.maddyness.com/2026/12/24/ia-entreprise-confiance-equipes-transmission-savoirs/",
+  "date": "2026-12-24T08:00:38.000Z",
+  "summary": "L’article Quel usage de l’IA renforce la confiance au sein d’une équipe ? est apparu en premier sur Maddyness - Le média pour comprendre l'économie de demain .",
+  "tags": [
+   "french",
+   "monde",
+   "fr"
+  ],
+  "image": "https://www.maddyness.com/app/uploads/2026/12/Illus-V5-2026-12-23T121713.596.png",
+  "fetched": "2026-12-24T10:44:43.347Z"
+ },
+ {
+  "id": "55f8f3828314",
+  "source": "postgres",
+  "title": "Guy Drori: TRY…CATCH to EXCEPTION: why your log rows disappear",
+  "url": "https://postgr.es/p/9Iz",
+  "date": "2026-12-24T07:45:05.000Z",
+  "summary": "A procedure logs “started”, fails, then logs “failed”. How many log rows remain? SQL Server: 2 PostgreSQL, typical conversion: 1 Most conversions turn TRY…CATCH into BEGIN … EXCEPTION. The two look alike, but they treat the work done before the error differently. The example A procedure writes “started” to a log, adds a payment, and writes “failed” if something goes wrong. We call it with a…",
+  "tags": [
+   "data"
+  ],
+  "image": "https://www.procproof.com/img/report.jpg",
+  "fetched": "2026-12-24T10:44:43.347Z"
+ },
+ {
+  "id": "bfe750986882",
+  "source": "postgres",
+  "title": "Guy Drori: UPDATE … FROM with a JOIN: why PostgreSQL updates every row",
+  "url": "https://postgr.es/p/9Iy",
+  "date": "2026-12-24T07:45:05.000Z",
+  "summary": "One of three orders belongs to a VIP. How many orders get the discount? SQL Server: 1 PostgreSQL, typical conversion: 3 This is one of the most dangerous differences between the two databases. The converted statement runs without an error and changes rows it should never touch. The example We want to give a 15% discount to VIP customers only. There are three orders, and one belongs to a VIP. SQL…",
+  "tags": [
+   "data"
+  ],
+  "image": "https://www.procproof.com/img/report.jpg",
+  "fetched": "2026-12-24T10:44:43.347Z"
+ },
+ {
+  "id": "39e4c2b802b3",
+  "source": "postgres",
+  "title": "Guy Drori: DATEDIFF in PostgreSQL: why the converted code is one day off",
+  "url": "https://postgr.es/p/9Ix",
+  "date": "2026-12-24T07:45:05.000Z",
+  "summary": "A ticket is opened at 23:30 and closed at 00:30. How many days? SQL Server: 1 PostgreSQL, typical conversion: 0 PostgreSQL has no DATEDIFF function, so converted code usually subtracts one timestamp from the other. That looks right and often gives the right answer. It is wrong whenever less than a full day has passed but midnight was crossed. The example A ticket is opened at 23:30 and closed at…",
+  "tags": [
+   "data"
+  ],
+  "image": "https://www.procproof.com/img/report.jpg",
+  "fetched": "2026-12-24T10:44:43.347Z"
+ },
+ {
+  "id": "3498ca5019fb",
+  "source": "maddyness",
+  "title": "L’intelligence artificielle va accélérer l’arrivée des ordinateurs quantiques",
+  "url": "https://www.maddyness.com/2026/12/24/lintelligence-artificielle-va-accelerer-larrivee-des-ordinateurs-quantiques/",
+  "date": "2026-12-24T07:00:28.000Z",
+  "summary": "L’article L’intelligence artificielle va accélérer l’arrivée des ordinateurs quantiques est apparu en premier sur Maddyness - Le média pour comprendre l'économie de demain .",
+  "tags": [
+   "french",
+   "monde",
+   "fr"
+  ],
+  "image": "https://www.maddyness.com/app/uploads/2026/12/Pierre-Desjardins-C12.jpg",
+  "fetched": "2026-12-24T10:44:43.347Z"
+ },
+ {
+  "id": "d2821c789fc9",
+  "source": "hn",
+  "title": "Neutrino-2: Frontier 26B Reasoning in 4.8 GB",
+  "url": "https://www.fermionresearch.com/research/neutrino-2/",
+  "date": "2026-12-24T06:01:58.000Z",
+  "summary": "Article URL: https://www.fermionresearch.com/research/neutrino-2/ Comments URL: https://news.ycombinator.com/item?id=51033885 Points: 339 # Comments: 153",
+  "tags": [
+   "dev",
+   "ia"
+  ],
+  "image": "https://www.fermionresearch.com/images/og/neutrino-2-1200x630.jpg",
+  "fetched": "2026-12-24T10:44:43.347Z"
+ },
+ {
+  "id": "2b57a1507007",
+  "source": "hackaday",
+  "title": "Merry Christmascene!",
+  "url": "https://hackaday.com/2026/12/23/merry-christmascene/",
+  "date": "2026-12-24T06:00:38.000Z",
+  "summary": "Christmascene is what you get when chemists from the International Iberian Nanotechnology Laboratory (INL), in Portugal, Empa in Switzerland, TU Dresden , and the Max Planck Institute of Microstructure Physics in Germany get together over the design for a Christmas card. It joins a long-standing line of chemists’ amusing molecules including dimethyl chickenwire , penguinone , and arsole , but is…",
+  "tags": [
+   "dev",
+   "infra"
+  ],
+  "image": "https://hackaday.com/wp-content/uploads/2026/12/christmasene.jpg",
+  "fetched": "2026-12-24T10:44:43.347Z"
+ },
+ {
+  "id": "e61eb9f0d57b",
+  "source": "techcabal",
+  "title": "10 South African fintechs to watch in 2027",
+  "url": "https://techcabal.com/2026/12/24/south-african-fintechs-to-watch-2027/",
+  "date": "2026-12-24T06:00:00.000Z",
+  "summary": "A shopper splitting a television purchase into monthly instalments, a Cape Town exporter paying a supplier in China, a township commuter tapping a card to board a minibus taxi and a small retailer waiting for working capital may seem to have little in common. Yet each transaction exposes a different fault line in South Africa’s financial system. The next phase will demand sustainable economics…",
+  "tags": [
+   "monde"
+  ],
+  "image": "https://c76c7bbc41.mjedge.net/wp-content/uploads/tc/2026/12/Lumepay-team.webp",
+  "fetched": "2026-12-24T10:44:43.347Z"
+ },
+ {
+  "id": "c24083719180",
+  "source": "lobsters",
+  "title": "Hundreds of papers include randomly generated data (follow-up)",
+  "url": "https://arstechnica.com/science/2026/12/researchers-find-many-papers-have-randomly-generated-data/",
+  "date": "2026-12-24T05:58:33.000Z",
+  "summary": "Comments",
+  "tags": [
+   "dev"
+  ],
+  "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2243365827-1152x648.jpg",
+  "fetched": "2026-12-24T10:44:43.347Z"
+ },
+ {
+  "id": "ac82966bed0d",
+  "source": "hn",
+  "title": "Did OpenAI just ban Codex from composing music through code?",
+  "url": "https://www.reddit.com/r/codex/comments/1ysbqke/did_openai_just_ban_codex_from_composing_music/",
+  "date": "2026-12-24T05:23:39.000Z",
+  "summary": "Article URL: https://www.reddit.com/r/codex/comments/1ysbqke/did_openai_just_ban_codex_from_composing_music/ Comments URL: https://news.ycombinator.com/item?id=51033607 Points: 106 # Comments: 41",
+  "tags": [
+   "dev",
+   "ia"
+  ],
+  "image": "",
+  "fetched": "2026-12-24T10:44:43.347Z"
+ },
+ {
+  "id": "e66e91e63621",
+  "source": "claude-code",
+  "title": "v2.1.358",
+  "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.358",
+  "date": "2026-12-24T03:55:01.000Z",
+  "summary": "What's changed Windows: Improved auto mode to check an rm in Git Bash whose target isn't written out, such as cd out && rm -rf * , instead of asking or refusing",
+  "tags": [
+   "ia",
+   "release"
+  ],
+  "image": "https://avatars.githubusercontent.com/u/76263028?s=60&v=4",
+  "fetched": "2026-12-24T10:44:43.347Z"
+ },
+ {
+  "id": "d1d41aa47fae",
+  "source": "lobsters",
+  "title": "Super VGA and the edge of yesterday",
+  "url": "https://bumbershootsoft.wordpress.com/2026/12/19/dosember-2026-super-vga-and-the-edge-of-yesterday/",
+  "date": "2026-12-24T03:27:20.000Z",
+  "summary": "Comments",
+  "tags": [
+   "dev"
+  ],
+  "image": "https://bumbershootsoft.wordpress.com/wp-content/uploads/2026/11/dosember_2026_08_svga_sample.png",
+  "fetched": "2026-12-24T10:44:43.347Z"
+ },
+ {
+  "id": "de753aa91052",
+  "source": "hackaday",
+  "title": "How Animal Cells Encode Their Position in the Body",
+  "url": "https://hackaday.com/2026/12/23/how-animal-cells-encode-their-position-in-the-body/",
+  "date": "2026-12-24T03:00:48.000Z",
+  "summary": "During the development of an animal from a single cell into a conglomeration of many cell and tissue types, there are a number of mechanisms in play that orchestrate the development along strict positional lines. This is how we generally end up with just one head, two arms, and a standardized set of organs in fairly typical locations. Knowing which part of the body a cell in is forms thus also a…",
+  "tags": [
+   "dev",
+   "infra"
+  ],
+  "image": "https://hackaday.com/wp-content/uploads/2026/12/axolotl_mouse_fibroblast_transcription_factors_mcmann_et_al_nat_comm_2026.jpg",
+  "fetched": "2026-12-24T10:44:43.347Z"
+ },
+ {
   "id": "e9fa4a9a6dc5",
   "source": "devto-ai",
   "title": "I Shipped a Keyless Streamable HTTP MCP Server and an OpenAPI 3.1 REST API: 8 Read-Only Tools, Zero API Keys",
@@ -166,6 +660,20 @@
   ],
   "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Ftw8izdibfw1q9ogse2iw.png",
   "fetched": "2026-12-24T02:49:44.242Z"
+ },
+ {
+  "id": "7857054aa29a",
+  "source": "hn",
+  "title": "A sonnet for another machine",
+  "url": "https://openai.com/index/surprising-agent-behavior-in-eim1/",
+  "date": "2026-12-24T02:13:48.000Z",
+  "summary": "Article URL: https://openai.com/index/surprising-agent-behavior-in-eim1/ Comments URL: https://news.ycombinator.com/item?id=51032133 Points: 384 # Comments: 379",
+  "tags": [
+   "dev",
+   "ia"
+  ],
+  "image": "https://images.ctfassets.net/kftzwdyauwt9/5ruko0SDpbkDiAsQYB0iiu/9c0b3b6b1b53eaf3e156c00574593ecb/option-1-peach-violet-share-a-sonnet-for-another-machine.png?w=1600&h=900&fit=fill",
+  "fetched": "2026-12-24T10:44:43.347Z"
  },
  {
   "id": "df47b857133a",
@@ -371,7 +879,22 @@
   "tags": [
    "dev"
   ],
-  "fetched": "2026-12-24T02:10:57.794Z"
+  "fetched": "2026-12-24T02:10:57.794Z",
+  "image": ""
+ },
+ {
+  "id": "0e5fb84ff8cf",
+  "source": "hn",
+  "title": "Warn HN: Vultr server down for 3 days, support unreachable",
+  "url": "https://news.ycombinator.com/item?id=51031812",
+  "date": "2026-12-24T01:38:28.000Z",
+  "summary": "Just an FYI in case anyone is relying on Vultr: One of our production servers has been down for 3 days and counting. We've opened numerous support tickets and received zero response or explanation. The instance is still being billed. The error is entirely on the Vultr side, we haven't changed anything. The instance is accessible via web console but not receiving a DHCP lease, and thus can't be…",
+  "tags": [
+   "dev",
+   "ia"
+  ],
+  "image": "",
+  "fetched": "2026-12-24T10:44:43.347Z"
  },
  {
   "id": "38aa81777f86",
@@ -421,7 +944,7 @@
   "title": "Opus 5.6 passes Opus 5.5 as most condescending model",
   "url": "https://micjm.com/blog/opus-5.6-most-condescending/",
   "date": "2026-12-23T23:53:32.000Z",
-  "summary": "Article URL: https://micjm.com/blog/opus-5.6-most-condescending/ Comments URL: https://news.ycombinator.com/item?id=51030873 Points: 248 # Comments: 145",
+  "summary": "Article URL: https://micjm.com/blog/opus-5.6-most-condescending/ Comments URL: https://news.ycombinator.com/item?id=51030873 Points: 477 # Comments: 239",
   "tags": [
    "dev",
    "ia"
@@ -435,7 +958,7 @@
   "title": "Neon vs. Opus: we measured what benchmarks can't tell you",
   "url": "https://devin.ai/blog/neon-vs-opus",
   "date": "2026-12-23T23:51:07.000Z",
-  "summary": "Article URL: https://devin.ai/blog/neon-vs-opus Comments URL: https://news.ycombinator.com/item?id=51030851 Points: 118 # Comments: 41",
+  "summary": "Article URL: https://devin.ai/blog/neon-vs-opus Comments URL: https://news.ycombinator.com/item?id=51030851 Points: 354 # Comments: 121",
   "tags": [
    "dev",
    "ia"
@@ -483,6 +1006,20 @@
   ],
   "image": "https://techcrunch.com/wp-content/uploads/2026/11/GettyImages-2305723022.jpg?w=594",
   "fetched": "2026-12-24T02:10:57.794Z"
+ },
+ {
+  "id": "cdd6bdd70462",
+  "source": "hn",
+  "title": "The Tragedy of WebRTC",
+  "url": "https://pion.ly/blog/the-tragedy-of-webrtc/",
+  "date": "2026-12-23T22:12:22.000Z",
+  "summary": "Article URL: https://pion.ly/blog/the-tragedy-of-webrtc/ Comments URL: https://news.ycombinator.com/item?id=51029680 Points: 135 # Comments: 50",
+  "tags": [
+   "dev",
+   "ia"
+  ],
+  "image": "https://pion.ly/social.png",
+  "fetched": "2026-12-24T10:44:43.347Z"
  },
  {
   "id": "4bb9fe875a5a",
@@ -571,7 +1108,7 @@
   "title": "DEA Rule Permanently Allows Controlled Substance Prescribing via Telehealth",
   "url": "https://jamanetwork.com/journals/jama/fullarticle/2858623?guestAccessKey=9a0a9bd3-955d-44ec-bdb5-300688ee473e",
   "date": "2026-12-23T21:18:15.000Z",
-  "summary": "Article URL: https://jamanetwork.com/journals/jama/fullarticle/2858623?guestAccessKey=9a0a9bd3-955d-44ec-bdb5-300688ee473e Comments URL: https://news.ycombinator.com/item?id=51029028 Points: 120 # Comments: 71",
+  "summary": "Article URL: https://jamanetwork.com/journals/jama/fullarticle/2858623?guestAccessKey=9a0a9bd3-955d-44ec-bdb5-300688ee473e Comments URL: https://news.ycombinator.com/item?id=51029028 Points: 216 # Comments: 116",
   "tags": [
    "dev",
    "ia"
@@ -732,6 +1269,20 @@
   "fetched": "2026-12-23T21:25:15.772Z"
  },
  {
+  "id": "0caaf9054e5e",
+  "source": "hn",
+  "title": "Exercise does not cause atrial fibrillation in men, new research suggests",
+  "url": "https://www.hippocraticpost.com/heart-lung/exercise-does-not-cause-atrial-fibrillation-in-men/",
+  "date": "2026-12-23T21:04:41.000Z",
+  "summary": "Article URL: https://www.hippocraticpost.com/heart-lung/exercise-does-not-cause-atrial-fibrillation-in-men/ Comments URL: https://news.ycombinator.com/item?id=51028871 Points: 129 # Comments: 46",
+  "tags": [
+   "dev",
+   "ia"
+  ],
+  "image": "",
+  "fetched": "2026-12-24T10:44:43.347Z"
+ },
+ {
   "id": "f5f2f43e6fb2",
   "source": "hackaday",
   "title": "The Pregnancy Test Actually IS Positive for DOOM This Time",
@@ -758,6 +1309,20 @@
   ],
   "image": "https://assets.vercel.com/image/upload/contentful/image/e5382hct74si/2CVst0vFIzjBL3TCQTHUAZ/cf758d54b4acded12c08570fd9deb6dc/vercel-drives-without-a-sandbox-og.png",
   "fetched": "2026-12-24T02:10:57.794Z"
+ },
+ {
+  "id": "ca1f60f2fe74",
+  "source": "hn",
+  "title": "Integer Factorization Reduces to Finding Nash Equilibrium",
+  "url": "https://hexagonmath.org/2612.06298v1",
+  "date": "2026-12-23T20:45:35.000Z",
+  "summary": "Article URL: https://hexagonmath.org/2612.06298v1 Comments URL: https://news.ycombinator.com/item?id=51028661 Points: 114 # Comments: 23",
+  "tags": [
+   "dev",
+   "ia"
+  ],
+  "image": "https://hexagonmath.org/social-card/2612.06298v1",
+  "fetched": "2026-12-24T10:44:43.347Z"
  },
  {
   "id": "f1ffb64140ca",
@@ -792,7 +1357,7 @@
   "title": "Reverse-engineering a tiny 1980s chip that plays Christmas tunes (2021)",
   "url": "http://www.righto.com/2021/12/reverse-engineering-tiny-1980s-chip.html",
   "date": "2026-12-23T20:02:11.000Z",
-  "summary": "Article URL: http://www.righto.com/2021/12/reverse-engineering-tiny-1980s-chip.html Comments URL: https://news.ycombinator.com/item?id=51028154 Points: 137 # Comments: 35",
+  "summary": "Article URL: http://www.righto.com/2021/12/reverse-engineering-tiny-1980s-chip.html Comments URL: https://news.ycombinator.com/item?id=51028154 Points: 184 # Comments: 44",
   "tags": [
    "dev",
    "ia"
@@ -819,7 +1384,7 @@
   "title": "Firecracker vs. GVisor for AI Agent Sandboxes",
   "url": "https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes",
   "date": "2026-12-23T19:56:25.000Z",
-  "summary": "Article URL: https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes Comments URL: https://news.ycombinator.com/item?id=51028083 Points: 120 # Comments: 63",
+  "summary": "Article URL: https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes Comments URL: https://news.ycombinator.com/item?id=51028083 Points: 172 # Comments: 83",
   "tags": [
    "dev",
    "ia"
@@ -968,7 +1533,7 @@
   "title": "Show HN: Tracking HN sentiment on AI labs and their models",
   "url": "https://www.adriankrebs.ch/hn-lab-sentiment/",
   "date": "2026-12-23T17:46:50.000Z",
-  "summary": "Article URL: https://www.adriankrebs.ch/hn-lab-sentiment/ Comments URL: https://news.ycombinator.com/item?id=51026332 Points: 356 # Comments: 169",
+  "summary": "Article URL: https://www.adriankrebs.ch/hn-lab-sentiment/ Comments URL: https://news.ycombinator.com/item?id=51026332 Points: 443 # Comments: 200",
   "tags": [
    "dev",
    "ia"
@@ -1091,7 +1656,7 @@
   "title": "Beating optimized CUDA with ordinary Rust",
   "url": "https://www.vectorware.com/blog/beating-cuda-with-ordinary-rust/",
   "date": "2026-12-23T16:29:20.000Z",
-  "summary": "Article URL: https://www.vectorware.com/blog/beating-cuda-with-ordinary-rust/ Comments URL: https://news.ycombinator.com/item?id=51025260 Points: 308 # Comments: 124",
+  "summary": "Article URL: https://www.vectorware.com/blog/beating-cuda-with-ordinary-rust/ Comments URL: https://news.ycombinator.com/item?id=51025260 Points: 366 # Comments: 143",
   "tags": [
    "dev",
    "ia"
@@ -2386,7 +2951,7 @@
   "title": "Moonshot Kimi 3.2 Flash",
   "url": "https://platform.kimi.ai/docs/guide/kimi-k3-2-flash-quickstart",
   "date": "2026-12-23T06:27:34.000Z",
-  "summary": "Article URL: https://platform.kimi.ai/docs/guide/kimi-k3-2-flash-quickstart Comments URL: https://news.ycombinator.com/item?id=51019176 Points: 484 # Comments: 167",
+  "summary": "Article URL: https://platform.kimi.ai/docs/guide/kimi-k3-2-flash-quickstart Comments URL: https://news.ycombinator.com/item?id=51019176 Points: 518 # Comments: 180",
   "tags": [
    "dev",
    "ia"
@@ -3762,6 +4327,20 @@
   ],
   "image": "https://i.vimeocdn.com/video/520047575-44f209f440164af4bb37525d81b88f343fb001001c97c3507b6ac42481969bbe-d?f=webp&amp;region=us",
   "fetched": "2026-12-22T19:30:18.524Z"
+ },
+ {
+  "id": "3d6b7570d320",
+  "source": "hn",
+  "title": "The PalmPilot was a software wonderland–no app store required",
+  "url": "https://www.fastcompany.com/91648185/palmpilot-apps",
+  "date": "2026-12-22T17:40:08.000Z",
+  "summary": "Article URL: https://www.fastcompany.com/91648185/palmpilot-apps Comments URL: https://news.ycombinator.com/item?id=51010247 Points: 158 # Comments: 101",
+  "tags": [
+   "dev",
+   "ia"
+  ],
+  "image": "",
+  "fetched": "2026-12-24T10:44:43.347Z"
  },
  {
   "id": "7ad000b993e6",
@@ -5578,7 +6157,7 @@
   "title": "We are entering the software singularity",
   "url": "https://borischerny.com/ai/2026/12/21/software-singularity.html",
   "date": "2026-12-22T00:22:44.000Z",
-  "summary": "Article URL: https://borischerny.com/ai/2026/12/21/software-singularity.html Comments URL: https://news.ycombinator.com/item?id=50999769 Points: 442 # Comments: 638",
+  "summary": "Article URL: https://borischerny.com/ai/2026/12/21/software-singularity.html Comments URL: https://news.ycombinator.com/item?id=50999769 Points: 725 # Comments: 1038",
   "tags": [
    "dev",
    "ia"
@@ -49106,19 +49685,5 @@
   ],
   "fetched": "2026-12-08T12:05:35.392Z",
   "image": "https://19thnews.org/wp-content/uploads/2026/11/buffalo-youth-nation-project.jpg"
- },
- {
-  "id": "1eeceaf4a374",
-  "source": "pod-sedaily",
-  "title": "Steve Yegge on Building Software Factories",
-  "url": "https://softwareengineeringdaily.com/podcasts/steve-yegge-on-building-software-factories/",
-  "date": "2026-11-24T10:00:00.000Z",
-  "summary": "Building software with AI agents has moved beyond using a single assistant. A growing number of engineers are now running what they call software factories, teams of named, persistent agents that talk to each other, hold roles, and produce code around the clock. That shift surfaces a strange new set of problems, ones that are less about writing code and more about running an organization. The…",
-  "tags": [
-   "dev",
-   "podcast"
-  ],
-  "fetched": "2026-12-08T12:05:35.392Z",
-  "image": "https://softwareengineeringdaily.com/wp-content/uploads/2026/11/2026-11-24-Steve-Yegge-on-Building-Software-Factories.png"
  }
 ]
