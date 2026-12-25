@@ -1,5 +1,311 @@
 [
  {
+  "id": "05184ec01cb7",
+  "source": "devto-ai",
+  "title": "Connect Claude Desktop, Cursor, and Windsurf to 5 Live Public-Data MCP Servers in 2 Minutes",
+  "url": "https://dev.to/govtendersdata/connect-claude-desktop-cursor-and-windsurf-to-5-live-public-data-mcp-servers-in-2-minutes-fea",
+  "date": "2026-12-25T10:43:48.000Z",
+  "summary": "AI assistants are good at reading and summarizing, but they cannot see official public records unless you give them a tool that fetches those records. The Model Context Protocol (MCP) is the standard way to do that: an MCP client such as Claude Desktop, Cursor, or Windsurf connects to an MCP server, lists its tools, and calls them when a prompt needs data. This tutorial connects five hosted MCP…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fnc4az3in27qs9cx4ntwe.png",
+  "fetched": "2026-12-25T10:53:23.270Z"
+ },
+ {
+  "id": "66e75b3d57ba",
+  "source": "devto-ai",
+  "title": "The 2KB Token: How Cross-Layer KV Compression Lifts the Long-Context Memory Wall",
+  "url": "https://dev.to/jian_hong_5afb8bc1ea45789/the-2kb-token-how-cross-layer-kv-compression-lifts-the-long-context-memory-wall-36d3",
+  "date": "2026-12-25T10:42:46.000Z",
+  "summary": "Long-context LLM serving usually hits a memory wall well before compute runs out. On Qwen3-4B (36 layers), storing one token's keys and values in bf16 takes 147 KB (and 131 KB on Llama-3.1-8B ). A single 32k-token prompt consumes 4.7 GB of KV cache, so a 24 GB GPU runs out of memory at just 4 concurrent 32k requests on Qwen3-4B and 2 on Llama-3.1-8B. Serving 64 concurrent 32k requests in bf16…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto%2Cformat=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fbpgsma2bixcb8uzgttc9.jpg",
+  "fetched": "2026-12-25T10:53:23.270Z"
+ },
+ {
+  "id": "f12c0f6aebbb",
+  "source": "devto-ai",
+  "title": "Beyond the GPU: $23.7B AI Chips, India $4.09B Deep Tech & Factory ROI (Dec 25, 4 PM IST)",
+  "url": "https://dev.to/jhparmar/beyond-the-gpu-237b-ai-chips-india-409b-deep-tech-factory-roi-dec-25-4-pm-ist-18oo",
+  "date": "2026-12-25T10:41:10.000Z",
+  "summary": "Beyond the GPU: $23.7B AI Chips, India $4.09B Deep Tech & Factory ROI (Dec 25, 4 PM IST) 1. $23.7B in AI Inference Chips Groq : $2.4B / $20B NVIDIA license Tenstorrent (CEO Jim Keller): $1.5B Series E Cerebras : $5.55B IPO Anthropic : 3.5 GW TPUs OpenAI : 6 GW AMD + 750 MW Cerebras Sources: New Market Pitch | AI Funding Tracker | We The Flywheel 2. India Deep Tech Hits $4.09B Record Neysa : $325M…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F4vvohgtfex2tfzg9i8qi.png",
+  "fetched": "2026-12-25T10:53:23.270Z"
+ },
+ {
+  "id": "4167c71d9648",
+  "source": "devto-ai",
+  "title": "AI Form Auto-Fill in Laravel: Safe Structured Output",
+  "url": "https://dev.to/aqib_javaid/ai-form-auto-fill-in-laravel-safe-structured-output-2agn",
+  "date": "2026-12-25T10:40:12.000Z",
+  "summary": "Most \"AI form auto-fill\" demos work like this: paste some text, the model returns JSON, the JSON lands in the form. It looks great for ten minutes. Then a model invents a date, fills a \"severity\" field with a value your database has never heard of, or quietly overwrites something the user typed. If you are building AI form auto-fill in Laravel for a product that real customers rely on, the model…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Faqibjavaid.site%2Fapi%2Fstorage%2Fuploads%2F1798195195741-ai-form-auto-fill-laravel.png",
+  "fetched": "2026-12-25T10:53:23.270Z"
+ },
+ {
+  "id": "21d6e1f9ee3d",
+  "source": "devto-ai",
+  "title": "Can a ChatGPT scheduled task remember its previous runs?",
+  "url": "https://dev.to/izgorodin/can-a-chatgpt-scheduled-task-remember-its-previous-runs-j4e",
+  "date": "2026-12-25T10:39:00.000Z",
+  "summary": "It can while its reports stay in one chat, and OpenAI documents when they stop doing that. A task can also keep its own notes outside the chat. Ours did that for seven mornings. With the setting \"Same chat for every run\", every report goes into one conversation, so the earlier reports are in it. A standalone task is the other kind: OpenAI's documentation advises it when \"each run should start…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Ffk5la0omeslbk5fbyn1f.png",
+  "fetched": "2026-12-25T10:53:23.270Z"
+ },
+ {
+  "id": "860d8d9f5cc2",
+  "source": "devto-ai",
+  "title": "The thousands-of-videos-a-month content machine, run from one chat",
+  "url": "https://dev.to/hermoso/the-thousands-of-videos-a-month-content-machine-run-from-one-chat-2a52",
+  "date": "2026-12-25T10:38:46.000Z",
+  "summary": "There's a playbook going around for apps that post thousands of short videos a month. It needs a 60-person creator team, a stack of separate AI tools, a scheduler, and someone glued to all of it every morning. You can run the same machine from one chat. Here's how it works inside Hermoso, step by step, with the exact things you'd type. (It started life as a thread on X .) ! 4:18 Watch: the whole…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto%2Cformat=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fzxx5mqvbk2pcww8rwroj.jpg",
+  "fetched": "2026-12-25T10:53:23.270Z"
+ },
+ {
+  "id": "aef730617671",
+  "source": "devto-ai",
+  "title": "Real-Time Twilio ConversationRelay Voice AI Agent on FastAPI + Live WebSocket Demo & Official MCP Registry",
+  "url": "https://dev.to/chenzhiwei951/real-time-twilio-conversationrelay-voice-ai-agent-on-fastapi-live-websocket-demo-official-mcp-5f4n",
+  "date": "2026-12-25T10:38:31.000Z",
+  "summary": "Building a low-latency Voice AI phone agent in 2026 no longer requires stitching together fragile audio codecs from scratch. Twilio <ConversationRelay> handles speech-to-text and neural TTS over a clean JSON WebSocket so your FastAPI backend only processes deterministic text turns and tool calls. I just deployed a live Twilio ConversationRelay Voice AI Concierge straight onto our existing…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fvz8z1l4h12vnper2y0ue.png",
+  "fetched": "2026-12-25T10:53:23.270Z"
+ },
+ {
+  "id": "282ae0bad0a2",
+  "source": "devto-ai",
+  "title": "Your Zero Data Retention Policy Just Got a Model-Level Exception: Claude Opus 5.6 as a \"Covered Model\"",
+  "url": "https://dev.to/redlex/your-zero-data-retention-policy-just-got-a-model-level-exception-claude-opus-56-as-a-covered-32b9",
+  "date": "2026-12-25T10:38:14.000Z",
+  "summary": "Originally published on Medium . TL;DR On December 21, 2026, Anthropic launched Claude Opus 5.6 and Claude Sonnet 5.6 at the same per-token prices as 5.5, and GitHub made both models generally available in GitHub Copilot . The two models do not share the same data terms. Anthropic's Help Center page on data retention practices for Covered Models now lists Claude Opus 5.6 as a covered model…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto%2Cformat=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Flvvt2ge6tlufd3frhjdv.png",
+  "fetched": "2026-12-25T10:53:23.270Z"
+ },
+ {
+  "id": "d93df4fb57eb",
+  "source": "devto-ai",
+  "title": "I Built a Rewind Button for AI Agents. Now How Do I Know It Worked?",
+  "url": "https://dev.to/yin_shilin/i-built-a-rewind-button-for-ai-agents-now-how-do-i-know-it-worked-1bb6",
+  "date": "2026-12-25T10:38:05.000Z",
+  "summary": "At university I made the mistake of showing my AI assistant the university’s policy on generative AI. It read it considerably more thoroughly than I had. Whenever I asked for help writing an assignment, it would politely refer me back to the policy. I tried rephrasing my request several times. Apparently I was the only one in the conversation who thought this was a vocabulary problem. For a…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fp5xb09bb3ux1sjbrwsnu.png",
+  "fetched": "2026-12-25T10:53:23.270Z"
+ },
+ {
+  "id": "333843fa6209",
+  "source": "devto-ai",
+  "title": "Vibe coding checklist: 9 checks before production",
+  "url": "https://dev.to/blackboxvision/vibe-coding-checklist-9-checks-before-production-20ei",
+  "date": "2026-12-25T10:37:37.000Z",
+  "summary": "If you are building with Lovable, Base44, Replit, Bolt, Cursor, Claude Code, Codex, or any other AI-assisted tool, the goal is not to stop vibe coding. The goal is to know when a fast prototype has crossed the line into a product that can hurt users, lose revenue, or block your next build decision. A landing page with fake data is a prototype. A product with real users, authentication, private…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fw8jn4gimht15x9mb3h6l.png",
+  "fetched": "2026-12-25T10:53:23.270Z"
+ },
+ {
+  "id": "fbac41c11275",
+  "source": "devto-ai",
+  "title": "Turning 2D photos and videos into side-by-side 3D, entirely in the browser",
+  "url": "https://dev.to/yitin_yin/turning-2d-photos-and-videos-into-side-by-side-3d-entirely-in-the-browser-2ee3",
+  "date": "2026-12-25T10:37:17.000Z",
+  "summary": "I built DepthSnap , a free tool that converts ordinary photos and videos into side-by-side (SBS) 3D. This post is a quick overview of how it works and why I made it run locally. The basic idea Most 3D displays (VR headsets, XR glasses, some 3D TVs) expect two slightly different views, one per eye. Side-by-side format simply puts the left-eye view and the right-eye view next to each other in one…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fnjwgprju74skymcs9yyo.png",
+  "fetched": "2026-12-25T10:53:23.270Z"
+ },
+ {
+  "id": "3f3f7e49c04d",
+  "source": "devto-ai",
+  "title": "Building Customer Support Agent with Telentir with Telentir",
+  "url": "https://dev.to/ryanpeder/building-customer-support-agent-with-telentir-with-telentir-1cid",
+  "date": "2026-12-25T10:36:39.000Z",
+  "summary": "A support workflow can look deceptively simple: collect a problem, add context, and hand it to someone who can help. The risky part is what happens between those steps. If an app suggests an answer without an approved source, or makes an external action look successful when it has not happened, the interface can create false confidence. I built this project as a small, human-led reference…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fhss7k4os1163bnnzy4sl.png",
+  "fetched": "2026-12-25T10:53:23.270Z"
+ },
+ {
+  "id": "2c42585982cc",
+  "source": "mit-tr",
+  "title": "Tiny trackers are unlocking the lives of insects",
+  "url": "https://www.technologyreview.com/2026/12/25/1151688/tiny-trackers-unlocking-lives-insects/",
+  "date": "2026-12-25T10:00:00.000Z",
+  "summary": "In an app on his phone, Jaret Daniels could see the line of small blue dots heading north from central Florida. They started near Gainesville and popped up again near Atlanta, in eastern Tennessee, and finally in southeastern Ohio. Daniels, an entomologist at the University of Florida, was watching a single monarch butterfly migrate north, traveling several hundred miles from Mexico. Daniels is…",
+  "tags": [
+   "monde",
+   "ia"
+  ],
+  "image": "https://wp.technologyreview.com/wp-content/uploads/2026/12/usfws-tagged-black-and-gold-bumble-bee-participates-behavioral-study-thumb.jpg?resize=1200,600",
+  "fetched": "2026-12-25T10:53:23.270Z"
+ },
+ {
+  "id": "90c329994b10",
+  "source": "hackaday",
+  "title": "Experimental Demonstration of Electron–Photon Entanglement",
+  "url": "https://hackaday.com/2026/12/25/experimental-demonstration-of-electron-photon-entanglement/",
+  "date": "2026-12-25T09:00:01.000Z",
+  "summary": "In the world of transmission electron microscopy (TEM) beams of electrons are used to image an ultra-thin sample, which allows said sample’s structures to be captured in incredible levels of detail. There are however a number of limitations to TEMs, including those caused by shot – also known as Poisson – noise when reducing the number of electrons to not damage fragile samples. This shot noise…",
+  "tags": [
+   "dev",
+   "infra"
+  ],
+  "image": "https://s0.wp.com/_si/?t=eyJpbWciOiJodHRwczpcL1wvaGFja2FkYXkuY29tXC93cC1jb250ZW50XC91cGxvYWRzXC8yMDIwXC8wN1wvaGFja2FkYXktbG9nby13aXRoLXRleHQtb3BlbmdyYXBoLWRlZmF1bHQtaW1hZ2UuanBnIiwidHh0IjoiSGFja2FkYXkiLCJ0ZW1wbGF0ZSI6ImhpZ2h3YXkiLCJmb250IjoiIiwiYmxvZ19pZCI6MTU2NjcwMTc3fQ.kVPxWrsIQyGdD1cPoxYvzP1mD56qtpkNpW1nAFiZiIgMQ",
+  "fetched": "2026-12-25T10:53:23.270Z"
+ },
+ {
+  "id": "2330c4381e53",
+  "source": "lobsters",
+  "title": "My vibe-coded Go WiFi supplicant gets me online",
+  "url": "https://michael.stapelberg.ch/posts/2026-12-25-gokrazy-wifi-vibe-supplicant/",
+  "date": "2026-12-25T08:41:55.000Z",
+  "summary": "Comments",
+  "tags": [
+   "dev"
+  ],
+  "image": "https://michael.stapelberg.ch/posts/2026-12-25-gokrazy-wifi-vibe-supplicant/2026-12-12-wifi-lab1-featured_hu_4bf6fb9f25149084.jpeg",
+  "fetched": "2026-12-25T10:53:23.270Z"
+ },
+ {
+  "id": "7e260dc56aed",
+  "source": "frenchweb",
+  "title": "Amendes.gouv.fr à l’arrêt, quatorze jours après l’alerte publique de la CNIL sur la cybersécurité de Bercy",
+  "url": "https://www.frenchweb.fr/breaking-news/amendes-gouv-fr-a-l-arret-quatorze-jours-apres-l-alerte-publique-de-la-cnil-sur-la-cybersecurite-de-bercy/c8bd8a1b-391d-4791-8ee8-d885bfcbf17b?utm_source=rss&utm_medium=syndication&utm_campaign=flux_general&utm_content=breaking_news",
+  "date": "2026-12-25T08:34:33.000Z",
+  "summary": "Amendes.gouv.fr à l’arrêt, quatorze jours après l’alerte publique de la CNIL sur la cybersécurité de Bercy",
+  "tags": [
+   "french",
+   "monde",
+   "fr"
+  ],
+  "image": "https://www.frenchweb.fr/breaking-news/images/r23/cyber.jpg",
+  "fetched": "2026-12-25T10:53:23.270Z"
+ },
+ {
+  "id": "ddc372bbbf54",
+  "source": "frenchweb",
+  "title": "La justice néerlandaise interdit à META de vendre ses lunettes connectées",
+  "url": "https://www.frenchweb.fr/breaking-news/la-justice-neerlandaise-interdit-a-meta-de-vendre-ses-lunettes-connectees/27ca1cef-bdc2-4826-99f3-157ee010c25d?utm_source=rss&utm_medium=syndication&utm_campaign=flux_general&utm_content=breaking_news",
+  "date": "2026-12-25T07:30:18.000Z",
+  "summary": "La justice néerlandaise interdit à META de vendre ses lunettes connectées",
+  "tags": [
+   "french",
+   "monde",
+   "fr"
+  ],
+  "image": "https://www.frenchweb.fr/breaking-news/images/r23/general.jpg",
+  "fetched": "2026-12-25T10:53:23.270Z"
+ },
+ {
+  "id": "b932e29e6c5f",
+  "source": "hackaday",
+  "title": "Clamshell iBook G3 Gets Display Upgrade",
+  "url": "https://hackaday.com/2026/12/24/clamshell-ibook-g3-gets-display-upgrade/",
+  "date": "2026-12-25T06:00:03.000Z",
+  "summary": "Believe it or not, there was a time when consumer electronics from different brands were distinct in design and capability. Unlike the “black rectangle” era we’re currently in, the 90s and early 2000s had a lot more color and flair than we’re used to from phones to laptops to gaming systems. The classic example would be the Game Boy Color or Nintendo 64 and their clear, tinted plastic cases but…",
+  "tags": [
+   "dev",
+   "infra"
+  ],
+  "image": "https://hackaday.com/wp-content/uploads/2026/12/ibook-xga-main.png",
+  "fetched": "2026-12-25T10:53:23.270Z"
+ },
+ {
+  "id": "30ad5ba73d85",
+  "source": "hn",
+  "title": "Opus had silently removed full protein sequences from our mutation SFT data",
+  "url": "https://twitter.com/wufang40615703/status/2136311263143874671",
+  "date": "2026-12-25T05:34:38.000Z",
+  "summary": "Article URL: https://twitter.com/wufang40615703/status/2136311263143874671 Comments URL: https://news.ycombinator.com/item?id=51046440 Points: 673 # Comments: 222",
+  "tags": [
+   "dev",
+   "ia"
+  ],
+  "image": "",
+  "fetched": "2026-12-25T10:53:23.270Z"
+ },
+ {
+  "id": "b5eb59609a33",
+  "source": "lobsters",
+  "title": "IRC docs and links",
+  "url": "https://ircdocs.horse/",
+  "date": "2026-12-25T05:03:31.000Z",
+  "summary": "Comments",
+  "tags": [
+   "dev"
+  ],
+  "image": "",
+  "fetched": "2026-12-25T10:53:23.270Z"
+ },
+ {
+  "id": "01741eda4968",
+  "source": "lobsters",
+  "title": "Writing an ASan Runtime in Zig #0",
+  "url": "https://dzfrias.dev/blog/asan-zig-0/",
+  "date": "2026-12-25T04:55:09.000Z",
+  "summary": "Comments",
+  "tags": [
+   "dev"
+  ],
+  "image": "",
+  "fetched": "2026-12-25T10:53:23.270Z"
+ },
+ {
+  "id": "023a82b0be10",
+  "source": "lobsters",
+  "title": "Scheme Index (R7RS large + SRFIs)",
+  "url": "https://scheme-index.aartaka.me/r7rs_all.html",
+  "date": "2026-12-25T03:20:52.000Z",
+  "summary": "Comments",
+  "tags": [
+   "dev"
+  ],
+  "image": "",
+  "fetched": "2026-12-25T10:53:23.270Z"
+ },
+ {
   "id": "d0ae37c3f536",
   "source": "devto-ai",
   "title": "A Model Editor Diff Is Not an Access Diff: A Hand-Check",
@@ -182,6 +488,20 @@
   "fetched": "2026-12-25T03:15:30.268Z"
  },
  {
+  "id": "e2cc6e7a66fb",
+  "source": "hn",
+  "title": "What's New in Ruby 4.1",
+  "url": "https://nithinbekal.com/posts/ruby-4-1/",
+  "date": "2026-12-25T02:58:54.000Z",
+  "summary": "Article URL: https://nithinbekal.com/posts/ruby-4-1/ Comments URL: https://news.ycombinator.com/item?id=51045612 Points: 173 # Comments: 65",
+  "tags": [
+   "dev",
+   "ia"
+  ],
+  "image": "https://s3.amazonaws.com/nithinbekal.com/og/ruby-4-1.png",
+  "fetched": "2026-12-25T10:53:23.270Z"
+ },
+ {
   "id": "de6aba71d115",
   "source": "lobsters",
   "title": "Anacron was backdoored, what now",
@@ -193,6 +513,20 @@
   ],
   "image": "",
   "fetched": "2026-12-25T03:15:30.268Z"
+ },
+ {
+  "id": "44ab773b7a44",
+  "source": "hn",
+  "title": "ZeroTier data security incident",
+  "url": "https://status.zerotier.com/posts/details/PEAUZTB",
+  "date": "2026-12-25T02:49:27.000Z",
+  "summary": "Comments",
+  "tags": [
+   "dev",
+   "ia"
+  ],
+  "image": "",
+  "fetched": "2026-12-25T10:53:23.270Z"
  },
  {
   "id": "f5353ef1c346",
@@ -861,7 +1195,7 @@
   "title": "An Ode to Header Files (2025)",
   "url": "https://blog.reverberate.org/2025/01/27/an-ode-to-header-files.html",
   "date": "2026-12-24T18:33:57.000Z",
-  "summary": "Article URL: https://blog.reverberate.org/2025/01/27/an-ode-to-header-files.html Comments URL: https://news.ycombinator.com/item?id=51041097 Points: 112 # Comments: 81",
+  "summary": "Article URL: https://blog.reverberate.org/2025/01/27/an-ode-to-header-files.html Comments URL: https://news.ycombinator.com/item?id=51041097 Points: 127 # Comments: 97",
   "tags": [
    "dev",
    "ia"
@@ -881,6 +1215,20 @@
   ],
   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/25429570/Rabbit_R1_top.JPG?quality=90&#038;strip=all&#038;crop=0,0,100,100",
   "fetched": "2026-12-24T23:07:46.303Z"
+ },
+ {
+  "id": "cee5bc5a9a9b",
+  "source": "hn",
+  "title": "The App Store and the end of software scarcity",
+  "url": "https://www.manton.org/2026/12/24/the-app-store-and-the.html",
+  "date": "2026-12-24T17:56:56.000Z",
+  "summary": "Article URL: https://www.manton.org/2026/12/24/the-app-store-and-the.html Comments URL: https://news.ycombinator.com/item?id=51040683 Points: 133 # Comments: 119",
+  "tags": [
+   "dev",
+   "ia"
+  ],
+  "image": "https://s3.amazonaws.com/micro.blog/opengraph/2026/12/24/6120306.png",
+  "fetched": "2026-12-25T10:53:23.270Z"
  },
  {
   "id": "4298c4d9df33",
@@ -1070,7 +1418,7 @@
   "title": "The CIA Station in Mexico: The Last JFK Assassination Records Secrets",
   "url": "https://nsarchive.gwu.edu/briefing-book/intelligence-mexico/2026-10-01/cia-station-mexico-last-jfk-assassination-records",
   "date": "2026-12-24T17:05:01.000Z",
-  "summary": "Article URL: https://nsarchive.gwu.edu/briefing-book/intelligence-mexico/2026-10-01/cia-station-mexico-last-jfk-assassination-records Comments URL: https://news.ycombinator.com/item?id=51040075 Points: 203 # Comments: 94",
+  "summary": "Article URL: https://nsarchive.gwu.edu/briefing-book/intelligence-mexico/2026-10-01/cia-station-mexico-last-jfk-assassination-records Comments URL: https://news.ycombinator.com/item?id=51040075 Points: 262 # Comments: 125",
   "tags": [
    "dev",
    "ia"
@@ -1178,7 +1526,7 @@
   "title": "An Arm Hackintosh with a Metal driver for AMD RDNA3 GPUs",
   "url": "https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/",
   "date": "2026-12-24T15:42:51.000Z",
-  "summary": "Article URL: https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/ Comments URL: https://news.ycombinator.com/item?id=51039008 Points: 434 # Comments: 208",
+  "summary": "Article URL: https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/ Comments URL: https://news.ycombinator.com/item?id=51039008 Points: 502 # Comments: 231",
   "tags": [
    "dev",
    "ia"
@@ -1470,7 +1818,7 @@
   "title": "Jensen Huang says Nvidia will now be a frontier AI model company",
   "url": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
   "date": "2026-12-24T11:33:09.000Z",
-  "summary": "Article URL: https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda Comments URL: https://news.ycombinator.com/item?id=51036170 Points: 1107 # Comments: 679",
+  "summary": "Article URL: https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda Comments URL: https://news.ycombinator.com/item?id=51036170 Points: 1217 # Comments: 726",
   "tags": [
    "dev",
    "ia"
@@ -1497,7 +1845,7 @@
   "title": "Dutch court orders Meta to halt sales of smart glasses in the Netherlands",
   "url": "https://www.reuters.com/world/dutch-court-orders-meta-halt-sales-smart-glasses-netherlands-2026-12-24/",
   "date": "2026-12-24T11:23:22.000Z",
-  "summary": "https://www.thefirewall.eu/en/articles/offlimits-en-the-fire... Comments URL: https://news.ycombinator.com/item?id=51036098 Points: 699 # Comments: 1031",
+  "summary": "https://www.thefirewall.eu/en/articles/offlimits-en-the-fire... Comments URL: https://news.ycombinator.com/item?id=51036098 Points: 861 # Comments: 1090",
   "tags": [
    "dev",
    "ia"
@@ -1511,7 +1859,7 @@
   "title": "Show HN: I rebuilt 5.3 km of the Berlin Wall in 3D, with its 1984 graffiti",
   "url": "https://mackgrenfell.com/berlin-wall",
   "date": "2026-12-24T11:07:04.000Z",
-  "summary": "Article URL: https://mackgrenfell.com/berlin-wall Comments URL: https://news.ycombinator.com/item?id=51035998 Points: 218 # Comments: 86",
+  "summary": "Article URL: https://mackgrenfell.com/berlin-wall Comments URL: https://news.ycombinator.com/item?id=51035998 Points: 274 # Comments: 96",
   "tags": [
    "dev",
    "ia"
@@ -1677,7 +2025,7 @@
   "title": "I built a live commentator for my kids' table hockey game",
   "url": "https://simedw.com/2026/12/23/tinyrink-ice-hockey/",
   "date": "2026-12-24T10:33:33.000Z",
-  "summary": "Article URL: https://simedw.com/2026/12/23/tinyrink-ice-hockey/ Comments URL: https://news.ycombinator.com/item?id=51035762 Points: 105 # Comments: 18",
+  "summary": "Article URL: https://simedw.com/2026/12/23/tinyrink-ice-hockey/ Comments URL: https://news.ycombinator.com/item?id=51035762 Points: 165 # Comments: 26",
   "tags": [
    "dev",
    "ia"
@@ -2089,7 +2437,7 @@
   "title": "The IBM mainframe: How it runs and why it survives (2023)",
   "url": "https://arstechnica.com/information-technology/2023/07/the-ibm-mainframe-how-it-runs-and-why-it-survives/",
   "date": "2026-12-24T03:58:11.000Z",
-  "summary": "Article URL: https://arstechnica.com/information-technology/2023/07/the-ibm-mainframe-how-it-runs-and-why-it-survives/ Comments URL: https://news.ycombinator.com/item?id=51032936 Points: 130 # Comments: 54",
+  "summary": "Article URL: https://arstechnica.com/information-technology/2023/07/the-ibm-mainframe-how-it-runs-and-why-it-survives/ Comments URL: https://news.ycombinator.com/item?id=51032936 Points: 185 # Comments: 89",
   "tags": [
    "dev",
    "ia"
@@ -2630,7 +2978,7 @@
   "title": "The hard problem of consciousness doesn't correlate with anything",
   "url": "https://www.astralcodexten.com/p/the-hard-problem-of-consciousness",
   "date": "2026-12-23T23:50:16.000Z",
-  "summary": "Article URL: https://www.astralcodexten.com/p/the-hard-problem-of-consciousness Comments URL: https://news.ycombinator.com/item?id=51030842 Points: 193 # Comments: 354",
+  "summary": "Article URL: https://www.astralcodexten.com/p/the-hard-problem-of-consciousness Comments URL: https://news.ycombinator.com/item?id=51030842 Points: 273 # Comments: 466",
   "tags": [
    "dev",
    "ia"
@@ -2988,7 +3336,7 @@
   "title": "For decades, he unclogged Mexico City's sewers. No one wants to replace him",
   "url": "https://www.nytimes.com/2026/12/23/world/americas/mexico-city-sewer-drains-diver.html",
   "date": "2026-12-23T20:50:59.000Z",
-  "summary": "https://archive.ph/oKuMH Comments URL: https://news.ycombinator.com/item?id=51028723 Points: 140 # Comments: 74",
+  "summary": "https://archive.ph/oKuMH Comments URL: https://news.ycombinator.com/item?id=51028723 Points: 182 # Comments: 89",
   "tags": [
    "dev",
    "ia"
@@ -3016,7 +3364,7 @@
   "title": "Show HN: Say Sans – see how English sounds",
   "url": "https://adam.am/saysans/",
   "date": "2026-12-23T20:34:29.000Z",
-  "summary": "Article URL: https://adam.am/saysans/ Comments URL: https://news.ycombinator.com/item?id=51028540 Points: 178 # Comments: 95",
+  "summary": "Article URL: https://adam.am/saysans/ Comments URL: https://news.ycombinator.com/item?id=51028540 Points: 235 # Comments: 124",
   "tags": [
    "dev",
    "ia"
@@ -3139,7 +3487,7 @@
   "title": "Open-source AI backers are organizing for a Washington fight",
   "url": "https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight",
   "date": "2026-12-23T19:17:45.000Z",
-  "summary": "Article URL: https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight Comments URL: https://news.ycombinator.com/item?id=51027595 Points: 1119 # Comments: 392",
+  "summary": "Article URL: https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight Comments URL: https://news.ycombinator.com/item?id=51027595 Points: 1603 # Comments: 557",
   "tags": [
    "dev",
    "ia"
@@ -51182,90 +51530,5 @@
   ],
   "fetched": "2026-12-08T12:05:35.392Z",
   "image": "https://fastly.restofworld.org/uploads/2026/11/Africa-AI-Companions-2.jpg?width=160&dpr=2&crop=1:1"
- },
- {
-  "id": "4516c1e54e67",
-  "source": "yt-2minute",
-  "title": "Claude AI’s Biggest Math Breakthrough Has A Problem.",
-  "url": "https://www.youtube.com/watch?v=hwWlEuI359w",
-  "date": "2026-11-25T09:54:23.000Z",
-  "summary": "",
-  "tags": [
-   "ia",
-   "video"
-  ],
-  "fetched": "2026-12-08T12:05:35.392Z",
-  "image": "https://i1.ytimg.com/vi/hwWlEuI359w/hqdefault.jpg"
- },
- {
-  "id": "fe1c4d089bec",
-  "source": "vercel",
-  "title": "Standard builds for existing Pro teams have moved to usage-based billing",
-  "url": "https://vercel.com/changelog/standard-builds-for-existing-pro-teams-have-moved-to-usage-based-billing",
-  "date": "2026-11-25T08:00:00.000Z",
-  "summary": "",
-  "tags": [
-   "front",
-   "infra"
-  ],
-  "fetched": "2026-12-08T11:36:38.489Z",
-  "image": "https://assets.vercel.com/image/upload/contentful/image/e5382hct74si/3yHkqbAvAVvHtoMu6nzA8W/2e6aa006c5e992dc4e9879348ab63fec/standard_build_billing_begins_for_existing_pro_tea_og_card.jpg"
- },
- {
-  "id": "0f032768a828",
-  "source": "pod-techcafe",
-  "title": "Saint Jensen revient",
-  "url": "https://techcafe.fr/saint-jensen-revient/",
-  "date": "2026-11-25T08:00:00.000Z",
-  "summary": "GTA 6 pulvérise les records de lancement du jeu vidéo, Donald Trump obtient le retour de Jensen Huang à la tête de Nvidia et Microsoft veut transformer Copilot en véritable collègue de travail. Anthropic entre en Bourse, GPT-6.2 Astra repousse les limites des tests de raisonnement et Windows 11 durcit ses exigences de sécurité. 📱 Rappel Patreon sur WhatsApp ✉️ Rappel Patreon par mail ❤️ Me…",
-  "tags": [
-   "monde",
-   "ia",
-   "podcast"
-  ],
-  "fetched": "2026-12-08T12:05:35.392Z",
-  "image": "https://static.audiomeans.fr/img/episode/6d6aee40-c498-44d4-b3a2-01fcb23267df.jpg"
- },
- {
-  "id": "6c3de62459f7",
-  "source": "yt-mlst",
-  "title": "Grokking Is Just Expensive Therapy for Bad Representations #shorts",
-  "url": "https://www.youtube.com/shorts/DvQ08TWOCtM",
-  "date": "2026-11-25T06:43:28.000Z",
-  "summary": "",
-  "tags": [
-   "ia",
-   "video"
-  ],
-  "fetched": "2026-12-08T12:05:35.392Z",
-  "image": "https://i1.ytimg.com/vi/DvQ08TWOCtM/hqdefault.jpg"
- },
- {
-  "id": "09c5623a3d74",
-  "source": "vercel",
-  "title": "How Cozey turns its operators into software builders on Vercel",
-  "url": "https://vercel.com/blog/how-cozey-turns-its-operators-into-software-builders-on-vercel",
-  "date": "2026-11-25T05:00:00.000Z",
-  "summary": "",
-  "tags": [
-   "front",
-   "infra"
-  ],
-  "fetched": "2026-12-08T11:36:38.489Z",
-  "image": "https://assets.vercel.com/image/upload/contentful/image/e5382hct74si/6vCsTO8uJtmuNyaEQQ7H9M/4e5dfd1385cac0194c529b0e3d8874ee/partnership__2_.png"
- },
- {
-  "id": "5be1f98aaef6",
-  "source": "pod-ifttd",
-  "title": "#386.src - ESN AI Native: Remettre l'humain au coeur de l'Agentic Software Factory avec Jordan Nourry",
-  "url": "https://podcasts.audiomeans.fr/ifttd-if-this-then-dev-a6c7a443ffca/386-1d1a7e0f66d5",
-  "date": "2026-11-25T04:00:27.000Z",
-  "summary": "\"Vous voulez quelque chose qui va plus vite, mais quelle organisation voulez-vous créer autour de ça ?\" Le D.E.V. de la semaine est Jordan Nourry , cofondateur de Shodo Studio . Face à l'arrivée massive de l'IA générative, Jordan explique comment son ESN a complètement repensé son modèle : équipes réduites à 3-4 personnes, software factory agentique sur mesure pour chaque client, et surtout une…",
-  "tags": [
-   "dev",
-   "podcast"
-  ],
-  "fetched": "2026-12-08T12:05:35.392Z",
-  "image": "https://static.audiomeans.fr/img/episode/b72675b3-068b-4dd7-8f09-68b936c6be61.jpg"
  }
 ]
