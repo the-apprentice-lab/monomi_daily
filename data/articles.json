@@ -1,5 +1,213 @@
 [
  {
+  "id": "d0ae37c3f536",
+  "source": "devto-ai",
+  "title": "A Model Editor Diff Is Not an Access Diff: A Hand-Check",
+  "url": "https://dev.to/devgo_5325/a-model-editor-diff-is-not-an-access-diff-a-hand-check-612",
+  "date": "2026-12-25T03:12:28.000Z",
+  "summary": "A private-deployment access review may arrive as a before/after pair from an admin screen, with a question like “did this change grant the model?” For MonkeyAI’s model editor, that pair can answer a narrower question: which editor fields changed. It cannot answer whether the server now permits access. In the cited source, the model editor maps authorization.group_ids to groupIds , maps…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fyawad6kaao6i3n1qu133.png",
+  "fetched": "2026-12-25T03:15:30.268Z"
+ },
+ {
+  "id": "e6d182eb3910",
+  "source": "devto-ai",
+  "title": "Model Editor Form State: When Omitted and Empty Lists Collapse",
+  "url": "https://dev.to/applab_743/model-editor-form-state-when-omitted-and-empty-lists-collapse-2o21",
+  "date": "2026-12-25T03:11:59.000Z",
+  "summary": "Two hypothetical MonkeyAI model records can differ in the payload yet produce the same recipient fields in the admin editor. One omits authorization.group_ids ; the other sends group_ids: [] . The editor mapping turns both into an empty array, so a regression test that records only the form cannot distinguish them. The takeaway: capture payload shape and predicted form state as separate…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F9wxl2vz4bb8e6kmt4vqw.png",
+  "fetched": "2026-12-25T03:15:30.268Z"
+ },
+ {
+  "id": "c25a35ebf582",
+  "source": "devto-ai",
+  "title": "The multi-threaded SQLite bug we caught stress-testing an HTTP 402 AI agent paywall",
+  "url": "https://dev.to/nyxsynth/the-multi-threaded-sqlite-bug-we-caught-stress-testing-an-http-402-ai-agent-paywall-504p",
+  "date": "2026-12-25T03:11:44.000Z",
+  "summary": "When you test a Python SQLite wallet with normal single-threaded unit tests, everything looks clean. Every assertion passes, WAL mode is on, and BEGIN IMMEDIATE feels bulletproof. Then you drop that same wallet into a real multi-threaded HTTP server and hit it with 8 concurrent agent requests. That is where we caught two classic bugs in our HTTP 402 paywall SDK ( nyxsynth-mcp ) right after wiring…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fqfgkcdmpo3xz9z28m744.png",
+  "fetched": "2026-12-25T03:15:30.268Z"
+ },
+ {
+  "id": "952dca4d766a",
+  "source": "devto-ai",
+  "title": "数据故事——从一个skill开始",
+  "url": "https://dev.to/hun_xuan/shu-ju-gu-shi-cong-ge-skillkai-shi-2l8e",
+  "date": "2026-12-25T03:11:32.000Z",
+  "summary": "VisActor · Creative Data Storytelling 有些数据作品，读过之后很难忘记。你记住的可能不是某个数字，而是一件熟悉的事突然有了另一种解释：为什么买衣服总找不到合适的尺码？我们听的情歌，真的越来越少了吗？ 先看两个例子。 原作连续录制片段。 Sizing chaos · Amanda Sakuma / Jan Diehm，The Pudding 《 Sizing chaos 》从一个典型女孩的购物经历进入。人物被放回腰围分布，年龄组和服装尺码体系陆续变化；读者先认识一个具体的人，再看到她所代表的群体与服装尺寸之间的关系。往后，品牌尺码表和身体比例又将问题推进了一步：一个尺码标签，究竟能说明多少关于“合身”的事？ 原作连续录制片段。 Is the Love Song Dying? · David Mora / Michelle Jia，The Pudding…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto%2Cformat=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fxxu6g78horykkpmott8t.png",
+  "fetched": "2026-12-25T03:15:30.268Z"
+ },
+ {
+  "id": "5d93934eb2c1",
+  "source": "devto-ai",
+  "title": "Missing Field or Empty List? Check an AI Model Editor Snapshot",
+  "url": "https://dev.to/appjs_7055/missing-field-or-empty-list-check-an-ai-model-editor-snapshot-2l24",
+  "date": "2026-12-25T03:11:14.000Z",
+  "summary": "A team reviewing access to a self-hosted AI workspace has a model-editor snapshot showing enabled: true , memberIds: [\"m-101\"] , and groupIds: [] . Someone asks whether the API payload omitted group_ids or explicitly sent an empty list. The editor state alone cannot answer that: at the pinned commit, the mapping code turns both cases into the same empty array. This matters because an editor…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fhre5lewb8raicsxbm80d.png",
+  "fetched": "2026-12-25T03:15:30.268Z"
+ },
+ {
+  "id": "d3dedae1cbcd",
+  "source": "devto-ai",
+  "title": "My agent runs on free models that keep failing. Sentry traces showed me where the tokens went.",
+  "url": "https://dev.to/wei_li_57/my-agent-runs-on-free-models-that-keep-failing-sentry-traces-showed-me-where-the-tokens-went-16dk",
+  "date": "2026-12-25T03:10:01.000Z",
+  "summary": "This is a submission for the Sentry Agent Tracing Challenge AI disclosure: I used AI tools to help build this agent and draft this post. The incident described below is from my real setup. To make the failure reproducible, the two traced runs in this post use simulated provider faults (a local mock endpoint returning HTTP 503 and HTTP 200 with an empty body, shaped like the real incident). The…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto%2Cformat=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fb1f3ki0f6gvx6bce1j67.png",
+  "fetched": "2026-12-25T03:15:30.268Z"
+ },
+ {
+  "id": "5c012eae7af9",
+  "source": "devto-ai",
+  "title": "Why a Model Editor Count Needs Member and Group Labels",
+  "url": "https://dev.to/hackjs_8688/why-a-model-editor-count-needs-member-and-group-labels-14d3",
+  "date": "2026-12-25T03:08:28.000Z",
+  "summary": "When editor state is copied into an access-review spreadsheet, a raw distinct-ID count can stay at two after a member assignment is removed. The takeaway: count typed assignments— (group, id) or (member, id) —and keep enabled separate. A typed count is a reconciliation aid, not proof of server access. The cited editor code maps authorization.group_ids to groupIds and authorization.user_ids to…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F6q6uqbujpjgsedwqwxee.png",
+  "fetched": "2026-12-25T03:15:30.268Z"
+ },
+ {
+  "id": "7cfa4a4107b7",
+  "source": "devto-ai",
+  "title": "Replace $49/mo OpusClip Forever: Self-Hosted AI Shorts Factory with n8n + faster-whisper + FFmpeg",
+  "url": "https://dev.to/rda_bahbah/replace-49mo-opusclip-forever-self-hosted-ai-shorts-factory-with-n8n-faster-whisper-ffmpeg-en3",
+  "date": "2026-12-25T03:07:24.000Z",
+  "summary": "Most creators and small agencies pay $30-$50 every month just to turn horizontal podcasts or tutorials into vertical 9:16 Shorts with burned-in captions. Here is how I replaced that subscription with a 100% local, $0 API-cost pipeline running on a home server + n8n: The 4-Step Local Pipeline Local Transcription ( faster-whisper ) : Extracts clean timestamped segments with zero cloud API fees…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fdnc6grxm4xxktso5fa7p.png",
+  "fetched": "2026-12-25T03:15:30.268Z"
+ },
+ {
+  "id": "433495f01c89",
+  "source": "devto-ai",
+  "title": "`user_ids` Is Not `memberIds`: Audit the Right Model Grant Key",
+  "url": "https://dev.to/byteio_501/userids-is-not-memberids-audit-the-right-model-grant-key-4lm8",
+  "date": "2026-12-25T03:07:06.000Z",
+  "summary": "A raw model authorization record names direct user grants authorization.user_ids , while MonkeyAI's admin editor maps that list into editor state as memberIds . An access audit that searches only one of those names can report “no direct members” for a model that does list them—or look for an editor-state name that is not the raw payload's field. This walkthrough gives a hand-checkable mapping and…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fan7xoxn9elptf0o0g9k8.png",
+  "fetched": "2026-12-25T03:15:30.268Z"
+ },
+ {
+  "id": "0b51fc436866",
+  "source": "devto-ai",
+  "title": "Two Billing Filters, One Row Set: Hand-Check an Export Before You Label It",
+  "url": "https://dev.to/datars_7274/two-billing-filters-one-row-set-hand-check-an-export-before-you-label-it-4go3",
+  "date": "2026-12-25T03:06:46.000Z",
+  "summary": "A filtered AI billing view is easy to mislabel: a single dropdown can make a row set look like \"tool spend\" or \"refunds\" when the page actually exposes two different filter axes. On MonkeyAI's billing details page, the source defines category filters for model , tool , environment , and other , and separate entry type filters for charge , grant , reset , refund , and adjustment ( billing details…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fbwm6h6nqdrjzudm95vak.png",
+  "fetched": "2026-12-25T03:15:30.268Z"
+ },
+ {
+  "id": "88072c271f4e",
+  "source": "devto-ai",
+  "title": "Building Consistent Jewelry Product Galleries: Lessons From AI Model and Hand Try-On Pipelines",
+  "url": "https://dev.to/_617cc2971bac2d43f7d0f5/building-consistent-jewelry-product-galleries-lessons-from-ai-model-and-hand-try-on-pipelines-2908",
+  "date": "2026-12-25T03:06:11.000Z",
+  "summary": "Generating realistic fashion imagery with AI is already challenging, but fine jewelry introduces a much stricter set of engineering constraints. Unlike a t-shirt or jacket, a 2mm pavé band or a faceted emerald-cut stone immediately breaks visual trust if proportions drift by even 10%, or if metallic highlights look painted rather than reflective. While building ecommerce visual workflows for…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F46gpdo53b41snt5rr066.png",
+  "fetched": "2026-12-25T03:15:30.268Z"
+ },
+ {
+  "id": "4c2ea8aa5cb4",
+  "source": "devto-ai",
+  "title": "Building a Basic Industrial IoT Data Validation Pipeline with Python",
+  "url": "https://dev.to/abrariqbal2002/building-a-basic-industrial-iot-data-validation-pipeline-with-python-1j1j",
+  "date": "2026-12-25T03:05:48.000Z",
+  "summary": "Data is often available from sensors attached to industrial assets in Industrial IoT scenarios. That data will typically need to pass through some level of validation, prior to being consumed by an AI (Artificial Intelligence) function. Below is a simple example of such validation, implemented in Python. Example sensor data Consider a sensor that provides the following data: sensor_data = {…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fwf2dhblzf3qig799nms5.png",
+  "fetched": "2026-12-25T03:15:30.268Z"
+ },
+ {
+  "id": "564c25badd8d",
+  "source": "hackaday",
+  "title": "Extracting Time From Broadcast TV",
+  "url": "https://hackaday.com/2026/12/24/extracting-time-from-broadcast-tv/",
+  "date": "2026-12-25T03:00:25.000Z",
+  "summary": "Clocks and time are so ubiquitous in society and human existence that we often take for granted the amount of effort that goes into coordinating a worldwide time standard. From real-time clocks in modern electronics to GPS, atomic clocks, radio signals, there’s a lot of technology backstopping almost everything outside of using a sundial. But any technology can fail, so it’s good to have a few…",
+  "tags": [
+   "dev",
+   "infra"
+  ],
+  "image": "https://hackaday.com/wp-content/uploads/2026/12/tv-wall-featured.jpg",
+  "fetched": "2026-12-25T03:15:30.268Z"
+ },
+ {
+  "id": "de6aba71d115",
+  "source": "lobsters",
+  "title": "Anacron was backdoored, what now",
+  "url": "https://codon.org.uk/~mjg59/blog/p/anacron-was-backdoored-what-now/",
+  "date": "2026-12-25T02:58:35.000Z",
+  "summary": "Comments",
+  "tags": [
+   "dev"
+  ],
+  "image": "",
+  "fetched": "2026-12-25T03:15:30.268Z"
+ },
+ {
+  "id": "f5353ef1c346",
+  "source": "lobsters",
+  "title": "New \"Tokamak\" Visual Style Shown For KDE Plasma - Phoronix",
+  "url": "https://www.phoronix.com/news/KDE-Tokamak-Design-Style",
+  "date": "2026-12-25T02:30:13.000Z",
+  "summary": "Comments",
+  "tags": [
+   "dev"
+  ],
+  "image": "",
+  "fetched": "2026-12-25T03:15:30.268Z"
+ },
+ {
   "id": "650de8351a49",
   "source": "devto-ai",
   "title": "Claude Code Multi-Agent Deep Dive (1): From a Fresh Brief to a Resumed Agent",
@@ -204,7 +412,8 @@
   "tags": [
    "dev"
   ],
-  "fetched": "2026-12-25T02:10:53.942Z"
+  "fetched": "2026-12-25T02:10:53.942Z",
+  "image": ""
  },
  {
   "id": "e858143899b7",
@@ -216,7 +425,8 @@
   "tags": [
    "dev"
   ],
-  "fetched": "2026-12-25T02:10:53.942Z"
+  "fetched": "2026-12-25T02:10:53.942Z",
+  "image": ""
  },
  {
   "id": "b3edd083882e",
@@ -471,12 +681,13 @@
   "title": "Amazon Makes Its Pregnant Workers Hoist, Haul, and Strain in Violation",
   "url": "https://rewirenewsgroup.com/2026/12/23/amazon-pregnant-workers-lawsuit/",
   "date": "2026-12-24T21:58:46.000Z",
-  "summary": "Article URL: https://rewirenewsgroup.com/2026/12/23/amazon-pregnant-workers-lawsuit/ Comments URL: https://news.ycombinator.com/item?id=51043296 Points: 159 # Comments: 45",
+  "summary": "Article URL: https://rewirenewsgroup.com/2026/12/23/amazon-pregnant-workers-lawsuit/ Comments URL: https://news.ycombinator.com/item?id=51043296 Points: 187 # Comments: 54",
   "tags": [
    "dev",
    "ia"
   ],
-  "fetched": "2026-12-25T02:10:53.942Z"
+  "fetched": "2026-12-25T02:10:53.942Z",
+  "image": ""
  },
  {
   "id": "fa3bb2c6a22c",
@@ -647,15 +858,16 @@
  {
   "id": "d7e0467025cc",
   "source": "hn",
-  "title": "An Ode to Header Files",
+  "title": "An Ode to Header Files (2025)",
   "url": "https://blog.reverberate.org/2025/01/27/an-ode-to-header-files.html",
   "date": "2026-12-24T18:33:57.000Z",
-  "summary": "Article URL: https://blog.reverberate.org/2025/01/27/an-ode-to-header-files.html Comments URL: https://news.ycombinator.com/item?id=51041097 Points: 109 # Comments: 75",
+  "summary": "Article URL: https://blog.reverberate.org/2025/01/27/an-ode-to-header-files.html Comments URL: https://news.ycombinator.com/item?id=51041097 Points: 112 # Comments: 81",
   "tags": [
    "dev",
    "ia"
   ],
-  "fetched": "2026-12-25T02:10:53.942Z"
+  "fetched": "2026-12-25T02:10:53.942Z",
+  "image": ""
  },
  {
   "id": "dd87d41dc2fa",
@@ -858,7 +1070,7 @@
   "title": "The CIA Station in Mexico: The Last JFK Assassination Records Secrets",
   "url": "https://nsarchive.gwu.edu/briefing-book/intelligence-mexico/2026-10-01/cia-station-mexico-last-jfk-assassination-records",
   "date": "2026-12-24T17:05:01.000Z",
-  "summary": "Article URL: https://nsarchive.gwu.edu/briefing-book/intelligence-mexico/2026-10-01/cia-station-mexico-last-jfk-assassination-records Comments URL: https://news.ycombinator.com/item?id=51040075 Points: 196 # Comments: 88",
+  "summary": "Article URL: https://nsarchive.gwu.edu/briefing-book/intelligence-mexico/2026-10-01/cia-station-mexico-last-jfk-assassination-records Comments URL: https://news.ycombinator.com/item?id=51040075 Points: 203 # Comments: 94",
   "tags": [
    "dev",
    "ia"
@@ -966,7 +1178,7 @@
   "title": "An Arm Hackintosh with a Metal driver for AMD RDNA3 GPUs",
   "url": "https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/",
   "date": "2026-12-24T15:42:51.000Z",
-  "summary": "Article URL: https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/ Comments URL: https://news.ycombinator.com/item?id=51039008 Points: 415 # Comments: 200",
+  "summary": "Article URL: https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/ Comments URL: https://news.ycombinator.com/item?id=51039008 Points: 434 # Comments: 208",
   "tags": [
    "dev",
    "ia"
@@ -1258,7 +1470,7 @@
   "title": "Jensen Huang says Nvidia will now be a frontier AI model company",
   "url": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
   "date": "2026-12-24T11:33:09.000Z",
-  "summary": "Article URL: https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda Comments URL: https://news.ycombinator.com/item?id=51036170 Points: 1085 # Comments: 664",
+  "summary": "Article URL: https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda Comments URL: https://news.ycombinator.com/item?id=51036170 Points: 1107 # Comments: 679",
   "tags": [
    "dev",
    "ia"
@@ -1285,7 +1497,7 @@
   "title": "Dutch court orders Meta to halt sales of smart glasses in the Netherlands",
   "url": "https://www.reuters.com/world/dutch-court-orders-meta-halt-sales-smart-glasses-netherlands-2026-12-24/",
   "date": "2026-12-24T11:23:22.000Z",
-  "summary": "https://www.thefirewall.eu/en/articles/offlimits-en-the-fire... Comments URL: https://news.ycombinator.com/item?id=51036098 Points: 679 # Comments: 1019",
+  "summary": "https://www.thefirewall.eu/en/articles/offlimits-en-the-fire... Comments URL: https://news.ycombinator.com/item?id=51036098 Points: 699 # Comments: 1031",
   "tags": [
    "dev",
    "ia"
@@ -1299,7 +1511,7 @@
   "title": "Show HN: I rebuilt 5.3 km of the Berlin Wall in 3D, with its 1984 graffiti",
   "url": "https://mackgrenfell.com/berlin-wall",
   "date": "2026-12-24T11:07:04.000Z",
-  "summary": "Article URL: https://mackgrenfell.com/berlin-wall Comments URL: https://news.ycombinator.com/item?id=51035998 Points: 210 # Comments: 84",
+  "summary": "Article URL: https://mackgrenfell.com/berlin-wall Comments URL: https://news.ycombinator.com/item?id=51035998 Points: 218 # Comments: 86",
   "tags": [
    "dev",
    "ia"
@@ -1460,6 +1672,20 @@
   "fetched": "2026-12-24T10:44:43.347Z"
  },
  {
+  "id": "49b082ed425e",
+  "source": "hn",
+  "title": "I built a live commentator for my kids' table hockey game",
+  "url": "https://simedw.com/2026/12/23/tinyrink-ice-hockey/",
+  "date": "2026-12-24T10:33:33.000Z",
+  "summary": "Article URL: https://simedw.com/2026/12/23/tinyrink-ice-hockey/ Comments URL: https://news.ycombinator.com/item?id=51035762 Points: 105 # Comments: 18",
+  "tags": [
+   "dev",
+   "ia"
+  ],
+  "image": "https://simedw.com/2026/12/23/tinyrink-ice-hockey/images/tinyrink-cover.jpg",
+  "fetched": "2026-12-25T03:15:30.268Z"
+ },
+ {
   "id": "3af72b49e675",
   "source": "devto-ai",
   "title": "Which AI agent memory layers use association graphs instead of flat vector database indexes?",
@@ -1507,7 +1733,7 @@
   "title": "New technology can diagnose four deadly diseases in an hour with little blood",
   "url": "https://conductorshare.nd.edu/news/new-technology-can-diagnose-four-deadly-diseases-in-an-hour/",
   "date": "2026-12-24T10:20:46.000Z",
-  "summary": "Article URL: https://conductorshare.nd.edu/news/new-technology-can-diagnose-four-deadly-diseases-in-an-hour/ Comments URL: https://news.ycombinator.com/item?id=51035653 Points: 225 # Comments: 100",
+  "summary": "Article URL: https://conductorshare.nd.edu/news/new-technology-can-diagnose-four-deadly-diseases-in-an-hour/ Comments URL: https://news.ycombinator.com/item?id=51035653 Points: 227 # Comments: 102",
   "tags": [
    "dev",
    "ia"
@@ -1863,12 +2089,13 @@
   "title": "The IBM mainframe: How it runs and why it survives (2023)",
   "url": "https://arstechnica.com/information-technology/2023/07/the-ibm-mainframe-how-it-runs-and-why-it-survives/",
   "date": "2026-12-24T03:58:11.000Z",
-  "summary": "Article URL: https://arstechnica.com/information-technology/2023/07/the-ibm-mainframe-how-it-runs-and-why-it-survives/ Comments URL: https://news.ycombinator.com/item?id=51032936 Points: 124 # Comments: 50",
+  "summary": "Article URL: https://arstechnica.com/information-technology/2023/07/the-ibm-mainframe-how-it-runs-and-why-it-survives/ Comments URL: https://news.ycombinator.com/item?id=51032936 Points: 130 # Comments: 54",
   "tags": [
    "dev",
    "ia"
   ],
-  "fetched": "2026-12-25T02:10:53.942Z"
+  "fetched": "2026-12-25T02:10:53.942Z",
+  "image": "https://cdn.arstechnica.net/wp-content/uploads/2023/06/new_IBM_z16-1152x648.webp"
  },
  {
   "id": "e66e91e63621",
@@ -2403,7 +2630,7 @@
   "title": "The hard problem of consciousness doesn't correlate with anything",
   "url": "https://www.astralcodexten.com/p/the-hard-problem-of-consciousness",
   "date": "2026-12-23T23:50:16.000Z",
-  "summary": "Article URL: https://www.astralcodexten.com/p/the-hard-problem-of-consciousness Comments URL: https://news.ycombinator.com/item?id=51030842 Points: 178 # Comments: 326",
+  "summary": "Article URL: https://www.astralcodexten.com/p/the-hard-problem-of-consciousness Comments URL: https://news.ycombinator.com/item?id=51030842 Points: 193 # Comments: 354",
   "tags": [
    "dev",
    "ia"
@@ -2761,12 +2988,13 @@
   "title": "For decades, he unclogged Mexico City's sewers. No one wants to replace him",
   "url": "https://www.nytimes.com/2026/12/23/world/americas/mexico-city-sewer-drains-diver.html",
   "date": "2026-12-23T20:50:59.000Z",
-  "summary": "https://archive.ph/oKuMH Comments URL: https://news.ycombinator.com/item?id=51028723 Points: 123 # Comments: 70",
+  "summary": "https://archive.ph/oKuMH Comments URL: https://news.ycombinator.com/item?id=51028723 Points: 140 # Comments: 74",
   "tags": [
    "dev",
    "ia"
   ],
-  "fetched": "2026-12-25T02:10:53.942Z"
+  "fetched": "2026-12-25T02:10:53.942Z",
+  "image": ""
  },
  {
   "id": "ca1f60f2fe74",
@@ -2788,7 +3016,7 @@
   "title": "Show HN: Say Sans – see how English sounds",
   "url": "https://adam.am/saysans/",
   "date": "2026-12-23T20:34:29.000Z",
-  "summary": "Article URL: https://adam.am/saysans/ Comments URL: https://news.ycombinator.com/item?id=51028540 Points: 166 # Comments: 90",
+  "summary": "Article URL: https://adam.am/saysans/ Comments URL: https://news.ycombinator.com/item?id=51028540 Points: 178 # Comments: 95",
   "tags": [
    "dev",
    "ia"
@@ -2911,7 +3139,7 @@
   "title": "Open-source AI backers are organizing for a Washington fight",
   "url": "https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight",
   "date": "2026-12-23T19:17:45.000Z",
-  "summary": "Article URL: https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight Comments URL: https://news.ycombinator.com/item?id=51027595 Points: 1016 # Comments: 370",
+  "summary": "Article URL: https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight Comments URL: https://news.ycombinator.com/item?id=51027595 Points: 1119 # Comments: 392",
   "tags": [
    "dev",
    "ia"
@@ -4056,10 +4284,10 @@
  {
   "id": "d38afb3cca88",
   "source": "hn",
-  "title": "The PhD System in Mathematics",
+  "title": "The Langlands Lab",
   "url": "https://xenaproject.wordpress.com/2026/12/22/the-langlands-lab/",
   "date": "2026-12-23T09:36:47.000Z",
-  "summary": "Article URL: https://xenaproject.wordpress.com/2026/12/22/the-langlands-lab/ Comments URL: https://news.ycombinator.com/item?id=51020661 Points: 110 # Comments: 51",
+  "summary": "Article URL: https://xenaproject.wordpress.com/2026/12/22/the-langlands-lab/ Comments URL: https://news.ycombinator.com/item?id=51020661 Points: 196 # Comments: 83",
   "tags": [
    "dev",
    "ia"
