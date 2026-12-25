@@ -1,5 +1,295 @@
 [
  {
+  "id": "41763e80da66",
+  "source": "devto-ai",
+  "title": "Who Secures the AI Agent in Your CI/CD Pipeline? A Practical DevSecOps Threat Model",
+  "url": "https://dev.to/bulwark-advisory/who-secures-the-ai-agent-in-your-cicd-pipeline-a-practical-devsecops-threat-model-420l",
+  "date": "2026-12-25T23:00:00.000Z",
+  "summary": "How to secure coding and AppSec agents in CI/CD: real 2026 incidents, GitLab, MCP, Kubernetes, AWS/GCP, tool authorization, policy gates, and practical tests. Intro A developer opens a merge request. An AI agent reads the diff, identifies a risky database query, proposes a fix, runs tests, and posts a summary. Everyone saves time. The security team gets involved before the release instead of…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto%2Cformat=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Ffunexzs0ik1ro5drvtnm.png",
+  "fetched": "2026-12-25T23:05:47.555Z"
+ },
+ {
+  "id": "4a0ac7930645",
+  "source": "devto-ai",
+  "title": "Using JSONL as the Source of Truth and Generating Human-Readable Markdown",
+  "url": "https://dev.to/seconddeep/using-jsonl-as-the-source-of-truth-and-generating-human-readable-markdown-1f5e",
+  "date": "2026-12-25T23:00:00.000Z",
+  "summary": "Storing conversation logs as JSONL Reusing the existing extraction process In the previous article, I moved the article production environment from Codex to ChatGPT and created a new heitan-content repository. The approach is to have Codex perform tasks such as extracting and structuring conversation logs, then use those materials to produce articles through dialogue with ChatGPT. In the…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fwzct25iiat5s9eedx68g.png",
+  "fetched": "2026-12-25T23:05:47.555Z"
+ },
+ {
+  "id": "0b60eff90d0f",
+  "source": "devto-ai",
+  "title": "Speed Is a Budget Line Too: What Average Generation Times Say About Planning an AI Short-Drama Pipeline",
+  "url": "https://dev.to/yi_yi_75/speed-is-a-budget-line-too-what-average-generation-times-say-about-planning-an-ai-short-drama-31f8",
+  "date": "2026-12-25T22:56:28.000Z",
+  "summary": "Data snapshot: collected 2026-12-26 06:52 GMT+8 from ShenmeAI's public model stats endpoint (24h window, live upstream, updated 06:50:23). Written by the ShenmeAI team — commercial relationship disclosed. Everyone compares video model prices. Almost nobody compares how long each model takes to give you your footage back — yet for a short-drama pipeline, latency is a scheduling constraint as real…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fr2j8jdvj4ofbu51zlx42.png",
+  "fetched": "2026-12-25T23:05:47.555Z"
+ },
+ {
+  "id": "d5a9069a8c47",
+  "source": "devto-ai",
+  "title": "We scanned 26 well-known business websites as AI crawlers. 1 in 3 turned the bots away.",
+  "url": "https://dev.to/tutiskes/we-scanned-26-well-known-business-websites-as-ai-crawlers-1-in-3-turned-the-bots-away-48l5",
+  "date": "2026-12-25T22:52:55.000Z",
+  "summary": "Customers increasingly ask ChatGPT, Claude and Perplexity which restaurant, dentist or tool to pick. So we pointed our free AI visibility scanner at 26 well-known business websites (restaurants, home services, health, e-commerce and SaaS) and recorded what an AI crawler would get. Full results and method: https://boprofit.com/ai-visibility/study Key numbers (n = 26, scanned 26 Dec 2026) Finding…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fxgt455ladkhhk40evhag.png",
+  "fetched": "2026-12-25T23:05:47.555Z"
+ },
+ {
+  "id": "ff6129bf47fa",
+  "source": "devto-ai",
+  "title": "Can AI Agents Improve Their Own Harnesses? Inside RSIBench (arXiv:2612.41450)",
+  "url": "https://dev.to/jian_hong_5afb8bc1ea45789/can-ai-agents-improve-their-own-harnesses-inside-rsibench-arxiv261241450-4c62",
+  "date": "2026-12-25T22:52:28.000Z",
+  "summary": "Can an AI agent actually improve its own harness without touching model weights? A December 24 arXiv paper by Yuxuan Zhang, Kelsey R. Allen, Wenhu Chen, and collaborators (UBC, Vector Institute, Waterloo, Berkeley, Caltech, CMU, Google, and more), RSIBench: Can AI Agents Improve Their Own Harnesses? , tests recursive self-improvement in a concrete setting: evolving the open-source Pi agent…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto%2Cformat=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fwjk9thh2b3n1stnnkj05.jpg",
+  "fetched": "2026-12-25T23:05:47.555Z"
+ },
+ {
+  "id": "ab0b679ad607",
+  "source": "devto-ai",
+  "title": "How to have Claude Code find, fix and resolve production errors",
+  "url": "https://dev.to/greatworkco/how-to-have-claude-code-find-fix-and-resolve-production-errors-4hhj",
+  "date": "2026-12-25T22:47:06.000Z",
+  "summary": "Originally published at runheed.com . Connect Runheed to Claude Code, then ask \"what broke in production since the last deploy?\" Claude calls runheed_get_recent, reads the stack trace with runheed_get_error, edits the code in your repo, and after you commit it marks the error resolved with the commit hash. If the error happens again, it reopens on its own. The loop, step by step Your app reports…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fp76wzbtgqy99oqm90e5w.png",
+  "fetched": "2026-12-25T23:05:47.555Z"
+ },
+ {
+  "id": "f7de527c4d10",
+  "source": "devto-ai",
+  "title": "Why Your MCP Server Breaks Local 4B-12B VLMs: Schema Token Tax, Windows 11 Benchmarks, and Fuzzing",
+  "url": "https://dev.to/apartman36/why-your-mcp-server-breaks-local-4b-12b-vlms-schema-token-tax-windows-11-benchmarks-and-fuzzing-56ja",
+  "date": "2026-12-25T22:44:10.000Z",
+  "summary": "When people benchmark Computer Use agents, they usually measure screenshot latency or click accuracy. They almost never measure the JSON schema injected into the prompt before turn 1. That omission breaks local 4B to 12B vision-language models. Every stdio Model Context Protocol server sends its tools/list schema and InitializeResult.instructions to the host on startup. On an 8K context window, a…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto%2Cformat=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fyhx5c9cgyr6vsewk1ty7.png",
+  "fetched": "2026-12-25T23:05:47.555Z"
+ },
+ {
+  "id": "bd1a7022f00b",
+  "source": "devto-ai",
+  "title": "Acrobat AI Edits PDFs From Natural-Language Requests: What Beginners Should Know",
+  "url": "https://dev.to/aitoolssimplified/acrobat-ai-edits-pdfs-from-natural-language-requests-what-beginners-should-know-5fp5",
+  "date": "2026-12-25T22:43:33.000Z",
+  "summary": "Adobe's December 2026 Acrobat release notes add plain-English PDF editing, Read-panel reports, slides and podcasts, and PDF Spaces upgrades. The useful part for beginners: you can ask the AI Assistant to fix spelling, remove pages, rename, or compress a file instead of hunting through menus. The catch most headlines skip: in Adobe's own comparison, those AI-powered tools are marked for Acrobat…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F7gd0god60raswth4u86l.jpg",
+  "fetched": "2026-12-25T23:05:47.555Z"
+ },
+ {
+  "id": "facbedbebd92",
+  "source": "devto-ai",
+  "title": "Telvanti Brings AI Phone Agents to Inbound Calls, Follow-Up and Sales",
+  "url": "https://dev.to/telvanti/telvanti-brings-ai-phone-agents-to-inbound-calls-follow-up-and-sales-5gbc",
+  "date": "2026-12-25T22:43:07.000Z",
+  "summary": "A locksmith misses a call at 11 PM because both hands are on a job. An electrician's office closes at 5, and the calls keep coming. A service company has a list of past customers who asked for a callback and never got one. In each case the phone rang, or should have rung back, and nobody was there to handle it. Telvanti is built for that gap. The company provides natural, human-sounding AI phone…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Ft6g141jcgtldt5m486hh.png",
+  "fetched": "2026-12-25T23:05:47.555Z"
+ },
+ {
+  "id": "990973c0e330",
+  "source": "devto-ai",
+  "title": "Human approval is not a boolean: receipts for MCP write tools",
+  "url": "https://dev.to/leandrocaladoapiglitch/human-approval-is-not-a-boolean-receipts-for-mcp-write-tools-14h",
+  "date": "2026-12-25T22:40:59.000Z",
+  "summary": "Most agent stacks implement human approval as a boolean: the model proposes a write, a human clicks approve, the tool runs. That boolean approves nothing in particular. Between the click and the execution, the arguments can change, the target can drift, and the same approval can be replayed on the next call. If your audit log only says approved: true , you cannot reconstruct what the human…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fy2wtrbn4j66xsx5fovsr.png",
+  "fetched": "2026-12-25T23:05:47.555Z"
+ },
+ {
+  "id": "dc4a17bee0aa",
+  "source": "devto-ai",
+  "title": "Claude and ChatGPT connectors for marketing: connect every account once",
+  "url": "https://dev.to/hermoso/claude-and-chatgpt-connectors-for-marketing-connect-every-account-once-gn1",
+  "date": "2026-12-25T22:39:45.000Z",
+  "summary": "Here's a fun bit of maths. Say you use three AI tools: Claude for thinking, ChatGPT on your phone, Cursor when you're building. And say your marketing lives on six platforms: Meta, Google Ads, TikTok, LinkedIn, Stripe and HubSpot. To give every agent access to every account, that's eighteen connections. Each one is its own sign-in, its own API key in its own config file, its own expiry date. Now…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto%2Cformat=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F7m43n0x5kdgq6om2cncm.jpg",
+  "fetched": "2026-12-25T23:05:47.555Z"
+ },
+ {
+  "id": "3c7cc5178fbd",
+  "source": "devto-ai",
+  "title": "GLM-5.4 Abliterated Benchmark: Reverse reasoning_effort Laws, 32K Cache Caps & Uncensored LLM API Guide (Go)",
+  "url": "https://dev.to/jon_bonnette_884670c834b5/glm-54-abliterated-benchmark-reverse-reasoningeffort-laws-32k-cache-caps-uncensored-llm-api-2bgm",
+  "date": "2026-12-25T22:39:38.000Z",
+  "summary": "The moment Z.ai shipped GLM-5.4 , bringing a 28-layer weight-sharing Loop Transformer architecture into the 1M -context native multimodal flagship tier, our 10-engineer autonomous robotics and edge telemetry platform team asked one blunt question: does abliterating shared loop weights quietly wreck multi-file coding and vision logic? We wired five Zero Data Retention (ZDR) open-weight and…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fzpvpefqx6ockgvdnxta9.png",
+  "fetched": "2026-12-25T23:05:47.555Z"
+ },
+ {
+  "id": "fd0a2015c899",
+  "source": "hackaday",
+  "title": "It’s a Christmas E-ink Bauble Miracle!",
+  "url": "https://hackaday.com/2026/12/25/its-a-christmas-e-ink-bauble-miracle/",
+  "date": "2026-12-25T21:00:07.000Z",
+  "summary": "[Carl Bugeja] was on the quest to make a Christmas bauble for his wife, an avid bauble collector. What unfolded next on the journey was nothing short of a series of miracles to complete and deliver the gift before Christmas. The project started with a few requirements: look cool, display photos, and last the entire holiday on one charge. To accomplish this, [Carl Bugeja] selected a six colour…",
+  "tags": [
+   "dev",
+   "infra"
+  ],
+  "image": "https://hackaday.com/wp-content/uploads/2026/12/eink_bauble.jpg",
+  "fetched": "2026-12-25T23:05:47.555Z"
+ },
+ {
+  "id": "88bc7e15a17b",
+  "source": "newstack",
+  "title": "An AI coding agent was asked to debug a failing Ruby test — it debugged the wrong program instead",
+  "url": "https://thenewstack.io/ruby-ai-agent-debugger/",
+  "date": "2026-12-25T20:09:27.000Z",
+  "summary": "AI coding agents can run into a peculiar problem when debugging Ruby applications. If the agent’s shell tool waits for The post An AI coding agent was asked to debug a failing Ruby test — it debugged the wrong program instead appeared first on The New Stack .",
+  "tags": [
+   "devops",
+   "infra"
+  ],
+  "image": "https://cdn.thenewstack.io/media/2026/12/5db329e1-alex-shuper-qsunqxc4age-unsplash-1024x576.jpg",
+  "fetched": "2026-12-25T23:05:47.555Z"
+ },
+ {
+  "id": "e6c7301693d0",
+  "source": "uxcollective",
+  "title": "A product manager’s 24 reflections on 2026",
+  "url": "https://uxdesign.cc/a-product-managers-24-reflections-on-2026-7f9a01c1eadd?source=rss----138adf9c44c---4",
+  "date": "2026-12-25T19:21:35.000Z",
+  "summary": "and why I had to learn to trust my stupid meat brain 2026 — harness engineering, spec driven development, persistence, agentic misalignment, connectors, swarms, recursive self improvement, AGI, oh my! And all of it landing as I was also going through some big changes, hanging up my individual contributor status as a product manager and becoming a manager/director. The end of an era and the start…",
+  "tags": [
+   "ux"
+  ],
+  "image": "https://cdn-images-1.medium.com/max/1024/1*5VwTmN1edc-CNA3avIQINw.jpeg",
+  "fetched": "2026-12-25T23:05:47.555Z"
+ },
+ {
+  "id": "ca3f955fbc15",
+  "source": "uxcollective",
+  "title": "Human-led is a losing brand",
+  "url": "https://uxdesign.cc/human-led-is-a-losing-brand-85f27e10cbf8?source=rss----138adf9c44c---4",
+  "date": "2026-12-25T19:20:31.000Z",
+  "summary": "The tool gets you the competent version. The hour that makes it good is the part nobody can download. Your clients are building their own prototypes now. Make them good, or get out of the way. An inevitable question from a client finally came up recently. My client asked me why he would pay me when he has the same AI I do? He’s got the same models, can prompt them all day for free, get an outcome…",
+  "tags": [
+   "ux"
+  ],
+  "image": "https://cdn-images-1.medium.com/max/1024/1*Pnzb_AhzMH-xsLJLrNQP2w.jpeg",
+  "fetched": "2026-12-25T23:05:47.555Z"
+ },
+ {
+  "id": "df397f7f5b0a",
+  "source": "hn",
+  "title": "Jev 1.16",
+  "url": "https://typesafe.ai/blog/jev-1-16",
+  "date": "2026-12-25T19:15:02.000Z",
+  "summary": "Article URL: https://typesafe.ai/blog/jev-1-16 Comments URL: https://news.ycombinator.com/item?id=51052794 Points: 117 # Comments: 65",
+  "tags": [
+   "dev",
+   "ia"
+  ],
+  "image": "https://framerusercontent.com/images/RtIGTDwO43jR4ZDilesXiR5znc.jpg",
+  "fetched": "2026-12-25T23:05:47.555Z"
+ },
+ {
+  "id": "30a87791c703",
+  "source": "lobsters",
+  "title": "Dev Mystery Hunt",
+  "url": "https://www.youtube.com/watch?v=GLnhonvVacE",
+  "date": "2026-12-25T18:02:55.000Z",
+  "summary": "Hey all! I'm excited to announce Dev Mystery Hunt! It is a set of eight leisurely programming puzzles set in a silly retro MMO world, which you can solve in any programming language you want, in any order you want. Difficulty: I hand-crafted the puzzles to be below the difficulty level of Advent of Code. AI: I made the game without the use of AI and the general idea is that people would enjoy the…",
+  "tags": [
+   "dev"
+  ],
+  "image": "",
+  "fetched": "2026-12-25T23:05:47.555Z"
+ },
+ {
+  "id": "eb119aff021b",
+  "source": "hn",
+  "title": "Freenet 1.0",
+  "url": "https://freenet.org/about/news/freenet-1-0/",
+  "date": "2026-12-25T18:01:56.000Z",
+  "summary": "Article URL: https://freenet.org/about/news/freenet-1-0/ Comments URL: https://news.ycombinator.com/item?id=51052051 Points: 525 # Comments: 168",
+  "tags": [
+   "dev",
+   "ia"
+  ],
+  "image": "https://freenet.org/images/og-card.png",
+  "fetched": "2026-12-25T23:05:47.555Z"
+ },
+ {
+  "id": "3db37331e0a8",
+  "source": "hackaday",
+  "title": "The Curiosity Rover Becomes Longest Operating Mars Surface Mission",
+  "url": "https://hackaday.com/2026/12/25/the-curiosity-rover-becomes-longest-operating-mars-surface-mission/",
+  "date": "2026-12-25T18:00:25.000Z",
+  "summary": "Although the Perseverance rover has stolen much of the limelight the past years as it trundled over the surface of Mars alongside its Ingenuity helicopter buddy, the Curiosity rover is still going strong since it landed on Aeolis Palus inside the Gale crater on August 6 of 2012. The car-sized rover is still going strong today, which allowed it to break the record for longest operating surface…",
+  "tags": [
+   "dev",
+   "infra"
+  ],
+  "image": "https://hackaday.com/wp-content/uploads/2026/12/mars_curiosity_rover_nasa-e1798181016478.jpg",
+  "fetched": "2026-12-25T23:05:47.555Z"
+ },
+ {
+  "id": "93a38fa2fb00",
+  "source": "nngroup",
+  "title": "Top 10 UX Videos of 2026",
+  "url": "https://www.nngroup.com/articles/top-videos-2026/?utm_source=rss&utm_medium=feed&utm_campaign=rss-syndication",
+  "date": "2026-12-25T18:00:00.000Z",
+  "summary": "Summary: The videos published in 2026 that were most popular at launch These are the videos published in 2026 that were most popular with our audience at launch. Each video runs for 3–7 minutes. Outcome-oriented design shifts how we approach UX in the AI era. Instead of designing single interfaces, designers now define adaptive frameworks that respond to individual user goals rather than…",
+  "tags": [
+   "ux"
+  ],
+  "image": "https://media.nngroup.com/media/articles/opengraph_images/Top_10_Videos2026.png",
+  "fetched": "2026-12-25T23:05:47.555Z"
+ },
+ {
   "id": "6d15165a3f4a",
   "source": "devto-ai",
   "title": "Claude Fable 5.2 and Mythos 5.2 on Bedrock Get EU Inference Profiles: Facts and Gaps",
@@ -208,6 +498,20 @@
   "fetched": "2026-12-25T17:52:10.918Z"
  },
  {
+  "id": "b6e88a239882",
+  "source": "hn",
+  "title": "Inference Cooperative",
+  "url": "https://docs.inference.coop/",
+  "date": "2026-12-25T15:49:54.000Z",
+  "summary": "Article URL: https://docs.inference.coop/ Comments URL: https://news.ycombinator.com/item?id=51050669 Points: 249 # Comments: 94",
+  "tags": [
+   "dev",
+   "ia"
+  ],
+  "image": "",
+  "fetched": "2026-12-25T23:05:47.555Z"
+ },
+ {
   "id": "d383c390fcb4",
   "source": "simonw",
   "title": "Pelican brass band Christmas carols",
@@ -220,6 +524,20 @@
   ],
   "image": "https://static.simonwillison.net/static/2026/pelican-carols.webp",
   "fetched": "2026-12-25T17:52:10.918Z"
+ },
+ {
+  "id": "4f2ac1f04158",
+  "source": "hn",
+  "title": "Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?",
+  "url": "https://news.ycombinator.com/item?id=51050528",
+  "date": "2026-12-25T15:34:21.000Z",
+  "summary": "Just read through Anthropic’s privacy policy https://www.anthropic.com/legal/privacy Section 10 says about my inputs and outputs: To improve the Services and conduct research (excluding model training) Section 2 says: ...to train and improve Anthropic AI models, unless you opt out through your account settings. Q: If I opt out, can they still use my traces to build RL environments to solve…",
+  "tags": [
+   "dev",
+   "ia"
+  ],
+  "image": "",
+  "fetched": "2026-12-25T23:05:47.555Z"
  },
  {
   "id": "2f7888b38015",
@@ -280,7 +598,7 @@
   "title": "Found a backdoor on my NixOS laptop",
   "url": "https://discourse.nixos.org/t/found-a-backdoor-on-my-nixos-laptop-disguised-as-a-nix-update-service/80793",
   "date": "2026-12-25T14:59:10.000Z",
-  "summary": "Article URL: https://discourse.nixos.org/t/found-a-backdoor-on-my-nixos-laptop-disguised-as-a-nix-update-service/80793 Comments URL: https://news.ycombinator.com/item?id=51050196 Points: 268 # Comments: 151",
+  "summary": "Article URL: https://discourse.nixos.org/t/found-a-backdoor-on-my-nixos-laptop-disguised-as-a-nix-update-service/80793 Comments URL: https://news.ycombinator.com/item?id=51050196 Points: 475 # Comments: 366",
   "tags": [
    "dev",
    "ia"
@@ -303,6 +621,20 @@
   "fetched": "2026-12-25T17:52:10.918Z"
  },
  {
+  "id": "62eea42033cc",
+  "source": "hn",
+  "title": "Ladybird 2026.52.0 (alpha); password manager improvements, among others",
+  "url": "https://github.com/LadybirdBrowser/ladybird/releases/tag/2026.52.0",
+  "date": "2026-12-25T14:05:26.000Z",
+  "summary": "Article URL: https://github.com/LadybirdBrowser/ladybird/releases/tag/2026.52.0 Comments URL: https://news.ycombinator.com/item?id=51049698 Points: 111 # Comments: 38",
+  "tags": [
+   "dev",
+   "ia"
+  ],
+  "image": "https://opengraph.githubassets.com/1205f539fe9814625841f3996b48665b5b2250b07f59a1a8dff1c85238aace5a/LadybirdBrowser/ladybird/releases/tag/2026.52.0",
+  "fetched": "2026-12-25T23:05:47.555Z"
+ },
+ {
   "id": "5e1085fad775",
   "source": "lobsters",
   "title": "Ruby 4.1.0 Released",
@@ -321,7 +653,7 @@
   "title": "The Grug Brained Developer (2022)",
   "url": "https://grugbrain.dev/",
   "date": "2026-12-25T13:35:44.000Z",
-  "summary": "Article URL: https://grugbrain.dev/ Comments URL: https://news.ycombinator.com/item?id=51049398 Points: 382 # Comments: 131",
+  "summary": "Article URL: https://grugbrain.dev/ Comments URL: https://news.ycombinator.com/item?id=51049398 Points: 541 # Comments: 180",
   "tags": [
    "dev",
    "ia"
@@ -1188,6 +1520,20 @@
   ],
   "image": "https://hackaday.com/wp-content/uploads/2026/12/montage_800x-banner.png",
   "fetched": "2026-12-25T02:10:53.942Z"
+ },
+ {
+  "id": "564926b7cd41",
+  "source": "vercel",
+  "title": "Kimi K3.2 Flash now available on AI Gateway",
+  "url": "https://vercel.com/changelog/kimi-k3-2-flash-now-available-on-ai-gateway",
+  "date": "2026-12-25T00:00:00.000Z",
+  "summary": "",
+  "tags": [
+   "front",
+   "infra"
+  ],
+  "image": "https://assets.vercel.com/image/upload/contentful/image/e5382hct74si/225AWAIWv2RMha71Mbfsw/edfbfcc4a6f9ff01d4be571d03d672f4/Vercel_x_Moonshot.png",
+  "fetched": "2026-12-25T23:05:47.555Z"
  },
  {
   "id": "3e0d164488cc",
@@ -51806,61 +52152,5 @@
   ],
   "fetched": "2026-12-08T11:36:38.489Z",
   "image": "https://huggingface.co/blog/assets/training-swarms/thumbnail.png"
- },
- {
-  "id": "bb9905a025a9",
-  "source": "latent",
-  "title": "The Revolution vs The Renaissance — Thariq Shihipar, OpenAI",
-  "url": "https://latent.space/p/the_revolution_vs_the_renaissance_thariq_shihipar_openai/",
-  "date": "2026-11-25T22:28:01.000Z",
-  "summary": "AI can make software cheap enough to produce by the thousand and still give you more time to make one thing feel right. At AI Engineer CODE, Thariq Shihipar shows how those two futures can coexist. In his fighting game, he edits the size of a rock in the /human folder and immediately tries the throw. He also built a Mac Dock that switched modes, used it, and realized he cared more about noticing…",
-  "tags": [
-   "ia"
-  ],
-  "fetched": "2026-12-08T11:36:38.489Z",
-  "image": "https://i.ytimg.com/vi/Qe9d9dWyED0/maxresdefault.jpg"
- },
- {
-  "id": "6d65322fae13",
-  "source": "pod-latent",
-  "title": "The Revolution vs The Renaissance — Thariq Shihipar, OpenAI",
-  "url": "https://lspace.beehiiv.com/podcast/s/latent_space_the_ai_engineer_podcast/the_revolution_vs_the_renaissance_thariq_shihipar_openai",
-  "date": "2026-11-25T22:28:01.000Z",
-  "summary": "AI can make software cheap enough to produce by the thousand and still give you more time to make one thing feel right. At AI Engineer CODE, Thariq Shihipar shows how those two futures can coexist. In his fighting game, he edits the size of a rock in the /human folder and immediately tries the throw. He also built a Mac Dock that switched modes, used it, and realized he cared more about noticing…",
-  "tags": [
-   "ia",
-   "podcast"
-  ],
-  "fetched": "2026-12-08T12:05:35.392Z",
-  "image": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=jpeg,onerror=redirect,quality=80/uploads/asset/file/70f849d6-78e8-4a4a-b114-e461f1542ea9/V06-podcast-cover.jpg?t=1795644047"
- },
- {
-  "id": "0adede8d0779",
-  "source": "yt-latent",
-  "title": "The Revolution vs The Renaissance — Thariq Shihipar, OpenAI",
-  "url": "https://www.youtube.com/watch?v=Qe9d9dWyED0",
-  "date": "2026-11-25T22:11:27.000Z",
-  "summary": "",
-  "tags": [
-   "ia",
-   "video"
-  ],
-  "fetched": "2026-12-08T12:05:35.392Z",
-  "image": "https://i2.ytimg.com/vi/Qe9d9dWyED0/hqdefault.jpg"
- },
- {
-  "id": "ff968f57161d",
-  "source": "pod-shipit",
-  "title": "Ship It Conversations: Moving Kafka to EKS at Honeycomb, Six Cluster Cutovers, and Why the Hardest Part Wasn't Technical With Josh Parsons",
-  "url": "https://rss.com/podcasts/ship-it-weekly/3353370",
-  "date": "2026-11-25T21:05:00.000Z",
-  "summary": "This is a guest conversation episode of Ship It Weekly , separate from the weekly news recaps. In this Ship It Conversations episode, I talk with Josh Parsons, Staff Software Engineer at Honeycomb, who led Honeycomb's move from self-hosted Confluent Platform and ZooKeeper on EC2 to open-source Apache Kafka in KRaft mode on EKS, run with Strimzi. Six clusters, each cut over in two to four hours…",
-  "tags": [
-   "devops",
-   "infra",
-   "podcast"
-  ],
-  "fetched": "2026-12-08T12:05:35.392Z",
-  "image": "https://media.rss.com/ship-it-weekly/ep_cover_20261125_063307_3de0ec0f6c1d16e5cd7eec5b049f264a.jpg"
  }
 ]
