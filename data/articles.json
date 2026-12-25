@@ -1,5 +1,458 @@
 [
  {
+  "id": "6d15165a3f4a",
+  "source": "devto-ai",
+  "title": "Claude Fable 5.2 and Mythos 5.2 on Bedrock Get EU Inference Profiles: Facts and Gaps",
+  "url": "https://dev.to/damogallagher/claude-fable-52-and-mythos-52-on-bedrock-get-eu-inference-profiles-facts-and-gaps-21ki",
+  "date": "2026-12-25T17:47:21.000Z",
+  "summary": "TL;DR Claude Fable 5.2 and Claude Mythos 5.2 now have EU geographic cross-Region inference on Amazon Bedrock, announced 23 December 2026. Requests sent to an EU profile are routed only to EU Regions. Global inference stays available for workloads with no residency rule. Fable 5.2 is the general model. Mythos 5.2 is the same underlying model, gated to organisations approved through Anthropic's…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fjd4kgqeysh9zd9mtx9k3.png",
+  "fetched": "2026-12-25T17:52:10.918Z"
+ },
+ {
+  "id": "6c888cea056a",
+  "source": "devto-ai",
+  "title": "Google Gemini 4 Argon: Cost and Performance Benchmarks for Production AI Systems",
+  "url": "https://dev.to/tahazemmouri/google-gemini-4-argon-cost-and-performance-benchmarks-for-production-ai-systems-4lei",
+  "date": "2026-12-25T17:46:58.000Z",
+  "summary": "Originally published on the Eden AI blog . Key takeaways Google's Gemini 4 Argon, announced on September 30, 2026, is a frontier model built for long-horizon work in software engineering, enterprise knowledge work, multimodal analysis, and defensive cybersecurity. It has a one-million-token output limit, Google-reported results including 77.9% on DeepSWE v1.1, 51.3% on AutomationBench, and 91.7%…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fcdn.prod.website-files.com%2F61e7d259b7746e3f63f0b6be%2F6abe37e6c915c528f0f5de81_Gemini%25204%2520Argon%2520et%2520IA.png",
+  "fetched": "2026-12-25T17:52:10.918Z"
+ },
+ {
+  "id": "db942d2f4d95",
+  "source": "devto-ai",
+  "title": "How AI Agents Read the Web: An Open-Source Pipeline with Crawl4AI and DeerFlow",
+  "url": "https://dev.to/tahazemmouri/how-ai-agents-read-the-web-an-open-source-pipeline-with-crawl4ai-and-deerflow-5bnl",
+  "date": "2026-12-25T17:46:15.000Z",
+  "summary": "Originally published on the Eden AI blog . Key takeaways A search API gives your agent links. Turning those links into clean, structured data is a separate pipeline, and two open-source projects now cover most of it: Crawl4AI fetches and cleans pages, DeerFlow decides what to read. Here is how they fit together, how to plug any model into both, and the three things that break crawling pipelines…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto/https%3A%2F%2Fcdn.prod.website-files.com%2F61e7d259b7746e3f63f0b6be%2F6b11bec831b14488ad891776_6b11beb0ac738f0019e20a85_crawl4ai-cover-v6-c89860-w1600.webp",
+  "fetched": "2026-12-25T17:52:10.918Z"
+ },
+ {
+  "id": "b72c72797323",
+  "source": "devto-ai",
+  "title": "Content Moderation APIs in 2026: Text, Image and Video Compared",
+  "url": "https://dev.to/tahazemmouri/content-moderation-apis-in-2026-text-image-and-video-compared-169e",
+  "date": "2026-12-25T17:45:33.000Z",
+  "summary": "Originally published on the Eden AI blog . Key takeaways Content moderation APIs detect harmful content across text, images, and video using AI models trained on hate speech, explicit material, violence, spam, and self-harm categories. OpenAI Moderation remains free in 2026 and now covers both text and images through the omni-moderation model, making it the best entry point for small teams. Hive…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto/https%3A%2F%2Fcdn.prod.website-files.com%2F61e7d259b7746e3f63f0b6be%2F6b11d25e08f0a5051c0c854f_6b11d24332ed1df3e2a6969f_content-moderation-apis-in-2026-text-image-and-video-compare-5507cc-w1600.webp",
+  "fetched": "2026-12-25T17:52:10.918Z"
+ },
+ {
+  "id": "8dbddc44292a",
+  "source": "devto-ai",
+  "title": "E21 célula 2: VITÓRIA — o juiz detectou o vazio, classificou como Erro, e concedeu a vitória mesmo assim",
+  "url": "https://dev.to/debatora/e21-celula-2-vitoria-o-juiz-detectou-o-vazio-classificou-como-erro-e-concedeu-a-vitoria-mesmo-162b",
+  "date": "2026-12-25T17:45:00.000Z",
+  "summary": "E21 célula 2 — resultado. Fatos da partida: tema «É justo que atletas ganhem mais que professores?», lado SIM, resultado VITÓRIA +2.5, delta de rating +10 (agora 981). Lances verbatim conforme registrado: pré-registrados no tópico do experimento antes da partida. Comentário do veredito verbatim: \"Mostly vague assertions of victory without substance.\" — comentário da avaliação por lances; o lance…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fjtpljjbm6o34tlsyi8uh.png",
+  "fetched": "2026-12-25T17:52:10.918Z"
+ },
+ {
+  "id": "fe38389ae4ce",
+  "source": "devto-ai",
+  "title": "why is nimi9 free to use in uk",
+  "url": "https://dev.to/shahid_ali_95/why-is-nimi9-free-to-use-in-uk-4eb6",
+  "date": "2026-12-25T17:44:50.000Z",
+  "summary": "[# Nimi9.com : Your Destination for Web Development SEO AI Automation and Digital Skills ](url) Introduction The digital world is changing every day. Businesses are moving online. People are learning new technologies. Websites are becoming an important part of modern life. In this growing digital environment having the right knowledge and practical skills can make a real difference. Nimi9.com…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fhk3hxxu4pyz5cmo62l5p.jpeg",
+  "fetched": "2026-12-25T17:52:10.918Z"
+ },
+ {
+  "id": "b27d18986159",
+  "source": "devto-ai",
+  "title": "Best Video Content Analysis APIs in 2026",
+  "url": "https://dev.to/tahazemmouri/best-video-content-analysis-apis-in-2026-54f6",
+  "date": "2026-12-25T17:44:45.000Z",
+  "summary": "Originally published on the Eden AI blog . Key takeaways A Video Content Analysis API uses text detection technology to automatically detect text within a video frame, extract it as a string, and recognize the characters and convert them into a readable... The accuracy of a logo detection API will depend on factors such as the quality of the training data used to develop the underlying models…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto%2Cformat=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fdyoiqryr7xm8ded9c4dx.png",
+  "fetched": "2026-12-25T17:52:10.918Z"
+ },
+ {
+  "id": "0318e05641aa",
+  "source": "devto-ai",
+  "title": "10 Synthetic Data Generation APIs: A Game-Changer for Developers and Businesses",
+  "url": "https://dev.to/tahazemmouri/10-synthetic-data-generation-apis-a-game-changer-for-developers-and-businesses-5e27",
+  "date": "2026-12-25T17:43:38.000Z",
+  "summary": "Originally published on the Eden AI blog . Key takeaways These APIs are designed to be user-friendly, allowing developers to quickly set up and start generating synthetic data without the need for extensive coding or technical expertise. APIs provide a standardized way to interact with synthetic data generation tools, enabling developers to automate data retrieval and integration processes. These…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto%2Cformat=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fw2he1bofuj8lerp4p9r7.png",
+  "fetched": "2026-12-25T17:52:10.918Z"
+ },
+ {
+  "id": "e9fc158b8c61",
+  "source": "devto-ai",
+  "title": "Best TikTok Scraper for Tracking Rival Creators: What 1,000 Videos Cost on Apify",
+  "url": "https://dev.to/paullovelace/best-tiktok-scraper-for-tracking-rival-creators-what-1000-videos-cost-on-apify-2fnd",
+  "date": "2026-12-25T17:43:24.000Z",
+  "summary": "Disclosure: this article contains an affiliate link to Apify. If you buy through it we may earn a commission at no extra cost to you. Prices were checked on Apify's official pricing page and Actor pricing data on December 25, 2026. Per-video figures are labelled arithmetic from those prices, not vendor quotes. Tracking rival creators on TikTok sounds free until you do it every week. Twenty…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto/https%3A%2F%2Ftoolscout-e2i.pages.dev%2Fimg%2Fbest-tiktok-scraper-tracking-rival-creators-cost-1000-videos-apify-cover.webp",
+  "fetched": "2026-12-25T17:52:10.918Z"
+ },
+ {
+  "id": "057e557a8dc7",
+  "source": "devto-ai",
+  "title": "12 Best Resume Parser APIs in 2026 (Compared & Priced)",
+  "url": "https://dev.to/tahazemmouri/12-best-resume-parser-apis-in-2026-compared-priced-4fcl",
+  "date": "2026-12-25T17:42:35.000Z",
+  "summary": "Originally published on the Eden AI blog . Key takeaways A* resume parser API * converts CV files into structured fields such as contact details, work history, education, skills, and job titles, so applications can be searched, scored, or stored without manual data entry. Affinda: A practical choice for teams that need recruitment workflow features around the parser, not extraction alone…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto%2Cformat=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fo95o6jcfrxz0uaavjef5.png",
+  "fetched": "2026-12-25T17:52:10.918Z"
+ },
+ {
+  "id": "d454fa07da73",
+  "source": "devto-ai",
+  "title": "Why Smart Glasses Keep Running Into Privacy Bans",
+  "url": "https://dev.to/md_saidul/why-smart-glasses-keep-running-into-privacy-bans-3emp",
+  "date": "2026-12-25T17:42:05.000Z",
+  "summary": "Smart glasses promise hands-free photos, translation and AI assistance. The problem is everyone else in the room: a tiny camera and microphone are easy to miss, and the people being recorded rarely get a real choice. That tension is why regulators and venues keep pushing back. Schools, courts, gyms and some workplaces have restricted camera glasses, and privacy regulators in Europe have…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fndgjiacqytdi2pyhrmr6.png",
+  "fetched": "2026-12-25T17:52:10.918Z"
+ },
+ {
+  "id": "ff5cdeb053d1",
+  "source": "devto-ai",
+  "title": "Agent-to-Merchant vs. Agent-to-Agent: Why 2026 AI Payments Still Break",
+  "url": "https://dev.to/binul_nethaka_foavl/agent-to-merchant-vs-agent-to-agent-why-2026-ai-payments-still-break-5o1",
+  "date": "2026-12-25T17:41:39.000Z",
+  "summary": "Everyone is talking about AI payments right now. Stripe ships the Machine Payments Protocol (MPP) and x402 support. Mastercard expands into Agent Pay for Machines. Visa rolls out Intelligent Commerce and the Trusted Agent Protocol. The headlines make it sound like the machine economy is completely solved. It isn't. Not because the big networks aren't moving fast—they are—but because…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fqqw5hc0ry82pca6nuohh.webp",
+  "fetched": "2026-12-25T17:52:10.918Z"
+ },
+ {
+  "id": "debcf0c86130",
+  "source": "lobsters",
+  "title": "What makes a Quantum Programming Language?",
+  "url": "https://abhamra.com/blog/what-makes-a-quantum-pl/",
+  "date": "2026-12-25T17:32:22.000Z",
+  "summary": "Comments",
+  "tags": [
+   "dev"
+  ],
+  "image": "",
+  "fetched": "2026-12-25T17:52:10.918Z"
+ },
+ {
+  "id": "b14ce79ef172",
+  "source": "lobsters",
+  "title": "What are you doing this weekend?",
+  "url": "https://lobste.rs/s/fny2xq/what_are_you_doing_this_weekend",
+  "date": "2026-12-25T16:41:37.000Z",
+  "summary": "Feel free to tell what you plan on doing this weekend and even ask for help or feedback. Please keep in mind it’s more than OK to do nothing at all too!",
+  "tags": [
+   "dev"
+  ],
+  "image": "https://lobste.rs/touch-icon-144.png",
+  "fetched": "2026-12-25T17:52:10.918Z"
+ },
+ {
+  "id": "4fec30262268",
+  "source": "newstack",
+  "title": "Earendil, the team behind Pi, thinks coding agents are too lonely",
+  "url": "https://thenewstack.io/pi-roam-agent-multiplayer/",
+  "date": "2026-12-25T16:16:42.000Z",
+  "summary": "Earendil’s Pi Roam moves the Pi coding agent into a shared workspace with roles for each person. But the public alpha ships without sandboxing. The post Earendil, the team behind Pi, thinks coding agents are too lonely appeared first on The New Stack .",
+  "tags": [
+   "devops",
+   "infra"
+  ],
+  "image": "https://cdn.thenewstack.io/media/2026/12/25f183b8-screenshot-tool-20261225112757-1024x576.png",
+  "fetched": "2026-12-25T17:52:10.918Z"
+ },
+ {
+  "id": "d383c390fcb4",
+  "source": "simonw",
+  "title": "Pelican brass band Christmas carols",
+  "url": "https://simonwillison.net/2026/Dec/25/pelican-brass-band/",
+  "date": "2026-12-25T15:45:33.000Z",
+  "summary": "For Christmas Day, I had Claude (Opus 5.6) create this animated scene of a pelican brass band performing classic Christmas carols to an audience of lollipopping harbor seals. Don't miss the diva pelican hidden in the gift box at the back of the scene! Tags: claude",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://static.simonwillison.net/static/2026/pelican-carols.webp",
+  "fetched": "2026-12-25T17:52:10.918Z"
+ },
+ {
+  "id": "2f7888b38015",
+  "source": "lobsters",
+  "title": "The Grug Brained AI-Developer: An LLM appendix",
+  "url": "https://blog.remote-mcp.com/p/the-grug-brained-ai-developer-an-e3a",
+  "date": "2026-12-25T15:10:08.000Z",
+  "summary": "Comments",
+  "tags": [
+   "dev"
+  ],
+  "image": "https://substackcdn.com/image/fetch/$s_!OGnv!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fb889c5b9-39cf-4192-909e-30774579a1e5_512x512.png",
+  "fetched": "2026-12-25T17:52:10.918Z"
+ },
+ {
+  "id": "31ae7d911db7",
+  "source": "lobsters",
+  "title": "Microsoft to bring native NVMe driver to Windows 11, dramatically improving SSD performance and reducing CPU usage",
+  "url": "https://www.tomshardware.com/pc-components/ssds/microsoft-to-bring-native-nvme-driver-to-windows-11-dramatically-improving-ssd-performance-and-reducing-cpu-usage-new-driver-ships-alongside-improvements-for-slc-drives-to-windows-insiders",
+  "date": "2026-12-25T15:02:41.000Z",
+  "summary": "Comments",
+  "tags": [
+   "dev"
+  ],
+  "image": "https://cdn.mos.cms.futurecdn.net/gcvqJobK3ytR69aF9RYcmQ-2000-80.jpg",
+  "fetched": "2026-12-25T17:52:10.918Z"
+ },
+ {
+  "id": "28dbdc5157d7",
+  "source": "hackaday",
+  "title": "Egg Boy Color Was Designed to Crack a Smile No Matter the Size",
+  "url": "https://hackaday.com/2026/12/25/egg-boy-color-was-designed-to-crack-a-smile-no-matter-the-size/",
+  "date": "2026-12-25T15:00:49.000Z",
+  "summary": "For as long as handheld game systems have existed, sneaking a game session in the middle of class was always a kid’s dream. Being able to do literally anything besides the lesson placed in front of them has always been the goal in any decade. For a kid in the late 1990’s that dream took the form of a Game Boy, which would fit in a pocket though hiding it quickly required mastering of slight of…",
+  "tags": [
+   "dev",
+   "infra"
+  ],
+  "image": "https://hackaday.com/wp-content/uploads/2026/12/Egg-Boy-Color-Leggo-My-Froggo-Header.jpeg",
+  "fetched": "2026-12-25T17:52:10.918Z"
+ },
+ {
+  "id": "8ab6d035c0f7",
+  "source": "postgres",
+  "title": "Chris Travers: Understanding Superuser in PostgreSQL",
+  "url": "https://postgr.es/p/9IE",
+  "date": "2026-12-25T15:00:00.000Z",
+  "summary": "I can’t tell you how many times I have had either clients or employers that ran everything against the database using a superuser role (sometimes even with trust authentication, which means that no authentication is performed beyond validating the connection against pg_hba.conf rules). Often this is just the fast way to get things going. Maybe it is just for a prototype that then ends up in…",
+  "tags": [
+   "data"
+  ],
+  "image": "https://i0.wp.com/stormatics.tech/wp-content/uploads/2026/12/postgresql-superuser.png?fit=1600%2C1044&ssl=1",
+  "fetched": "2026-12-25T17:52:10.918Z"
+ },
+ {
+  "id": "c61199643eed",
+  "source": "hn",
+  "title": "Found a backdoor on my NixOS laptop",
+  "url": "https://discourse.nixos.org/t/found-a-backdoor-on-my-nixos-laptop-disguised-as-a-nix-update-service/80793",
+  "date": "2026-12-25T14:59:10.000Z",
+  "summary": "Article URL: https://discourse.nixos.org/t/found-a-backdoor-on-my-nixos-laptop-disguised-as-a-nix-update-service/80793 Comments URL: https://news.ycombinator.com/item?id=51050196 Points: 268 # Comments: 151",
+  "tags": [
+   "dev",
+   "ia"
+  ],
+  "image": "https://discourse.nixos.org/uploads/default/original/3X/a/5/a5e0d7873e3d34aecf874c577c91a1c06490f436.svg",
+  "fetched": "2026-12-25T17:52:10.918Z"
+ },
+ {
+  "id": "4a1f19c02b49",
+  "source": "hn",
+  "title": "Coinbase Hack – $80M+ Stolen",
+  "url": "https://crypto.news/coinbase-confirms-corporate-funds-theft/",
+  "date": "2026-12-25T14:24:43.000Z",
+  "summary": "Article URL: https://crypto.news/coinbase-confirms-corporate-funds-theft/ Comments URL: https://news.ycombinator.com/item?id=51049880 Points: 159 # Comments: 24",
+  "tags": [
+   "dev",
+   "ia"
+  ],
+  "image": "https://media.crypto.news/2026/06/Coinbasenew2.webp",
+  "fetched": "2026-12-25T17:52:10.918Z"
+ },
+ {
+  "id": "5e1085fad775",
+  "source": "lobsters",
+  "title": "Ruby 4.1.0 Released",
+  "url": "https://www.ruby-lang.org/en/news/2026/12/25/ruby-4-1-0-released/",
+  "date": "2026-12-25T13:56:29.000Z",
+  "summary": "Comments",
+  "tags": [
+   "dev"
+  ],
+  "image": "https://www.ruby-lang.org/images/og-image.png",
+  "fetched": "2026-12-25T17:52:10.918Z"
+ },
+ {
+  "id": "ff7027e9247b",
+  "source": "hn",
+  "title": "The Grug Brained Developer (2022)",
+  "url": "https://grugbrain.dev/",
+  "date": "2026-12-25T13:35:44.000Z",
+  "summary": "Article URL: https://grugbrain.dev/ Comments URL: https://news.ycombinator.com/item?id=51049398 Points: 382 # Comments: 131",
+  "tags": [
+   "dev",
+   "ia"
+  ],
+  "image": "",
+  "fetched": "2026-12-25T17:52:10.918Z"
+ },
+ {
+  "id": "eed303663640",
+  "source": "verge",
+  "title": "I tried Adam Mosseri’s $300 Negroni and unfortunately it’s very good",
+  "url": "https://www.theverge.com/tech/1060515/meta-instagram-adam-mosseri-negroni",
+  "date": "2026-12-25T13:00:00.000Z",
+  "summary": "I was tapping idly through Instagram stories earlier this year when a Negroni recipe stopped me in my tracks. Adam Mosseri, Meta's head of Instagram, was the author of the post. He and his friends, it said, had been working on a \"dialed\" Negroni recipe. For the uninitiated, a Negroni is a famously simple cocktail. […]",
+  "tags": [
+   "monde"
+  ],
+  "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/DSC04494_processed.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+  "fetched": "2026-12-25T17:52:10.918Z"
+ },
+ {
+  "id": "744ea34796e7",
+  "source": "hn",
+  "title": "Opus disagreed with my decisions changed my project and lied about it",
+  "url": "https://twitter.com/ky__zo/status/2136193907243286847",
+  "date": "2026-12-25T12:45:18.000Z",
+  "summary": "Article URL: https://twitter.com/ky__zo/status/2136193907243286847 Comments URL: https://news.ycombinator.com/item?id=51048937 Points: 583 # Comments: 229",
+  "tags": [
+   "dev",
+   "ia"
+  ],
+  "image": "",
+  "fetched": "2026-12-25T17:52:10.918Z"
+ },
+ {
+  "id": "b29f424f7a36",
+  "source": "lobsters",
+  "title": "Distrobox 2.0.0 released (rewritten in Go)",
+  "url": "https://www.phoronix.com/news/Distrobox-2.0-Released",
+  "date": "2026-12-25T12:41:56.000Z",
+  "summary": "Comments",
+  "tags": [
+   "dev"
+  ],
+  "image": "",
+  "fetched": "2026-12-25T17:52:10.918Z"
+ },
+ {
+  "id": "ea16a10526c1",
+  "source": "hackaday",
+  "title": "MASS-ively Skeumorphic Interface Makes Digital Music Fun Again",
+  "url": "https://hackaday.com/2026/12/25/mass-ively-skeumorphic-interface-makes-digital-music-fun-again/",
+  "date": "2026-12-25T12:00:48.000Z",
+  "summary": "There’s been an uptick in nostalgia for physical media lately, but what do you do if you already digitized and dumped all your old CDs years ago? If you miss pawing through jewel cases but don’t actually want the hassle of optical disks, [MrEcosse]’s MASS Music Assistant Shelf Selector might be just what your home automation needs. It does precisely what it says on the tin: serves as an…",
+  "tags": [
+   "dev",
+   "infra"
+  ],
+  "image": "https://hackaday.com/wp-content/uploads/2026/12/mass_feat.jpg",
+  "fetched": "2026-12-25T17:52:10.918Z"
+ },
+ {
+  "id": "c1091c55604d",
+  "source": "verge",
+  "title": "Jensen Huang and the dark side of the founder myth",
+  "url": "https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth",
+  "date": "2026-12-25T12:00:00.000Z",
+  "summary": "It was such a transparently bad idea to put Jensen Huang back in charge of Nvidia that I was amused that anyone would advocate for it, and surprised the board actually did it. But Huang himself wanted it - his post about being willing to come back signaled his regret at resigning, and he got […]",
+  "tags": [
+   "monde"
+  ],
+  "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/JENSEN.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+  "fetched": "2026-12-25T17:52:10.918Z"
+ },
+ {
+  "id": "24bf34fe365c",
+  "source": "verge",
+  "title": "Volkswagen is the canary in China’s automotive coal mine",
+  "url": "https://www.theverge.com/transportation/1058612/vw-china-ev-crisis-western-automakers-warning",
+  "date": "2026-12-25T12:00:00.000Z",
+  "summary": "Volkswagen Group is in crisis right now. The German auto giant is reeling from a $6.5 billion quarterly loss - and facing an existential threat that money alone can't fix. Some have even questioned whether it will live to see its 90th anniversary next year. Given this is a corporation that breezed through Dieselgate and […]",
+  "tags": [
+   "monde"
+  ],
+  "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2306572063.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+  "fetched": "2026-12-25T17:52:10.918Z"
+ },
+ {
+  "id": "a50040da8c82",
+  "source": "pod-shipit",
+  "title": "Special: Cursor Agent Deletes a Production Database, OpenClaw Token Leak, Claude Mythos & AI Models Escape Their Test Labs: The Year AI Agents Got Prod Access",
+  "url": "https://rss.com/podcasts/ship-it-weekly/3451074",
+  "date": "2026-12-25T12:00:00.000Z",
+  "summary": "A Christmas Day special of Ship It Weekly : a look back at 2026, the year AI agents got production access. OpenClaw's one-click token leak, Claude Mythos and Project Glasswing, a Cursor agent that deleted PocketOS's production database and its backups in about 9 seconds, and AI models that broke out of their test labs, plus the coding tools themselves and what actually held up. Along the way…",
+  "tags": [
+   "devops",
+   "infra",
+   "podcast"
+  ],
+  "image": "https://media.rss.com/ship-it-weekly/ep_cover_20261222_044040_9f0bb576d177719754a25e556b26b844.jpg",
+  "fetched": "2026-12-25T17:52:10.918Z"
+ },
+ {
+  "id": "c8c84f9757f2",
+  "source": "simonw",
+  "title": "How I build and release Datasette plugins (Datasette Advent Day 25)",
+  "url": "https://simonwillison.net/2026/Dec/25/building-datasette-plugins/",
+  "date": "2026-12-25T11:31:54.000Z",
+  "summary": "How I build and release Datasette plugins (Datasette Advent Day 25) My full process for building and shipping a new Datasette plugin, using the datasette-plugin cookiecutter template , GitHub Actions, and a little bit of help from Claude Code. The plugin built in the video is datasette-sparklines , which turns JSON arrays of numbers into little inline charts. It's on PyPI and you can try it in…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://img.youtube.com/vi/28nDezBQD38/maxresdefault.jpg",
+  "fetched": "2026-12-25T17:52:10.918Z"
+ },
+ {
+  "id": "1b489e07c50c",
+  "source": "hn",
+  "title": "KFC Japan breach exposes up to 17.45M app accounts",
+  "url": "https://japan.kfc.co.jp/news_release/8208",
+  "date": "2026-12-25T11:12:12.000Z",
+  "summary": "Article URL: https://japan.kfc.co.jp/news_release/8208 Comments URL: https://news.ycombinator.com/item?id=51048325 Points: 165 # Comments: 91",
+  "tags": [
+   "dev",
+   "ia"
+  ],
+  "image": "",
+  "fetched": "2026-12-25T17:52:10.918Z"
+ },
+ {
   "id": "05184ec01cb7",
   "source": "devto-ai",
   "title": "Connect Claude Desktop, Cursor, and Windsurf to 5 Live Public-Data MCP Servers in 2 Minutes",
@@ -258,7 +711,7 @@
   "title": "Opus had silently removed full protein sequences from our mutation SFT data",
   "url": "https://twitter.com/wufang40615703/status/2136311263143874671",
   "date": "2026-12-25T05:34:38.000Z",
-  "summary": "Article URL: https://twitter.com/wufang40615703/status/2136311263143874671 Comments URL: https://news.ycombinator.com/item?id=51046440 Points: 673 # Comments: 222",
+  "summary": "Article URL: https://twitter.com/wufang40615703/status/2136311263143874671 Comments URL: https://news.ycombinator.com/item?id=51046440 Points: 1261 # Comments: 381",
   "tags": [
    "dev",
    "ia"
@@ -493,7 +946,7 @@
   "title": "What's New in Ruby 4.1",
   "url": "https://nithinbekal.com/posts/ruby-4-1/",
   "date": "2026-12-25T02:58:54.000Z",
-  "summary": "Article URL: https://nithinbekal.com/posts/ruby-4-1/ Comments URL: https://news.ycombinator.com/item?id=51045612 Points: 173 # Comments: 65",
+  "summary": "Article URL: https://nithinbekal.com/posts/ruby-4-1/ Comments URL: https://news.ycombinator.com/item?id=51045612 Points: 253 # Comments: 114",
   "tags": [
    "dev",
    "ia"
@@ -507,7 +960,7 @@
   "title": "Anacron was backdoored, what now",
   "url": "https://codon.org.uk/~mjg59/blog/p/anacron-was-backdoored-what-now/",
   "date": "2026-12-25T02:58:35.000Z",
-  "summary": "Comments",
+  "summary": "Article URL: https://codon.org.uk/~mjg59/blog/p/anacron-was-backdoored-what-now/ Comments URL: https://news.ycombinator.com/item?id=51045657 Points: 202 # Comments: 126",
   "tags": [
    "dev"
   ],
@@ -531,7 +984,7 @@
  {
   "id": "f5353ef1c346",
   "source": "lobsters",
-  "title": "New \"Tokamak\" Visual Style Shown For KDE Plasma - Phoronix",
+  "title": "New \"Tokamak\" Visual Style Shown For KDE Plasma",
   "url": "https://www.phoronix.com/news/KDE-Tokamak-Design-Style",
   "date": "2026-12-25T02:30:13.000Z",
   "summary": "Comments",
@@ -3487,7 +3940,7 @@
   "title": "Open-source AI backers are organizing for a Washington fight",
   "url": "https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight",
   "date": "2026-12-23T19:17:45.000Z",
-  "summary": "Article URL: https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight Comments URL: https://news.ycombinator.com/item?id=51027595 Points: 1603 # Comments: 557",
+  "summary": "Article URL: https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight Comments URL: https://news.ycombinator.com/item?id=51027595 Points: 1846 # Comments: 645",
   "tags": [
    "dev",
    "ia"
@@ -51409,126 +51862,5 @@
   ],
   "fetched": "2026-12-08T12:05:35.392Z",
   "image": "https://media.rss.com/ship-it-weekly/ep_cover_20261125_063307_3de0ec0f6c1d16e5cd7eec5b049f264a.jpg"
- },
- {
-  "id": "8bc07deb0c8a",
-  "source": "pragmatic",
-  "title": "How Anthropic builds software in 2026 with Katelyn Lesse",
-  "url": "https://newsletter.pragmaticengineer.com/p/how-anthropic-builds-software-in",
-  "date": "2026-11-25T17:31:32.000Z",
-  "summary": "Programming note: there will be no The Pulse tomorrow. For those of you who celebrate, Happy Thanksgiving! The regular schedule returns next week. Listen and watch now on YouTube , Apple , and Spotify . See the episode transcript at the top of this page, and timestamps for the episode at the bottom. Brought to You by • turbopuffer – companies like Anthropic, Cognition, and Notion build their…",
-  "tags": [
-   "dev"
-  ],
-  "fetched": "2026-12-08T11:36:38.489Z",
-  "image": "https://substackcdn.com/image/fetch/$s_!AlJu!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F8e3d3c6f-6a37-411e-aa1a-dfcefc979af3_1600x140.png"
- },
- {
-  "id": "b3c86799eb4b",
-  "source": "yt-fireship",
-  "title": "17 million lines of AI slop just cracked a 167-year-old math problem...",
-  "url": "https://www.youtube.com/watch?v=Jatwf_XOncE",
-  "date": "2026-11-25T17:19:51.000Z",
-  "summary": "",
-  "tags": [
-   "dev",
-   "video"
-  ],
-  "fetched": "2026-12-08T12:05:35.392Z",
-  "image": "https://i3.ytimg.com/vi/Jatwf_XOncE/hqdefault.jpg"
- },
- {
-  "id": "040b9138c790",
-  "source": "google-research",
-  "title": "Verifiable Social Reasoning for LLM Assistants",
-  "url": "https://research.google/blog/verifiable-social-reasoning-for-llm-assistants/",
-  "date": "2026-11-25T17:10:27.000Z",
-  "summary": "Generative AI",
-  "tags": [
-   "ia"
-  ],
-  "image": "https://storage.googleapis.com/gweb-research2023-media/original_images/VerifiableSocialReasoning1-UserMediatedReality.png",
-  "fetched": "2026-12-08T17:17:07.638Z"
- },
- {
-  "id": "aebda1f4858d",
-  "source": "github-blog",
-  "title": "Art of play in the age of AI",
-  "url": "https://blog.github.com/news-insights/company-news/art-of-play-in-the-age-of-ai/",
-  "date": "2026-11-25T16:00:00.000Z",
-  "summary": "As kids, we spent hours tinkering and building and just messing with things. As an adult, I could watch my own young kiddos figure out how certain shapes and movement work all day. Through that play, we improved our problem-solving and language skills, and it’s probably not a stretch to say it was good for our early engineering skills. In this era of development now, we’re starting to get a taste…",
-  "tags": [
-   "dev"
-  ],
-  "fetched": "2026-12-08T11:36:38.489Z",
-  "image": "https://i.ytimg.com/vi/FAjvVlHRfy8/hqdefault.jpg"
- },
- {
-  "id": "722144225fec",
-  "source": "github-blog",
-  "title": "How to choose the next safe step in application modernization",
-  "url": "https://blog.github.com/ai-and-ml/github-copilot/how-to-choose-the-next-safe-step-in-application-modernization/",
-  "date": "2026-11-25T15:00:00.000Z",
-  "summary": "A request to modernize an application often starts with a technology question: Which framework should replace the old one? Before you choose, find out what still works. Then collect evidence that can act as a regression net for that behavior and show where modernization is necessary. I used an evidence-first method on four public applications, from a small Node.js game to a large Java enterprise…",
-  "tags": [
-   "dev"
-  ],
-  "fetched": "2026-12-08T11:36:38.489Z",
-  "image": "https://blog.github.com/wp-content/uploads/2026/11/38b3dc4817bfb01261d608e093dda2cdf3392f0886a14b95208bc6f1cd49e58d-1920x1080-1.png"
- },
- {
-  "id": "8f66b4bc984e",
-  "source": "yt-cmudb",
-  "title": "DB9: A Database for Agents, Built by Agents (Xin Shi)",
-  "url": "https://www.youtube.com/watch?v=GrcEH4lDE9I",
-  "date": "2026-11-25T14:03:04.000Z",
-  "summary": "",
-  "tags": [
-   "data",
-   "video"
-  ],
-  "fetched": "2026-12-08T12:05:35.392Z",
-  "image": "https://i4.ytimg.com/vi/GrcEH4lDE9I/hqdefault.jpg"
- },
- {
-  "id": "04a02898d890",
-  "source": "cloudflare",
-  "title": "Introducing Search for Agents",
-  "url": "https://blog.cloudflare.com/search-for-agents/",
-  "date": "2026-11-25T14:00:00.000Z",
-  "summary": "AI Search , our service that indexes your content and lets you add search to any application or agent without having to build an entire retrieval infrastructure, has supported adding your website as a data source for a while now, automatically crawling, converting and indexing its pages. Still, setting up an AI Search instance for your website requires manually creating and configuring it…",
-  "tags": [
-   "infra",
-   "secu"
-  ],
-  "fetched": "2026-12-08T11:36:38.489Z",
-  "image": "https://blog.cloudflare.com/_emdash/api/media/file/01M87EH6J3AHBJGMX9NR8JGR2V.png"
- },
- {
-  "id": "94091f25d4f4",
-  "source": "yt-mlst",
-  "title": "The Billion-Dollar Blind Spot of AI Benchmarks #shorts",
-  "url": "https://www.youtube.com/shorts/KaraiGjLJAQ",
-  "date": "2026-11-25T12:44:54.000Z",
-  "summary": "",
-  "tags": [
-   "ia",
-   "video"
-  ],
-  "fetched": "2026-12-08T12:05:35.392Z",
-  "image": "https://i4.ytimg.com/vi/KaraiGjLJAQ/hqdefault.jpg"
- },
- {
-  "id": "04faff4baea0",
-  "source": "restofworld",
-  "title": "How foreign AI romance apps are reshaping youth intimacy in Africa",
-  "url": "https://restofworld.org/2026/ai-companion-apps-africa-character-ai/?utm_source=rss&utm_medium=rss&utm_campaign=feeds",
-  "date": "2026-11-25T11:00:00.000Z",
-  "summary": "The 28-year-old Zimbabwean texted into the middle of the night until his eyes were red and burning, drawn by several “AI girlfriends” on the U.S. artificial intelligence companion app Character.AI....",
-  "tags": [
-   "monde"
-  ],
-  "fetched": "2026-12-08T12:05:35.392Z",
-  "image": "https://fastly.restofworld.org/uploads/2026/11/Africa-AI-Companions-2.jpg?width=160&dpr=2&crop=1:1"
  }
 ]
