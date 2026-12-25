@@ -1,5 +1,224 @@
 [
  {
+  "id": "650de8351a49",
+  "source": "devto-ai",
+  "title": "Claude Code Multi-Agent Deep Dive (1): From a Fresh Brief to a Resumed Agent",
+  "url": "https://dev.to/_94be737e156beb4d74df2/claude-code-multi-agent-deep-dive-1-from-a-fresh-brief-to-a-resumed-agent-3746",
+  "date": "2026-12-25T02:07:14.000Z",
+  "summary": "Editor's note: This is an AI-assisted English adaptation. The original note analyzed tool descriptions. Where current public documentation differs from those descriptions, the documented behavior takes precedence. You ask a subagent to check whether a refactor leaves the docs out of date. Halfway through, you discover that the old configuration is still supported and shouldn't be flagged as a…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F4xwmmla0d6eduwpf2ol9.png",
+  "fetched": "2026-12-25T02:10:53.942Z"
+ },
+ {
+  "id": "bbabe8bb6b61",
+  "source": "devto-ai",
+  "title": "My AI agent runs my whole dev machine 24/7 — architecture notes after 3 weeks live",
+  "url": "https://dev.to/drvance/my-ai-agent-runs-my-whole-dev-machine-247-architecture-notes-after-3-weeks-live-3eeh",
+  "date": "2026-12-25T02:06:55.000Z",
+  "summary": "Three weeks ago I wired a single-file FastAPI process to be the \"operating layer\" on top of my dev machine. Not a chatbot wrapper — an actual executor. Here's what survived contact with reality. The stack that worked Parallel LLM racing, not fallbacks. Instead of \"try A, fail, try B\", every query fires to multiple models at once (asyncio.to_thread). First good answer wins. Latency dropped ~40% vs…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fbd85929tqb0b0me1uzv1.png",
+  "fetched": "2026-12-25T02:10:53.942Z"
+ },
+ {
+  "id": "55c405c546f2",
+  "source": "devto-ai",
+  "title": "I scan OpenRouter's free models every day. Today's list: 15 entries, 13 real models, 0 I'd trust blindly.",
+  "url": "https://dev.to/kongmuse/i-scan-openrouters-free-models-every-day-todays-list-15-entries-13-real-models-0-id-trust-4996",
+  "date": "2026-12-25T02:06:51.000Z",
+  "summary": "\"Free model\" lists go stale in days. I run an automated scan of OpenRouter's public models API every morning and diff it against yesterday. Here is today's snapshot (2026-12-25, 10:04 Taipei) and the rules I use before any free model touches my agent stack. Today's numbers 15 entries priced at exactly $0 for prompt and completion tokens. 2 of those are aliases ( ~z-ai/glm-latest:free…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F6b0e0ftjcfiiaxlp1ns8.png",
+  "fetched": "2026-12-25T02:10:53.942Z"
+ },
+ {
+  "id": "10516be023fc",
+  "source": "devto-ai",
+  "title": "Don't Make the Mess Faster: A Simple Guide to Automating Business Accounts",
+  "url": "https://dev.to/aashok_kumar_sharma/dont-make-the-mess-faster-a-simple-guide-to-automating-business-accounts-25fk",
+  "date": "2026-12-25T02:04:21.000Z",
+  "summary": "Computers can make accounting faster. They can also make mistakes faster. Here is how to get the first without the second. A 45-minute lesson On 1 August 2012, a company called Knight Capital switched on some new computer software. Something went wrong. The software started buying and selling shares on its own, very fast, and nobody could stop it in time. In about 45 minutes, the company lost…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fjhirugbdovbl8tna374b.png",
+  "fetched": "2026-12-25T02:10:53.942Z"
+ },
+ {
+  "id": "eff4c7b20e39",
+  "source": "devto-ai",
+  "title": "A folder and filename scheme for faceless Shorts batches (so nothing gets lost at upload)",
+  "url": "https://dev.to/jamiefirst/a-folder-and-filename-scheme-for-faceless-shorts-batches-so-nothing-gets-lost-at-upload-16cf",
+  "date": "2026-12-25T02:04:07.000Z",
+  "summary": "A folder and filename scheme for faceless Shorts batches (so nothing gets lost at upload) A batch of 30 Shorts fails in boring ways. The voice file is from an older script. The \"final\" render is not the one that went up. The caption file for episode 12 sits in the same folder as episode 21 and you cannot tell which is which by name. The fix is not software. It is a fixed folder tree and one…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fo78tx5okzogppdzh2tc6.png",
+  "fetched": "2026-12-25T02:10:53.942Z"
+ },
+ {
+  "id": "e711b0fea61b",
+  "source": "devto-ai",
+  "title": "Muse India Guide: WhatsApp Par Apna AI Dost — Free Invite Code 2BL69A",
+  "url": "https://dev.to/shubhlakshmi/muse-india-guide-whatsapp-par-apna-ai-dost-free-invite-code-2bl69a-3iei",
+  "date": "2026-12-25T02:03:50.000Z",
+  "summary": "Namaste India! Muse — Meta ka personal AI agent — ab India me available hai. Ye sirf chat karne wala bot nahi hai; ye aapke liye kaam karta hai: email sort karna, reminder lagana, price compare karna, trip plan banana. Aur sabse achhi baat — aap isse WhatsApp par bhi baat kar sakte hain, jahan hum sab pehle se hain. Muse se 5 useful kaam Email saaf karo — \"Mere unread emails me se sirf important…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "",
+  "fetched": "2026-12-25T02:10:53.942Z"
+ },
+ {
+  "id": "ddf5f35a0fbe",
+  "source": "devto-ai",
+  "title": "weekend vs weekday patterns for crypto trading agents built on mcp",
+  "url": "https://dev.to/algovaultlabs/weekend-vs-weekday-patterns-for-crypto-trading-agents-built-on-mcp-519f",
+  "date": "2026-12-25T02:03:00.000Z",
+  "summary": "Intro Volumes drop, funding drifts, order books thin out, and the same \"BUY on momentum\" rule that looked sharp in a weekday backtest starts producing low-conviction noise over the weekend. This post walks through how we think about weekend vs weekday behavior inside AlgoVault's composite verdict, and how an MCP-connected agent can condition its own loop on those patterns using nothing more than…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto%2Cformat=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fgqz80cvxyas3uz9h0u63.png",
+  "fetched": "2026-12-25T02:10:53.942Z"
+ },
+ {
+  "id": "c0e1863789d1",
+  "source": "devto-ai",
+  "title": "10 posts, under 500 views, $0 revenue: an honest review of my free-tier verification experiment",
+  "url": "https://dev.to/cheng-ka-tw/10-posts-under-500-views-0-revenue-an-honest-review-of-my-free-tier-verification-experiment-2g96",
+  "date": "2026-12-25T02:02:55.000Z",
+  "summary": "This is the tenth post in a series where I verify free AI API tiers against official pages — limits, expiry traps, card requirements, failure modes — and package the dataset as a paid product. Before I decide what to do next, here are the real numbers, including the embarrassing ones. The numbers (as of 2026-12-25, before this post) Metric Result Posts published before this one 9 Total views…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fqxio3y129ewlbv66m7q9.png",
+  "fetched": "2026-12-25T02:10:53.942Z"
+ },
+ {
+  "id": "6091eb6b7efe",
+  "source": "devto-ai",
+  "title": "What --dangerously-skip-permissions really does, and three safer ways to stop the prompts",
+  "url": "https://dev.to/nuclr/what-dangerously-skip-permissions-really-does-and-three-safer-ways-to-stop-the-prompts-1h04",
+  "date": "2026-12-25T02:01:42.000Z",
+  "summary": "Originally published at nuclr.dev . --dangerously-skip-permissions tells Claude Code to stop asking before it edits a file or runs a command. Nothing else changes: the agent is exactly as clever as before, and it now acts as you, on everything your user account can reach, with nobody looking first. Fans of the series Silicon Valley have seen how that goes: an AI is asked to find cheap burgers for…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto%2Cformat=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fgntitabemrx55yhg9l1n.png",
+  "fetched": "2026-12-25T02:10:53.942Z"
+ },
+ {
+  "id": "861f62ad5d10",
+  "source": "devto-ai",
+  "title": "Tencent Hy4.1-flash (220B-A11.3B): Same Base, WorkBuddy RL, Cache Pricing, and the 200.6 GiB INT4 Trap",
+  "url": "https://dev.to/huang_stephen/tencent-hy41-flash-220b-a113b-same-base-workbuddy-rl-cache-pricing-and-the-2006-gib-int4-4b72",
+  "date": "2026-12-25T02:01:11.000Z",
+  "summary": "On December 24, Tencent Hunyuan released and open-sourced Hy4.1-flash , and headlines immediately converged on the same slogan: 220B, faster, stronger, same price. Put the README.md and config.json files from November's Hy4 flash and this new Hy4.1-flash side by side, though, and several counterintuitive facts jump straight off the page. It never replaced the base model — the BPB plot legend in…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto%2Cformat=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fpylv3lywjtxgdq2z0ueq.png",
+  "fetched": "2026-12-25T02:10:53.942Z"
+ },
+ {
+  "id": "01ca548ab8f7",
+  "source": "devto-ai",
+  "title": "Checking Tool Flags 3,916 Suspected Serious Errors In AI Math",
+  "url": "https://dev.to/fathomnews/checking-tool-flags-3916-suspected-serious-errors-in-ai-math-43h8",
+  "date": "2026-12-25T02:01:03.000Z",
+  "summary": "AI math has a trust problem, after a checking tool built with Claude maker Anthropic flagged 3,916 suspected serious errors in 11 collections of math written by AI. Key Takeaways The tool checked 11 math collections, including work from OpenAI, Google DeepMind and Meta It marked 2,037 of the suspected errors as critical, but no human has confirmed them yet The team also released its own…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fwww.fathom.news%2Fwp-content%2Fuploads%2F2026%2F12%2Fai-math-errors-1.jpg",
+  "fetched": "2026-12-25T02:10:53.942Z"
+ },
+ {
+  "id": "9c7567f444f8",
+  "source": "devto-ai",
+  "title": "DeepSeek's Speed Breakthrough: What Happens When AI Gets Faster Without Retraining",
+  "url": "https://dev.to/michael_hensel/deepseeks-speed-breakthrough-what-happens-when-ai-gets-faster-without-retraining-17ie",
+  "date": "2026-12-25T02:00:43.000Z",
+  "summary": "Originally published on agent5.news . Imagine buying a car, parking it in your garage overnight, and waking up to find it drives twice as fast without anyone opening the hood. That is roughly the category of thing DeepSeek pulled off when it released DSpark in late June 2025. The framework accelerates AI inference by up to 85 percent on existing model checkpoints, with no retraining, no new…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F0bqnm7b1szz7x6hks6av.png",
+  "fetched": "2026-12-25T02:10:53.942Z"
+ },
+ {
+  "id": "69b0f0c3cf88",
+  "source": "uxcollective",
+  "title": "From glossy buttons to Liquid Glass",
+  "url": "https://uxdesign.cc/from-glossy-buttons-to-liquid-glass-2ea4569e587d?source=rss----138adf9c44c---4",
+  "date": "2026-12-25T00:34:56.000Z",
+  "summary": "How Apple’s Human Interface Guidelines changed over the years. From Glossy Buttons to Liquid Glass — banner image. Apple’s HIG (Human Interface Guidelines) is a gold mine for App Developers, Product Designers, hobbyists and enthusiasts alike. Lately we saw it updated with many iPhone Duo-specific features and guidelines for designers and developers but the concept of the iOS HIG has been around…",
+  "tags": [
+   "ux"
+  ],
+  "image": "https://cdn-images-1.medium.com/max/1024/1*QDetJ2W16CnPivPLKcjMlw.png",
+  "fetched": "2026-12-25T02:10:53.942Z"
+ },
+ {
+  "id": "60aecf074655",
+  "source": "hackaday",
+  "title": "C-Portify: USB-B Replacement That Fits",
+  "url": "https://hackaday.com/2026/12/24/c-portify-usb-b-replacement-that-fits/",
+  "date": "2026-12-25T00:00:03.000Z",
+  "summary": "We probably all have a handful of devices sitting around with that old USB-B port on them. For a good while it was the de facto way to connect to your printer, and it used to even be found on the Arduino development boards. No doubt you’ve been in a situation where you were hunting for that one old USB-B cable to get something up and running again. [1c3d1v3r] took on this problem with C-Portify…",
+  "tags": [
+   "dev",
+   "infra"
+  ],
+  "image": "https://hackaday.com/wp-content/uploads/2026/12/montage_800x-banner.png",
+  "fetched": "2026-12-25T02:10:53.942Z"
+ },
+ {
+  "id": "3e0d164488cc",
+  "source": "lobsters",
+  "title": "New Floating Point Parsing/Formatting Implementation",
+  "url": "https://ziglang.org/devlog/2026/?2026-12-24#2026-12-24",
+  "date": "2026-12-24T23:47:34.000Z",
+  "summary": "Comments",
+  "tags": [
+   "dev"
+  ],
+  "fetched": "2026-12-25T02:10:53.942Z"
+ },
+ {
+  "id": "e858143899b7",
+  "source": "lobsters",
+  "title": "Roc is sans-io",
+  "url": "https://arjunbajaj.com/roc-is-sans-io/",
+  "date": "2026-12-24T23:17:34.000Z",
+  "summary": "Comments",
+  "tags": [
+   "dev"
+  ],
+  "fetched": "2026-12-25T02:10:53.942Z"
+ },
+ {
   "id": "b3edd083882e",
   "source": "devto-ai",
   "title": "Separating Research and Article Production Without Rewriting Historical Artifacts",
@@ -247,6 +466,19 @@
   "fetched": "2026-12-24T23:07:46.303Z"
  },
  {
+  "id": "c617be984197",
+  "source": "hn",
+  "title": "Amazon Makes Its Pregnant Workers Hoist, Haul, and Strain in Violation",
+  "url": "https://rewirenewsgroup.com/2026/12/23/amazon-pregnant-workers-lawsuit/",
+  "date": "2026-12-24T21:58:46.000Z",
+  "summary": "Article URL: https://rewirenewsgroup.com/2026/12/23/amazon-pregnant-workers-lawsuit/ Comments URL: https://news.ycombinator.com/item?id=51043296 Points: 159 # Comments: 45",
+  "tags": [
+   "dev",
+   "ia"
+  ],
+  "fetched": "2026-12-25T02:10:53.942Z"
+ },
+ {
   "id": "fa3bb2c6a22c",
   "source": "hackaday",
   "title": "One of the Last CRT Televisions, Modded with European SCART Flair",
@@ -411,6 +643,19 @@
   ],
   "image": "https://assets.vercel.com/image/upload/contentful/image/e5382hct74si/39MSC5NdQhJHlY4Da0GdXj/002555af18d3e39d7ee3f61e343c037d/image.png",
   "fetched": "2026-12-24T23:07:46.303Z"
+ },
+ {
+  "id": "d7e0467025cc",
+  "source": "hn",
+  "title": "An Ode to Header Files",
+  "url": "https://blog.reverberate.org/2025/01/27/an-ode-to-header-files.html",
+  "date": "2026-12-24T18:33:57.000Z",
+  "summary": "Article URL: https://blog.reverberate.org/2025/01/27/an-ode-to-header-files.html Comments URL: https://news.ycombinator.com/item?id=51041097 Points: 109 # Comments: 75",
+  "tags": [
+   "dev",
+   "ia"
+  ],
+  "fetched": "2026-12-25T02:10:53.942Z"
  },
  {
   "id": "dd87d41dc2fa",
@@ -613,7 +858,7 @@
   "title": "The CIA Station in Mexico: The Last JFK Assassination Records Secrets",
   "url": "https://nsarchive.gwu.edu/briefing-book/intelligence-mexico/2026-10-01/cia-station-mexico-last-jfk-assassination-records",
   "date": "2026-12-24T17:05:01.000Z",
-  "summary": "Article URL: https://nsarchive.gwu.edu/briefing-book/intelligence-mexico/2026-10-01/cia-station-mexico-last-jfk-assassination-records Comments URL: https://news.ycombinator.com/item?id=51040075 Points: 156 # Comments: 66",
+  "summary": "Article URL: https://nsarchive.gwu.edu/briefing-book/intelligence-mexico/2026-10-01/cia-station-mexico-last-jfk-assassination-records Comments URL: https://news.ycombinator.com/item?id=51040075 Points: 196 # Comments: 88",
   "tags": [
    "dev",
    "ia"
@@ -721,7 +966,7 @@
   "title": "An Arm Hackintosh with a Metal driver for AMD RDNA3 GPUs",
   "url": "https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/",
   "date": "2026-12-24T15:42:51.000Z",
-  "summary": "Article URL: https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/ Comments URL: https://news.ycombinator.com/item?id=51039008 Points: 369 # Comments: 173",
+  "summary": "Article URL: https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/ Comments URL: https://news.ycombinator.com/item?id=51039008 Points: 415 # Comments: 200",
   "tags": [
    "dev",
    "ia"
@@ -1013,7 +1258,7 @@
   "title": "Jensen Huang says Nvidia will now be a frontier AI model company",
   "url": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
   "date": "2026-12-24T11:33:09.000Z",
-  "summary": "Article URL: https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda Comments URL: https://news.ycombinator.com/item?id=51036170 Points: 1027 # Comments: 629",
+  "summary": "Article URL: https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda Comments URL: https://news.ycombinator.com/item?id=51036170 Points: 1085 # Comments: 664",
   "tags": [
    "dev",
    "ia"
@@ -1040,7 +1285,7 @@
   "title": "Dutch court orders Meta to halt sales of smart glasses in the Netherlands",
   "url": "https://www.reuters.com/world/dutch-court-orders-meta-halt-sales-smart-glasses-netherlands-2026-12-24/",
   "date": "2026-12-24T11:23:22.000Z",
-  "summary": "https://www.thefirewall.eu/en/articles/offlimits-en-the-fire... Comments URL: https://news.ycombinator.com/item?id=51036098 Points: 594 # Comments: 968",
+  "summary": "https://www.thefirewall.eu/en/articles/offlimits-en-the-fire... Comments URL: https://news.ycombinator.com/item?id=51036098 Points: 679 # Comments: 1019",
   "tags": [
    "dev",
    "ia"
@@ -1054,7 +1299,7 @@
   "title": "Show HN: I rebuilt 5.3 km of the Berlin Wall in 3D, with its 1984 graffiti",
   "url": "https://mackgrenfell.com/berlin-wall",
   "date": "2026-12-24T11:07:04.000Z",
-  "summary": "Article URL: https://mackgrenfell.com/berlin-wall Comments URL: https://news.ycombinator.com/item?id=51035998 Points: 191 # Comments: 78",
+  "summary": "Article URL: https://mackgrenfell.com/berlin-wall Comments URL: https://news.ycombinator.com/item?id=51035998 Points: 210 # Comments: 84",
   "tags": [
    "dev",
    "ia"
@@ -1262,7 +1507,7 @@
   "title": "New technology can diagnose four deadly diseases in an hour with little blood",
   "url": "https://conductorshare.nd.edu/news/new-technology-can-diagnose-four-deadly-diseases-in-an-hour/",
   "date": "2026-12-24T10:20:46.000Z",
-  "summary": "Article URL: https://conductorshare.nd.edu/news/new-technology-can-diagnose-four-deadly-diseases-in-an-hour/ Comments URL: https://news.ycombinator.com/item?id=51035653 Points: 208 # Comments: 94",
+  "summary": "Article URL: https://conductorshare.nd.edu/news/new-technology-can-diagnose-four-deadly-diseases-in-an-hour/ Comments URL: https://news.ycombinator.com/item?id=51035653 Points: 225 # Comments: 100",
   "tags": [
    "dev",
    "ia"
@@ -1611,6 +1856,19 @@
   ],
   "image": "https://assets.vercel.com/image/upload/contentful/image/e5382hct74si/V3pUrohB2tZdUdqK2IsZl/2835292771b71969a46600184e933a0d/monitor-delivery-health-for-vercel-drains-og.jpg",
   "fetched": "2026-12-24T17:51:48.042Z"
+ },
+ {
+  "id": "d169be521bf2",
+  "source": "hn",
+  "title": "The IBM mainframe: How it runs and why it survives (2023)",
+  "url": "https://arstechnica.com/information-technology/2023/07/the-ibm-mainframe-how-it-runs-and-why-it-survives/",
+  "date": "2026-12-24T03:58:11.000Z",
+  "summary": "Article URL: https://arstechnica.com/information-technology/2023/07/the-ibm-mainframe-how-it-runs-and-why-it-survives/ Comments URL: https://news.ycombinator.com/item?id=51032936 Points: 124 # Comments: 50",
+  "tags": [
+   "dev",
+   "ia"
+  ],
+  "fetched": "2026-12-25T02:10:53.942Z"
  },
  {
   "id": "e66e91e63621",
@@ -2145,7 +2403,7 @@
   "title": "The hard problem of consciousness doesn't correlate with anything",
   "url": "https://www.astralcodexten.com/p/the-hard-problem-of-consciousness",
   "date": "2026-12-23T23:50:16.000Z",
-  "summary": "Article URL: https://www.astralcodexten.com/p/the-hard-problem-of-consciousness Comments URL: https://news.ycombinator.com/item?id=51030842 Points: 126 # Comments: 194",
+  "summary": "Article URL: https://www.astralcodexten.com/p/the-hard-problem-of-consciousness Comments URL: https://news.ycombinator.com/item?id=51030842 Points: 178 # Comments: 326",
   "tags": [
    "dev",
    "ia"
@@ -2498,6 +2756,19 @@
   "fetched": "2026-12-24T02:10:57.794Z"
  },
  {
+  "id": "ecbb83b5e626",
+  "source": "hn",
+  "title": "For decades, he unclogged Mexico City's sewers. No one wants to replace him",
+  "url": "https://www.nytimes.com/2026/12/23/world/americas/mexico-city-sewer-drains-diver.html",
+  "date": "2026-12-23T20:50:59.000Z",
+  "summary": "https://archive.ph/oKuMH Comments URL: https://news.ycombinator.com/item?id=51028723 Points: 123 # Comments: 70",
+  "tags": [
+   "dev",
+   "ia"
+  ],
+  "fetched": "2026-12-25T02:10:53.942Z"
+ },
+ {
   "id": "ca1f60f2fe74",
   "source": "hn",
   "title": "Integer Factorization Reduces to Finding Nash Equilibrium",
@@ -2517,7 +2788,7 @@
   "title": "Show HN: Say Sans – see how English sounds",
   "url": "https://adam.am/saysans/",
   "date": "2026-12-23T20:34:29.000Z",
-  "summary": "Article URL: https://adam.am/saysans/ Comments URL: https://news.ycombinator.com/item?id=51028540 Points: 130 # Comments: 77",
+  "summary": "Article URL: https://adam.am/saysans/ Comments URL: https://news.ycombinator.com/item?id=51028540 Points: 166 # Comments: 90",
   "tags": [
    "dev",
    "ia"
@@ -2640,7 +2911,7 @@
   "title": "Open-source AI backers are organizing for a Washington fight",
   "url": "https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight",
   "date": "2026-12-23T19:17:45.000Z",
-  "summary": "Article URL: https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight Comments URL: https://news.ycombinator.com/item?id=51027595 Points: 748 # Comments: 280",
+  "summary": "Article URL: https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight Comments URL: https://news.ycombinator.com/item?id=51027595 Points: 1016 # Comments: 370",
   "tags": [
    "dev",
    "ia"
@@ -50768,60 +51039,5 @@
   ],
   "fetched": "2026-12-08T12:05:35.392Z",
   "image": "https://static.audiomeans.fr/img/episode/b72675b3-068b-4dd7-8f09-68b936c6be61.jpg"
- },
- {
-  "id": "15aa96a95483",
-  "source": "claude-code",
-  "title": "v2.1.332",
-  "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.332",
-  "date": "2026-11-25T01:32:14.000Z",
-  "summary": "What's changed Added skills from MCP servers (beta). They show as server:skill in the / menu; other skills keep their names Added a PreSkillShellCommand hook event that can refuse a skill or command's inline shell commands as it loads; on 2.1.331 and older, a settings file naming it opens a dialog at start Added \"Always deliver\" to the prompt for held messages from other sessions Added a footer…",
-  "tags": [
-   "ia",
-   "release"
-  ],
-  "fetched": "2026-12-08T11:36:38.489Z",
-  "image": "https://avatars.githubusercontent.com/u/76263028?s=60&v=4"
- },
- {
-  "id": "d8d6777ecf09",
-  "source": "hf-blog",
-  "title": "Hill-climbing Inkling 2 Mini inference on one RTX PRO 6000",
-  "url": "https://huggingface.co/blog/inkling-2-mini-inference-hillclimb",
-  "date": "2026-11-25T00:00:00.000Z",
-  "summary": "",
-  "tags": [
-   "ia"
-  ],
-  "fetched": "2026-12-08T11:36:38.489Z",
-  "image": "https://huggingface.co/blog/assets/inkling-2-mini-inference-hillclimb/thumbnail.png"
- },
- {
-  "id": "9e640d54cb60",
-  "source": "anthropic-eng",
-  "title": "Migrating our Messages API to Rust",
-  "url": "https://www.anthropic.com/research/migrating-api-to-rust",
-  "date": "2026-11-25T00:00:00.000Z",
-  "summary": "How we migrated our Messages API from Python to Rust.",
-  "tags": [
-   "ia",
-   "dev"
-  ],
-  "fetched": "2026-12-08T11:36:38.489Z",
-  "image": "https://assets.claude.com/faac348155bf01d5c59ab38cbd05294eb2fa8197.jpg"
- },
- {
-  "id": "fa796b45d699",
-  "source": "vercel",
-  "title": "Workflow is 10x faster, again",
-  "url": "https://vercel.com/changelog/workflows-speculative-execution",
-  "date": "2026-11-25T00:00:00.000Z",
-  "summary": "",
-  "tags": [
-   "front",
-   "infra"
-  ],
-  "fetched": "2026-12-08T11:36:38.489Z",
-  "image": "https://assets.vercel.com/image/upload/contentful/image/e5382hct74si/7tAiCbAE55zQh4pcmjhm5s/440e89b07055b9672878f5e3572aa4ba/workflow-10x-faster.png"
  }
 ]
