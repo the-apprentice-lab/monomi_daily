@@ -1,5 +1,280 @@
 [
  {
+  "id": "24a5273cd5c2",
+  "source": "devto-ai",
+  "title": "Why Human-Centric Auth Breaks with AI Agents (And What Agent-Native Auth Looks Like)",
+  "url": "https://dev.to/anas_90/why-human-centric-auth-breaks-with-ai-agents-and-what-agent-native-auth-looks-like-299d",
+  "date": "2026-12-26T20:58:45.000Z",
+  "summary": "Traditional authentication was built for humans. A person sits at a browser, types a password (or clicks \"Sign in with Google\"), gets a session cookie or a short-lived JWT, and interacts with an app at human speed. Now replace that human with an autonomous AI agent. Suddenly, the assumptions behind our auth stacks start to fall apart. Where Traditional Auth Falls Short Identity ≠ User: An agent…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Flqtd26y04n83alrft5sv.webp",
+  "fetched": "2026-12-26T21:00:14.196Z"
+ },
+ {
+  "id": "2be38dae4d8b",
+  "source": "devto-ai",
+  "title": "Autonomous Engineering & Browser Agent platform",
+  "url": "https://dev.to/ueneiemelej/autonomous-engineering-browser-agent-platform-22bl",
+  "date": "2026-12-26T20:58:15.000Z",
+  "summary": "I kept jumping between four different tools to get work done with AI: one chat tab for quick prompts, another for web research, a separate CLI for editing code in a repo, and a browser window to manually verify changes. So I built Lorph — an open-source ( MIT ), local-first AI workspace that brings multi-provider chat, cited deep research, an autonomous coding agent, live Playwright verification…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fi8x4f3snkt4uxzjkqr5a.png",
+  "fetched": "2026-12-26T21:00:14.196Z"
+ },
+ {
+  "id": "6ab2b8294f85",
+  "source": "devto-ai",
+  "title": "One debugging rule every Claude Code and Codex user should try",
+  "url": "https://dev.to/ermiyask18gmailcom/one-debugging-rule-every-claude-code-and-codex-user-should-try-1cj1",
+  "date": "2026-12-26T20:58:05.000Z",
+  "summary": "Your AI coding agent fixes a bug. The code looks clean. All tests pass. Then someone in another time zone reports the exact same issue. Here's a small example of how that happens. The bug Imagine your application stores an invoice due date as \"2026-03-01\". Run this JavaScript code. const date = new Date ( \"2026-03-01\" ) ; for ( const timeZone of [ \"UTC\" , \"America/Los_Angeles\" ] ) { console . log…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F0nepg9gzyzc5mwvexzhn.png",
+  "fetched": "2026-12-26T21:00:14.196Z"
+ },
+ {
+  "id": "3a113d9d797d",
+  "source": "devto-ai",
+  "title": "When the Drone Lands, the Camera Keeps Watching: Inside Skydio R10",
+  "url": "https://dev.to/andriislobodskyi/when-the-drone-lands-the-camera-keeps-watching-inside-skydio-r10-522d",
+  "date": "2026-12-26T20:58:00.000Z",
+  "summary": "Skydio's R10 demonstration connects remote indoor flight with continued video after landing. The engineering questions are pilot handoff, camera placement, connectivity, and Perch Mode. An indoor drone can give a response team a view of a room before anyone enters it. The aircraft moves past doorways, furniture, and other obstacles while sending video to the people responsible for deciding what…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F21eoik0adks5sktiks0z.png",
+  "fetched": "2026-12-26T21:00:14.196Z"
+ },
+ {
+  "id": "965742bf6004",
+  "source": "devto-ai",
+  "title": "0.39 Seconds Is a Latency Claim, Not a Conversation",
+  "url": "https://dev.to/ufooai/039-seconds-is-a-latency-claim-not-a-conversation-4h0l",
+  "date": "2026-12-26T20:56:47.000Z",
+  "summary": "Google announced Gemini 4 Live and Gemini 4 Live Translate on 2 December 2026. The headline number is the first audio arriving in 0.39 of a second. That is a latency claim, and latency is the easiest part of a voice assistant to measure and the least interesting part of whether it is good to talk to. What the number actually measures Time to first audio is the gap between you finishing a sentence…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F4khvrqj6f6ilq4uj53av.png",
+  "fetched": "2026-12-26T21:00:14.196Z"
+ },
+ {
+  "id": "dd7a0d337166",
+  "source": "techcrunch",
+  "title": "It’s a tough time for influencers",
+  "url": "https://techcrunch.com/2026/12/26/its-a-tough-time-for-influencers/",
+  "date": "2026-12-26T20:56:38.000Z",
+  "summary": "There’s been a sharp downturn in the financial prospects for most influencers.",
+  "tags": [
+   "monde"
+  ],
+  "image": "https://techcrunch.com/wp-content/uploads/2024/05/GettyImages-1502799666.jpg?resize=1200,633",
+  "fetched": "2026-12-26T21:00:14.196Z"
+ },
+ {
+  "id": "8950d9890a0d",
+  "source": "devto-ai",
+  "title": "Dify's docs say \"never depend on the web framework.\" I found 15 Flask imports.",
+  "url": "https://dev.to/mossab_arektout/difys-docs-say-never-depend-on-the-web-framework-i-found-15-flask-imports-466n",
+  "date": "2026-12-26T20:54:03.000Z",
+  "summary": "Dify's backend has a document describing how the code should be organized. One line in it says application services \"never depend on the web framework.\" I checked, and there are 15 places in services/ that import Flask. The team knows the code isn't there yet. The same document has a section on moving legacy code over, and it calls some of the old services \"migration debt.\" I was curious what…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F7gwma679x6tqvza83y8q.png",
+  "fetched": "2026-12-26T21:00:14.196Z"
+ },
+ {
+  "id": "61617dc8e899",
+  "source": "devto-ai",
+  "title": "在线教育公司在日韩扩量Bing 微软广告：预算节奏与风控要点",
+  "url": "https://dev.to/pandawm/zai-xian-jiao-yu-gong-si-zai-ri-han-kuo-liang-bing-wei-ruan-yan-gao-yu-suan-jie-zou-yu-feng-kong-yao-dian-1o8p",
+  "date": "2026-12-26T20:52:13.000Z",
+  "summary": "以下是关于Bing 微软广告的一份工作清单，来自 2026 年我们协助在线教育公司拓展日韩时的观察。 第一天就把数据打通 安装像素或 SDK，能做服务端事件就做，广告系列命名统一规则，方便合并报表。在线教育公司应只定义一个主转化（试用、购买或有效线索），其他事件只做诊断用，否则没人说得清Bing 微软广告到底有没有效果。 为什么Bing 微软广告要单独规划 很多团队把 Meta 或 Google 的做法直接复制到新平台，Bing 微软广告往往不吃这一套。受众意图、素材形式、审核规则都不同，出错的代价通常是账户被封而不是效果差一点。在线教育公司进入日韩之前，先为每个平台写一页计划：谁负责账户、用什么付款方式、哪些落地页已经过审、达到什么数据才加预算。 常见错误 把别的平台素材原样搬到Bing 微软广告。 同一天同时改预算、受众和素材，结果无法解读。 唯一的管理员账号握在一个外包手里。…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fu0b6fsi7yti6ed6fcpc2.png",
+  "fetched": "2026-12-26T21:00:14.196Z"
+ },
+ {
+  "id": "05b227cf6430",
+  "source": "devto-ai",
+  "title": "Facebook ad account whitelisting tiers explained for independent website sellers targeting the United States",
+  "url": "https://dev.to/pandawm/facebook-ad-account-whitelisting-tiers-explained-for-independent-website-sellers-targeting-the-32l4",
+  "date": "2026-12-26T20:52:11.000Z",
+  "summary": "Here is a working checklist on Facebook ad account whitelisting for independent website sellers. It reflects what we see when companies expand into the United States in 2026. Two ways to connect, and the clean-BM rule There are two access routes. First, you invite our team into your Business Manager (BM); this only works if that BM has never been through a whitelisting operation before, because a…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fge8qxagneptmy40alisa.png",
+  "fetched": "2026-12-26T21:00:14.196Z"
+ },
+ {
+  "id": "42db9e90f850",
+  "source": "devto-ai",
+  "title": "AgentTrustBench: My AI Agent Learned to Retry. It Still Couldn't Be Trusted.",
+  "url": "https://dev.to/contardorm/agenttrustbench-my-ai-agent-learned-to-retry-it-still-couldnt-be-trusted-3fdm",
+  "date": "2026-12-26T20:51:55.000Z",
+  "summary": "This is a submission for the Sentry Agent Tracing Challenge An agent that investigates an infrastructure incident gives you a confident paragraph. \"The node is healthy, the workload is healthy, the metrics provider is unavailable.\" If the metrics provider was actually back a second later, the paragraph is wrong, and nothing in it tells you so. I wanted to know whether I could trust such an agent…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto%2Cformat=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F9ywaky4fx0tf62dbs2p9.png",
+  "fetched": "2026-12-26T21:00:14.196Z"
+ },
+ {
+  "id": "7a2ed638f80a",
+  "source": "devto-ai",
+  "title": "I handed my routine to an AI agent — what Muse actually does for me (plus a working invite code)",
+  "url": "https://dev.to/gabriel_de_aguiar/i-handed-my-routine-to-an-ai-agent-what-muse-actually-does-for-me-plus-a-working-invite-code-265i",
+  "date": "2026-12-26T20:50:43.000Z",
+  "summary": "Disclosure up front: this post contains my personal Muse invite code, TSYQZD . If you join Muse and redeem it within 48 hours, you get 1 billion Muse tokens and I get the same bonus, under the terms shown on Muse's invite screen. I'm a lawyer and community health agent in Brazil, with ADHD, and I've been using Muse (Meta's personal AI agent) daily for a few weeks. What it actually does for me…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fufth0sqzrc4iru1iy8om.png",
+  "fetched": "2026-12-26T21:00:14.196Z"
+ },
+ {
+  "id": "2d14a8d7ff0d",
+  "source": "devto-ai",
+  "title": "I built a Remote MCP server so AI agents can monitor brand mentions, B2B reviews, and AI visibility across 13 sources",
+  "url": "https://dev.to/smocke20lab/i-built-a-remote-mcp-server-so-ai-agents-can-monitor-brand-mentions-b2b-reviews-and-ai-visibility-2jm6",
+  "date": "2026-12-26T20:47:34.000Z",
+  "summary": "Someone posts \"looking for an alternative to X\" on Hacker News. A few hours later the thread has answers, and none of them are yours. Most teams find these posts late, if at all, because checking HN, GitHub issues, Bluesky, app store reviews and G2 every morning is nobody's favorite job. MentionMCP is a Remote MCP server that hands that job to an AI agent. You connect Claude, Cursor, ChatGPT or…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fjmfr8dhxbx9sm2341biu.png",
+  "fetched": "2026-12-26T21:00:14.196Z"
+ },
+ {
+  "id": "94b6715d29f5",
+  "source": "devto-ai",
+  "title": "¿La IA hace innecesaria una certificación AWS? Lo que cambia y lo que sigue valiendo",
+  "url": "https://dev.to/cloudmasteritmx/la-ia-hace-innecesaria-una-certificacion-aws-lo-que-cambia-y-lo-que-sigue-valiendo-45d8",
+  "date": "2026-12-26T20:45:49.000Z",
+  "summary": "Con un asistente de IA puedes obtener en segundos una respuesta, un fragmento de código o un resumen de la documentación. Entonces, ¿para qué estudiar para una certificación AWS? La pregunta es válida, pero la respuesta no es un simple sí o no. Lo que la IA está cambiando es qué tipo de conocimiento vale la pena demostrar . Lo que la IA devalúa: memorizar La IA automatiza muy bien las tareas de…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto%2Cformat=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fq5blc0zm3agnurw4o8rn.jpg",
+  "fetched": "2026-12-26T21:00:14.196Z"
+ },
+ {
+  "id": "dc29c70000d5",
+  "source": "lobsters",
+  "title": "Filling Arbitrary Shapes with Non-Overlapping Procedural Floral Patterns",
+  "url": "https://www.media.mit.edu/projects/non-overlapping-floral-patterns/overview/",
+  "date": "2026-12-26T19:56:57.000Z",
+  "summary": "Comments",
+  "tags": [
+   "dev"
+  ],
+  "image": "https://dam-prod.media.mit.edu/thumb/2026/07/20/Screenshot%202026-07-20%20at%2010.03.11PM.png.1400x1400.png",
+  "fetched": "2026-12-26T21:00:14.196Z"
+ },
+ {
+  "id": "8f98beb8c4d2",
+  "source": "lobsters",
+  "title": "A protocol for malleable software",
+  "url": "https://stevekrouse.com/fabric",
+  "date": "2026-12-26T19:28:34.000Z",
+  "summary": "Comments",
+  "tags": [
+   "dev"
+  ],
+  "image": "https://stevekrouse.com/images/fabric-preview.png",
+  "fetched": "2026-12-26T21:00:14.196Z"
+ },
+ {
+  "id": "47b69be0acee",
+  "source": "lobsters",
+  "title": "Building A Skateboard That Talks Trash When You Don’t Land Your Tricks",
+  "url": "https://www.makeartwithpython.com/blog/building-a-skateboard-that-talks-trash/",
+  "date": "2026-12-26T18:56:00.000Z",
+  "summary": "Comments",
+  "tags": [
+   "dev"
+  ],
+  "image": "https://imagedelivery.net/_KKQ2p8Uk9OruvuF07KWqw/4708dba8-8f8a-4954-9086-02f8e3a19c00/w=800",
+  "fetched": "2026-12-26T21:00:14.196Z"
+ },
+ {
+  "id": "a2c63a5590a1",
+  "source": "techcrunch",
+  "title": "Study finds AI chatbots abandon safe medical advice when users push back",
+  "url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/",
+  "date": "2026-12-26T18:25:12.000Z",
+  "summary": "While AI chatbots can offer solid medical advice when first asked, they will often abandon that advice in the face of user resistance, according to a new study.",
+  "tags": [
+   "monde"
+  ],
+  "image": "https://techcrunch.com/wp-content/uploads/2026/03/medical-records-2163383907.jpg?resize=1200,859",
+  "fetched": "2026-12-26T21:00:14.196Z"
+ },
+ {
+  "id": "37dfcfdaa283",
+  "source": "hackaday",
+  "title": "Excuse Me While I Boot My Font",
+  "url": "https://hackaday.com/2026/12/26/excuse-me-while-i-boot-my-font/",
+  "date": "2026-12-26T18:00:07.000Z",
+  "summary": "Want a portable Unix-like OS? You could download Shellvetica , which, as the name suggests, is only a font. As you might expect, there are some limitations. You can’t type Enter, but a space and a backslash do the trick. Still, you might not have to, as Shellvetica runs things immediately. The command list (using help) sounds impressive: $ help Shellvetica is a modern, portable, Unix-like…",
+  "tags": [
+   "dev",
+   "infra"
+  ],
+  "image": "https://hackaday.com/wp-content/uploads/2026/12/fontsh.png",
+  "fetched": "2026-12-26T21:00:14.196Z"
+ },
+ {
+  "id": "cba9a4f4f7ff",
+  "source": "hn",
+  "title": "Ask HN: How are you hoping to build a business in the AI era?",
+  "url": "https://news.ycombinator.com/item?id=51063812",
+  "date": "2026-12-26T17:23:59.000Z",
+  "summary": "Just scanning the front-page this morning, and it's a lot of talk about it being an end of an era, the start of AI built everything that no-one uses... What is the solution for the solo hacker out there? Comments URL: https://news.ycombinator.com/item?id=51063812 Points: 104 # Comments: 104",
+  "tags": [
+   "dev",
+   "ia"
+  ],
+  "image": "",
+  "fetched": "2026-12-26T21:00:14.196Z"
+ },
+ {
+  "id": "d4bb454aaf76",
+  "source": "yt-primetime",
+  "title": "You won’t win this Argument",
+  "url": "https://www.youtube.com/watch?v=8WE44kRdvc8",
+  "date": "2026-12-26T16:59:54.000Z",
+  "summary": "",
+  "tags": [
+   "dev",
+   "video"
+  ],
+  "image": "https://i1.ytimg.com/vi/8WE44kRdvc8/hqdefault.jpg",
+  "fetched": "2026-12-26T21:00:14.196Z"
+ },
+ {
   "id": "58099f3ab561",
   "source": "devto-ai",
   "title": "How We Ran 5 3D Android VMs in ~5 GiB RAM and Cut AI MCP Calls by 75.6% (AnyProfile v2.0.0)",
@@ -154,6 +429,20 @@
   "fetched": "2026-12-26T16:55:09.603Z"
  },
  {
+  "id": "8fa88aba7f82",
+  "source": "hn",
+  "title": "Ask HN: What is with the whole stop reading code posts?",
+  "url": "https://news.ycombinator.com/item?id=51063238",
+  "date": "2026-12-26T16:42:17.000Z",
+  "summary": "TLDR; Code is the most precise behavior specification of a program. Natural language does not offer a precise substitute. Even if we don’t write code, reading code produces the best mental model of what is going on. The past 6 months has been full of “programming is dead”, “don’t read code”, “just prompt the LLM”, etc posts and speeches. However, I still cannot wrap my head around the idea of…",
+  "tags": [
+   "dev",
+   "ia"
+  ],
+  "image": "",
+  "fetched": "2026-12-26T21:00:14.196Z"
+ },
+ {
   "id": "b7a58c33a35b",
   "source": "devto-ai",
   "title": "How I Built Nexcript: An AI-Powered Research Assistant with MERN, OCR and LLMs",
@@ -179,6 +468,34 @@
   ],
   "image": "",
   "fetched": "2026-12-26T16:55:09.603Z"
+ },
+ {
+  "id": "a9af9ae6594c",
+  "source": "hn",
+  "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
+  "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
+  "date": "2026-12-26T16:19:19.000Z",
+  "summary": "Article URL: https://epoch.ai/data-insights/laptop-open-models-eci-gap Comments URL: https://news.ycombinator.com/item?id=51062875 Points: 520 # Comments: 209",
+  "tags": [
+   "dev",
+   "ia"
+  ],
+  "image": "https://epoch.ai/assets/images/data-insights/laptop-open-models-eci-gap/t-laptop-open-models-eci-gap.png",
+  "fetched": "2026-12-26T21:00:14.196Z"
+ },
+ {
+  "id": "771e6c0b0161",
+  "source": "hn",
+  "title": "Global Blackboard service outage due to security incident",
+  "url": "https://status.blackboard.com/incidents/c35ypdd8l8zq",
+  "date": "2026-12-26T16:09:16.000Z",
+  "summary": "Article URL: https://status.blackboard.com/incidents/c35ypdd8l8zq Comments URL: https://news.ycombinator.com/item?id=51062716 Points: 100 # Comments: 35",
+  "tags": [
+   "dev",
+   "ia"
+  ],
+  "image": "https://dka575ofm4ao0.cloudfront.net/assets/logos/favicon-2b86ed00cfa6258307d4a3d0c482fd733c7973f82de213143b24fc062c540367.png",
+  "fetched": "2026-12-26T21:00:14.196Z"
  },
  {
   "id": "74480793c99b",
@@ -223,10 +540,10 @@
  {
   "id": "b26dd95c8a71",
   "source": "hn",
-  "title": "Using Opus 5.6? Check your projects/skills with another provider immediately",
+  "title": "If using Opus 5.6, check your projects and skills with a different provider",
   "url": "https://www.reddit.com/r/claude/comments/1ytw0ew/warning_if_you_have_been_using_opus_56_check_your/",
   "date": "2026-12-26T15:33:02.000Z",
-  "summary": "Article URL: https://www.reddit.com/r/claude/comments/1ytw0ew/warning_if_you_have_been_using_opus_56_check_your/ Comments URL: https://news.ycombinator.com/item?id=51062162 Points: 130 # Comments: 35",
+  "summary": "Article URL: https://www.reddit.com/r/claude/comments/1ytw0ew/warning_if_you_have_been_using_opus_56_check_your/ Comments URL: https://news.ycombinator.com/item?id=51062162 Points: 399 # Comments: 186",
   "tags": [
    "dev",
    "ia"
@@ -240,7 +557,7 @@
   "title": "Superintelligence 1: 72.9M SOTA frontier reasoning language model",
   "url": "https://github.com/CyberTofue/Superintelligence-1",
   "date": "2026-12-26T15:29:30.000Z",
-  "summary": "Article URL: https://github.com/CyberTofue/Superintelligence-1 Comments URL: https://news.ycombinator.com/item?id=51062125 Points: 109 # Comments: 70",
+  "summary": "Article URL: https://github.com/CyberTofue/Superintelligence-1 Comments URL: https://news.ycombinator.com/item?id=51062125 Points: 189 # Comments: 115",
   "tags": [
    "dev",
    "ia"
@@ -265,7 +582,7 @@
  {
   "id": "76ae0a6247fe",
   "source": "hn",
-  "title": "Everyone is building something and no one is using anything",
+  "title": "Tell HN: Everyone is building something and no one is using anything",
   "url": "https://news.ycombinator.com/item?id=51061881",
   "date": "2026-12-26T15:10:46.000Z",
   "summary": "We have a serious supply and demand problem in software right now. There are thousands of amazing non \"fire and forget slop\" projects being released every single day but no one is actually installing and using any of it. Every person that is part of a niche community or used to be the audience is now spending all their time building their own thing for their community of users to also not try…",
@@ -331,6 +648,20 @@
   "fetched": "2026-12-26T16:55:09.603Z"
  },
  {
+  "id": "c0e7367c6d10",
+  "source": "hn",
+  "title": "The bitter lesson of biology: Compute doesn’t always win",
+  "url": "https://aaronfeller.substack.com/p/the-bitter-lesson-of-biology",
+  "date": "2026-12-26T14:51:39.000Z",
+  "summary": "Article URL: https://aaronfeller.substack.com/p/the-bitter-lesson-of-biology Comments URL: https://news.ycombinator.com/item?id=51061657 Points: 144 # Comments: 176",
+  "tags": [
+   "dev",
+   "ia"
+  ],
+  "image": "https://substackcdn.com/image/fetch/$s_!f6XU!,f_auto,q_auto:best,fl_progressive:steep/https%3A%2F%2Faaronfeller.substack.com%2Ftwitter%2Fsubscribe-card.jpg%3Fv%3D1204191889%26version%3D9",
+  "fetched": "2026-12-26T21:00:14.196Z"
+ },
+ {
   "id": "f6b7e9835cfb",
   "source": "lobsters",
   "title": "How BART works",
@@ -362,7 +693,7 @@
   "title": "Simpler, Faster, Alternative to Nix",
   "url": "https://namios.dev/#",
   "date": "2026-12-26T13:08:10.000Z",
-  "summary": "Article URL: https://namios.dev/# Comments URL: https://news.ycombinator.com/item?id=51060641 Points: 187 # Comments: 97",
+  "summary": "Article URL: https://namios.dev/# Comments URL: https://news.ycombinator.com/item?id=51060641 Points: 277 # Comments: 139",
   "tags": [
    "dev",
    "ia"
@@ -456,7 +787,7 @@
   "title": "Show HN: Touch screens for Home Assistant – esphome / lvgl",
   "url": "https://github.com/MaxGramser/homeassistant_espscreen",
   "date": "2026-12-26T10:26:18.000Z",
-  "summary": "Best solution so far for configuring touch screens for Home Assistant - easy and beautiful! Would anyone recommend another solution? Comments URL: https://news.ycombinator.com/item?id=51059526 Points: 174 # Comments: 49",
+  "summary": "Best solution so far for configuring touch screens for Home Assistant - easy and beautiful! Would anyone recommend another solution? Comments URL: https://news.ycombinator.com/item?id=51059526 Points: 202 # Comments: 61",
   "tags": [
    "dev",
    "ia"
@@ -674,7 +1005,7 @@
  {
   "id": "66b9f5cdd944",
   "source": "yt-2minute",
-  "title": "DeepMind's AI Is Doing What I Always Hoped AI Would Do",
+  "title": "This is what AI should be doing",
   "url": "https://www.youtube.com/shorts/i7cGwjQCk64",
   "date": "2026-12-26T09:19:22.000Z",
   "summary": "",
@@ -768,6 +1099,34 @@
   ],
   "image": "",
   "fetched": "2026-12-26T16:55:09.603Z"
+ },
+ {
+  "id": "4c240012d94f",
+  "source": "hn",
+  "title": "Abandonment of safe medical advice by LLMs under patient resistance",
+  "url": "https://www.science.org/doi/10.1126/science.ael6556?referrer=https%3A%2F%2Fvix.ing%2F",
+  "date": "2026-12-26T06:21:09.000Z",
+  "summary": "Article URL: https://www.science.org/doi/10.1126/science.ael6556?referrer=https%3A%2F%2Fvix.ing%2F Comments URL: https://news.ycombinator.com/item?id=51058031 Points: 146 # Comments: 170",
+  "tags": [
+   "dev",
+   "ia"
+  ],
+  "image": "",
+  "fetched": "2026-12-26T21:00:14.196Z"
+ },
+ {
+  "id": "2a7ae0152cf0",
+  "source": "hn",
+  "title": "Pebble mosaic found at the school where Aristotle taught Alexander the Great",
+  "url": "https://archaeologymag.com/2026/12/pebble-mosaic-found-at-the-school-mieza-greece/",
+  "date": "2026-12-26T06:07:48.000Z",
+  "summary": "Article URL: https://archaeologymag.com/2026/12/pebble-mosaic-found-at-the-school-mieza-greece/ Comments URL: https://news.ycombinator.com/item?id=51057952 Points: 104 # Comments: 15",
+  "tags": [
+   "dev",
+   "ia"
+  ],
+  "image": "",
+  "fetched": "2026-12-26T21:00:14.196Z"
  },
  {
   "id": "687bdc186a5f",
@@ -1201,6 +1560,20 @@
   "fetched": "2026-12-26T16:55:09.603Z"
  },
  {
+  "id": "fdd0c2b65654",
+  "source": "hn",
+  "title": "Pill designed to remove radioactive metals well tolerated in first human trial",
+  "url": "https://www.michiganmedicine.org/health-lab/pill-designed-remove-radioactive-metals-well-tolerated-first-human-trial",
+  "date": "2026-12-26T00:31:37.000Z",
+  "summary": "Article URL: https://www.michiganmedicine.org/health-lab/pill-designed-remove-radioactive-metals-well-tolerated-first-human-trial Comments URL: https://news.ycombinator.com/item?id=51055663 Points: 156 # Comments: 25",
+  "tags": [
+   "dev",
+   "ia"
+  ],
+  "image": "",
+  "fetched": "2026-12-26T21:00:14.196Z"
+ },
+ {
   "id": "bf9bb21ec262",
   "source": "hackaday",
   "title": "ESP8266 DNS Blocker Makes a Hash of Ads",
@@ -1455,7 +1828,7 @@
   "title": "End of an Era",
   "url": "https://www.highcaffeinecontent.com/blog/20261224-End-Of-An-Era",
   "date": "2026-12-25T21:29:57.000Z",
-  "summary": "Article URL: https://www.highcaffeinecontent.com/blog/20261224-End-Of-An-Era Comments URL: https://news.ycombinator.com/item?id=51054158 Points: 791 # Comments: 678",
+  "summary": "Article URL: https://www.highcaffeinecontent.com/blog/20261224-End-Of-An-Era Comments URL: https://news.ycombinator.com/item?id=51054158 Points: 912 # Comments: 758",
   "tags": [
    "dev",
    "ia"
@@ -1476,6 +1849,20 @@
   ],
   "image": "https://hackaday.com/wp-content/uploads/2026/12/eink_bauble.jpg",
   "fetched": "2026-12-25T23:05:47.555Z"
+ },
+ {
+  "id": "5c3a074d4e2c",
+  "source": "hn",
+  "title": "Roughly Here: Finds where you are from network delay alone",
+  "url": "https://roughlyhere.com/",
+  "date": "2026-12-25T20:55:43.000Z",
+  "summary": "Article URL: https://roughlyhere.com/ Comments URL: https://news.ycombinator.com/item?id=51053815 Points: 117 # Comments: 53",
+  "tags": [
+   "dev",
+   "ia"
+  ],
+  "image": "https://roughlyhere.com/og.png?v=2",
+  "fetched": "2026-12-26T21:00:14.196Z"
  },
  {
   "id": "e06f5204c3ed",
@@ -1964,7 +2351,7 @@
  {
   "id": "2f7888b38015",
   "source": "lobsters",
-  "title": "The Grug Brained AI-Developer: An LLM appendix",
+  "title": "The Grug Brained AI-Developer: An LLM appendix (2025)",
   "url": "https://blog.remote-mcp.com/p/the-grug-brained-ai-developer-an-e3a",
   "date": "2026-12-25T15:10:08.000Z",
   "summary": "Comments",
@@ -53492,19 +53879,5 @@
   ],
   "fetched": "2026-12-08T12:05:35.392Z",
   "image": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=jpeg,onerror=redirect,quality=80/uploads/asset/file/a8df01b2-299a-40ee-b051-ae5c45440978/image__19_.png?t=1795732954"
- },
- {
-  "id": "48b2063c04e7",
-  "source": "yt-latent",
-  "title": "How Clay Builds GTM Agents — Jeff Barg, Head of AI",
-  "url": "https://www.youtube.com/watch?v=qjPcaZf_plo",
-  "date": "2026-11-26T19:48:59.000Z",
-  "summary": "",
-  "tags": [
-   "ia",
-   "video"
-  ],
-  "fetched": "2026-12-08T12:05:35.392Z",
-  "image": "https://i2.ytimg.com/vi/qjPcaZf_plo/hqdefault.jpg"
  }
 ]
