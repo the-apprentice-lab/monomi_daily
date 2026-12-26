@@ -1,0 +1,147 @@
+{
+  "date": "2026-12-26",
+  "intro": "Une fuite présumée sur Amendes.gouv.fr, une décision néerlandaise contre les lunettes de Meta, la sortie de Ruby 4.1 et une porte dérobée trouvée sur un laptop NixOS.",
+  "themes": [
+    "Sécurité",
+    "French Tech",
+    "Langages",
+    "Inférence LLM",
+    "Outils dev"
+  ],
+  "sections": [
+    {
+      "title": "Amendes.gouv.fr à l'arrêt, quatorze jours après l'alerte de la CNIL sur Bercy",
+      "theme": "French Tech",
+      "url": "https://www.frenchweb.fr/breaking-news/amendes-gouv-fr-a-l-arret-quatorze-jours-apres-l-alerte-publique-de-la-cnil-sur-la-cybersecurite-de-bercy/c8bd8a1b-391d-4791-8ee8-d885bfcbf17b?utm_source=rss&utm_medium=syndication&utm_campaign=flux_general&utm_content=breaking_news",
+      "text": "Le 24 décembre, un internaute a publié sur un forum cybercriminel trois fichiers qu'il dit tirés d'Amendes.gouv.fr. Selon le site FrenchBreaches, ils contiennent 2,7 millions de références d'amendes et plus d'un million d'historiques de paiement. Plus de 1,1 million de dossiers comportent un numéro de carte partiellement masqué. Aucun numéro complet n'a été trouvé.\n\nLe ministère de l'Intérieur a suspendu le paiement en ligne et affirme qu'aucune donnée personnelle n'est concernée à ce stade. Il situe les données chez un prestataire de l'ANTAI chargé du télépaiement. Le parquet de Paris indique que l'ANSSI a confirmé la compromission. Une enquête préliminaire est ouverte.\n\nLe 10 décembre, la CNIL avait rendu publique une mise en demeure visant Bercy après deux vols de données. L'article ne relève aucun lien technique entre ces incidents. L'ANTAI rappelle qu'elle n'envoie pas de relance par SMS, et des références authentiques pourraient rendre de fausses relances plus crédibles.",
+      "points": [
+        "2,7 M de références d'amendes",
+        "Paiement en ligne suspendu",
+        "Pas de relance SMS de l'ANTAI"
+      ],
+      "say": "Amendes.gouv.fr est à l'arrêt après la publication de fichiers présumés issus du site. Une enquête est ouverte, et l'ANTAI n'envoie pas de relance par SMS."
+    },
+    {
+      "title": "Ruby 4.1.0 est sorti : ZJIT, Ractors et signatures post-quantiques",
+      "theme": "Langages",
+      "url": "https://www.ruby-lang.org/en/news/2026/12/25/ruby-4-1-0-released/",
+      "text": "Ruby 4.1.0 est publié. Le compilateur JIT ZJIT est présenté comme prêt pour la production et s'active avec l'option --zjit. Sur le benchmark Rails railsbench, la consommation mémoire baisse de 16 % par rapport à Ruby 4.0, pour atteindre 96 Mo.\n\nChaque Ractor a désormais son propre ramasse-miettes. Avec 16 workers, les Ractors sont 8,6 fois plus rapides que sous Ruby 4.0 dans le benchmark JSON fourni, et l'avertissement experimental disparaît. La bibliothèque standard prend en charge ML-KEM, ML-DSA et SLH-DSA via OpenSSL 3.5 ou plus récent, et RubyGems signe les gems avec ML-DSA-65 par défaut.\n\nAttention aux changements de compatibilité : toutes les instances de Regexp sont figées, Symbol#to_s renvoie une chaîne figée, ObjectSpace._id2ref est supprimé et ruby2_keywords est déprécié. net-ftp et net-pop ne sont plus inclus par défaut.",
+      "points": [
+        "ZJIT prêt pour la production",
+        "Un GC par Ractor : x8,6",
+        "Regexp et Symbol#to_s figés"
+      ],
+      "say": "Ruby 4.1 apporte un ZJIT prêt pour la production et un ramasse-miettes par Ractor. Vérifiez les changements de compatibilité avant de mettre à jour.",
+      "schema": {
+        "title": "Ruby 4.1 : les trois axes",
+        "mermaid": "flowchart TD\n  A[Ruby 4.1.0] --> B[Performance]\n  A --> C[Sécurité]\n  A --> D[Compatibilité]\n  B --> B1[ZJIT avec --zjit]\n  B --> B2[Un GC par Ractor]\n  C --> C1[ML-KEM, ML-DSA, SLH-DSA]\n  C --> C2[Gems signées ML-DSA-65]\n  D --> D1[Regexp figées]"
+      }
+    },
+    {
+      "title": "Les Pays-Bas interdisent à Meta de vendre ses lunettes connectées",
+      "theme": "French Tech",
+      "url": "https://www.frenchweb.fr/breaking-news/la-justice-neerlandaise-interdit-a-meta-de-vendre-ses-lunettes-connectees/27ca1cef-bdc2-4826-99f3-157ee010c25d?utm_source=rss&utm_medium=syndication&utm_campaign=flux_general&utm_content=breaking_news",
+      "text": "Le tribunal d'Amsterdam a ordonné à Meta de suspendre la vente de plusieurs modèles Ray-Ban et Oakley aux Pays-Bas. Le juge estime que la caméra est presque invisible et doute que le voyant lumineux prévienne efficacement les personnes filmées. Meta annonce faire appel.\n\nL'interdiction couvre aussi les distributeurs. Les demandes contre Luxottica sont rejetées. Meta doit cesser de traiter sans base légale les enregistrements permettant d'identifier des résidents néerlandais, y compris pour entraîner ses modèles. Des astreintes de 100 000 euros par jour, plafonnées à 10 millions, courent à partir du 18 janvier 2027.\n\nSelon l'article, la France et cinq autres pays de l'UE demandent des voyants plus visibles.",
+      "points": [
+        "Vente suspendue aux Pays-Bas",
+        "Meta fait appel",
+        "Astreintes dès le 18 janvier"
+      ],
+      "say": "Un tribunal d'Amsterdam interdit à Meta de vendre ses lunettes Ray-Ban et Oakley connectées aux Pays-Bas. Meta fait appel."
+    },
+    {
+      "title": "Une porte dérobée déguisée en service nix-update trouvée sur un laptop NixOS",
+      "theme": "Sécurité",
+      "url": "https://discourse.nixos.org/t/found-a-backdoor-on-my-nixos-laptop-disguised-as-a-nix-update-service/80793",
+      "text": "Un utilisateur de NixOS a trouvé sur sa machine un binaire Go de 12 Mo nommé nix-update, lancé par un timer et un service systemd utilisateur absents de sa configuration home-manager. Une analyse assistée par IA y voit une version modifiée de ligolo-ng, un outil de tunnel inversé, qui contacte un serveur signalé comme malveillant. ClamAV ne le détecte pas.\n\nL'installation semble remonter au 22 octobre 2026, sans trace dans l'historique bash ni dans les logs SSH. Un faux service fwupd au niveau utilisateur a aussi été découvert. Les entrées de flakes tierces et NUR ont été examinées, sans conclusion nette.\n\nLe point d'entrée reste inconnu. L'auteur a changé toutes ses clés et activé auditd.",
+      "points": [
+        "Binaire déguisé en nix-update",
+        "Point d'entrée inconnu",
+        "Clés changées, auditd activé"
+      ],
+      "say": "Un utilisateur NixOS a trouvé un binaire malveillant déguisé en service de mise à jour. Le point d'entrée n'est pas identifié.",
+      "schema": {
+        "title": "Ce qui a été trouvé",
+        "mermaid": "flowchart TD\n  A[Laptop NixOS] --> B[Service systemd utilisateur]\n  B --> C[Binaire nix-update]\n  C --> D[Serveur signalé malveillant]\n  A --> E[Faux service fwupd]"
+      }
+    },
+    {
+      "title": "Cache KV et PagedAttention dans vLLM : comment le serveur gère la mémoire",
+      "theme": "Inférence LLM",
+      "url": "https://dev.to/vibe_coding_agency/kv-cache-and-pagedattention-in-vllm-7ee",
+      "text": "Ce chapitre explique que le cache KV garde les clés et valeurs des positions passées, pour que le décodage ne calcule que la nouvelle position. Sa taille se calcule ainsi : tokens, couches, 2, têtes KV, dimension de tête et octets par élément. Pour un modèle d'exemple, cela fait 128 KiB par token, soit environ 31 Gio pour 16 séquences de 16 000 tokens.\n\nPagedAttention découpe le cache en blocs de taille fixe, alloués à la demande, ce qui limite la fragmentation et permet de partager des blocs. L'Automatic Prefix Caching réutilise les blocs complets au début du prompt par correspondance exacte : un token différent invalide le bloc et les suivants.\n\nConseil de l'article pour augmenter les réussites du cache : placer en premier les instructions système et les outils, et garder un préfixe stable.",
+      "points": [
+        "Cache KV : 128 KiB par token (exemple)",
+        "Blocs de taille fixe, à la demande",
+        "Préfixe stable pour le cache"
+      ],
+      "say": "Le cache KV évite de recalculer tout le prompt. Pour que le cache de préfixe serve, mettez les instructions système et les outils en premier."
+    },
+    {
+      "title": "57 nouvelles licornes européennes en 2026, dont quatre en France",
+      "theme": "French Tech",
+      "url": "https://techcrunch.com/2026/12/25/meet-the-new-european-unicorns-of-2026/",
+      "text": "TechCrunch recense 57 nouvelles licornes européennes en 2026, soit plus d'une par semaine. Certaines ont leur siège hors d'Europe. Le Royaume-Uni en compte 22 et l'Allemagne 11. La France en compte 4.\n\nLes entreprises françaises citées sont AMI Labs, cofondé par Yann LeCun, qui a levé 1,03 milliard de dollars en mars pour des world models, et Genesis AI en robotique, avec 500 millions de dollars en série A en novembre. Viennent ensuite Harmattan AI, dans la défense, valorisé 1,4 milliard de dollars après une série B menée par Dassault Aviation, et Morpho, dans la DeFi.",
+      "points": [
+        "57 licornes, 22 au Royaume-Uni",
+        "4 en France",
+        "AMI Labs : 1,03 Md$ levé"
+      ],
+      "say": "TechCrunch compte 57 nouvelles licornes européennes en 2026. La France en place quatre, dont AMI Labs de Yann LeCun."
+    },
+    {
+      "title": "Comment Simon Willison construit et publie un plugin Datasette",
+      "theme": "Outils dev",
+      "url": "https://simonwillison.net/2026/Dec/25/building-datasette-plugins/",
+      "text": "Simon Willison décrit son processus pour créer et publier un plugin Datasette. La page ne détaille pas les étapes, qui sont dans une vidéo. Elle cite le template cookiecutter datasette-plugin pour initialiser le projet et GitHub Actions pour automatiser la publication.\n\nClaude Code sert d'aide ponctuelle au développement. L'exemple est datasette-sparklines, qui transforme des tableaux JSON de nombres en petits graphiques. Il est publié sur PyPI et testable dans Datasette Lite.",
+      "points": [
+        "Template cookiecutter",
+        "Publication via GitHub Actions",
+        "Exemple : datasette-sparklines"
+      ],
+      "say": "Simon Willison montre comment il construit un plugin Datasette avec un template et GitHub Actions. Claude Code intervient en appoint."
+    }
+  ],
+  "items": [
+    {
+      "title": "Amendes.gouv.fr à l'arrêt, quatorze jours après l'alerte publique de la CNIL",
+      "url": "https://www.frenchweb.fr/breaking-news/amendes-gouv-fr-a-l-arret-quatorze-jours-apres-l-alerte-publique-de-la-cnil-sur-la-cybersecurite-de-bercy/c8bd8a1b-391d-4791-8ee8-d885bfcbf17b?utm_source=rss&utm_medium=syndication&utm_campaign=flux_general&utm_content=breaking_news",
+      "why": "Rappelle de se méfier des fausses relances d'amendes et d'isoler les prestataires de paiement dans ses propres projets."
+    },
+    {
+      "title": "Ruby 4.1.0 Released",
+      "url": "https://www.ruby-lang.org/en/news/2026/12/25/ruby-4-1-0-released/",
+      "why": "Les changements de compatibilité sont à tester avant toute mise à jour d'une application Ruby."
+    },
+    {
+      "title": "La justice néerlandaise interdit à Meta de vendre ses lunettes connectées",
+      "url": "https://www.frenchweb.fr/breaking-news/la-justice-neerlandaise-interdit-a-meta-de-vendre-ses-lunettes-connectees/27ca1cef-bdc2-4826-99f3-157ee010c25d?utm_source=rss&utm_medium=syndication&utm_campaign=flux_general&utm_content=breaking_news",
+      "why": "Montre que la conformité RGPD pèse aussi sur les produits matériels avec IA."
+    },
+    {
+      "title": "Found a backdoor on my NixOS laptop disguised as a nix update service",
+      "url": "https://discourse.nixos.org/t/found-a-backdoor-on-my-nixos-laptop-disguised-as-a-nix-update-service/80793",
+      "why": "Invite à auditer les services systemd utilisateur absents de sa configuration."
+    },
+    {
+      "title": "KV Cache and PagedAttention in vLLM",
+      "url": "https://dev.to/vibe_coding_agency/kv-cache-and-pagedattention-in-vllm-7ee",
+      "why": "Aide à structurer les prompts pour profiter du cache de préfixe lors d'un déploiement vLLM."
+    },
+    {
+      "title": "A look back at the European unicorns of 2026",
+      "url": "https://techcrunch.com/2026/12/25/meet-the-new-european-unicorns-of-2026/",
+      "why": "Situe la place de la France et de l'IA dans les levées européennes de l'année."
+    },
+    {
+      "title": "How I build and release Datasette plugins (Datasette Advent Day 25)",
+      "url": "https://simonwillison.net/2026/Dec/25/building-datasette-plugins/",
+      "why": "Donne un modèle de publication de plugin avec cookiecutter et GitHub Actions."
+    },
+    {
+      "title": "Earendil, the team behind Pi, thinks coding agents are too lonely",
+      "url": "https://thenewstack.io/pi-roam-agent-multiplayer/",
+      "why": "D'après le résumé du flux, l'alpha publique de Pi Roam est livrée sans sandboxing : à garder en tête avant de l'essayer."
+    }
+  ]
+}

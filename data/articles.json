@@ -1,5 +1,225 @@
 [
  {
+  "id": "37c84451b9b1",
+  "source": "devto-ai",
+  "title": "BOINC Volunteer Computing Projects 2026: Where to Contribute Computing Power (December 2026)",
+  "url": "https://dev.to/potluck/boinc-volunteer-computing-projects-2026-where-to-contribute-computing-power-december-2026-hjn",
+  "date": "2026-12-26T02:08:33.000Z",
+  "summary": "Short answer : To contribute computing power in December 2026, install BOINC and join Einstein@Home (astrophysics), World Community Grid (medical and other research), climateprediction.net (climate), LHC@home (physics) or PrimeGrid (mathematics). Do not start with Rosetta@home: its team announced on 15 December 2026 that it is being discontinued at the end of this year. BOINC is free, open-source…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Ff175ccblte2ug9ftr20g.png",
+  "fetched": "2026-12-26T02:11:08.983Z"
+ },
+ {
+  "id": "6cd1244f745b",
+  "source": "devto-ai",
+  "title": "unityroom Alternatives in 2026: 5 Free Web Game Hosting & Monetization Platforms Compared",
+  "url": "https://dev.to/lumiogames/unityroom-alternatives-in-2026-5-free-web-game-hosting-monetization-platforms-compared-1ig3",
+  "date": "2026-12-26T02:08:02.000Z",
+  "summary": "If you follow Japan's indie web game scene, unityroom is the default home for Unity WebGL experiments and 1-week game jams. Its Japanese player community and X ( #unityroom ) sharing loop are hard to beat for instant local feedback. Once a build gains traction, though, developers usually run into three gaps: Non-Unity stacks : pure HTML5, Three.js, WebGPU, Godot, or vibe-coded single-file HTML…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fs3.lumio.games%2Flumio-blog%2Fblog%2Funityroom-alt%2Funityroom-alt-cover-en.jpg",
+  "fetched": "2026-12-26T02:11:08.983Z"
+ },
+ {
+  "id": "c6516cf3cad1",
+  "source": "devto-ai",
+  "title": "KV Cache and PagedAttention in vLLM",
+  "url": "https://dev.to/vibe_coding_agency/kv-cache-and-pagedattention-in-vllm-7ee",
+  "date": "2026-12-26T02:07:53.000Z",
+  "summary": "The KV cache is why LLM serving is fast, and PagedAttention is why it is memory-efficient under real load. This chapter breaks down how vLLM stores key/value tensors in virtual-memory-sized pages, how the block manager allocates and reuses them, and how automatic prefix caching turns shared prompts into big wins. You will finish able to reason about throughput and memory tradeoffs in production…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto%2Cformat=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fum27lt12o26v5ea8ozbz.jpg",
+  "fetched": "2026-12-26T02:11:08.983Z"
+ },
+ {
+  "id": "5ac61c338c0e",
+  "source": "devto-ai",
+  "title": "The Cheapest 720p Per-Second Rates on a Live Video API Pricing Endpoint (Dec 26, 2026)",
+  "url": "https://dev.to/yi_yi_75/the-cheapest-720p-per-second-rates-on-a-live-video-api-pricing-endpoint-dec-26-2026-4j0f",
+  "date": "2026-12-26T02:07:32.000Z",
+  "summary": "If you're paying per second for 720p AI video generation, the spread between models is bigger than most people assume — the cheapest tier on our public pricing endpoint is currently less than half the price of the most expensive one on the same resolution. Here's the live leaderboard, pulled on December 26, 2026 at 10:00 (UTC+8) . Disclosure: This post is written by the ShenmeAI team (…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fdmg0ole0eawa3gsg34x7.png",
+  "fetched": "2026-12-26T02:11:08.983Z"
+ },
+ {
+  "id": "7e08a54d2ff3",
+  "source": "devto-ai",
+  "title": "Claude Code Multi-Agent Deep Dive (2): From Agent Type to On-Demand MCP",
+  "url": "https://dev.to/_94be737e156beb4d74df2/claude-code-multi-agent-deep-dive-2-from-agent-type-to-on-demand-mcp-53j6",
+  "date": "2026-12-26T02:07:00.000Z",
+  "summary": "Editor's note: This is an AI-assisted English adaptation. It distinguishes behavior in the current Claude Code docs from tool-schema observations in the original research session. In Part 1 , a docs reviewer resumed its work after receiving a correction. Suppose the next message asks it to apply a patch. Does resuming give a read-only reviewer a tool it didn't have before? No. The subagent…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fvhtdbdr95dlfehf9085t.png",
+  "fetched": "2026-12-26T02:11:08.983Z"
+ },
+ {
+  "id": "5fedfaf9ebbd",
+  "source": "devto-ai",
+  "title": "Only 21% of local business websites pass this 50-line Python check",
+  "url": "https://dev.to/seonix/only-21-of-local-business-websites-pass-this-50-line-python-check-3pic",
+  "date": "2026-12-26T02:06:19.000Z",
+  "summary": "Only 21% of the local business home pages we checked show all four things people phone about: a price, opening hours, a phone number and at least one question, as in an FAQ. We checked 2,602 pages in 11 countries: dentists, plumbers, lawyers, hair salons, restaurants. Below are the numbers, a short version of the script, and the places where it gets things wrong. Disclosure: we build Seonix, an…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Ft60zjdo5aae3bgpn2z7s.jpg",
+  "fetched": "2026-12-26T02:11:08.983Z"
+ },
+ {
+  "id": "bb4de1307255",
+  "source": "devto-ai",
+  "title": "Why AI Darken Image Tools Alter Portrait Faces (and How Deterministic Pixel Darkening Avoids It)",
+  "url": "https://dev.to/lyric_li_3ece3678d9e199cb/why-ai-darken-image-tools-alter-portrait-faces-and-how-deterministic-pixel-darkening-avoids-it-3gip",
+  "date": "2026-12-26T02:05:42.000Z",
+  "summary": "When you run a portrait through an AI darken image tool and notice the eyes, nose bridge, or skin texture subtly shifting, the problem is usually not your prompt—it is how generative image-to-image pipelines work. Diffusion and latent-space editors compress the original photo into a latent representation, run denoising steps, and decode a newly synthesized grid of pixels. Even at low denoising…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fizapmpbo1nj4rvntv1fy.png",
+  "fetched": "2026-12-26T02:11:08.983Z"
+ },
+ {
+  "id": "513efa80eabc",
+  "source": "devto-ai",
+  "title": "2027 Production AI Automation Readiness Checklist: Idempotency, QA Gates & Cost Guardrails",
+  "url": "https://dev.to/brass_8_d7243baf3b5ef4b6e/2027-production-ai-automation-readiness-checklist-idempotency-qa-gates-cost-guardrails-21f",
+  "date": "2026-12-26T02:04:25.000Z",
+  "summary": "Before deploying autonomous AI workflows into production in 2027 , engineering teams should audit five non-negotiable reliability controls: u-circuit-breaker — Production AI workflows must bound retry counts, apply exponential backoff with jitter, and open a circuit breaker after consecutive provider failures so runaway LLM API loops cannot exhaust budgets or block queues. u-idempotency-keys —…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Ftwdsswve1wr9uxpsoq44.png",
+  "fetched": "2026-12-26T02:11:08.983Z"
+ },
+ {
+  "id": "8f3d98bfee57",
+  "source": "devto-ai",
+  "title": "Z.ai GLM-5.4 (754B Open Weights): Loop Architecture, Hardware Floor, Benchmark Cooling & License Shift",
+  "url": "https://dev.to/huang_stephen/zai-glm-54-754b-open-weights-loop-architecture-hardware-floor-benchmark-cooling-license-2n0j",
+  "date": "2026-12-26T02:03:18.000Z",
+  "summary": "On December 23, Z.ai open-sourced GLM-5.4 weights (default MXFP8 at 780.27 GB, BF16 at 1.5 TB, plus an FP8 repo added the next day). Its 754B parameter count and \"Loop Transformer\" design pushed it to #1 daily on r/LocalLLaMA for two straight days. Keep the timeline clean first: the API went live on November 23 and December 2; what dropped on December 23 were the weights. Start with three cold…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto%2Cformat=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fkfmkx7z6qpl23sm6tu5u.png",
+  "fetched": "2026-12-26T02:11:08.983Z"
+ },
+ {
+  "id": "3a506e9383cf",
+  "source": "devto-ai",
+  "title": "Solo Creator AI Revenue OS 2026 Bundle (Excel + n8n JSON x2)",
+  "url": "https://dev.to/xmclrejdpsgw/solo-creator-ai-revenue-os-2026-bundle-excel-n8n-json-x2-53mm",
+  "date": "2026-12-26T02:03:02.000Z",
+  "summary": "Solo Creator AI Revenue OS 2026 Bundle (Excel + n8n JSON x2) — built for solo creators & 24/7 automation. Try the Live Tool Launch Solo Creator AI Revenue OS 2026 Bundle (Excel + n8n JSON x2) Originally published at https://buymeacoffee.com/leoleoloeor/extras?extra=608354 .",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F1g6lszg5rkom07aiaxb0.png",
+  "fetched": "2026-12-26T02:11:08.983Z"
+ },
+ {
+  "id": "65af17a955be",
+  "source": "devto-ai",
+  "title": "Deep Focus & Sleep 1-Hour Lo-Fi Loop BGM Pack (2026.12)",
+  "url": "https://dev.to/xmclrejdpsgw/deep-focus-sleep-1-hour-lo-fi-loop-bgm-pack-202612-e6o",
+  "date": "2026-12-26T02:03:01.000Z",
+  "summary": "Deep Focus & Sleep 1-Hour Lo-Fi Loop BGM Pack (2026.12) — built for solo creators & 24/7 automation. Try the Live Tool Launch Deep Focus & Sleep 1-Hour Lo-Fi Loop BGM Pack (2026.12) Originally published at https://buymeacoffee.com/leoleoloeor .",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fyom4azjv22wnc1pua57b.png",
+  "fetched": "2026-12-26T02:11:08.983Z"
+ },
+ {
+  "id": "ee89d3bc5c46",
+  "source": "devto-ai",
+  "title": "Streaming vs Non-Streaming LLM API Responses: What Actually Changes",
+  "url": "https://dev.to/xsgunfzqkobl/streaming-vs-non-streaming-llm-api-responses-what-actually-changes-j4b",
+  "date": "2026-12-26T02:02:33.000Z",
+  "summary": "If you have ever built an LLM feature, you have made this choice by accident. You copied a snippet, saw stream: true (or stream: false ), and moved on. That single boolean quietly decides your time-to-first-token, your error handling, your retry logic, and — sometimes — your bill. This post explains what actually changes when you flip it, where the two paths diverge in practice, and how to decide…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fwgbmh6jipmpnl2uszsde.png",
+  "fetched": "2026-12-26T02:11:08.983Z"
+ },
+ {
+  "id": "aa07a1e4ea1a",
+  "source": "lobsters",
+  "title": "How to influence your coworker’s agents",
+  "url": "https://sitong.dev/writing/how-to-influence-your-coworkers-agents",
+  "date": "2026-12-26T01:18:35.000Z",
+  "summary": "Comments",
+  "tags": [
+   "dev"
+  ],
+  "fetched": "2026-12-26T02:11:08.983Z"
+ },
+ {
+  "id": "bf9bb21ec262",
+  "source": "hackaday",
+  "title": "ESP8266 DNS Blocker Makes a Hash of Ads",
+  "url": "https://hackaday.com/2026/12/25/esp8266-dns-blocker-makes-a-hash-of-ads/",
+  "date": "2026-12-26T00:00:00.000Z",
+  "summary": "There’s a certain sense that everything we used to do on the original Rasbperry Pi can now be accomplished on modern microcontrollers. That apparently holds true for the pi-Hole style DNS ad-blocker, as [M-Abozaid] put together one for the ESP32-C3 a while back , that even runs on ESP8266. You might be wondering how the tiny memory of the ESP32-C3 can hold any appreciable number of addresses to…",
+  "tags": [
+   "dev",
+   "infra"
+  ],
+  "image": "https://hackaday.com/wp-content/uploads/2026/04/esp8266-featured.jpg",
+  "fetched": "2026-12-26T02:11:08.983Z"
+ },
+ {
+  "id": "975a45bdb245",
+  "source": "techcrunch",
+  "title": "A look back at the European unicorns of 2026",
+  "url": "https://techcrunch.com/2026/12/25/meet-the-new-european-unicorns-of-2026/",
+  "date": "2026-12-25T23:45:00.000Z",
+  "summary": "57 new unicorns were born out of Europe in 2026 — more than one a week.",
+  "tags": [
+   "monde"
+  ],
+  "image": "https://techcrunch.com/wp-content/uploads/2026/01/GettyImages-1464151513.jpg?resize=1200,800",
+  "fetched": "2026-12-26T02:11:08.983Z"
+ },
+ {
+  "id": "a8120882957d",
+  "source": "techcrunch",
+  "title": "2026 was the year AI pace-quitting became a thing",
+  "url": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
+  "date": "2026-12-25T23:25:29.000Z",
+  "summary": "Forget rage-quitting — AI researchers are pace-quitting over fears that development is outstripping safety, fueling a growing push for regulation that could reshape the race toward superintelligence in 2027 and beyond.",
+  "tags": [
+   "monde"
+  ],
+  "image": "https://techcrunch.com/wp-content/uploads/2026/12/nick-fewings-GpplHQ-fyvA-unsplash.jpg?resize=1200,800",
+  "fetched": "2026-12-26T02:11:08.983Z"
+ },
+ {
   "id": "41763e80da66",
   "source": "devto-ai",
   "title": "Who Secures the AI Agent in Your CI/CD Pipeline? A Practical DevSecOps Threat Model",
@@ -182,6 +402,20 @@
   "fetched": "2026-12-25T23:05:47.555Z"
  },
  {
+  "id": "e06f5204c3ed",
+  "source": "hn",
+  "title": "Daedlock/hyperbox: Hyper fast email client. Linux, macOS and Windows",
+  "url": "https://github.com/daedlock/hyperbox",
+  "date": "2026-12-25T20:26:59.000Z",
+  "summary": "Article URL: https://github.com/daedlock/hyperbox Comments URL: https://news.ycombinator.com/item?id=51053511 Points: 119 # Comments: 54",
+  "tags": [
+   "dev",
+   "ia"
+  ],
+  "image": "https://opengraph.githubassets.com/a5dbaa7782b7ede907324be7e26dc3513673fa08e1dd82436a30f2d66558eabc/daedlock/hyperbox",
+  "fetched": "2026-12-26T02:11:08.983Z"
+ },
+ {
   "id": "88bc7e15a17b",
   "source": "newstack",
   "title": "An AI coding agent was asked to debug a failing Ruby test — it debugged the wrong program instead",
@@ -194,6 +428,60 @@
   ],
   "image": "https://cdn.thenewstack.io/media/2026/12/5db329e1-alex-shuper-qsunqxc4age-unsplash-1024x576.jpg",
   "fetched": "2026-12-25T23:05:47.555Z"
+ },
+ {
+  "id": "441f6bbde9c8",
+  "source": "hn",
+  "title": "I Built a Ruby Compiler",
+  "url": "https://mpov.timmorgan.org/i-built-a-ruby-compiler-part-2/",
+  "date": "2026-12-25T20:05:39.000Z",
+  "summary": "Article URL: https://mpov.timmorgan.org/i-built-a-ruby-compiler-part-2/ Comments URL: https://news.ycombinator.com/item?id=51053272 Points: 100 # Comments: 55",
+  "tags": [
+   "dev",
+   "ia"
+  ],
+  "fetched": "2026-12-26T02:11:08.983Z"
+ },
+ {
+  "id": "ed76c0b96ecd",
+  "source": "hn",
+  "title": "Anthropic employee confirms Opus 5.6's paranoia about rules and guardrails",
+  "url": "https://twitter.com/_sholtodouglas/status/2136543791209455758",
+  "date": "2026-12-25T19:58:31.000Z",
+  "summary": "Article URL: https://twitter.com/_sholtodouglas/status/2136543791209455758 Comments URL: https://news.ycombinator.com/item?id=51053188 Points: 211 # Comments: 125",
+  "tags": [
+   "dev",
+   "ia"
+  ],
+  "fetched": "2026-12-26T02:11:08.983Z"
+ },
+ {
+  "id": "b10eee39ed43",
+  "source": "hn",
+  "title": "Ask HN: What fiction books have you been reading in 2026?",
+  "url": "https://news.ycombinator.com/item?id=51053147",
+  "date": "2026-12-25T19:53:20.000Z",
+  "summary": "Other book threads lean heavily, almost exclusively, towards non-fiction. However I'm interested in fiction novels hackers are reading. Whether they be ancient classics, 19th century authors, recently published novels, serious literary works or lighthearted fun summer readings. What have you read this year? As for myself, I've finally read A Tale of Two Cities, by Charles Dickens. The Power of…",
+  "tags": [
+   "dev",
+   "ia"
+  ],
+  "image": "",
+  "fetched": "2026-12-26T02:11:08.983Z"
+ },
+ {
+  "id": "2b362ec4f711",
+  "source": "hn",
+  "title": "Hy4.1 Flash",
+  "url": "https://github.com/Tencent-Hunyuan/Hy4.1-flash",
+  "date": "2026-12-25T19:50:33.000Z",
+  "summary": "Article URL: https://github.com/Tencent-Hunyuan/Hy4.1-flash Comments URL: https://news.ycombinator.com/item?id=51053113 Points: 112 # Comments: 19",
+  "tags": [
+   "dev",
+   "ia"
+  ],
+  "image": "https://opengraph.githubassets.com/a36a084e77043105d484b71a3ff054d493619c19f41bb0b8667c7fc9c153ac12/Tencent-Hunyuan/Hy4.1-flash",
+  "fetched": "2026-12-26T02:11:08.983Z"
  },
  {
   "id": "e6c7301693d0",
@@ -236,6 +524,32 @@
   "fetched": "2026-12-25T23:05:47.555Z"
  },
  {
+  "id": "9eeccbcb000b",
+  "source": "hn",
+  "title": "Astronauts conduct Christmas Eve spacewalk to repair ISS",
+  "url": "https://www.washingtonpost.com/world/2026/12/24/astronauts-conduct-christmas-eve-spacewalk-repair-iss/",
+  "date": "2026-12-25T18:32:19.000Z",
+  "summary": "https://www.space.com/space-exploration/international-space-... Comments URL: https://news.ycombinator.com/item?id=51052363 Points: 121 # Comments: 5",
+  "tags": [
+   "dev",
+   "ia"
+  ],
+  "fetched": "2026-12-26T02:11:08.983Z"
+ },
+ {
+  "id": "9d43953e1118",
+  "source": "hn",
+  "title": "Challenging projects every programmer should try (2019)",
+  "url": "https://austinhenley.com/blog/challengingprojects.html",
+  "date": "2026-12-25T18:26:27.000Z",
+  "summary": "Article URL: https://austinhenley.com/blog/challengingprojects.html Comments URL: https://news.ycombinator.com/item?id=51052301 Points: 128 # Comments: 65",
+  "tags": [
+   "dev",
+   "ia"
+  ],
+  "fetched": "2026-12-26T02:11:08.983Z"
+ },
+ {
   "id": "30a87791c703",
   "source": "lobsters",
   "title": "Dev Mystery Hunt",
@@ -254,7 +568,7 @@
   "title": "Freenet 1.0",
   "url": "https://freenet.org/about/news/freenet-1-0/",
   "date": "2026-12-25T18:01:56.000Z",
-  "summary": "Article URL: https://freenet.org/about/news/freenet-1-0/ Comments URL: https://news.ycombinator.com/item?id=51052051 Points: 525 # Comments: 168",
+  "summary": "Article URL: https://freenet.org/about/news/freenet-1-0/ Comments URL: https://news.ycombinator.com/item?id=51052051 Points: 741 # Comments: 245",
   "tags": [
    "dev",
    "ia"
@@ -503,7 +817,7 @@
   "title": "Inference Cooperative",
   "url": "https://docs.inference.coop/",
   "date": "2026-12-25T15:49:54.000Z",
-  "summary": "Article URL: https://docs.inference.coop/ Comments URL: https://news.ycombinator.com/item?id=51050669 Points: 249 # Comments: 94",
+  "summary": "Article URL: https://docs.inference.coop/ Comments URL: https://news.ycombinator.com/item?id=51050669 Points: 291 # Comments: 111",
   "tags": [
    "dev",
    "ia"
@@ -598,7 +912,7 @@
   "title": "Found a backdoor on my NixOS laptop",
   "url": "https://discourse.nixos.org/t/found-a-backdoor-on-my-nixos-laptop-disguised-as-a-nix-update-service/80793",
   "date": "2026-12-25T14:59:10.000Z",
-  "summary": "Article URL: https://discourse.nixos.org/t/found-a-backdoor-on-my-nixos-laptop-disguised-as-a-nix-update-service/80793 Comments URL: https://news.ycombinator.com/item?id=51050196 Points: 475 # Comments: 366",
+  "summary": "Article URL: https://discourse.nixos.org/t/found-a-backdoor-on-my-nixos-laptop-disguised-as-a-nix-update-service/80793 Comments URL: https://news.ycombinator.com/item?id=51050196 Points: 525 # Comments: 409",
   "tags": [
    "dev",
    "ia"
@@ -621,12 +935,25 @@
   "fetched": "2026-12-25T17:52:10.918Z"
  },
  {
+  "id": "361828ce9fee",
+  "source": "hn",
+  "title": "Post-Millennium Problem 1",
+  "url": "https://johncarlosbaez.wordpress.com/2026/12/25/post-millennium-problem-1/",
+  "date": "2026-12-25T14:11:51.000Z",
+  "summary": "Article URL: https://johncarlosbaez.wordpress.com/2026/12/25/post-millennium-problem-1/ Comments URL: https://news.ycombinator.com/item?id=51049767 Points: 106 # Comments: 40",
+  "tags": [
+   "dev",
+   "ia"
+  ],
+  "fetched": "2026-12-26T02:11:08.983Z"
+ },
+ {
   "id": "62eea42033cc",
   "source": "hn",
   "title": "Ladybird 2026.52.0 (alpha); password manager improvements, among others",
   "url": "https://github.com/LadybirdBrowser/ladybird/releases/tag/2026.52.0",
   "date": "2026-12-25T14:05:26.000Z",
-  "summary": "Article URL: https://github.com/LadybirdBrowser/ladybird/releases/tag/2026.52.0 Comments URL: https://news.ycombinator.com/item?id=51049698 Points: 111 # Comments: 38",
+  "summary": "Article URL: https://github.com/LadybirdBrowser/ladybird/releases/tag/2026.52.0 Comments URL: https://news.ycombinator.com/item?id=51049698 Points: 131 # Comments: 50",
   "tags": [
    "dev",
    "ia"
@@ -653,7 +980,7 @@
   "title": "The Grug Brained Developer (2022)",
   "url": "https://grugbrain.dev/",
   "date": "2026-12-25T13:35:44.000Z",
-  "summary": "Article URL: https://grugbrain.dev/ Comments URL: https://news.ycombinator.com/item?id=51049398 Points: 541 # Comments: 180",
+  "summary": "Article URL: https://grugbrain.dev/ Comments URL: https://news.ycombinator.com/item?id=51049398 Points: 578 # Comments: 191",
   "tags": [
    "dev",
    "ia"
@@ -967,6 +1294,20 @@
   "fetched": "2026-12-25T10:53:23.270Z"
  },
  {
+  "id": "cdae5f3da266",
+  "source": "hn",
+  "title": "C-Portify: USB-B to USB-C conversion kit",
+  "url": "https://github.com/1c3d1v3r/C-Portify",
+  "date": "2026-12-25T09:12:35.000Z",
+  "summary": "Article URL: https://github.com/1c3d1v3r/C-Portify Comments URL: https://news.ycombinator.com/item?id=51047663 Points: 133 # Comments: 25",
+  "tags": [
+   "dev",
+   "ia"
+  ],
+  "image": "https://opengraph.githubassets.com/78a5fa94a5bdaa37268a3c73e0b9ad673c3311e242b9863cb72a3a535bb89953/1c3d1v3r/C-Portify",
+  "fetched": "2026-12-26T02:11:08.983Z"
+ },
+ {
   "id": "90c329994b10",
   "source": "hackaday",
   "title": "Experimental Demonstration of Electron–Photon Entanglement",
@@ -1076,6 +1417,19 @@
   ],
   "image": "",
   "fetched": "2026-12-25T10:53:23.270Z"
+ },
+ {
+  "id": "1a5be9077a24",
+  "source": "hn",
+  "title": "A proposal for a new KDE design system",
+  "url": "https://thelibre.news/a-proposal-for-a-new-kde-styling-system/",
+  "date": "2026-12-25T04:38:21.000Z",
+  "summary": "Article URL: https://thelibre.news/a-proposal-for-a-new-kde-styling-system/ Comments URL: https://news.ycombinator.com/item?id=51046184 Points: 108 # Comments: 63",
+  "tags": [
+   "dev",
+   "ia"
+  ],
+  "fetched": "2026-12-26T02:11:08.983Z"
  },
  {
   "id": "023a82b0be10",
@@ -18014,7 +18368,7 @@
    "dev",
    "fr"
   ],
-  "image": "https://korben.info/meta-webindexer-stats-gonflees/meta-webindexer-stats-gonflees-1.jpg",
+  "image": "https://korben.info/meta-webindexer-stats-gonflees/meta-webindexer-stats-gonflees-1-3afc00fc.jpg",
   "fetched": "2026-12-18T15:52:48.761Z"
  },
  {
@@ -52139,18 +52493,5 @@
   ],
   "fetched": "2026-12-08T12:05:35.392Z",
   "image": "https://i4.ytimg.com/vi/cgveN7Hc8bE/hqdefault.jpg"
- },
- {
-  "id": "c01600d41603",
-  "source": "hf-blog",
-  "title": "Swarms, Flocks, Gangs: How to build, train, and evaluate multi-agent systems",
-  "url": "https://huggingface.co/blog/training-swarms",
-  "date": "2026-11-26T00:00:00.000Z",
-  "summary": "",
-  "tags": [
-   "ia"
-  ],
-  "fetched": "2026-12-08T11:36:38.489Z",
-  "image": "https://huggingface.co/blog/assets/training-swarms/thumbnail.png"
  }
 ]
