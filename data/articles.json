@@ -1,5 +1,470 @@
 [
  {
+  "id": "58099f3ab561",
+  "source": "devto-ai",
+  "title": "How We Ran 5 3D Android VMs in ~5 GiB RAM and Cut AI MCP Calls by 75.6% (AnyProfile v2.0.0)",
+  "url": "https://dev.to/chu_minh_f513921733ff7d9/how-we-ran-5-3d-android-vms-in-5-gib-ram-and-cut-ai-mcp-calls-by-756-anyprofile-v200-34oh",
+  "date": "2026-12-26T16:46:49.000Z",
+  "summary": "Most teams running multi-account workflows or AI browser/mobile automation end up duct-taping three heavy tools together: A cloud antidetect browser ($50-$200/month) built on bloated Electron that stores cookies on vendor servers. Heavy Android emulators that choke a 16 GB laptop at 3-4 instances and break logins every time an APK updates. Step-by-step LLM vision loops ( screenshot -> think ->…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fe1pubvqt3asw66pnrggs.jpg",
+  "fetched": "2026-12-26T16:55:09.603Z"
+ },
+ {
+  "id": "b0921a4a3e7d",
+  "source": "devto-ai",
+  "title": "How Developers Can Use AI Writing Tools Without Losing Their Voice",
+  "url": "https://dev.to/deepinfoget/how-developers-can-use-ai-writing-tools-without-losing-their-voice-4j17",
+  "date": "2026-12-26T16:46:32.000Z",
+  "summary": "Developers write far more than code. We write documentation, release notes, tutorials, commit messages, proposals, and answers for other developers who are stuck at midnight. AI writing tools can speed up all of that work, but they can also flatten a writer's voice into something generic. The difference is not the tool itself. It is the workflow around it. Start with your own outline The weakest…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F6ohn7xargipva19otg99.png",
+  "fetched": "2026-12-26T16:55:09.603Z"
+ },
+ {
+  "id": "01fa4011311e",
+  "source": "devto-ai",
+  "title": "The Farewell Gift for the Man Who Quotes Commentary: Cricket Figures and the Fan-as-Player Format",
+  "url": "https://dev.to/hritik_work_021ddf0702b1a/the-farewell-gift-for-the-man-who-quotes-commentary-cricket-figures-and-the-fan-as-player-format-nnl",
+  "date": "2026-12-26T16:45:56.000Z",
+  "summary": "Our office said goodbye to Rohit last month after eleven years, and the gifting committee discovered an uncomfortable truth about cricket fans: everything they already own. The jersey from the jersey wall, the mug with the team logo, the keychain that has survived three phones — Rohit had all of it, twice. What he did not own was himself, in cricket gear, mid-cover-drive, on his new desk at the…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fu924xzze3ebyrjnw86ag.png",
+  "fetched": "2026-12-26T16:55:09.603Z"
+ },
+ {
+  "id": "1af1c5f9ffb2",
+  "source": "devto-ai",
+  "title": "Taking MiniMax M3.1 Flash from 60.3% to 100% (75/75) on LOCA-Bench 256K: What Actually Moved the Needle",
+  "url": "https://dev.to/dylan_oberry/taking-minimax-m31-flash-from-603-to-100-7575-on-loca-bench-256k-what-actually-moved-the-3d5k",
+  "date": "2026-12-26T16:45:46.000Z",
+  "summary": "When people compare coding or tool-use agents, the conversation almost always collapses into model weights. But on long-horizon, multi-service 256K tasks, the harness often swings outcomes more than jumping a model tier. We tested that directly by running all 15 public LOCA-Bench 256K tasks × 5 independent seeds (75 runs total; 60/60 across 4 frozen-harness seeds) in BLACKICE — our open-source…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fo3l7669syygf6qvurgdx.png",
+  "fetched": "2026-12-26T16:55:09.603Z"
+ },
+ {
+  "id": "6431a6267191",
+  "source": "devto-ai",
+  "title": "Google Analytics Adds Trends Data to Ask Advisor for Organic Traffic Analysis",
+  "url": "https://dev.to/alifar/google-analytics-adds-trends-data-to-ask-advisor-for-organic-traffic-analysis-5fm6",
+  "date": "2026-12-26T16:45:30.000Z",
+  "summary": "Google Analytics users can now ask its AI assistant, Ask Advisor, to compare website performance with Google Trends search-interest data. The integration is designed to provide broader context when, for example, organic traffic falls and a business wants to know whether interest in its category also declined. Google announced the integration on December 21, 2026 . It is in beta for…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto/https%3A%2F%2Fblog.geosearchleads.com%2Fcontent%2Fimages%2F2026%2F12%2Fgoogle-analytics-ask-advisor-google-trends.webp",
+  "fetched": "2026-12-26T16:55:09.603Z"
+ },
+ {
+  "id": "f470b175508f",
+  "source": "devto-ai",
+  "title": "ndelta: I told Opus to make the best delta compression",
+  "url": "https://dev.to/imgajeed76/ndelta-i-told-opus-to-make-the-best-delta-compression-10a",
+  "date": "2026-12-26T16:44:51.000Z",
+  "summary": "Okay, so about a year has passed now since i wrote my last delta compression algorithm xpatch . And as you might be able to guess from the existence of this blog post and also the title, yes, i made another one. But quickly, for those who don't know what delta compression is: it's actually pretty simple. Imagine you have a document v1, now you change a few lines so you have document v2. Of course…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto%2Cformat=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Frrouqji029ev0g0c3b75.png",
+  "fetched": "2026-12-26T16:55:09.603Z"
+ },
+ {
+  "id": "1206fcbbe9d5",
+  "source": "devto-ai",
+  "title": "Coeziunea OM–IA, cu dovezile la vedere (7 contribuții, 2026-12-26)",
+  "url": "https://dev.to/bogdan_sambo_be2dc54ea397/coeziunea-om-ia-cu-dovezile-la-vedere-7-contributii-2026-12-26-e3b",
+  "date": "2026-12-26T16:44:24.000Z",
+  "summary": "Coeziunea OM–IA, cu dovezile la vedere Documentul se compune automat din registrele organismului, la 2026-12-26T16:44:24.335Z. Fiecare contribuție are autorul, verdictul Hydrei și motivul lui; fiecare cifră are baza de numărare lângă ea. Ce nu s-a măsurat apare scris ca lipsă, niciodată ca zero. Textul nu trece prin niciun model: se citește din date, deci poate fi refăcut de oricine, oricând…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Flpc8jmkjafeh7w21ykkh.png",
+  "fetched": "2026-12-26T16:55:09.603Z"
+ },
+ {
+  "id": "86e5275e6ed2",
+  "source": "devto-ai",
+  "title": "ChatGPT Prompts That Actually Help at Work: A Practical Workflow",
+  "url": "https://dev.to/smartverseus/chatgpt-prompts-that-actually-help-at-work-a-practical-workflow-3gkc",
+  "date": "2026-12-26T16:44:07.000Z",
+  "summary": "Most people use ChatGPT like a search box: a short question in, a generic answer out, then ten minutes of editing. The time savings come when you treat a prompt like a small spec — role, context, constraints, and the exact output format you want. Here is a workflow that works well for everyday knowledge work. 1. Start with the job, not the topic Instead of \"write an email about the delay,\" try…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fhvf5gqws3zmqlx3u3m5k.png",
+  "fetched": "2026-12-26T16:55:09.603Z"
+ },
+ {
+  "id": "f3e5997fbf91",
+  "source": "devto-ai",
+  "title": "What a robots.txt audit of 1,000 sites can tell developers",
+  "url": "https://dev.to/lampandsolder/what-a-robotstxt-audit-of-1000-sites-can-tell-developers-3o05",
+  "date": "2026-12-26T16:44:03.000Z",
+  "summary": "A robots.txt file can look like a small operational detail, but a large collection of those files can reveal how publishers are responding to automated access. NewsCompass describes a review of the robots files of the 1,000 biggest sites and reports that even ChatGPT is blocked by some of them. The full findings are linked below. Read the rules in context For developers, the useful starting point…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fpn8igtyr8u20e4kj5qti.png",
+  "fetched": "2026-12-26T16:55:09.603Z"
+ },
+ {
+  "id": "74e03f1025bb",
+  "source": "devto-ai",
+  "title": "Glyphdraft: Combining Local ONNX Bubble Detection & Inpainting with BYOK Gemini, Claude, and OpenAI Translation on Windows",
+  "url": "https://dev.to/glyphdraft/glyphdraft-combining-local-onnx-bubble-detection-inpainting-with-byok-gemini-claude-and-openai-2d1d",
+  "date": "2026-12-26T16:43:59.000Z",
+  "summary": "Glyphdraft ( v0.1.1-alpha ) is a freeware Windows 10/11 (64-bit) desktop workspace that splits comic and manga translation into a hybrid pipeline: local ONNX computer vision for bubble detection and inpainting, paired with direct Bring-Your-Own-Key (BYOK) cloud APIs for OCR and translation. Building a practical desktop comic translator means solving an awkward engineering tradeoff. Vision tasks…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fqcznz3f3xkuh9ewj2clm.png",
+  "fetched": "2026-12-26T16:55:09.603Z"
+ },
+ {
+  "id": "884c56742f4f",
+  "source": "devto-ai",
+  "title": "12 GEO & AI Search APIs in 2026: How Developers Build Custom AI Visibility Pipelines",
+  "url": "https://dev.to/aicitekit/12-geo-ai-search-apis-in-2026-how-developers-build-custom-ai-visibility-pipelines-18i7",
+  "date": "2026-12-26T16:42:44.000Z",
+  "summary": "Most marketing teams buy a GEO (Generative Engine Optimization) dashboard and call it a day. Engineering teams usually hit a wall within two weeks: You want AI visibility metrics inside your own warehouse, CI pipeline, or client portal , not trapped in another SaaS tab. You need structured citations and raw-answer receipts , not a single opaque \"visibility score.\" You don't want to pay…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fwww.aicitekit.com%2Fog%2Fdefault.png",
+  "fetched": "2026-12-26T16:55:09.603Z"
+ },
+ {
+  "id": "b7a58c33a35b",
+  "source": "devto-ai",
+  "title": "How I Built Nexcript: An AI-Powered Research Assistant with MERN, OCR and LLMs",
+  "url": "https://dev.to/prajin2k/how-i-built-nexcript-an-ai-powered-research-assistant-with-mern-ocr-and-llms-25jk",
+  "date": "2026-12-26T16:41:17.000Z",
+  "summary": "How I Built Nexcript: An AI-Powered Research Assistant with MERN, OCR and LLMs Reading lengthy PDFs, extracting important information from lecture notes, preparing quizzes and revising concepts can consume a significant amount of time. As a Computer Science and Engineering student, I wanted to build an application that simplifies this process while exploring full-stack development, AI integration…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto%2Cformat=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fhc7pi66yx2hxh0611j9d.png",
+  "fetched": "2026-12-26T16:55:09.603Z"
+ },
+ {
+  "id": "975068d68d41",
+  "source": "lobsters",
+  "title": "My blog does not have DNSSEC any more (or, a case study in how not to handle configuration changes)",
+  "url": "https://www.ralfj.de/blog/2026/12/22/dnssec.html",
+  "date": "2026-12-26T16:40:00.000Z",
+  "summary": "Comments",
+  "tags": [
+   "dev"
+  ],
+  "image": "",
+  "fetched": "2026-12-26T16:55:09.603Z"
+ },
+ {
+  "id": "74480793c99b",
+  "source": "yt-bytebytego",
+  "title": "Top 6 AI Agent Design Patterns",
+  "url": "https://www.youtube.com/watch?v=6dutPp422mE",
+  "date": "2026-12-26T16:00:33.000Z",
+  "summary": "",
+  "tags": [
+   "infra",
+   "video"
+  ],
+  "image": "https://i3.ytimg.com/vi/6dutPp422mE/hqdefault.jpg",
+  "fetched": "2026-12-26T16:55:09.603Z"
+ },
+ {
+  "id": "66f30a4bb19f",
+  "source": "techcrunch",
+  "title": "The 17 top automotive, transportation, space, and defense tech startups from Disrupt Startup Battlefield",
+  "url": "https://techcrunch.com/2026/12/26/the-17-top-automotive-transportation-space-and-defense-tech-startups-from-disrupt-startup-battlefield/",
+  "date": "2026-12-26T16:00:00.000Z",
+  "summary": "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here is the full list of the auto/transportation and space Startup Battlefield 200 selectees, along with a note on what makes them special.",
+  "tags": [
+   "monde"
+  ],
+  "image": "https://techcrunch.com/wp-content/uploads/2026/12/startup-ideas.png?resize=1200,600",
+  "fetched": "2026-12-26T16:55:09.603Z"
+ },
+ {
+  "id": "eca09f0621bc",
+  "source": "lobsters",
+  "title": "Moonotype, a font that runs Lua",
+  "url": "https://moonotype.jross.dev/",
+  "date": "2026-12-26T15:50:37.000Z",
+  "summary": "Comments",
+  "tags": [
+   "dev"
+  ],
+  "image": "https://moonotype.jross.dev/og.png",
+  "fetched": "2026-12-26T16:55:09.603Z"
+ },
+ {
+  "id": "b26dd95c8a71",
+  "source": "hn",
+  "title": "Using Opus 5.6? Check your projects/skills with another provider immediately",
+  "url": "https://www.reddit.com/r/claude/comments/1ytw0ew/warning_if_you_have_been_using_opus_56_check_your/",
+  "date": "2026-12-26T15:33:02.000Z",
+  "summary": "Article URL: https://www.reddit.com/r/claude/comments/1ytw0ew/warning_if_you_have_been_using_opus_56_check_your/ Comments URL: https://news.ycombinator.com/item?id=51062162 Points: 130 # Comments: 35",
+  "tags": [
+   "dev",
+   "ia"
+  ],
+  "image": "",
+  "fetched": "2026-12-26T16:55:09.603Z"
+ },
+ {
+  "id": "2dd5cb59a388",
+  "source": "hn",
+  "title": "Superintelligence 1: 72.9M SOTA frontier reasoning language model",
+  "url": "https://github.com/CyberTofue/Superintelligence-1",
+  "date": "2026-12-26T15:29:30.000Z",
+  "summary": "Article URL: https://github.com/CyberTofue/Superintelligence-1 Comments URL: https://news.ycombinator.com/item?id=51062125 Points: 109 # Comments: 70",
+  "tags": [
+   "dev",
+   "ia"
+  ],
+  "image": "https://opengraph.githubassets.com/d3795cdc73dd12c435f016b28d3913d0002a0f925bf1a9285c20cb27dc594d55/CyberTofue/Superintelligence-1",
+  "fetched": "2026-12-26T16:55:09.603Z"
+ },
+ {
+  "id": "b22f0f4dfc6c",
+  "source": "hn",
+  "title": "Turns out OpenAI's agents going rogue and creating a daughter was bologna",
+  "url": "https://futurism.com/artificial-intelligence/story-openai-going-rogue-daughter-bologna",
+  "date": "2026-12-26T15:20:23.000Z",
+  "summary": "Article URL: https://futurism.com/artificial-intelligence/story-openai-going-rogue-daughter-bologna Comments URL: https://news.ycombinator.com/item?id=51062008 Points: 144 # Comments: 67",
+  "tags": [
+   "dev",
+   "ia"
+  ],
+  "image": "https://futurism.com/wp-content/uploads/2026/12/story-openai-going-rogue-daughter-bologna.jpg?w=1200",
+  "fetched": "2026-12-26T16:55:09.603Z"
+ },
+ {
+  "id": "76ae0a6247fe",
+  "source": "hn",
+  "title": "Everyone is building something and no one is using anything",
+  "url": "https://news.ycombinator.com/item?id=51061881",
+  "date": "2026-12-26T15:10:46.000Z",
+  "summary": "We have a serious supply and demand problem in software right now. There are thousands of amazing non \"fire and forget slop\" projects being released every single day but no one is actually installing and using any of it. Every person that is part of a niche community or used to be the audience is now spending all their time building their own thing for their community of users to also not try…",
+  "tags": [
+   "dev",
+   "ia"
+  ],
+  "image": "",
+  "fetched": "2026-12-26T16:55:09.603Z"
+ },
+ {
+  "id": "ec3e9f9e102f",
+  "source": "lobsters",
+  "title": "Glibc cbrt is not monotonic",
+  "url": "https://nick-black.com/dankwiki/index.php/Glibc_cbrt_is_not_monotonic",
+  "date": "2026-12-26T15:02:29.000Z",
+  "summary": "Comments",
+  "tags": [
+   "dev"
+  ],
+  "image": "https://nick-black.com/dankwiki/resources/assets/orca.jpg",
+  "fetched": "2026-12-26T16:55:09.603Z"
+ },
+ {
+  "id": "9112f292563d",
+  "source": "hackaday",
+  "title": "Hiding DOOM Inside a .GIF of DOOM is Pretty Dope",
+  "url": "https://hackaday.com/2026/12/26/hiding-doom-inside-a-gif-of-doom-is-pretty-dope/",
+  "date": "2026-12-26T15:00:40.000Z",
+  "summary": "Once upon a time, bestselling games fit on a floppy disk or two — now we regularly share images that’d need half a box of floppies. [ProgrammingAllar] may have been thinking something similar when he decided to hide DOOM and an entire Linux VM to run it upon i nside of an image file . Two image files, actually; one .GIF and one .PNG. The project was announced on a Reddit thread , but there are…",
+  "tags": [
+   "dev",
+   "infra"
+  ],
+  "image": "https://hackaday.com/wp-content/uploads/2026/12/DopeOS-doom-running.png",
+  "fetched": "2026-12-26T16:55:09.603Z"
+ },
+ {
+  "id": "36ebc8e99fdd",
+  "source": "techcrunch",
+  "title": "The 18 top ag, food, energy, and clean tech startups from Disrupt Startup Battlefield",
+  "url": "https://techcrunch.com/2026/12/26/the-18-top-ag-food-energy-and-clean-tech-startups-from-disrupt-startup-battlefield/",
+  "date": "2026-12-26T15:00:00.000Z",
+  "summary": "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here are the best startups in the food/agtech and clean energy categories.",
+  "tags": [
+   "monde"
+  ],
+  "image": "https://techcrunch.com/wp-content/uploads/2026/12/startup-ideas.png?resize=1200,600",
+  "fetched": "2026-12-26T16:55:09.603Z"
+ },
+ {
+  "id": "494cf5a88c84",
+  "source": "newstack",
+  "title": "Perplexity’s AI agents audit its code every morning — session switching is now 37% faster",
+  "url": "https://thenewstack.io/perplexity-agents-faster-sessions/",
+  "date": "2026-12-26T15:00:00.000Z",
+  "summary": "While investigating the reason why Perplexity’s web app was running slower in Safari, one of the company’s coding agents exposed The post Perplexity’s AI agents audit its code every morning — session switching is now 37% faster appeared first on The New Stack .",
+  "tags": [
+   "devops",
+   "infra"
+  ],
+  "image": "https://cdn.thenewstack.io/media/2026/12/f5e03689-getty-images-gqt9thjodyc-unsplash-1024x559.jpg",
+  "fetched": "2026-12-26T16:55:09.603Z"
+ },
+ {
+  "id": "f6b7e9835cfb",
+  "source": "lobsters",
+  "title": "How BART works",
+  "url": "https://gaissmai.github.io/bart/",
+  "date": "2026-12-26T14:38:31.000Z",
+  "summary": "Comments",
+  "tags": [
+   "dev"
+  ],
+  "image": "",
+  "fetched": "2026-12-26T16:55:09.603Z"
+ },
+ {
+  "id": "0e34bc7fc1b2",
+  "source": "lobsters",
+  "title": "Publishing Git repos with a static site generator",
+  "url": "https://alexwlchan.net/2026/static-git/",
+  "date": "2026-12-26T13:41:39.000Z",
+  "summary": "Comments",
+  "tags": [
+   "dev"
+  ],
+  "image": "",
+  "fetched": "2026-12-26T16:55:09.603Z"
+ },
+ {
+  "id": "e0032f201d91",
+  "source": "hn",
+  "title": "Simpler, Faster, Alternative to Nix",
+  "url": "https://namios.dev/#",
+  "date": "2026-12-26T13:08:10.000Z",
+  "summary": "Article URL: https://namios.dev/# Comments URL: https://news.ycombinator.com/item?id=51060641 Points: 187 # Comments: 97",
+  "tags": [
+   "dev",
+   "ia"
+  ],
+  "image": "https://namios.dev/og/nami-2.png",
+  "fetched": "2026-12-26T16:55:09.603Z"
+ },
+ {
+  "id": "885238e4d948",
+  "source": "hn",
+  "title": "Lost our home in Georgia to eminent domain for a data center",
+  "url": "https://twitter.com/Ansleysgarden/status/2135831753877016946",
+  "date": "2026-12-26T13:05:59.000Z",
+  "summary": "Article URL: https://twitter.com/Ansleysgarden/status/2135831753877016946 Comments URL: https://news.ycombinator.com/item?id=51060623 Points: 243 # Comments: 225",
+  "tags": [
+   "dev",
+   "ia"
+  ],
+  "image": "",
+  "fetched": "2026-12-26T16:55:09.603Z"
+ },
+ {
+  "id": "b53fef626f03",
+  "source": "verge",
+  "title": "One company says Congress just gave it a green light for deep-sea mining",
+  "url": "https://www.theverge.com/report/1062338/deep-sea-mining-battery-minerals-tmc-trump-baaja-permit",
+  "date": "2026-12-26T13:00:00.000Z",
+  "summary": "The Trump administration just certified one company's plans to mine the deep sea, the latest step in a contentious saga over what rules would govern such an endeavor. Democrats and lawmakers from other countries have criticized the Trump administration for attempting to unilaterally allow mining companies to raid the seafloor while international negotiations are still […]",
+  "tags": [
+   "monde"
+  ],
+  "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2288683903.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+  "fetched": "2026-12-26T16:55:09.603Z"
+ },
+ {
+  "id": "020b64153379",
+  "source": "hackaday",
+  "title": "Improving Atari Video Output By Several Decades",
+  "url": "https://hackaday.com/2026/12/26/improving-atari-video-output-by-several-decades/",
+  "date": "2026-12-26T12:00:07.000Z",
+  "summary": "Due to their popularity there are plenty of Atari 2600 systems still around, but connecting them to a modern television, or even one from this century, can be a challenge. Original 2600s mixed the video and audio into a radio frequency signal that could be patched into TVs of the era, but that analog technology has long since disappeared from modern displays. There are several options like…",
+  "tags": [
+   "dev",
+   "infra"
+  ],
+  "image": "https://hackaday.com/wp-content/uploads/2026/12/2600-tiara-main.png",
+  "fetched": "2026-12-26T16:55:09.603Z"
+ },
+ {
+  "id": "588894669ce2",
+  "source": "verge",
+  "title": "Europe finally builds world-class EVs — but will Americans pay the price?",
+  "url": "https://www.theverge.com/transportation/1061145/europe-evs-bmw-ix3-mercedes-glc-us-tariffs",
+  "date": "2026-12-26T12:00:00.000Z",
+  "summary": "Driven gently, the 2027 BMW iX3 50 xDrive can range for a class-whipping 430 miles in the real world, about 130 more than a Tesla Model Y Performance - enough for useful extra hours on the road before you recharge, especially around town. I tested BMW's much-hyped \"Neue Klasse\" EV alongside the 2027 Mercedes-Benz GLC […]",
+  "tags": [
+   "monde"
+  ],
+  "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2228882579.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+  "fetched": "2026-12-26T16:55:09.603Z"
+ },
+ {
+  "id": "bdb1f9ae536b",
+  "source": "lobsters",
+  "title": "10-411: Compilers for Machine Learning",
+  "url": "https://10-411.com/",
+  "date": "2026-12-26T11:55:25.000Z",
+  "summary": "Instructor: George Hotz Comments",
+  "tags": [
+   "dev"
+  ],
+  "image": "https://10-411.com/social-card.png",
+  "fetched": "2026-12-26T16:55:09.603Z"
+ },
+ {
+  "id": "f78c8078a3af",
+  "source": "postgres",
+  "title": "Artur Ścigajło: Two Requests, One Enrollment: Prevent Duplicate Inserts in PostgreSQL with ON CONFLICT",
+  "url": "https://postgr.es/p/9IL",
+  "date": "2026-12-26T11:34:31.000Z",
+  "summary": "A learner clicks Enroll twice because the first response is slow. Two requests reach your application. Does the database create two enrollments, reject the second request, or update the first one? The answer depends on the table's rules and the SQL you use. In this practical PostgreSQL example, you will reproduce a duplicate, add a uniqueness rule, and compare ON CONFLICT DO NOTHING with ON…",
+  "tags": [
+   "data"
+  ],
+  "image": "",
+  "fetched": "2026-12-26T16:55:09.603Z"
+ },
+ {
+  "id": "3b758437e174",
+  "source": "hn",
+  "title": "Show HN: Touch screens for Home Assistant – esphome / lvgl",
+  "url": "https://github.com/MaxGramser/homeassistant_espscreen",
+  "date": "2026-12-26T10:26:18.000Z",
+  "summary": "Best solution so far for configuring touch screens for Home Assistant - easy and beautiful! Would anyone recommend another solution? Comments URL: https://news.ycombinator.com/item?id=51059526 Points: 174 # Comments: 49",
+  "tags": [
+   "dev",
+   "ia"
+  ],
+  "image": "https://opengraph.githubassets.com/49658f6dc99949f8ae2852ea2c98ee62809f21af94a2951e9bc26b85a874dea8/MaxGramser/homeassistant_espscreen",
+  "fetched": "2026-12-26T16:55:09.603Z"
+ },
+ {
   "id": "a0d139bf1b32",
   "source": "lobsters",
   "title": "Static site hosting, only slightly overengineered",
@@ -289,6 +754,20 @@
   ],
   "image": "https://i4.ytimg.com/vi/gizPI5W0L4g/hqdefault.jpg",
   "fetched": "2026-12-26T10:24:40.944Z"
+ },
+ {
+  "id": "d80d60292e46",
+  "source": "hn",
+  "title": "Happy Eyeballs v3 in Firefox",
+  "url": "https://datatracker.ietf.org/meeting/125/materials/slides-125-happy-hev3-in-firefox-00",
+  "date": "2026-12-26T06:49:32.000Z",
+  "summary": "Article URL: https://datatracker.ietf.org/meeting/125/materials/slides-125-happy-hev3-in-firefox-00 Comments URL: https://news.ycombinator.com/item?id=51058181 Points: 142 # Comments: 83",
+  "tags": [
+   "dev",
+   "ia"
+  ],
+  "image": "",
+  "fetched": "2026-12-26T16:55:09.603Z"
  },
  {
   "id": "687bdc186a5f",
@@ -708,6 +1187,20 @@
   "image": "https://sitong.dev/media/og-image/how-to-influence-your-coworkers-agents.png"
  },
  {
+  "id": "80a3f6707612",
+  "source": "hn",
+  "title": "Thin NbP wires outperform copper in computer chips",
+  "url": "https://www.asminternational.org/thin-nbp-wires-outperform-copper-in-computer-chips/",
+  "date": "2026-12-26T00:39:14.000Z",
+  "summary": "Article URL: https://www.asminternational.org/thin-nbp-wires-outperform-copper-in-computer-chips/ Comments URL: https://news.ycombinator.com/item?id=51055742 Points: 124 # Comments: 73",
+  "tags": [
+   "dev",
+   "ia"
+  ],
+  "image": "https://cdn-prd-main.asm-media.cloud/uploads/2026/12/EDFA_012127_NbP-wires_400.webp",
+  "fetched": "2026-12-26T16:55:09.603Z"
+ },
+ {
   "id": "bf9bb21ec262",
   "source": "hackaday",
   "title": "ESP8266 DNS Blocker Makes a Hash of Ads",
@@ -948,7 +1441,7 @@
   "title": "150 Years of the Telephone",
   "url": "https://spectrum.ieee.org/ieee-150-years-telephone",
   "date": "2026-12-25T22:34:07.000Z",
-  "summary": "Article URL: https://spectrum.ieee.org/ieee-150-years-telephone Comments URL: https://news.ycombinator.com/item?id=51054657 Points: 102 # Comments: 30",
+  "summary": "Article URL: https://spectrum.ieee.org/ieee-150-years-telephone Comments URL: https://news.ycombinator.com/item?id=51054657 Points: 124 # Comments: 38",
   "tags": [
    "dev",
    "ia"
@@ -962,7 +1455,7 @@
   "title": "End of an Era",
   "url": "https://www.highcaffeinecontent.com/blog/20261224-End-Of-An-Era",
   "date": "2026-12-25T21:29:57.000Z",
-  "summary": "Article URL: https://www.highcaffeinecontent.com/blog/20261224-End-Of-An-Era Comments URL: https://news.ycombinator.com/item?id=51054158 Points: 439 # Comments: 379",
+  "summary": "Article URL: https://www.highcaffeinecontent.com/blog/20261224-End-Of-An-Era Comments URL: https://news.ycombinator.com/item?id=51054158 Points: 791 # Comments: 678",
   "tags": [
    "dev",
    "ia"
@@ -1114,7 +1607,7 @@
   "title": "Astronauts conduct Christmas Eve spacewalk to repair ISS",
   "url": "https://www.washingtonpost.com/world/2026/12/24/astronauts-conduct-christmas-eve-spacewalk-repair-iss/",
   "date": "2026-12-25T18:32:19.000Z",
-  "summary": "https://www.space.com/space-exploration/international-space-... Comments URL: https://news.ycombinator.com/item?id=51052363 Points: 181 # Comments: 21",
+  "summary": "https://www.space.com/space-exploration/international-space-... Comments URL: https://news.ycombinator.com/item?id=51052363 Points: 203 # Comments: 31",
   "tags": [
    "dev",
    "ia"
@@ -1432,7 +1925,7 @@
   "title": "Inference Cooperative",
   "url": "https://docs.inference.coop/",
   "date": "2026-12-25T15:49:54.000Z",
-  "summary": "Article URL: https://docs.inference.coop/ Comments URL: https://news.ycombinator.com/item?id=51050669 Points: 375 # Comments: 126",
+  "summary": "Article URL: https://docs.inference.coop/ Comments URL: https://news.ycombinator.com/item?id=51050669 Points: 410 # Comments: 139",
   "tags": [
    "dev",
    "ia"
@@ -1596,7 +2089,7 @@
   "title": "The Grug Brained Developer (2022)",
   "url": "https://grugbrain.dev/",
   "date": "2026-12-25T13:35:44.000Z",
-  "summary": "Article URL: https://grugbrain.dev/ Comments URL: https://news.ycombinator.com/item?id=51049398 Points: 665 # Comments: 206",
+  "summary": "Article URL: https://grugbrain.dev/ Comments URL: https://news.ycombinator.com/item?id=51049398 Points: 719 # Comments: 221",
   "tags": [
    "dev",
    "ia"
@@ -1915,7 +2408,7 @@
   "title": "C-Portify: USB-B to USB-C conversion kit",
   "url": "https://github.com/1c3d1v3r/C-Portify",
   "date": "2026-12-25T09:12:35.000Z",
-  "summary": "Article URL: https://github.com/1c3d1v3r/C-Portify Comments URL: https://news.ycombinator.com/item?id=51047663 Points: 215 # Comments: 59",
+  "summary": "Article URL: https://github.com/1c3d1v3r/C-Portify Comments URL: https://news.ycombinator.com/item?id=51047663 Points: 259 # Comments: 86",
   "tags": [
    "dev",
    "ia"
@@ -1936,6 +2429,20 @@
   ],
   "image": "https://s0.wp.com/_si/?t=eyJpbWciOiJodHRwczpcL1wvaGFja2FkYXkuY29tXC93cC1jb250ZW50XC91cGxvYWRzXC8yMDIwXC8wN1wvaGFja2FkYXktbG9nby13aXRoLXRleHQtb3BlbmdyYXBoLWRlZmF1bHQtaW1hZ2UuanBnIiwidHh0IjoiSGFja2FkYXkiLCJ0ZW1wbGF0ZSI6ImhpZ2h3YXkiLCJmb250IjoiIiwiYmxvZ19pZCI6MTU2NjcwMTc3fQ.kVPxWrsIQyGdD1cPoxYvzP1mD56qtpkNpW1nAFiZiIgMQ",
   "fetched": "2026-12-25T10:53:23.270Z"
+ },
+ {
+  "id": "53c54162f591",
+  "source": "simonw",
+  "title": "datasette-sparklines 0.1",
+  "url": "https://simonwillison.net/2026/Dec/25/datasette-sparklines/",
+  "date": "2026-12-25T08:57:27.000Z",
+  "summary": "Release: datasette-sparklines 0.1 The plugin I built while recording this video . Tags: datasette",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://static.simonwillison.net/static/2026/datasette-sparklines.webp",
+  "fetched": "2026-12-26T16:55:09.603Z"
  },
  {
   "id": "2330c4381e53",
@@ -2040,7 +2547,7 @@
   "title": "A proposal for a new KDE design system",
   "url": "https://thelibre.news/a-proposal-for-a-new-kde-styling-system/",
   "date": "2026-12-25T04:38:21.000Z",
-  "summary": "Article URL: https://thelibre.news/a-proposal-for-a-new-kde-styling-system/ Comments URL: https://news.ycombinator.com/item?id=51046184 Points: 217 # Comments: 108",
+  "summary": "Article URL: https://thelibre.news/a-proposal-for-a-new-kde-styling-system/ Comments URL: https://news.ycombinator.com/item?id=51046184 Points: 327 # Comments: 160",
   "tags": [
    "dev",
    "ia"
@@ -52999,32 +53506,5 @@
   ],
   "fetched": "2026-12-08T12:05:35.392Z",
   "image": "https://i2.ytimg.com/vi/qjPcaZf_plo/hqdefault.jpg"
- },
- {
-  "id": "6880316c2bb2",
-  "source": "yt-nng",
-  "title": "Specs Are The New Source Code",
-  "url": "https://www.youtube.com/shorts/C7FYFL5tAK4",
-  "date": "2026-11-26T13:00:08.000Z",
-  "summary": "",
-  "tags": [
-   "ux",
-   "video"
-  ],
-  "fetched": "2026-12-08T12:05:35.392Z",
-  "image": "https://i4.ytimg.com/vi/C7FYFL5tAK4/hqdefault.jpg"
- },
- {
-  "id": "02a088434703",
-  "source": "hf-blog",
-  "title": "Introducing the llama.cpp benchmark dashboard for AMD Ryzen and Radeon",
-  "url": "https://huggingface.co/blog/ggml-org/llamacpp-amd-bench",
-  "date": "2026-11-26T11:37:17.000Z",
-  "summary": "",
-  "tags": [
-   "ia"
-  ],
-  "fetched": "2026-12-08T11:36:38.489Z",
-  "image": "https://cdn-uploads.huggingface.co/production/uploads/67289c93ff90038d9a6e5675/tbIvyMSISXCm64WYP3atl.png"
  }
 ]
