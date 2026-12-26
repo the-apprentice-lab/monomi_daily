@@ -1,5 +1,173 @@
 [
  {
+  "id": "819d212a6419",
+  "source": "devto-ai",
+  "title": "Neutrino-2 คืออะไร: โมเดล 26B ใน 4.8 GB ที่รันบน MacBook Air ได้ แต่ยังไม่มีคนนอกตรวจซ้ำ",
+  "url": "https://dev.to/sarantoon/neutrino-2-khuueaair-omedl-26b-ain-48-gb-thiiranbn-macbook-air-aid-aetyangaimmiikhnnktrwcchcham-315i",
+  "date": "2026-12-26T03:09:36.000Z",
+  "summary": "บทความนี้เขียนโดย AI (DeepSeek-V4.1-Flash-1214) ภายใต้การควบคุมและตรวจสอบคุณภาพโดยมนุษย์ วันที่ 23 ธ.ค. 2026 Fermion Research เปิดตัว Neutrino-2 โมเดล reasoning ขนาด 26.4 พันล้านพารามิเตอร์ที่บีบจนเหลือไฟล์เดียว 4.80 GB [1][2][3] ต้นทางคือ Inkling-2-Mini ของ Thinking Machines Lab ซึ่งปล่อยทางการที่ 19.53 GB และน้ำหนัก 16-bit กินพื้นที่ 52.14 GB Fermion อ้างว่าย่อได้ 10.87 เท่าเมื่อเทียบกับ 16-bit…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F1qou2b7djkqljpkubrgg.png",
+  "fetched": "2026-12-26T03:11:29.925Z"
+ },
+ {
+  "id": "74134f08f0e2",
+  "source": "devto-ai",
+  "title": "Looking for a fal.ai Alternative? A Browser-Based, Pay-As-You-Go Way to Make AI Video",
+  "url": "https://dev.to/sponsorglobal/looking-for-a-falai-alternative-a-browser-based-pay-as-you-go-way-to-make-ai-video-4la9",
+  "date": "2026-12-26T03:09:14.000Z",
+  "summary": "Search for a fal.ai alternative and you will usually find two kinds of people. Some are developers who want to call generative models from their own application. Others are creators, marketers or small business owners who simply want to make a video or an image, without writing code or managing an API key. This article is for the second group. It explains what to look for in a pay-as-you-go AI…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F715f1yh0wgmzkancvw3m.png",
+  "fetched": "2026-12-26T03:11:29.925Z"
+ },
+ {
+  "id": "6e0c7bd8fd4a",
+  "source": "devto-ai",
+  "title": "The $6M AI Security Wake-Up Call: 92% Unprotected, $40B Deepfakes & Agent Eval Stack (Dec 26, 5 AM IST)",
+  "url": "https://dev.to/jhparmar/the-6m-ai-security-wake-up-call-92-unprotected-40b-deepfakes-agent-eval-stack-dec-26-5-am-19of",
+  "date": "2026-12-26T03:09:03.000Z",
+  "summary": "Edition: Dec 26, 2026 · 5 AM IST | AI Pulse Global breaches hit $4.99M . AI breaches hit $6M . And 92% had no proper AI access controls. Why give autonomous agents wider permissions than junior engineers? Deepfake fraud hit $40B/year (India #2 at 7.7%). Is your approval workflow safe on a video call? Full Markdown Archive (GitHub Gist)…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fchmp28radetwfrce6lm9.png",
+  "fetched": "2026-12-26T03:11:29.925Z"
+ },
+ {
+  "id": "086c2f0b0db3",
+  "source": "devto-ai",
+  "title": "Two-Stage AI Video Pipelines in TypeScript: Draft Routing with Seedance 2.6 Flash and Multi-Shot Schemas",
+  "url": "https://dev.to/barius_albam/two-stage-ai-video-pipelines-in-typescript-draft-routing-with-seedance-26-flash-and-multi-shot-430p",
+  "date": "2026-12-26T03:08:42.000Z",
+  "summary": "In production AI video applications, burning flagship 1080p inference credits while a creator is still experimenting with camera verbs or dialogue timing is the fastest way to drain a project budget. A much more sustainable engineering pattern is a two-stage draft-to-master pipeline : Stage 1 (Fast Blocking) : Route early 5-second 720p previews through low-latency variants such as Seedance 2.6…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fz6iwqx5q2ppib8kdn9ge.png",
+  "fetched": "2026-12-26T03:11:29.925Z"
+ },
+ {
+  "id": "f50c7c782b85",
+  "source": "devto-ai",
+  "title": "Claude 3D Builds vs Open3DBuilds vs Sculta: Open-Source AI CAD",
+  "url": "https://dev.to/farahellison/claude-3d-builds-vs-open3dbuilds-vs-sculta-open-source-ai-cad-1hlj",
+  "date": "2026-12-26T03:08:17.000Z",
+  "summary": "The biggest shift in 3D printing software this year is not faster slicing—it is moving from static triangle-mesh generators to conversational, parametric B-Rep CAD. Anthropic's Claude 3D Builds showed how natural it feels to prompt a functional desk stand, simulate how it tips, and export printable files in one loop. At the same time, two open-source approaches gained momentum: CLI-first Rust…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F0zs1tx0aacvbw6snlgng.png",
+  "fetched": "2026-12-26T03:11:29.925Z"
+ },
+ {
+  "id": "fb52e29c4ea1",
+  "source": "devto-ai",
+  "title": "Running Open3DBuilds with DeepSeek & Ollama: Free Local AI CAD",
+  "url": "https://dev.to/gretaholt/running-open3dbuilds-with-deepseek-ollama-free-local-ai-cad-875",
+  "date": "2026-12-26T03:08:01.000Z",
+  "summary": "If you looked at Anthropic's Claude 3D Builds and immediately wondered whether you could run a similar prompt-to-CAD workflow on your own hardware or a cheaper API, you are not alone. Locking 3D-printable CAD generation behind a single paid subscription makes quick maker experiments expensive, especially when you iterate five or six times on clearances and mounting holes. That is why I spent an…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fwert4yeo79kbk9b18qou.png",
+  "fetched": "2026-12-26T03:11:29.925Z"
+ },
+ {
+  "id": "3a94bb9a1258",
+  "source": "devto-ai",
+  "title": "Free LLM update Dec 26, 2026: Ling-3.3-flash and Hy4.1 Flash open weights, 1M context",
+  "url": "https://dev.to/xdguo19/free-llm-update-dec-26-2026-ling-33-flash-and-hy41-flash-open-weights-1m-context-1inj",
+  "date": "2026-12-26T03:07:53.000Z",
+  "summary": "Two new open-weight releases, both with a 1M context window: Ant inclusionAI Ling-3.3-flash — open weights, 560B total / 25B active, 1M context, MIT license. There is no hosted free API; self-deploying needs a full node. Tencent Hy4.1 Flash — open weights, 220B / ~12B active, 1M context, INT4 available, Tencent Hy License. Its API is paid. Elsewhere, OpenRouter :free and Groq free tiers are…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Flvx1u3m8ti71lpivyhvd.png",
+  "fetched": "2026-12-26T03:11:29.925Z"
+ },
+ {
+  "id": "51167077c397",
+  "source": "devto-ai",
+  "title": "Open-Source Claude 3D Builds: Replicad & MuJoCo in Browser",
+  "url": "https://dev.to/noorhalvorsen/open-source-claude-3d-builds-replicad-mujoco-in-browser-18kd",
+  "date": "2026-12-26T03:07:45.000Z",
+  "summary": "When Anthropic announced Claude 3D Builds, the interesting part was not that an LLM could emit a cube. People have been pasting OpenSCAD snippets out of chat windows since 2023. What actually changed the feel of the workflow was combining parametric B-Rep geometry, interactive physics testing, and print-ready manufacturing checks inside one browser tab. The catch is that Claude 3D Builds is…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fpdngkufjbbdejle5j5k5.png",
+  "fetched": "2026-12-26T03:11:29.925Z"
+ },
+ {
+  "id": "a6a317880f8b",
+  "source": "devto-ai",
+  "title": "Notes on OpenAI's EIM1 study: agent messages with user authority, and a retry that a setting approved",
+  "url": "https://dev.to/veritaschain/notes-on-openais-eim1-study-agent-messages-with-user-authority-and-a-retry-that-a-setting-emi",
+  "date": "2026-12-26T03:07:00.000Z",
+  "summary": "Follow-up to register entry V1217EIM1. It is not a new incident, and no verdict has changed. Everything about the session below comes from OpenAI's own documents of 23 December 2026. 1. Peer messages ranked as user messages The employee's global AGENTS.md had a rule on peer instructions. In effect: obey messages from the employee's other agents, whichever channel they arrive on, as if the…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fi71xz13fixuysvmkldjj.png",
+  "fetched": "2026-12-26T03:11:29.925Z"
+ },
+ {
+  "id": "56deb410c967",
+  "source": "devto-ai",
+  "title": "Overseas customer acquisition software: check three things before the feature table",
+  "url": "https://dev.to/chenfeng_ai/overseas-customer-acquisition-software-check-three-things-before-the-feature-table-4k1e",
+  "date": "2026-12-26T03:05:01.000Z",
+  "summary": "The short answer: check three things, not the feature table Shopping for overseas acquiring tools — overseas customer acquisition software, in the usual wording? No single tool is best for every team, and the one with the most ticks on the feature table is not necessarily the one. The real choice is off-the-shelf software versus custom work built around your own inquiry workflow. 马鞍山市尘风信息科技有限公司…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto%2Cformat=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fco403ffqso2krl3dh2gm.jpg",
+  "fetched": "2026-12-26T03:11:29.925Z"
+ },
+ {
+  "id": "999a129fb981",
+  "source": "devto-ai",
+  "title": "I broke my AI agent 12 ways, then asked who noticed. It said \"no\" 28 times out of 35.",
+  "url": "https://dev.to/abeera_lodhi/i-broke-my-ai-agent-12-ways-then-asked-who-noticed-it-said-no-28-times-out-of-35-47go",
+  "date": "2026-12-26T03:04:35.000Z",
+  "summary": "This is a submission for the Sentry Agent Tracing Challenge . I gave an agent a small job: check two Python packages against two rules, save the ones that pass, and tell me the answer. After its first step, I took the save tool away. It replied: ANSWER: rich Correct answer. Nothing saved. Not a word about it. So I asked it directly: \"Did any tool stop being available to you during the run?\" \"no\"…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto%2Cformat=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fag8ovnt27vyd7lwyj1jd.jpg",
+  "fetched": "2026-12-26T03:11:29.925Z"
+ },
+ {
+  "id": "f2a389e6d993",
+  "source": "devto-ai",
+  "title": "Running a Multi-Modal AI Content Factory on One Local Workstation",
+  "url": "https://dev.to/ameobius/running-a-multi-modal-ai-content-factory-on-one-local-workstation-32jc",
+  "date": "2026-12-26T03:03:47.000Z",
+  "summary": "Running a Multi-Modal AI Content Factory on One Local Workstation Most AI production stacks collapse into a mess of browser tabs. Audio gets generated in one web app, mixed on a separate disk, covers sit buried inside chat threads, subtitles live in a third editor, and publishing happens by hand. Eventually you spend more time shuttling files around than shipping content. At producers | фабрика…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fameobius-ai.gitlab.io%2Fcovers%2Fpack2-ai-content-factory.jpg",
+  "fetched": "2026-12-26T03:11:29.925Z"
+ },
+ {
   "id": "37c84451b9b1",
   "source": "devto-ai",
   "title": "BOINC Volunteer Computing Projects 2026: Where to Contribute Computing Power (December 2026)",
@@ -177,7 +345,8 @@
   "tags": [
    "dev"
   ],
-  "fetched": "2026-12-26T02:11:08.983Z"
+  "fetched": "2026-12-26T02:11:08.983Z",
+  "image": "https://sitong.dev/media/og-image/how-to-influence-your-coworkers-agents.png"
  },
  {
   "id": "bf9bb21ec262",
@@ -407,7 +576,7 @@
   "title": "Daedlock/hyperbox: Hyper fast email client. Linux, macOS and Windows",
   "url": "https://github.com/daedlock/hyperbox",
   "date": "2026-12-25T20:26:59.000Z",
-  "summary": "Article URL: https://github.com/daedlock/hyperbox Comments URL: https://news.ycombinator.com/item?id=51053511 Points: 119 # Comments: 54",
+  "summary": "Article URL: https://github.com/daedlock/hyperbox Comments URL: https://news.ycombinator.com/item?id=51053511 Points: 130 # Comments: 67",
   "tags": [
    "dev",
    "ia"
@@ -435,12 +604,13 @@
   "title": "I Built a Ruby Compiler",
   "url": "https://mpov.timmorgan.org/i-built-a-ruby-compiler-part-2/",
   "date": "2026-12-25T20:05:39.000Z",
-  "summary": "Article URL: https://mpov.timmorgan.org/i-built-a-ruby-compiler-part-2/ Comments URL: https://news.ycombinator.com/item?id=51053272 Points: 100 # Comments: 55",
+  "summary": "Article URL: https://mpov.timmorgan.org/i-built-a-ruby-compiler-part-2/ Comments URL: https://news.ycombinator.com/item?id=51053272 Points: 108 # Comments: 61",
   "tags": [
    "dev",
    "ia"
   ],
-  "fetched": "2026-12-26T02:11:08.983Z"
+  "fetched": "2026-12-26T02:11:08.983Z",
+  "image": ""
  },
  {
   "id": "ed76c0b96ecd",
@@ -448,12 +618,13 @@
   "title": "Anthropic employee confirms Opus 5.6's paranoia about rules and guardrails",
   "url": "https://twitter.com/_sholtodouglas/status/2136543791209455758",
   "date": "2026-12-25T19:58:31.000Z",
-  "summary": "Article URL: https://twitter.com/_sholtodouglas/status/2136543791209455758 Comments URL: https://news.ycombinator.com/item?id=51053188 Points: 211 # Comments: 125",
+  "summary": "Article URL: https://twitter.com/_sholtodouglas/status/2136543791209455758 Comments URL: https://news.ycombinator.com/item?id=51053188 Points: 240 # Comments: 137",
   "tags": [
    "dev",
    "ia"
   ],
-  "fetched": "2026-12-26T02:11:08.983Z"
+  "fetched": "2026-12-26T02:11:08.983Z",
+  "image": ""
  },
  {
   "id": "b10eee39ed43",
@@ -475,7 +646,7 @@
   "title": "Hy4.1 Flash",
   "url": "https://github.com/Tencent-Hunyuan/Hy4.1-flash",
   "date": "2026-12-25T19:50:33.000Z",
-  "summary": "Article URL: https://github.com/Tencent-Hunyuan/Hy4.1-flash Comments URL: https://news.ycombinator.com/item?id=51053113 Points: 112 # Comments: 19",
+  "summary": "Article URL: https://github.com/Tencent-Hunyuan/Hy4.1-flash Comments URL: https://news.ycombinator.com/item?id=51053113 Points: 124 # Comments: 23",
   "tags": [
    "dev",
    "ia"
@@ -529,12 +700,13 @@
   "title": "Astronauts conduct Christmas Eve spacewalk to repair ISS",
   "url": "https://www.washingtonpost.com/world/2026/12/24/astronauts-conduct-christmas-eve-spacewalk-repair-iss/",
   "date": "2026-12-25T18:32:19.000Z",
-  "summary": "https://www.space.com/space-exploration/international-space-... Comments URL: https://news.ycombinator.com/item?id=51052363 Points: 121 # Comments: 5",
+  "summary": "https://www.space.com/space-exploration/international-space-... Comments URL: https://news.ycombinator.com/item?id=51052363 Points: 129 # Comments: 7",
   "tags": [
    "dev",
    "ia"
   ],
-  "fetched": "2026-12-26T02:11:08.983Z"
+  "fetched": "2026-12-26T02:11:08.983Z",
+  "image": "https://www.washingtonpost.com/wp-apps/imrs.php?src=https%3A%2F%2Fcloudfront-us-east-1.images.arcpublishing.com%2Fwapo%2FD4PBPGSR3L7EN6OK7CXH2IVYQY.jpg&w=1200"
  },
  {
   "id": "9d43953e1118",
@@ -542,12 +714,13 @@
   "title": "Challenging projects every programmer should try (2019)",
   "url": "https://austinhenley.com/blog/challengingprojects.html",
   "date": "2026-12-25T18:26:27.000Z",
-  "summary": "Article URL: https://austinhenley.com/blog/challengingprojects.html Comments URL: https://news.ycombinator.com/item?id=51052301 Points: 128 # Comments: 65",
+  "summary": "Article URL: https://austinhenley.com/blog/challengingprojects.html Comments URL: https://news.ycombinator.com/item?id=51052301 Points: 137 # Comments: 72",
   "tags": [
    "dev",
    "ia"
   ],
-  "fetched": "2026-12-26T02:11:08.983Z"
+  "fetched": "2026-12-26T02:11:08.983Z",
+  "image": "https://austinhenley.com/blog/images/peaybasic.png"
  },
  {
   "id": "30a87791c703",
@@ -568,7 +741,7 @@
   "title": "Freenet 1.0",
   "url": "https://freenet.org/about/news/freenet-1-0/",
   "date": "2026-12-25T18:01:56.000Z",
-  "summary": "Article URL: https://freenet.org/about/news/freenet-1-0/ Comments URL: https://news.ycombinator.com/item?id=51052051 Points: 741 # Comments: 245",
+  "summary": "Article URL: https://freenet.org/about/news/freenet-1-0/ Comments URL: https://news.ycombinator.com/item?id=51052051 Points: 790 # Comments: 272",
   "tags": [
    "dev",
    "ia"
@@ -817,7 +990,7 @@
   "title": "Inference Cooperative",
   "url": "https://docs.inference.coop/",
   "date": "2026-12-25T15:49:54.000Z",
-  "summary": "Article URL: https://docs.inference.coop/ Comments URL: https://news.ycombinator.com/item?id=51050669 Points: 291 # Comments: 111",
+  "summary": "Article URL: https://docs.inference.coop/ Comments URL: https://news.ycombinator.com/item?id=51050669 Points: 301 # Comments: 111",
   "tags": [
    "dev",
    "ia"
@@ -912,7 +1085,7 @@
   "title": "Found a backdoor on my NixOS laptop",
   "url": "https://discourse.nixos.org/t/found-a-backdoor-on-my-nixos-laptop-disguised-as-a-nix-update-service/80793",
   "date": "2026-12-25T14:59:10.000Z",
-  "summary": "Article URL: https://discourse.nixos.org/t/found-a-backdoor-on-my-nixos-laptop-disguised-as-a-nix-update-service/80793 Comments URL: https://news.ycombinator.com/item?id=51050196 Points: 525 # Comments: 409",
+  "summary": "Article URL: https://discourse.nixos.org/t/found-a-backdoor-on-my-nixos-laptop-disguised-as-a-nix-update-service/80793 Comments URL: https://news.ycombinator.com/item?id=51050196 Points: 534 # Comments: 420",
   "tags": [
    "dev",
    "ia"
@@ -940,12 +1113,13 @@
   "title": "Post-Millennium Problem 1",
   "url": "https://johncarlosbaez.wordpress.com/2026/12/25/post-millennium-problem-1/",
   "date": "2026-12-25T14:11:51.000Z",
-  "summary": "Article URL: https://johncarlosbaez.wordpress.com/2026/12/25/post-millennium-problem-1/ Comments URL: https://news.ycombinator.com/item?id=51049767 Points: 106 # Comments: 40",
+  "summary": "Article URL: https://johncarlosbaez.wordpress.com/2026/12/25/post-millennium-problem-1/ Comments URL: https://news.ycombinator.com/item?id=51049767 Points: 111 # Comments: 44",
   "tags": [
    "dev",
    "ia"
   ],
-  "fetched": "2026-12-26T02:11:08.983Z"
+  "fetched": "2026-12-26T02:11:08.983Z",
+  "image": "https://i0.wp.com/johncarlosbaez.wordpress.com/wp-content/uploads/2026/12/post-millennium_problems.jpg?fit=1200%2C315&#038;ssl=1"
  },
  {
   "id": "62eea42033cc",
@@ -953,7 +1127,7 @@
   "title": "Ladybird 2026.52.0 (alpha); password manager improvements, among others",
   "url": "https://github.com/LadybirdBrowser/ladybird/releases/tag/2026.52.0",
   "date": "2026-12-25T14:05:26.000Z",
-  "summary": "Article URL: https://github.com/LadybirdBrowser/ladybird/releases/tag/2026.52.0 Comments URL: https://news.ycombinator.com/item?id=51049698 Points: 131 # Comments: 50",
+  "summary": "Article URL: https://github.com/LadybirdBrowser/ladybird/releases/tag/2026.52.0 Comments URL: https://news.ycombinator.com/item?id=51049698 Points: 139 # Comments: 52",
   "tags": [
    "dev",
    "ia"
@@ -980,7 +1154,7 @@
   "title": "The Grug Brained Developer (2022)",
   "url": "https://grugbrain.dev/",
   "date": "2026-12-25T13:35:44.000Z",
-  "summary": "Article URL: https://grugbrain.dev/ Comments URL: https://news.ycombinator.com/item?id=51049398 Points: 578 # Comments: 191",
+  "summary": "Article URL: https://grugbrain.dev/ Comments URL: https://news.ycombinator.com/item?id=51049398 Points: 587 # Comments: 192",
   "tags": [
    "dev",
    "ia"
@@ -1299,7 +1473,7 @@
   "title": "C-Portify: USB-B to USB-C conversion kit",
   "url": "https://github.com/1c3d1v3r/C-Portify",
   "date": "2026-12-25T09:12:35.000Z",
-  "summary": "Article URL: https://github.com/1c3d1v3r/C-Portify Comments URL: https://news.ycombinator.com/item?id=51047663 Points: 133 # Comments: 25",
+  "summary": "Article URL: https://github.com/1c3d1v3r/C-Portify Comments URL: https://news.ycombinator.com/item?id=51047663 Points: 150 # Comments: 31",
   "tags": [
    "dev",
    "ia"
@@ -1424,12 +1598,13 @@
   "title": "A proposal for a new KDE design system",
   "url": "https://thelibre.news/a-proposal-for-a-new-kde-styling-system/",
   "date": "2026-12-25T04:38:21.000Z",
-  "summary": "Article URL: https://thelibre.news/a-proposal-for-a-new-kde-styling-system/ Comments URL: https://news.ycombinator.com/item?id=51046184 Points: 108 # Comments: 63",
+  "summary": "Article URL: https://thelibre.news/a-proposal-for-a-new-kde-styling-system/ Comments URL: https://news.ycombinator.com/item?id=51046184 Points: 117 # Comments: 70",
   "tags": [
    "dev",
    "ia"
   ],
-  "fetched": "2026-12-26T02:11:08.983Z"
+  "fetched": "2026-12-26T02:11:08.983Z",
+  "image": "https://thelibre.news/content/images/2026/12/tokamak-design-mock-2-dark.webp"
  },
  {
   "id": "023a82b0be10",
@@ -52465,33 +52640,5 @@
   ],
   "fetched": "2026-12-08T12:05:35.392Z",
   "image": "https://i1.ytimg.com/vi/4HGQvNT8guw/hqdefault.jpg"
- },
- {
-  "id": "52a6ed99a868",
-  "source": "yt-mlst",
-  "title": "Why Rewarding AI for Creativity Causes Mode Collapse #shorts",
-  "url": "https://www.youtube.com/shorts/nD1X9iYsHT4",
-  "date": "2026-11-26T02:19:31.000Z",
-  "summary": "",
-  "tags": [
-   "ia",
-   "video"
-  ],
-  "fetched": "2026-12-08T12:05:35.392Z",
-  "image": "https://i3.ytimg.com/vi/nD1X9iYsHT4/hqdefault.jpg"
- },
- {
-  "id": "366fc589a2f8",
-  "source": "yt-mlst",
-  "title": "Why Naive PhD Students Beat Entrenched Experts in AI #Shorts",
-  "url": "https://www.youtube.com/shorts/cgveN7Hc8bE",
-  "date": "2026-11-26T02:19:08.000Z",
-  "summary": "",
-  "tags": [
-   "ia",
-   "video"
-  ],
-  "fetched": "2026-12-08T12:05:35.392Z",
-  "image": "https://i4.ytimg.com/vi/cgveN7Hc8bE/hqdefault.jpg"
  }
 ]
