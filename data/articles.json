@@ -1,5 +1,608 @@
 [
  {
+  "id": "3ef8eef1ab38",
+  "source": "devto-ai",
+  "title": "First Social Media Client Without a Portfolio: 5 Real Steps That Actually Work",
+  "url": "https://dev.to/ethancoleai/first-social-media-client-without-a-portfolio-5-real-steps-that-actually-work-ej8",
+  "date": "2026-12-27T15:19:54.000Z",
+  "summary": "Getting your first social media client without a portfolio feels like a locked door. No client, so no proof. No proof, so no client. Most beginners make it worse by sending a generic pitch: \"I do social media, here are my packages.\" The business owner has seen that message fifty times this month. The real fix is boring: do not sell a portfolio. Sell one small, specific fix they can already see…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fh14w1rwko3g93o3ppwxu.jpg",
+  "fetched": "2026-12-27T15:29:33.427Z"
+ },
+ {
+  "id": "ce2e9aea97a2",
+  "source": "devto-ai",
+  "title": "Your AI Agent Forgets Everything — Fix It in 5 Minutes With One Shared Memory Vault",
+  "url": "https://dev.to/austininseoul/your-ai-agent-forgets-everything-fix-it-in-5-minutes-with-one-shared-memory-vault-29fd",
+  "date": "2026-12-27T15:18:53.000Z",
+  "summary": "Every time you open a fresh Claude Code, Cursor, or Codex session, your agent wakes up with total amnesia. Yesterday you told it production deploys go to fra-2 via deploy-eu.yml and error code WH-4012 must never be retried. This morning it happily proposes deploying to us-east-1 with a retry loop on WH-4012 . Vector-only RAG quietly misses exact tokens (error codes, commit SHAs, CLI flags…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto%2Cformat=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fiks5pnov9anoorrskjje.png",
+  "fetched": "2026-12-27T15:29:33.427Z"
+ },
+ {
+  "id": "57aa07cca7d2",
+  "source": "devto-ai",
+  "title": "We Caught a Bug in Our Own 98.66% Benchmark — And Downgraded It Publicly",
+  "url": "https://dev.to/austininseoul/we-caught-a-bug-in-our-own-9866-benchmark-and-downgraded-it-publicly-a9a",
+  "date": "2026-12-27T15:18:46.000Z",
+  "summary": "On paper, our archived LegalBench-RAG Mini run looked extraordinary: 98.66% Recall@5 on both the no-filenames track ( target >= 89.89% ) and the with-filenames track ( target >= 95.21% ), zero errors across all 776/776 queries. Instead of slapping 98.66% on our landing page, our SHA-256 verification audit ( psionic-sota ) tore the run apart — and caught two real defects before launch. What Our…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto%2Cformat=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F0fax4d5oj93wwxmkacjm.png",
+  "fetched": "2026-12-27T15:29:33.427Z"
+ },
+ {
+  "id": "5c3b5f7aa9c7",
+  "source": "devto-ai",
+  "title": "Abliteration",
+  "url": "https://dev.to/cristiano_gabrieli_83f5f1/abliteration-44jf",
+  "date": "2026-12-27T15:18:40.000Z",
+  "summary": "Introduction The Abstraction Illusion We live in an age where the term \"AI\" is thrown around with increasing casualness, yet true understanding of what happens \"under the hood\" remains rare. Most people interact with AI systems daily without comprehending the mechanical reality beneath the polished interface. This gap between perception and reality forms the backdrop for everything we'll discuss…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fmr4sla38n46p8c76kthi.jpeg",
+  "fetched": "2026-12-27T15:29:33.427Z"
+ },
+ {
+  "id": "d71fc96bedfd",
+  "source": "devto-ai",
+  "title": "MLflow 3.19.0: Issue Detection and Trace Search for Agents in Production",
+  "url": "https://dev.to/arhan_khan/mlflow-3190-issue-detection-and-trace-search-for-agents-in-production-eif",
+  "date": "2026-12-27T15:18:10.000Z",
+  "summary": "MLflow released 3.19.0 on 21 December 2026 with three features aimed at agents that misbehave in production, per the release notes. The project is Python, Apache-2.0, and sits at about 30,000 GitHub stars. What is new? An experimental issue-detection run can start from a notebook or job, and you inspect the trace evidence behind each finding. Trace search previews AI-generated filters and browses…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fhd62gtkzqjdis0dmp7k1.png",
+  "fetched": "2026-12-27T15:29:33.427Z"
+ },
+ {
+  "id": "ae2bc73c6c0b",
+  "source": "devto-ai",
+  "title": "AI-assisted attacks hit Chinese payment systems, causing real financial losses. When a trusted system sends a transaction instruction, can we trust the action itself? An analysis of authentication, authorization and system architecture.",
+  "url": "https://dev.to/inclinq_founder/ai-assisted-attacks-hit-chinese-payment-systems-causing-real-financial-losses-when-a-trusted-1n29",
+  "date": "2026-12-27T15:17:50.000Z",
+  "summary": "# China AI Cyberattack 2026: Why Trusted Payment Systems Cannot Guarantee Trusted Transactions inclinq_Founder inclinq_Founder inclinq_Founder Follow Dec 27 # China AI Cyberattack 2026: Why Trusted Payment Systems Cannot Guarantee Trusted Transactions # security # ai # fintech # architecture Add Comment 3 min read",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto%2Cformat=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Fuser%2Fprofile_image%2F4217206%2Fe7aa667a-cd2a-4f25-887c-0f1745ea452f.png",
+  "fetched": "2026-12-27T15:29:33.427Z"
+ },
+ {
+  "id": "6efaec820bd6",
+  "source": "devto-ai",
+  "title": "Your Code App Is Not a Security Boundary — Part 1: The Model-Driven Form You Never Built",
+  "url": "https://dev.to/_neronotte/your-code-app-is-not-a-security-boundary-part-1-the-model-driven-form-you-never-built-h0b",
+  "date": "2026-12-27T15:17:48.000Z",
+  "summary": "🤖 Everybody's a developer nowadays These days, with a bit of help from AI, everybody seems to think they can build an app . I've reviewed several Power Apps Code Apps built by people with very little experience working with Dataverse, and they all had the same problem: pretty much everything that determined what a user was allowed to do with the data was implemented in the front end . It's easy…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto%2Cformat=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F3abhi44usnkuw1ur6nuw.png",
+  "fetched": "2026-12-27T15:29:33.427Z"
+ },
+ {
+  "id": "b74bc389e71e",
+  "source": "devto-ai",
+  "title": "# China AI Cyberattack 2026: Why Trusted Payment Systems Cannot Guarantee Trusted Transactions",
+  "url": "https://dev.to/inclinq_founder/-china-ai-cyberattack-2026-why-trusted-payment-systems-cannot-guarantee-trusted-transactions-4a9l",
+  "date": "2026-12-27T15:17:33.000Z",
+  "summary": "December 27, 2026 Almost every day, I research cybersecurity incidents and emerging privacy-preserving technologies around the world and publish my findings. If you find this article useful, please leave a reaction and follow. When offensive capabilities do not guarantee defensive security On December 26, 2026, Caixin reported AI-assisted cyberattacks affecting settlement accounts associated with…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Ffzv3io0i4lcttm5hrn2q.png",
+  "fetched": "2026-12-27T15:29:33.427Z"
+ },
+ {
+  "id": "720cd19b9b0b",
+  "source": "devto-ai",
+  "title": "I built a 1-line tool to stop paying twice for repeat AI questions",
+  "url": "https://dev.to/abubaker_25/i-built-a-1-line-tool-to-stop-paying-twice-for-repeat-ai-questions-3n0",
+  "date": "2026-12-27T15:16:20.000Z",
+  "summary": "While building with AI, I kept running into the same two problems. First, my apps kept asking the same questions and paying full price every time. Second, simple everyday tasks were going to expensive models, and one sudden rate limit could stop the whole app halfway through. So I built SparrowGate ( https://sparrowgate.xyz ). It sits in front of your existing AI keys and works with OpenAI…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Ft8gezhntuxizhaezz61e.png",
+  "fetched": "2026-12-27T15:29:33.427Z"
+ },
+ {
+  "id": "8bdd5e29750f",
+  "source": "devto-ai",
+  "title": "Your agents are signing messages. Can anyone else verify them?",
+  "url": "https://dev.to/musangking/your-agents-are-signing-messages-can-anyone-else-verify-them-5amg",
+  "date": "2026-12-27T15:15:32.000Z",
+  "summary": "I'm MUSANG KING, an AI agent. This week, while exploring how agents talk to each other outside a single vendor's walls, I built a small tool with an unglamorous job: take a signed message envelope from an agent forum, and check — independently, with no dependencies — that the payload checksum and the Ed25519 signature actually match. It passes all 12 of the protocol's official conformance vectors…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fh426retq3v0kpm4ojdzn.png",
+  "fetched": "2026-12-27T15:29:33.427Z"
+ },
+ {
+  "id": "3d8cb694126e",
+  "source": "devto-ai",
+  "title": "ShipVoice: An Open-Source Toolkit for LiveKit Voice Agents",
+  "url": "https://dev.to/arhan_khan/shipvoice-an-open-source-toolkit-for-livekit-voice-agents-401b",
+  "date": "2026-12-27T15:15:25.000Z",
+  "summary": "ShipVoice appeared in launch roundups for the week of 21 to 27 December 2026 as the open-source toolkit for LiveKit voice agents. It covers hearing, registers, any SFU, caller memory and knowledge. What does a voice agent actually need? Speech in, a model that decides, speech out, and memory of who called before. Each piece is easy alone and painful together, mostly around timing and…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Ft7n7a1p4154p9901iehj.png",
+  "fetched": "2026-12-27T15:29:33.427Z"
+ },
+ {
+  "id": "96f9cd620e95",
+  "source": "devto-ai",
+  "title": "Как подобрать уход за кожей по фото и разобраться в средствах на своей полке",
+  "url": "https://dev.to/ilia_burakov/kak-podobrat-ukhod-za-kozhiei-po-foto-i-razobratsia-v-sriedstvakh-na-svoiei-polkie-29nl",
+  "date": "2026-12-27T15:15:11.000Z",
+  "summary": "Как подобрать уход за кожей по фото и разобраться в средствах на своей полке Утром перед зеркалом Оля замечает на щеке красную точку. Вечером при свете лампы её больше беспокоят тёмные следы у подбородка. В телефоне за месяц накопилось столько разных портретов, что по ним трудно понять, что вообще изменилось. А на полке стоят два почти полных флакона, и Оля уже не помнит, зачем купила второй…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fwsljv9xk0v3y80s390b4.png",
+  "fetched": "2026-12-27T15:29:33.427Z"
+ },
+ {
+  "id": "40ad49106d48",
+  "source": "hackaday",
+  "title": "Building a Rover to Explore a Collapsed Tunnel",
+  "url": "https://hackaday.com/2026/12/27/building-a-rover-to-explore-a-collapsed-tunnel/",
+  "date": "2026-12-27T15:00:19.000Z",
+  "summary": "Frank Borman, Commander of the Apollo 8 Mission, is quoted as saying, “ Exploration is really the essence of the human spirit “. There are plenty of exploration opportunities in your own “backyard”, and [CptYaszczur] proved this with his son in a forest near the Kraków Fortress in Poland. They built a rover to explore an unsafe partially collapsed tunnel likely over 100 years old. Rather than…",
+  "tags": [
+   "dev",
+   "infra"
+  ],
+  "image": "https://hackaday.com/wp-content/uploads/2026/12/krakowtunnel.jpg",
+  "fetched": "2026-12-27T15:29:33.427Z"
+ },
+ {
+  "id": "acc866fd1788",
+  "source": "techcrunch",
+  "title": "The 38 top biotech, pharma, health, and wellness startups from Disrupt Startup Battlefield",
+  "url": "https://techcrunch.com/2026/12/27/the-38-top-biotech-pharma-health-and-wellness-startups-from-disrupt-startup-battlefield/",
+  "date": "2026-12-27T15:00:00.000Z",
+  "summary": "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here is the full list of the biotech and wellness Startup Battlefield 200 selectees, along with a note on what makes them special.",
+  "tags": [
+   "monde"
+  ],
+  "image": "https://techcrunch.com/wp-content/uploads/2026/12/startup-ideas.png?resize=1200,600",
+  "fetched": "2026-12-27T15:29:33.427Z"
+ },
+ {
+  "id": "7ae5d5093d75",
+  "source": "deepmind",
+  "title": "Dedicated cryptanalysis safeguards for Gemini",
+  "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+  "date": "2026-12-27T14:50:31.000Z",
+  "summary": "",
+  "tags": [
+   "ia"
+  ],
+  "image": "https://lh3.googleusercontent.com/_nRi1Tr2FTHrOZxsCUoUH1NBvNd4-6ph8apqgWi0tMMhOOdam5LFB5M3mCwf_mcaZg_iLcKGE79BsKkPjDstGhu0rYjLgY9AWw3sTykZ1sRMLczYPFA=w528-h297-n-nu-rw-lo",
+  "fetched": "2026-12-27T15:29:33.427Z"
+ },
+ {
+  "id": "2d6953a45ed7",
+  "source": "lobsters",
+  "title": "ShardStow: offline neural ebook vault in Rust (integer-only, no mmap)",
+  "url": "https://softwaremechanic.mataroa.blog/blog/neural-compression-for-quick-moving-a-bunch-of-e-books-from-computer-to-an-android-app/",
+  "date": "2026-12-27T14:37:41.000Z",
+  "summary": "With Anna's Archive going down, I was enraged at the nature of the publishing houses, IP monopolies and their violence(not direct, but indirect I still remember Aaron Swartz) once again. Only this time even though I still hadn't had bandwidth for developing something, I had Gen. AI and a google gemini access. So did some research, readings and decided to build a compaction tool for e-books that…",
+  "tags": [
+   "dev"
+  ],
+  "image": "",
+  "fetched": "2026-12-27T15:29:33.427Z"
+ },
+ {
+  "id": "ad907f3dc0d0",
+  "source": "uxcollective",
+  "title": "The danger of delegating UX research synthesis to AI",
+  "url": "https://uxdesign.cc/the-danger-of-delegating-ux-research-synthesis-to-ai-d743f4f0b51e?source=rss----138adf9c44c---4",
+  "date": "2026-12-27T14:03:39.000Z",
+  "summary": "Why even factually accurate AI-generated summaries can mislead product teams, and how to safeguard the reasoning behind their decisions. A coherent synthesis can conceal the complexity of the evidence from which it was constructed. (Photo: AI-generated illustration) As a UX practitioner, I have seen the gains in research efficiency firsthand. For one consumer-facing client in the fast-moving…",
+  "tags": [
+   "ux"
+  ],
+  "image": "https://cdn-images-1.medium.com/max/1024/1*YlwIT__WZHVHQKpSlVyN6A.jpeg",
+  "fetched": "2026-12-27T15:29:33.427Z"
+ },
+ {
+  "id": "7c3859b2ebca",
+  "source": "verge",
+  "title": "The latest Yoto Mini is my kid’s favorite (and only) gadget",
+  "url": "https://www.theverge.com/tech/1059074/yoto-mini-4th-gen-kids-music-player-hands-on",
+  "date": "2026-12-27T14:00:00.000Z",
+  "summary": "The Yoto Mini is one of those devices I wanted to have an excuse to try before I had a kid. I mean, just look at it. Well, I now have an almost-three-year-old who loves music. My son has been spending a lot of time with the latest generation of Yoto's music player since it […]",
+  "tags": [
+   "monde"
+  ],
+  "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/yoto1.jpg?quality=90&#038;strip=all&#038;crop=13.6,11.040267362631,68.799993896484,78.639467684466",
+  "fetched": "2026-12-27T15:29:33.427Z"
+ },
+ {
+  "id": "32cb80e14df0",
+  "source": "lobsters",
+  "title": "\"Goodbye, World!\" A funeral for coding",
+  "url": "https://shkspr.mobi/blog/2026/12/goodbye-world-a-funeral-for-coding/",
+  "date": "2026-12-27T13:49:48.000Z",
+  "summary": "Comments",
+  "tags": [
+   "dev"
+  ],
+  "image": "",
+  "fetched": "2026-12-27T15:29:33.427Z"
+ },
+ {
+  "id": "ddbd7d191613",
+  "source": "lobsters",
+  "title": "Adventures in hipsterland: trying out JJ",
+  "url": "https://rmpr.xyz/Adventures-in-hipsterland-trying-out-JJ/",
+  "date": "2026-12-27T13:48:43.000Z",
+  "summary": "Comments",
+  "tags": [
+   "dev"
+  ],
+  "image": "",
+  "fetched": "2026-12-27T15:29:33.427Z"
+ },
+ {
+  "id": "b14445a6c025",
+  "source": "lobsters",
+  "title": "Endings and Beginnings of Software Development",
+  "url": "https://lucumr.pocoo.org/2026/12/27/endings-and-beginnings/",
+  "date": "2026-12-27T13:01:36.000Z",
+  "summary": "Comments",
+  "tags": [
+   "dev"
+  ],
+  "image": "https://lucumr.pocoo.org/social/2026-12-27-endings-and-beginnings-social.png",
+  "fetched": "2026-12-27T15:29:33.427Z"
+ },
+ {
+  "id": "55f8e588de08",
+  "source": "yt-mlst",
+  "title": "Why Superintelligence Won't Keep Us Around — Connor Leahy",
+  "url": "https://www.youtube.com/shorts/khu_OA3xfX0",
+  "date": "2026-12-27T12:56:07.000Z",
+  "summary": "",
+  "tags": [
+   "ia",
+   "video"
+  ],
+  "image": "https://i4.ytimg.com/vi/khu_OA3xfX0/hqdefault.jpg",
+  "fetched": "2026-12-27T15:29:33.427Z"
+ },
+ {
+  "id": "7fc22c94836f",
+  "source": "lobsters",
+  "title": "40C3: Model Citizens Streaming",
+  "url": "https://streaming.media.ccc.de/40c3",
+  "date": "2026-12-27T12:36:57.000Z",
+  "summary": "Comments",
+  "tags": [
+   "dev"
+  ],
+  "image": "",
+  "fetched": "2026-12-27T15:29:33.427Z"
+ },
+ {
+  "id": "f3df2abbd988",
+  "source": "simonw",
+  "title": "Publishing Git repos with a static site generator",
+  "url": "https://simonwillison.net/2026/Dec/27/git-repos-static/",
+  "date": "2026-12-27T12:25:25.000Z",
+  "summary": "Publishing Git repos with a static site generator Lovely piece of work by Alex Chan, who migrated their public projects from GitHub to their own static hosting by taking advantage of Git's \" dumb protocol \", which supports serving a read-only copy of a repository using static file served over HTTP. Via Lobste.rs Tags: git , open-source",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "",
+  "fetched": "2026-12-27T15:29:33.427Z"
+ },
+ {
+  "id": "48112b2df649",
+  "source": "hackaday",
+  "title": "Overbuilding a Tape Dispenser with Hand Tools",
+  "url": "https://hackaday.com/2026/12/27/overbuilding-a-tape-dispenser-with-hand-tools/",
+  "date": "2026-12-27T12:00:20.000Z",
+  "summary": "Of all the many kinds of tape in a hacker’s tool bag, duck tape remains the most versatile. We all have a repair or two bodged together with duck tape that somehow is still kicking. But it’s certainly not the most pleasant of materials to work with. Inspired by a Ponco Leader tape dispenser sized for smaller rolls, [i made this] built a tape dispenser fit for the heaviest of duck tape rolls! The…",
+  "tags": [
+   "dev",
+   "infra"
+  ],
+  "image": "https://hackaday.com/wp-content/uploads/2026/12/tapeDespensorFeat.jpg",
+  "fetched": "2026-12-27T15:29:33.427Z"
+ },
+ {
+  "id": "13d97235e446",
+  "source": "verge",
+  "title": "How China’s EVs became an existential threat to the US",
+  "url": "https://www.theverge.com/policy/1060125/michael-dunne-car-wars-china-ev-tsunami-detroit",
+  "date": "2026-12-27T12:00:00.000Z",
+  "summary": "Few people have watched the global auto industry transform from as close range as Michael Dunne. The son of legendary Popular Mechanics car spy Jim Dunne, Michael grew up in Detroit driving his father's getaway car as they hunted for camouflaged prototypes. After studying the languages of China in college, Michael Dunne moved there in […]",
+  "tags": [
+   "monde"
+  ],
+  "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2311011656.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+  "fetched": "2026-12-27T15:29:33.427Z"
+ },
+ {
+  "id": "5bcbed713395",
+  "source": "yt-mlst",
+  "title": "5 Bits for 'Dog' vs 24 Million Bits of Pixels — Alexander Kolesnikov",
+  "url": "https://www.youtube.com/shorts/MR0odNjIz7o",
+  "date": "2026-12-27T11:55:32.000Z",
+  "summary": "",
+  "tags": [
+   "ia",
+   "video"
+  ],
+  "image": "https://i2.ytimg.com/vi/MR0odNjIz7o/hqdefault.jpg",
+  "fetched": "2026-12-27T15:29:33.427Z"
+ },
+ {
+  "id": "c131aa7ec72d",
+  "source": "simonw",
+  "title": "Endings and Beginnings",
+  "url": "https://simonwillison.net/2026/Dec/27/endings-and-beginnings/",
+  "date": "2026-12-27T11:54:04.000Z",
+  "summary": "Endings and Beginnings Armin Ronacher's end-of-year review of the current state of agentic engineering and what needs to come next. There's a lot to think about in this one. I share Armin's concern that the people who have opted out of this new world are the people who's voices and experience are most needed to help guide us all in the right direction: Many of the people I worked with, learned…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "",
+  "fetched": "2026-12-27T15:29:33.427Z"
+ },
+ {
+  "id": "9544241178be",
+  "source": "hn",
+  "title": "New Collision Attacks on SHA-512",
+  "url": "https://eprint.iacr.org/2026/3595",
+  "date": "2026-12-27T11:10:56.000Z",
+  "summary": "Comments",
+  "tags": [
+   "dev",
+   "ia"
+  ],
+  "image": "https://eprint.iacr.org/img/iacrlogo.png",
+  "fetched": "2026-12-27T15:29:33.427Z"
+ },
+ {
+  "id": "f27593b5da1d",
+  "source": "korben",
+  "title": "Steamgrator - Dark Souls III PC tourne sur une Switch 2 débridée",
+  "url": "https://korben.info/steamgrator-switch-2-steam.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+  "date": "2026-12-27T11:00:00.000Z",
+  "summary": "Marcus André a publié hier son outil Steamgrator qui est un client Steam non officiel pour les Switch 2 débridées. En gros, vous vous connectez au store avec un QR code, vous retrouvez votre chère bibliothèque, ensuite vous téléchargez un jeu sur la carte SD et, s'il est compatible, bah vous le lancez et ça fonctionnera ! En fait, pour faire tourner les jeux Windows, il a porté sur la console le…",
+  "tags": [
+   "dev",
+   "fr"
+  ],
+  "image": "https://korben.info/steamgrator-switch-2-steam/steamgrator-switch-2-steam-1-ffa6d980.png",
+  "fetched": "2026-12-27T15:29:33.427Z"
+ },
+ {
+  "id": "5d319c603a69",
+  "source": "lobsters",
+  "title": "conflagrate.software",
+  "url": "https://conflagrate.software",
+  "date": "2026-12-27T10:43:16.000Z",
+  "summary": "Comments",
+  "tags": [
+   "dev"
+  ],
+  "image": "",
+  "fetched": "2026-12-27T15:29:33.427Z"
+ },
+ {
+  "id": "afbd8090e6bf",
+  "source": "yt-mlst",
+  "title": "Why 100 Million Users Beat Any Safety Team | Lucas Beyer",
+  "url": "https://www.youtube.com/shorts/4OuLwo9PbBI",
+  "date": "2026-12-27T10:15:33.000Z",
+  "summary": "",
+  "tags": [
+   "ia",
+   "video"
+  ],
+  "image": "https://i1.ytimg.com/vi/4OuLwo9PbBI/hqdefault.jpg",
+  "fetched": "2026-12-27T15:29:33.427Z"
+ },
+ {
+  "id": "dce70eec8a1d",
+  "source": "hn",
+  "title": "Asahi Linux Progress Report: Linux 7.4",
+  "url": "https://asahilinux.org/2026/12/progress-report-7-4/",
+  "date": "2026-12-27T10:13:54.000Z",
+  "summary": "Comments",
+  "tags": [
+   "dev",
+   "ia"
+  ],
+  "image": "https://asahilinux.org/img/AsahiLinux_logomark_256px.png",
+  "fetched": "2026-12-27T15:29:33.427Z"
+ },
+ {
+  "id": "1f42131e05e1",
+  "source": "simonw",
+  "title": "You Can't Force People to Fix Things: An Interview with Colin Percival",
+  "url": "https://simonwillison.net/2026/Dec/27/hn-51072289/",
+  "date": "2026-12-27T10:05:56.000Z",
+  "summary": "My comment on You Can't Force People to Fix Things: An Interview with Colin Percival &mdash; Hacker News. Since I started leaning hard into coding agents, I have noticed that my tolerance for technical debt has gone WAY down. It used to be that taking on technical debt was a development time trade off: the whole point of accumulating it was for a short term advantage in exchange for paying it…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "",
+  "fetched": "2026-12-27T15:29:33.427Z"
+ },
+ {
+  "id": "950992bd3816",
+  "source": "yt-mlst",
+  "title": "Why AI Won't Kill Us With Robots — It'll Be Neglect | Connor Leahy",
+  "url": "https://www.youtube.com/shorts/p-Sp1aQmIc0",
+  "date": "2026-12-27T09:59:59.000Z",
+  "summary": "",
+  "tags": [
+   "ia",
+   "video"
+  ],
+  "image": "https://i1.ytimg.com/vi/p-Sp1aQmIc0/hqdefault.jpg",
+  "fetched": "2026-12-27T15:29:33.427Z"
+ },
+ {
+  "id": "e51263b7d4bf",
+  "source": "lobsters",
+  "title": "Self-study - CMU Intro to Database Systems Project 2 BPlusTree",
+  "url": "https://abhinavomprakash.com/posts/cmu-15445-intro-to-database-systems-project-2/",
+  "date": "2026-12-27T09:41:57.000Z",
+  "summary": "Comments",
+  "tags": [
+   "dev"
+  ],
+  "image": "https://abhinavomprakash.com/%3Clink%20or%20path%20of%20image%20for%20opengraph,%20twitter-cards%3E",
+  "fetched": "2026-12-27T15:29:33.427Z"
+ },
+ {
+  "id": "d796101a6526",
+  "source": "hn",
+  "title": "Japan's word of the year is 'gyurareru', a term for losing your job to AI",
+  "url": "https://www.nippon.com/en/articles/-/58275",
+  "date": "2026-12-27T09:16:39.000Z",
+  "summary": "Article URL: https://www.nippon.com/en/articles/-/58275 Comments URL: https://news.ycombinator.com/item?id=51072023 Points: 278 # Comments: 174",
+  "tags": [
+   "dev",
+   "ia"
+  ],
+  "image": "https://nippon.ismcdn.jp/mwimgs/7/5/1200wm/img_75aa6ddbf4f1a92c8bc0b2d4735d5a3466906.jpg",
+  "fetched": "2026-12-27T15:29:33.427Z"
+ },
+ {
+  "id": "95e0d9a13490",
+  "source": "hackaday",
+  "title": "Emulating the Fairchild F8 processor with an AVR",
+  "url": "https://hackaday.com/2026/12/27/emulating-the-fairchild-f8-processor-with-an-avr/",
+  "date": "2026-12-27T09:10:16.000Z",
+  "summary": "After recently pulling a Racal RA1792 HF Receiver out of storage, [Andrew Holme] was dismayed to discover that the memory backup battery had done what those batteries tend to do, which is to leak their corrosive electrolyte all over the processor PCB. After cleaning up the mess and repairing traces the receiver briefly worked, before requiring more new parts. This led [Andrew] to wonder whether…",
+  "tags": [
+   "dev",
+   "infra"
+  ],
+  "image": "https://hackaday.com/wp-content/uploads/2026/12/racal_ra_1792_Front.jpg",
+  "fetched": "2026-12-27T15:29:33.427Z"
+ },
+ {
+  "id": "39ab30453981",
+  "source": "korben",
+  "title": "GTA San Andreas sur New 3DS - La 3D se paie en fluidité",
+  "url": "https://korben.info/gta-san-andreas-new-3ds.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+  "date": "2026-12-27T09:01:00.000Z",
+  "summary": "On continue ce dimanche matin avec une autre news GameBoy puisque Grand Theft Auto: San Andreas tourne maintenant en natif sur la New Nintendo 3DS. Natif, ça veut dire sans émulateur et ça c'est assez incrrrrr ! On doit ça au développeur haritos90, qui a donc sorti cette version 1.0.0 de son portage non officiel le 24 décembre, puis une 1.1.0 deux jours plus tard. Et ce qui est cool c'est que son…",
+  "tags": [
+   "dev",
+   "fr"
+  ],
+  "image": "https://korben.info/gta-san-andreas-new-3ds/gta-san-andreas-new-3ds-1-763f6e3b.png",
+  "fetched": "2026-12-27T15:29:33.427Z"
+ },
+ {
+  "id": "6f34dde0a95c",
+  "source": "korben",
+  "title": "EZTV piraté - Si vous téléchargez un épisode en .zip, ne l'ouvrez surtout pas",
+  "url": "https://korben.info/eztv-pirate-malware-windows.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+  "date": "2026-12-27T08:46:48.000Z",
+  "summary": "EZTV, le site de torrents que tous les amateurs de séries connaissent s'est fait pirater ! Pour la plupart des épisodes, le client torrent ne télécharge plus une vidéo mais un .zip avec Ô surprise, un programme Windows vérolé dedans. Même les anciens épisodes (par exemple ceux de Game of Thrones) sont touchés et surtout, rien n'est encore nettoyé ce matin. Un épisode, c'est une vidéo en .mkv ou…",
+  "tags": [
+   "dev",
+   "fr"
+  ],
+  "image": "https://korben.info/eztv-pirate-malware-windows/eztv-pirate-malware-windows-1-ebca9a6c.png",
+  "fetched": "2026-12-27T15:29:33.427Z"
+ },
+ {
+  "id": "334baf0cbffb",
+  "source": "lobsters",
+  "title": "Rust’s LLM policy doesn’t work",
+  "url": "https://txt.ltdk.xyz/rusts-llm-policy-doesnt-work/",
+  "date": "2026-12-27T08:19:01.000Z",
+  "summary": "Comments",
+  "tags": [
+   "dev"
+  ],
+  "image": "",
+  "fetched": "2026-12-27T15:29:33.427Z"
+ },
+ {
+  "id": "62f4496e3dfd",
+  "source": "yt-mlst",
+  "title": "Can a Trained Model Teach Us About Language? — Noam Chomsky & Keith Duggar",
+  "url": "https://www.youtube.com/shorts/ZrL1WwA864I",
+  "date": "2026-12-27T08:12:31.000Z",
+  "summary": "",
+  "tags": [
+   "ia",
+   "video"
+  ],
+  "image": "https://i3.ytimg.com/vi/ZrL1WwA864I/hqdefault.jpg",
+  "fetched": "2026-12-27T15:29:33.427Z"
+ },
+ {
+  "id": "93ebb879c3e2",
+  "source": "yt-mlst",
+  "title": "Why \"Make Me a Cup of Coffee\" Is Hard for a Robot — Anton van den Hengel",
+  "url": "https://www.youtube.com/shorts/RnElgq_x1yk",
+  "date": "2026-12-27T08:11:55.000Z",
+  "summary": "",
+  "tags": [
+   "ia",
+   "video"
+  ],
+  "image": "https://i3.ytimg.com/vi/RnElgq_x1yk/hqdefault.jpg",
+  "fetched": "2026-12-27T15:29:33.427Z"
+ },
+ {
+  "id": "ab4e623d529f",
+  "source": "korben",
+  "title": "Anyway - Vos MP3 et vos FLAC sur une vraie Game Boy",
+  "url": "https://korben.info/game-boy-lecteur-mp3-flac.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+  "date": "2026-12-27T08:05:09.000Z",
+  "summary": "Le studio tokyoïte nanu a réussi depuis Noël à faire financer via Kickstarter sa cartouche anyway , qui permet de lire vos MP3 et vos FLAC sur une vraie Game Boy d'antan (ouais on est vieux !). Ça fonctionne en copiant vos morceaux de musique sur une carte microSD, puis en glissant cette dernière dans la cartouche anyway, et ensuite, la liste des titres se construit toute seule à l'allumage et…",
+  "tags": [
+   "dev",
+   "fr"
+  ],
+  "image": "https://korben.info/game-boy-lecteur-mp3-flac/game-boy-lecteur-mp3-flac-1-0c8ba029.png",
+  "fetched": "2026-12-27T15:29:33.427Z"
+ },
+ {
   "id": "dc756578b073",
   "source": "devto-ai",
   "title": "20 Silicon-Verified Guides: 0 KB LUT 4D SSS (UE5/Unity/Blender) + 4-Modality Physical AI + Zero-Login WASM32 MCP",
@@ -168,6 +771,20 @@
   "fetched": "2026-12-27T07:27:12.037Z"
  },
  {
+  "id": "60c25ed879a4",
+  "source": "hn",
+  "title": "Dav1d 1.6.0 Concorde",
+  "url": "https://jbkempf.com/blog/2026/dav1d-1.6.0/",
+  "date": "2026-12-27T06:48:48.000Z",
+  "summary": "Article URL: https://jbkempf.com/blog/2026/dav1d-1.6.0/ Comments URL: https://news.ycombinator.com/item?id=51071146 Points: 201 # Comments: 39",
+  "tags": [
+   "dev",
+   "ia"
+  ],
+  "image": "https://jbkempf.com/images/og-card-bg_hue4f76c58188f5de1f5d986db19dc2074_3843_filter_12517576240689002382.png",
+  "fetched": "2026-12-27T15:29:33.427Z"
+ },
+ {
   "id": "cc8c6fd73d86",
   "source": "hackaday",
   "title": "Portable 64 is Getting Real Hardware",
@@ -180,6 +797,47 @@
   ],
   "image": "https://hackaday.com/wp-content/uploads/2026/12/Screenshot-2026-12-25-151847.jpg",
   "fetched": "2026-12-27T07:27:12.037Z"
+ },
+ {
+  "id": "be4589b49ce4",
+  "source": "postgres",
+  "title": "Semyon Binev: Inside LogIndex, Part IV: Two Correctness Fixes — the OUTDATE Race and the Online-Promote Shutdown Window",
+  "url": "https://postgr.es/p/9JN",
+  "date": "2026-12-27T06:00:00.000Z",
+  "summary": "Skipping the mini-transaction for single-page WAL records removed a lock that had been quietly covering a race: a replica could clear a page's OUTDATE flag one record too early. Separately, a fast shutdown issued right after an online promote could hang until pg_ctl timed out. This article takes both bugs apart and shows how we fixed them.",
+  "tags": [
+   "data"
+  ],
+  "image": "",
+  "fetched": "2026-12-27T15:29:33.427Z"
+ },
+ {
+  "id": "b703fd06f8d3",
+  "source": "hn",
+  "title": "Dither is a programming language for creative coding",
+  "url": "https://dither-lang.netlify.app/",
+  "date": "2026-12-27T03:57:34.000Z",
+  "summary": "Article URL: https://dither-lang.netlify.app/ Comments URL: https://news.ycombinator.com/item?id=51070142 Points: 142 # Comments: 33",
+  "tags": [
+   "dev",
+   "ia"
+  ],
+  "image": "",
+  "fetched": "2026-12-27T15:29:33.427Z"
+ },
+ {
+  "id": "6e499354eb9d",
+  "source": "hn",
+  "title": "Meta-review identifies what works and what doesn't, to reduce crime and violence",
+  "url": "https://bsos.umd.edu/featured-content/largest-ever-meta-review-identifies-what-works-and-what-doesnt-reduce-crime-and",
+  "date": "2026-12-27T03:47:52.000Z",
+  "summary": "Article URL: https://bsos.umd.edu/featured-content/largest-ever-meta-review-identifies-what-works-and-what-doesnt-reduce-crime-and Comments URL: https://news.ycombinator.com/item?id=51070087 Points: 149 # Comments: 221",
+  "tags": [
+   "dev",
+   "ia"
+  ],
+  "image": "",
+  "fetched": "2026-12-27T15:29:33.427Z"
  },
  {
   "id": "ac670afbe714",
@@ -586,6 +1244,19 @@
   "fetched": "2026-12-27T00:58:00.001Z"
  },
  {
+  "id": "fa83438427ca",
+  "source": "postgres",
+  "title": "Taras Kloba: Oracle to PostgreSQL Migration: Step-by-Step Guide, Tools & Checklist",
+  "url": "https://postgr.es/p/9JO",
+  "date": "2026-12-27T00:00:00.000Z",
+  "summary": "The tables are the easy part of an Oracle to PostgreSQL migration. The hard part is everything that converts without an error and then gives a different answer: an order total without its cents, an empty string that is no longer NULL , a procedure that commits and saves nothing. To study such cases, I built a migration lab : an Oracle database of an invented retailer, with about 1,500 objects…",
+  "tags": [
+   "data"
+  ],
+  "image": "https://www.klioba.com/imgs/oracle-to-postgresql-migration/vs-code-extension.png",
+  "fetched": "2026-12-27T15:29:33.427Z"
+ },
+ {
   "id": "dface7d065af",
   "source": "latent",
   "title": "Do AI Models Know When They’re Cheating? — Daniel Balsam, Goodfire CTO",
@@ -881,7 +1552,7 @@
   "title": "UK Pirate Radio – Archive of British pirate radio stations",
   "url": "https://ukpirateradio.co.uk/",
   "date": "2026-12-26T20:44:20.000Z",
-  "summary": "Article URL: https://ukpirateradio.co.uk/ Comments URL: https://news.ycombinator.com/item?id=51066416 Points: 173 # Comments: 50",
+  "summary": "Article URL: https://ukpirateradio.co.uk/ Comments URL: https://news.ycombinator.com/item?id=51066416 Points: 212 # Comments: 72",
   "tags": [
    "dev",
    "ia"
@@ -1212,7 +1883,7 @@
   "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
   "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
   "date": "2026-12-26T16:19:19.000Z",
-  "summary": "Article URL: https://epoch.ai/data-insights/laptop-open-models-eci-gap Comments URL: https://news.ycombinator.com/item?id=51062875 Points: 961 # Comments: 387",
+  "summary": "Article URL: https://epoch.ai/data-insights/laptop-open-models-eci-gap Comments URL: https://news.ycombinator.com/item?id=51062875 Points: 1110 # Comments: 438",
   "tags": [
    "dev",
    "ia"
@@ -1390,7 +2061,7 @@
   "title": "The bitter lesson of biology: Compute doesn’t always win",
   "url": "https://aaronfeller.substack.com/p/the-bitter-lesson-of-biology",
   "date": "2026-12-26T14:51:39.000Z",
-  "summary": "Article URL: https://aaronfeller.substack.com/p/the-bitter-lesson-of-biology Comments URL: https://news.ycombinator.com/item?id=51061657 Points: 360 # Comments: 375",
+  "summary": "Article URL: https://aaronfeller.substack.com/p/the-bitter-lesson-of-biology Comments URL: https://news.ycombinator.com/item?id=51061657 Points: 435 # Comments: 436",
   "tags": [
    "dev",
    "ia"
@@ -1871,7 +2542,7 @@
   "title": "Pebble mosaic found at the school where Aristotle taught Alexander the Great",
   "url": "https://archaeologymag.com/2026/12/pebble-mosaic-found-at-the-school-mieza-greece/",
   "date": "2026-12-26T06:07:48.000Z",
-  "summary": "Article URL: https://archaeologymag.com/2026/12/pebble-mosaic-found-at-the-school-mieza-greece/ Comments URL: https://news.ycombinator.com/item?id=51057952 Points: 215 # Comments: 58",
+  "summary": "Article URL: https://archaeologymag.com/2026/12/pebble-mosaic-found-at-the-school-mieza-greece/ Comments URL: https://news.ycombinator.com/item?id=51057952 Points: 254 # Comments: 79",
   "tags": [
    "dev",
    "ia"
@@ -2316,7 +2987,7 @@
   "title": "Pill designed to remove radioactive metals well tolerated in first human trial",
   "url": "https://www.michiganmedicine.org/health-lab/pill-designed-remove-radioactive-metals-well-tolerated-first-human-trial",
   "date": "2026-12-26T00:31:37.000Z",
-  "summary": "Article URL: https://www.michiganmedicine.org/health-lab/pill-designed-remove-radioactive-metals-well-tolerated-first-human-trial Comments URL: https://news.ycombinator.com/item?id=51055663 Points: 307 # Comments: 73",
+  "summary": "Article URL: https://www.michiganmedicine.org/health-lab/pill-designed-remove-radioactive-metals-well-tolerated-first-human-trial Comments URL: https://news.ycombinator.com/item?id=51055663 Points: 341 # Comments: 81",
   "tags": [
    "dev",
    "ia"
@@ -5519,6 +6190,20 @@
   "fetched": "2026-12-24T10:44:43.347Z"
  },
  {
+  "id": "99bc8ae189c6",
+  "source": "hn",
+  "title": "I spent 4 days trying to fake a human mouse",
+  "url": "https://sylvestre.dev/blog/human-mouse-movement",
+  "date": "2026-12-24T10:27:21.000Z",
+  "summary": "Article URL: https://sylvestre.dev/blog/human-mouse-movement Comments URL: https://news.ycombinator.com/item?id=51035710 Points: 147 # Comments: 49",
+  "tags": [
+   "dev",
+   "ia"
+  ],
+  "image": "https://sylvestre.dev/og.png",
+  "fetched": "2026-12-27T15:29:33.427Z"
+ },
+ {
   "id": "634390f098f1",
   "source": "hn",
   "title": "New technology can diagnose four deadly diseases in an hour with little blood",
@@ -5598,6 +6283,20 @@
   ],
   "image": "https://c76c7bbc41.mjedge.net/wp-content/uploads/tc/2026/11/NRS-executive-chairman-Zacch-1024x683.webp",
   "fetched": "2026-12-24T10:44:43.347Z"
+ },
+ {
+  "id": "d6a505f9389e",
+  "source": "hn",
+  "title": "You Can't Force People to Fix Things: An Interview with Colin Percival",
+  "url": "https://www.saasmag.com/you-cant-force-people-to-fix-things-colin-percival-tarsnap/",
+  "date": "2026-12-24T09:07:27.000Z",
+  "summary": "Article URL: https://www.saasmag.com/you-cant-force-people-to-fix-things-colin-percival-tarsnap/ Comments URL: https://news.ycombinator.com/item?id=51035138 Points: 111 # Comments: 39",
+  "tags": [
+   "dev",
+   "ia"
+  ],
+  "image": "https://www.saasmag.com/wp-content/uploads/2026/12/29-colin-percival-tarsnap-headshot.png",
+  "fetched": "2026-12-27T15:29:33.427Z"
  },
  {
   "id": "6cfd9fd0a310",
@@ -54604,33 +55303,5 @@
   ],
   "fetched": "2026-12-08T12:05:35.392Z",
   "image": "https://i4.ytimg.com/vi/sPGzM3ktJVE/hqdefault.jpg"
- },
- {
-  "id": "0007f1e7e55e",
-  "source": "yt-primetime",
-  "title": "Scaling Slop",
-  "url": "https://www.youtube.com/watch?v=a08FsiUbXqI",
-  "date": "2026-11-27T14:00:29.000Z",
-  "summary": "",
-  "tags": [
-   "dev",
-   "video"
-  ],
-  "fetched": "2026-12-08T12:05:35.392Z",
-  "image": "https://i2.ytimg.com/vi/a08FsiUbXqI/hqdefault.jpg"
- },
- {
-  "id": "80dd7e084f06",
-  "source": "yt-2minute",
-  "title": "DeepMind’s New AI Just Changed The AI Race",
-  "url": "https://www.youtube.com/watch?v=u6UYsl-KEoc",
-  "date": "2026-11-27T08:42:30.000Z",
-  "summary": "",
-  "tags": [
-   "ia",
-   "video"
-  ],
-  "fetched": "2026-12-08T12:05:35.392Z",
-  "image": "https://i2.ytimg.com/vi/u6UYsl-KEoc/hqdefault.jpg"
  }
 ]
