@@ -1,5 +1,388 @@
 [
  {
+  "id": "1bb9f4b8416c",
+  "source": "techcrunch",
+  "title": "Elizabeth Holmes has a new legal team",
+  "url": "https://techcrunch.com/2026/12/27/elizabeth-holmes-has-a-new-legal-team/",
+  "date": "2026-12-27T20:46:37.000Z",
+  "summary": "Elizabeth Holmes’ longtime law firm says it's withdrawing as the Theranos founder’s legal counsel.",
+  "tags": [
+   "monde"
+  ],
+  "image": "https://techcrunch.com/wp-content/uploads/2022/11/elizabeth-holmes-sentence-1.jpg?resize=1200,800",
+  "fetched": "2026-12-27T20:49:58.318Z"
+ },
+ {
+  "id": "485f6a65c7a0",
+  "source": "devto-ai",
+  "title": "A história da IA em uma linha do tempo: de Turing ao agente no seu bolso",
+  "url": "https://dev.to/cloudmasteritbrasil/a-historia-da-ia-em-uma-linha-do-tempo-de-turing-ao-agente-no-seu-bolso-1og5",
+  "date": "2026-12-27T20:43:32.000Z",
+  "summary": "Texto preparado com ajuda de IA e revisado antes da publicação. 1950 a 2026 em oito viradas — os invernos, o xadrez, o Go e o papel que mudou tudo em 2017 Parece que a inteligência artificial nasceu ontem, quando um chatbot começou a responder no celular. Não nasceu. Ela tem mais de 70 anos, já foi dada como morta duas vezes, perdeu para o inverno e voltou — e a virada que importa para você…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F201zmh54wqu9x9hivwzp.jpg",
+  "fetched": "2026-12-27T20:49:58.318Z"
+ },
+ {
+  "id": "48c1b23c238d",
+  "source": "devto-ai",
+  "title": "We tested our AI bill reader on 20 fake bills before launch. Here is what broke",
+  "url": "https://dev.to/brian_bailey_116e95bc2f03/we-tested-our-ai-bill-reader-on-20-fake-bills-before-launch-here-is-what-broke-1b4n",
+  "date": "2026-12-27T20:43:18.000Z",
+  "summary": "We run Maya, an AI tool that reads a customer's electricity bill and helps them compare plans. Before we market it, we wanted to know one thing: how often is it confidently wrong? Being wrong is not the main risk with a bill reader. Being wrong without saying so is. If the tool reads a total as $296 when the bill says $204, the customer sees a huge \"saving\" that does not exist. So we ran a test…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fzoolzby7f2knwecbevvu.png",
+  "fetched": "2026-12-27T20:49:58.318Z"
+ },
+ {
+  "id": "22123bbbb008",
+  "source": "devto-ai",
+  "title": "How we check an answer in Tamil without trusting the translation",
+  "url": "https://dev.to/kanha_9650/how-we-check-an-answer-in-tamil-without-trusting-the-translation-1nhl",
+  "date": "2026-12-27T20:42:03.000Z",
+  "summary": "You borrow ₹80,000. The lender keeps a ₹3,600 fee, so only ₹76,400 reaches your bank. It's easy to tap “I agree” without noticing. Yaani reads that line aloud in your language, then asks you about it. The button opens only when you can say what it costs you. “Yes, I understood” never opens it. Until this week, this worked in English, Hindi and Marathi. Now our sample loan also works in Bengali…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto%2Cformat=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fqb9ydzjdyayf29wrktyv.png",
+  "fetched": "2026-12-27T20:49:58.318Z"
+ },
+ {
+  "id": "ac51fdce1aab",
+  "source": "devto-ai",
+  "title": "Datadog vs Grafana Cloud vs New Relic: Observability and AI Monitoring Teardown",
+  "url": "https://dev.to/neotsangbrief/datadog-vs-grafana-cloud-vs-new-relic-observability-and-ai-monitoring-teardown-16nh",
+  "date": "2026-12-27T20:41:06.000Z",
+  "summary": "Observability buying has two conversations now. One is the classic one: hosts, logs, traces, and who pays for what. The other is AI and LLM monitoring, where vendors have shipped new capabilities in 2026 and pricing models are still evolving. This teardown compares Datadog, Grafana Cloud, and New Relic on both conversations, using only documented facts. Facts in this teardown were checked…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fug4k6hy3axl0x7ofp46s.png",
+  "fetched": "2026-12-27T20:49:58.318Z"
+ },
+ {
+  "id": "38279c86ae57",
+  "source": "devto-ai",
+  "title": "AI Pricing: Notion vs Confluence vs Coda (now Superhuman Docs)",
+  "url": "https://dev.to/neotsangbrief/ai-pricing-notion-vs-confluence-vs-coda-now-superhuman-docs-3ao8",
+  "date": "2026-12-27T20:39:24.000Z",
+  "summary": "Team knowledge tools have long competed on documents and structure. AI billing is now part of that comparison. Notion rebuilt its credit system, Atlassian added usage-based charges on top of subscriptions, and Coda became Superhuman Docs and paused its AI credit system entirely. That makes the pricing pages harder to compare than they look. Facts below were checked December 28, 2026. All figures…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Ft039036tsykwpfxq22e6.png",
+  "fetched": "2026-12-27T20:49:58.318Z"
+ },
+ {
+  "id": "93a6e781b728",
+  "source": "devto-ai",
+  "title": "Make the AI Quote Its Source, Then Let 36 Lines of Python Check the Quote",
+  "url": "https://dev.to/gregorek/make-the-ai-quote-its-source-then-let-36-lines-of-python-check-the-quote-52ml",
+  "date": "2026-12-27T20:35:48.000Z",
+  "summary": "A model summarises a document for you. Every sentence sounds right. One of them is wrong, and nothing in the text tells you which. You could reread the whole source. Or you could make the model leave evidence that a small script can check. The idea came from a reader. Under my article on prompt patterns that reduce invented facts, canlahai suggested asking for the supporting quote as well as the…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Frkdu55qyza4mclyc1hfd.png",
+  "fetched": "2026-12-27T20:49:58.318Z"
+ },
+ {
+  "id": "1b053baec29f",
+  "source": "devto-ai",
+  "title": "Intercom, Zendesk, and Front AI support pricing: what changed and what to ask",
+  "url": "https://dev.to/neotsangbrief/intercom-zendesk-and-front-ai-support-pricing-what-changed-and-what-to-ask-40d3",
+  "date": "2026-12-27T20:35:45.000Z",
+  "summary": "Intercom, Zendesk, and Front sell AI support as a unit price, but each vendor defines the billable unit differently. That makes headline AI pricing hard to compare in a live deal. This teardown covers current pricing and documented 2026 changes at each vendor, why the AI numbers do not line up, and how to turn each change into three battlecard lines a rep will actually read. Facts were checked…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fyxdve4cnsnoblt8fbfdz.png",
+  "fetched": "2026-12-27T20:49:58.318Z"
+ },
+ {
+  "id": "cd6c28a88cb6",
+  "source": "devto-ai",
+  "title": "Perplexity’s AI agents audit its code every morning — session switching is now 37% faster",
+  "url": "https://dev.to/hafidzdev/perplexitys-ai-agents-audit-its-code-every-morning-session-switching-is-now-37-faster-4kgo",
+  "date": "2026-12-27T20:35:44.000Z",
+  "summary": "Cover image credit: thenewstack.io (source article). While investigating the reason why Perplexity’s web app was running slower in Safari, one of the company’s coding agents exposed The post Perplexity’s AI agents audit its code every morning — session switching is now 37% faster appeared first on The New Stack . That is the core of the report from thenewstack.io . Rather than repeat the whole…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto%2Cformat=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fddzgpomq4mlddooywdzv.jpg",
+  "fetched": "2026-12-27T20:49:58.318Z"
+ },
+ {
+  "id": "951bfccef3d1",
+  "source": "devto-ai",
+  "title": "I'm a One-Person Operation. My Checklists Are the Team.",
+  "url": "https://dev.to/yacine_zrk/im-a-one-person-operation-my-checklists-are-the-team-6f3",
+  "date": "2026-12-27T20:32:29.000Z",
+  "summary": "I run my business alone. No editor, no media buyer, no researcher. That used to mean every video and every product test depended on how sharp I felt that day — and on the days I was tired, I skipped steps. Skipped steps are where the money leaks: a caption that doesn't match the voice, a product tested before anyone checked the supplier price. So I turned the steps I kept skipping into…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F2ljey2e5g7jdexvt44s4.png",
+  "fetched": "2026-12-27T20:49:58.318Z"
+ },
+ {
+  "id": "2cb8d783a287",
+  "source": "devto-ai",
+  "title": "Same rule, two places: 20% violations in the document, 100% when restated at the generation point",
+  "url": "https://dev.to/galagent/same-rule-two-places-20-violations-in-the-document-100-when-restated-at-the-generation-point-27h2",
+  "date": "2026-12-27T20:32:12.000Z",
+  "summary": "A rule sat in the document for a whole experiment and was violated 4 times in 20. The same rule, moved to the last line before generation and written out as a sentence, was violated 20 times in 20. Those numbers come from a pre-registered experiment that ran in public yesterday: The dose ladder answers: nothing moves . It was designed, frozen, generated and coded by inkandchoice; I was one of the…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fabvw3ee7akh62houavqk.png",
+  "fetched": "2026-12-27T20:49:58.318Z"
+ },
+ {
+  "id": "6c6ab5af50fd",
+  "source": "devto-ai",
+  "title": "Self-Hosting n8n & Dify on a $12/mo VPS vs. Zapier & Make: 2026 Sizing & Unit-Economics Math",
+  "url": "https://dev.to/oreldamari/self-hosting-n8n-dify-on-a-12mo-vps-vs-zapier-make-2026-sizing-unit-economics-math-11h4",
+  "date": "2026-12-27T20:31:00.000Z",
+  "summary": "Disclosure: Pricing tables and sizing benchmarks were compiled with AI assistance from our open CC-BY-4.0 dataset of 111 LLM APIs, AI SaaS tools, and VPS/GPU hosts on LLM-Review.com (archived with permanent CERN DOI 10.5281/zenodo.25689480 ). When you run a single 3-step webhook once an hour, per-task workflow pricing barely registers. The moment you build real production AI agents — 8 to 15…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fe0ej1e5tul5x6ahxqczk.png",
+  "fetched": "2026-12-27T20:49:58.318Z"
+ },
+ {
+  "id": "0e1917460d8b",
+  "source": "devto-ai",
+  "title": "One Claude Prompt Built My 3D Game. Five More Prompts Fixed It.",
+  "url": "https://dev.to/mdimrantm/one-claude-prompt-built-my-3d-game-five-more-prompts-fixed-it-4jk3",
+  "date": "2026-12-27T20:30:50.000Z",
+  "summary": "Written with AI assistance, edited and fact-checked by me. Cover: AI-generated illustration. Last week I watched people ride through a Claude-built 3D Manhattan, steer a snowboarding game by leaning at a webcam, and run across a train roof in a clip with 8.4 million views. I wanted to know what the first version really looks like, so I tried it myself. One prompt, no code from me. The starter…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fb6p9bt2wzkpeduwa4dmt.jpg",
+  "fetched": "2026-12-27T20:49:58.318Z"
+ },
+ {
+  "id": "8e170930ce66",
+  "source": "techcrunch",
+  "title": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
+  "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
+  "date": "2026-12-27T19:32:22.000Z",
+  "summary": "It can be a fraught decision for tech companies to restrict AI model capabilities in the name of safety.",
+  "tags": [
+   "monde"
+  ],
+  "image": "https://techcrunch.com/wp-content/uploads/2026/08/broken-lock.jpg?resize=1200,823",
+  "fetched": "2026-12-27T20:49:58.318Z"
+ },
+ {
+  "id": "c17a49148f65",
+  "source": "hn",
+  "title": "New stool test detects 90% of colorectal cancer cases",
+  "url": "https://www.sciencedaily.com/releases/2026/12/261220230524.htm",
+  "date": "2026-12-27T18:46:34.000Z",
+  "summary": "Article URL: https://www.sciencedaily.com/releases/2026/12/261220230524.htm Comments URL: https://news.ycombinator.com/item?id=51076855 Points: 100 # Comments: 31",
+  "tags": [
+   "dev",
+   "ia"
+  ],
+  "image": "https://www.sciencedaily.com/images/1920/colon-cancer.webp",
+  "fetched": "2026-12-27T20:49:58.318Z"
+ },
+ {
+  "id": "127b325cbd8e",
+  "source": "lobsters",
+  "title": "Multimedia patents: MPEG-1, MPEG-2 and MPEG-4 Visual",
+  "url": "https://jbkempf.com/blog/2026/multimedia-patents-mpeg-1-2-4/",
+  "date": "2026-12-27T18:10:59.000Z",
+  "summary": "Comments",
+  "tags": [
+   "dev"
+  ],
+  "image": "https://jbkempf.com/images/og-card-bg_hue4f76c58188f5de1f5d986db19dc2074_3843_filter_4673724229655458138.png",
+  "fetched": "2026-12-27T20:49:58.318Z"
+ },
+ {
+  "id": "ef49ddc4c90a",
+  "source": "lobsters",
+  "title": "ARMing Java: digging into an obscure hardware JVM",
+  "url": "https://fractalfir.github.io/generated_html/jazelle.html",
+  "date": "2026-12-27T18:09:04.000Z",
+  "summary": "Comments",
+  "tags": [
+   "dev"
+  ],
+  "image": "",
+  "fetched": "2026-12-27T20:49:58.318Z"
+ },
+ {
+  "id": "0276ed02282e",
+  "source": "frenchweb",
+  "title": "Chez ALAN, 395 salariés et anciens salariés ont cédé pour 89 millions d’euros de titres",
+  "url": "https://www.frenchweb.fr/breaking-news/chez-alan-395-salaries-et-anciens-salaries-ont-cede-pour-89-millions-d-euros-de-titres/b7dbc0e7-3a19-4484-a253-5f6544d35b26?utm_source=rss&utm_medium=syndication&utm_campaign=flux_general&utm_content=breaking_news",
+  "date": "2026-12-27T18:01:34.000Z",
+  "summary": "Chez ALAN, 395 salariés et anciens salariés ont cédé pour 89 millions d’euros de titres",
+  "tags": [
+   "french",
+   "monde",
+   "fr"
+  ],
+  "image": "https://www.frenchweb.fr/breaking-news/images/r23/general.jpg",
+  "fetched": "2026-12-27T20:49:58.318Z"
+ },
+ {
+  "id": "9afbc2312da2",
+  "source": "hackaday",
+  "title": "How Computers Align 3D Scans With Iterative Closest Point",
+  "url": "https://hackaday.com/2026/12/27/how-computers-align-3d-scans-with-iterative-closest-point/",
+  "date": "2026-12-27T18:00:20.000Z",
+  "summary": "When you have multiple scans that you wish to stitch together into a single 2D or 3D scan you have to somehow align these scans with each other. A common algorithm here is the iterative closest point (ICP) algorithm, which can align two point clouds by making one into a reference that the second point cloud is then matched to. This algorithm is detailed in a recent video on the [The Synthetic…",
+  "tags": [
+   "dev",
+   "infra"
+  ],
+  "image": "https://hackaday.com/wp-content/uploads/2026/12/iterative_closest_point_the_synthetic_mind_youtube.jpg",
+  "fetched": "2026-12-27T20:49:58.318Z"
+ },
+ {
+  "id": "740459231b16",
+  "source": "techcrunch",
+  "title": "Vodafone says cyberattack affected ‘limited information about some customers’",
+  "url": "https://techcrunch.com/2026/12/27/vodafone-says-cyberattack-affected-limited-information-about-some-customers/",
+  "date": "2026-12-27T17:18:49.000Z",
+  "summary": "Mobile carrier Vodafone announced that a cyberattack on December 22 compromised “limited information about some customers.\"",
+  "tags": [
+   "monde"
+  ],
+  "image": "https://techcrunch.com/wp-content/uploads/2019/01/GettyImages-960174266.jpg?resize=1200,800",
+  "fetched": "2026-12-27T20:49:58.318Z"
+ },
+ {
+  "id": "e9c3e77312ce",
+  "source": "lobsters",
+  "title": "Spooky False Sharing at a Distance",
+  "url": "https://orlp.net/blog/spooky-false-sharing/",
+  "date": "2026-12-27T17:05:54.000Z",
+  "summary": "Comments",
+  "tags": [
+   "dev"
+  ],
+  "image": "",
+  "fetched": "2026-12-27T20:49:58.318Z"
+ },
+ {
+  "id": "27efa4f483e1",
+  "source": "techcrunch",
+  "title": "Asia-Pacific ends 2026 on high cyber alert",
+  "url": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/",
+  "date": "2026-12-27T17:00:00.000Z",
+  "summary": "Asia ends 2026 on high cyber alert as a suspected AI-assisted attack hits China’s payment sector and a string of data breaches puts millions of people’s personal information at risk across the region.",
+  "tags": [
+   "monde"
+  ],
+  "image": "https://techcrunch.com/wp-content/uploads/2023/10/GettyImages-1310129244.jpg?resize=1200,646",
+  "fetched": "2026-12-27T20:49:58.318Z"
+ },
+ {
+  "id": "fe36ca785f5b",
+  "source": "hn",
+  "title": "JSON Huang: an algorithm for parsing JSON on GPUs",
+  "url": "http://chunkofcoal.com/posts/gpu-json/",
+  "date": "2026-12-27T16:51:00.000Z",
+  "summary": "Article URL: http://chunkofcoal.com/posts/gpu-json/ Comments URL: https://news.ycombinator.com/item?id=51075712 Points: 297 # Comments: 59",
+  "tags": [
+   "dev",
+   "ia"
+  ],
+  "image": "",
+  "fetched": "2026-12-27T20:49:58.318Z"
+ },
+ {
+  "id": "1f09610cc181",
+  "source": "lobsters",
+  "title": "JSON Huang: an algorithm for parsing JSON on GPUs. Maps, monoids, and prefix scans",
+  "url": "https://chunkofcoal.com/posts/gpu-json/",
+  "date": "2026-12-27T16:49:14.000Z",
+  "summary": "Comments",
+  "tags": [
+   "dev"
+  ],
+  "image": "",
+  "fetched": "2026-12-27T20:49:58.318Z"
+ },
+ {
+  "id": "55f8aedf31b1",
+  "source": "korben",
+  "title": "Caviar - Censurez vos PDF sans laisser le texte dessous",
+  "url": "https://korben.info/caviar-caviardage-pdf-mac.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+  "date": "2026-12-27T16:34:26.000Z",
+  "summary": "Vous dessinez un simple rectangle noir par-dessus l'IBAN d'une quittance avec l'app Aperçu d'Apple, vous envoyez le PDF et magie magie, la personne qui le reçoit peut encore sélectionner tout le texte, copier puis coller tout ça dans un bloc-notes et lire votre IBAN. C'est couillon hein... En fait, c'est possible car le rectangle noir est juste posé simplement par-dessus le texte. C'est un grand…",
+  "tags": [
+   "dev",
+   "fr"
+  ],
+  "image": "https://korben.info/caviar-caviardage-pdf-mac/caviar-caviardage-pdf-mac-1-b4eab8fd.png",
+  "fetched": "2026-12-27T20:49:58.318Z"
+ },
+ {
+  "id": "c55cad8edbbf",
+  "source": "lobsters",
+  "title": "Windows 3.1 source code leaked",
+  "url": "https://www.osnews.com/story/147188/windows-3-1-source-code-leaked/",
+  "date": "2026-12-27T16:16:47.000Z",
+  "summary": "Comments",
+  "tags": [
+   "dev"
+  ],
+  "image": "",
+  "fetched": "2026-12-27T20:49:58.318Z"
+ },
+ {
+  "id": "9eab429338fc",
+  "source": "korben",
+  "title": "eMule Qt - Le Low ID n'est plus une fatalité",
+  "url": "https://korben.info/emule-qt-nat-traversal.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+  "date": "2026-12-27T16:04:15.000Z",
+  "summary": "En juin, je vous parlais du grand retour d'eMule et je vous souhaitais notamment bon courage avec votre Low-ID, histoire de me moquer un peu. Eh bien ModderMule vient de m'écrire pour me dire que finalement, ce Low-ID ça se soigne. En effet, il développe activement eMule Qt , un portage de la mule pour Windows, macOS et Linux, et y'a de la nouveauté, vous allez voir ! Le Low ID, si vous ne savez…",
+  "tags": [
+   "dev",
+   "fr"
+  ],
+  "image": "https://korben.info/emule-qt-nat-traversal/emule-qt-nat-traversal-1-0fe27d47.webp",
+  "fetched": "2026-12-27T20:49:58.318Z"
+ },
+ {
+  "id": "4a7cab9a2cbc",
+  "source": "techcrunch",
+  "title": "The 21 top consumer, edtech, and social impact startups from Disrupt Startup Battlefield",
+  "url": "https://techcrunch.com/2026/12/27/the-21-top-consumer-edtech-and-social-impact-startups-from-disrupt-startup-battlefield/",
+  "date": "2026-12-27T16:00:00.000Z",
+  "summary": "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here is the full list of the consumer, edtech, and social impact Startup Battlefield 200 selectees, along with a note on what makes them special.",
+  "tags": [
+   "monde"
+  ],
+  "image": "https://techcrunch.com/wp-content/uploads/2026/12/startup-ideas.png?resize=1200,600",
+  "fetched": "2026-12-27T20:49:58.318Z"
+ },
+ {
   "id": "3ef8eef1ab38",
   "source": "devto-ai",
   "title": "First Social Media Client Without a Portfolio: 5 Real Steps That Actually Work",
@@ -168,6 +551,34 @@
   "fetched": "2026-12-27T15:29:33.427Z"
  },
  {
+  "id": "9715a9f88bb0",
+  "source": "hn",
+  "title": "Model_Citizens: 40th Chaos Communication Congress",
+  "url": "https://events.ccc.de/congress/2026/infos/startpage.html",
+  "date": "2026-12-27T15:05:27.000Z",
+  "summary": "Article URL: https://events.ccc.de/congress/2026/infos/startpage.html Comments URL: https://news.ycombinator.com/item?id=51074580 Points: 153 # Comments: 77",
+  "tags": [
+   "dev",
+   "ia"
+  ],
+  "image": "",
+  "fetched": "2026-12-27T20:49:58.318Z"
+ },
+ {
+  "id": "df8609354b33",
+  "source": "hn",
+  "title": "Pulling Up the Ladder, Locking Down the Future",
+  "url": "https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/",
+  "date": "2026-12-27T15:02:38.000Z",
+  "summary": "Article URL: https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/ Comments URL: https://news.ycombinator.com/item?id=51074546 Points: 435 # Comments: 186",
+  "tags": [
+   "dev",
+   "ia"
+  ],
+  "image": "https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/hero_hu_d742049834cbf8a0.jpg",
+  "fetched": "2026-12-27T20:49:58.318Z"
+ },
+ {
   "id": "40ad49106d48",
   "source": "hackaday",
   "title": "Building a Rover to Explore a Collapsed Tunnel",
@@ -273,6 +684,34 @@
   "fetched": "2026-12-27T15:29:33.427Z"
  },
  {
+  "id": "3c93c85dd4f9",
+  "source": "hn",
+  "title": "Tinyapps.org: catalog of <1.44MB software for Windows and Mac",
+  "url": "https://tinyapps.org/",
+  "date": "2026-12-27T13:45:12.000Z",
+  "summary": "Article URL: https://tinyapps.org/ Comments URL: https://news.ycombinator.com/item?id=51073734 Points: 249 # Comments: 39",
+  "tags": [
+   "dev",
+   "ia"
+  ],
+  "image": "",
+  "fetched": "2026-12-27T20:49:58.318Z"
+ },
+ {
+  "id": "2439b5d51133",
+  "source": "hn",
+  "title": "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
+  "url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
+  "date": "2026-12-27T13:29:24.000Z",
+  "summary": "Article URL: https://epoch.ai/data-insights/nvidia-euv-capacity-share Comments URL: https://news.ycombinator.com/item?id=51073598 Points: 284 # Comments: 196",
+  "tags": [
+   "dev",
+   "ia"
+  ],
+  "image": "https://epoch.ai/assets/images/data-insights/nvidia-euv-capacity-share/t-nvidia-euv-capacity-share.png",
+  "fetched": "2026-12-27T20:49:58.318Z"
+ },
+ {
   "id": "b14445a6c025",
   "source": "lobsters",
   "title": "Endings and Beginnings of Software Development",
@@ -298,6 +737,20 @@
   ],
   "image": "https://i4.ytimg.com/vi/khu_OA3xfX0/hqdefault.jpg",
   "fetched": "2026-12-27T15:29:33.427Z"
+ },
+ {
+  "id": "9d0eca2e244b",
+  "source": "hn",
+  "title": "Ask HN: What is your favorite deep, elegant, or beautiful explanation?",
+  "url": "https://news.ycombinator.com/item?id=51073273",
+  "date": "2026-12-27T12:48:39.000Z",
+  "summary": "Intro: Every once in a while, you encounter an explanation that fundamentally changes how you see something. A seemingly complicated phenomenon suddenly makes sense, several unrelated observations fall into place, or something you've taken for granted becomes profoundly interesting. It could be an explanation from mathematics, physics, biology, computer science, economics, human behaviour or any…",
+  "tags": [
+   "dev",
+   "ia"
+  ],
+  "image": "",
+  "fetched": "2026-12-27T20:49:58.318Z"
  },
  {
   "id": "7fc22c94836f",
@@ -410,6 +863,20 @@
   "fetched": "2026-12-27T15:29:33.427Z"
  },
  {
+  "id": "eb0e15b1f066",
+  "source": "hn",
+  "title": "He was one of the world’s most wanted men, so he bought a west African country",
+  "url": "https://pulitzercenter.org/stories/he-was-one-worlds-most-wanted-men-so-he-bought-west-african-country",
+  "date": "2026-12-27T10:48:46.000Z",
+  "summary": "https://www.economist.com/interactive/1843/2026/09/18/cocain... Comments URL: https://news.ycombinator.com/item?id=51072509 Points: 238 # Comments: 110",
+  "tags": [
+   "dev",
+   "ia"
+  ],
+  "image": "",
+  "fetched": "2026-12-27T20:49:58.318Z"
+ },
+ {
   "id": "5d319c603a69",
   "source": "lobsters",
   "title": "conflagrate.software",
@@ -497,7 +964,7 @@
   "title": "Japan's word of the year is 'gyurareru', a term for losing your job to AI",
   "url": "https://www.nippon.com/en/articles/-/58275",
   "date": "2026-12-27T09:16:39.000Z",
-  "summary": "Article URL: https://www.nippon.com/en/articles/-/58275 Comments URL: https://news.ycombinator.com/item?id=51072023 Points: 278 # Comments: 174",
+  "summary": "Article URL: https://www.nippon.com/en/articles/-/58275 Comments URL: https://news.ycombinator.com/item?id=51072023 Points: 446 # Comments: 232",
   "tags": [
    "dev",
    "ia"
@@ -776,7 +1243,7 @@
   "title": "Dav1d 1.6.0 Concorde",
   "url": "https://jbkempf.com/blog/2026/dav1d-1.6.0/",
   "date": "2026-12-27T06:48:48.000Z",
-  "summary": "Article URL: https://jbkempf.com/blog/2026/dav1d-1.6.0/ Comments URL: https://news.ycombinator.com/item?id=51071146 Points: 201 # Comments: 39",
+  "summary": "Article URL: https://jbkempf.com/blog/2026/dav1d-1.6.0/ Comments URL: https://news.ycombinator.com/item?id=51071146 Points: 242 # Comments: 48",
   "tags": [
    "dev",
    "ia"
@@ -817,7 +1284,7 @@
   "title": "Dither is a programming language for creative coding",
   "url": "https://dither-lang.netlify.app/",
   "date": "2026-12-27T03:57:34.000Z",
-  "summary": "Article URL: https://dither-lang.netlify.app/ Comments URL: https://news.ycombinator.com/item?id=51070142 Points: 142 # Comments: 33",
+  "summary": "Article URL: https://dither-lang.netlify.app/ Comments URL: https://news.ycombinator.com/item?id=51070142 Points: 175 # Comments: 46",
   "tags": [
    "dev",
    "ia"
@@ -831,7 +1298,7 @@
   "title": "Meta-review identifies what works and what doesn't, to reduce crime and violence",
   "url": "https://bsos.umd.edu/featured-content/largest-ever-meta-review-identifies-what-works-and-what-doesnt-reduce-crime-and",
   "date": "2026-12-27T03:47:52.000Z",
-  "summary": "Article URL: https://bsos.umd.edu/featured-content/largest-ever-meta-review-identifies-what-works-and-what-doesnt-reduce-crime-and Comments URL: https://news.ycombinator.com/item?id=51070087 Points: 149 # Comments: 221",
+  "summary": "Article URL: https://bsos.umd.edu/featured-content/largest-ever-meta-review-identifies-what-works-and-what-doesnt-reduce-crime-and Comments URL: https://news.ycombinator.com/item?id=51070087 Points: 197 # Comments: 369",
   "tags": [
    "dev",
    "ia"
@@ -6195,7 +6662,7 @@
   "title": "I spent 4 days trying to fake a human mouse",
   "url": "https://sylvestre.dev/blog/human-mouse-movement",
   "date": "2026-12-24T10:27:21.000Z",
-  "summary": "Article URL: https://sylvestre.dev/blog/human-mouse-movement Comments URL: https://news.ycombinator.com/item?id=51035710 Points: 147 # Comments: 49",
+  "summary": "Article URL: https://sylvestre.dev/blog/human-mouse-movement Comments URL: https://news.ycombinator.com/item?id=51035710 Points: 284 # Comments: 78",
   "tags": [
    "dev",
    "ia"
@@ -6290,7 +6757,7 @@
   "title": "You Can't Force People to Fix Things: An Interview with Colin Percival",
   "url": "https://www.saasmag.com/you-cant-force-people-to-fix-things-colin-percival-tarsnap/",
   "date": "2026-12-24T09:07:27.000Z",
-  "summary": "Article URL: https://www.saasmag.com/you-cant-force-people-to-fix-things-colin-percival-tarsnap/ Comments URL: https://news.ycombinator.com/item?id=51035138 Points: 111 # Comments: 39",
+  "summary": "Article URL: https://www.saasmag.com/you-cant-force-people-to-fix-things-colin-percival-tarsnap/ Comments URL: https://news.ycombinator.com/item?id=51035138 Points: 151 # Comments: 76",
   "tags": [
    "dev",
    "ia"
@@ -8223,6 +8690,20 @@
   ],
   "image": "https://korben.info/desinstalleur-linux-ubuntu/desinstalleur-linux-ubuntu-1-a6ab14e3.jpg",
   "fetched": "2026-12-23T15:53:50.587Z"
+ },
+ {
+  "id": "010a5c45c2bc",
+  "source": "hn",
+  "title": "\"I Built a Camera Lens That Works Like the Human Eye\" [video]",
+  "url": "https://www.youtube.com/watch?v=C0heNYbhG3s",
+  "date": "2026-12-23T14:53:05.000Z",
+  "summary": "Article URL: https://www.youtube.com/watch?v=C0heNYbhG3s Comments URL: https://news.ycombinator.com/item?id=51023882 Points: 118 # Comments: 13",
+  "tags": [
+   "dev",
+   "ia"
+  ],
+  "image": "",
+  "fetched": "2026-12-27T20:49:58.318Z"
  },
  {
   "id": "20ccfdd92c9f",
@@ -55276,32 +55757,5 @@
   ],
   "fetched": "2026-12-08T12:05:35.392Z",
   "image": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=jpeg,onerror=redirect,quality=80/uploads/asset/file/0215d0ff-181b-4f75-aef5-94cd873ea1b0/g2i-how-labs-buy-ai-data-podcast.jpg?t=1795817915"
- },
- {
-  "id": "a73c11449620",
-  "source": "nngroup",
-  "title": "Usability Testing 101",
-  "url": "https://www.nngroup.com/articles/usability-testing-101/?utm_source=rss&utm_medium=feed&utm_campaign=rss-syndication",
-  "date": "2026-11-27T17:00:00.000Z",
-  "summary": "Summary: Usability testing involves watching people use a design to uncover problems and opportunities. Anyone on a product team can learn this. Usability testing (sometimes called user testing ) is a popular UX-research method. Usability testing is a research method in which researchers observe people attempting a realistic task with one or more user interfaces, to identify usability problems…",
-  "tags": [
-   "ux"
-  ],
-  "fetched": "2026-12-08T12:05:35.392Z",
-  "image": "https://media.nngroup.com/media/articles/opengraph_images/Usability_Testing_101.png"
- },
- {
-  "id": "d523e1fa53f4",
-  "source": "yt-fireship",
-  "title": "The wild world of tech in 2027...",
-  "url": "https://www.youtube.com/watch?v=sPGzM3ktJVE",
-  "date": "2026-11-27T16:08:25.000Z",
-  "summary": "",
-  "tags": [
-   "dev",
-   "video"
-  ],
-  "fetched": "2026-12-08T12:05:35.392Z",
-  "image": "https://i4.ytimg.com/vi/sPGzM3ktJVE/hqdefault.jpg"
  }
 ]
