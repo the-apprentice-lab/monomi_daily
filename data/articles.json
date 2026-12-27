@@ -1,5 +1,211 @@
 [
  {
+  "id": "4f7219f444ef",
+  "source": "devto-ai",
+  "title": "ProofStamp: A Cryptographic Notary and Signed Change-Diff for AI Agents (MCP, A2A, x402)",
+  "url": "https://dev.to/hobster6615/proofstamp-a-cryptographic-notary-and-signed-change-diff-for-ai-agents-mcp-a2a-x402-lfd",
+  "date": "2026-12-27T02:08:08.000Z",
+  "summary": "AI agents increasingly act on web pages, prices, terms, listings, and API responses. The problem is that those sources change, and sometimes disappear. When a dispute, audit, or debugging session asks \"what did this page say when the agent made that decision?\", there is usually no answer. Screenshots can be edited, and a saved copy on your own disk proves nothing to anyone else. ProofStamp is a…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F9n5z3hqej6xzj663tssk.png",
+  "fetched": "2026-12-27T02:11:03.309Z"
+ },
+ {
+  "id": "a0d00f358b7f",
+  "source": "devto-ai",
+  "title": "Part 20: Shared database: why agents should not share one",
+  "url": "https://dev.to/thasha/part-20-shared-database-why-agents-should-not-share-one-5495",
+  "date": "2026-12-27T02:07:54.000Z",
+  "summary": "Part 20 · Claude Architect Field Notes Two agents writing to one table is the oldest integration mistake, now faster. Part 19 was the first integration style, file transfer. This is the second, and the one every integration team has an opinion about: the shared database. It's tempting with agents for the same reason it was tempting with applications. The data is right there, and a model can write…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto%2Cformat=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F0jxahw384ivmezsg5aj1.png",
+  "fetched": "2026-12-27T02:11:03.309Z"
+ },
+ {
+  "id": "ca90450a2dec",
+  "source": "devto-ai",
+  "title": "🖥️ [일일 IT · 리눅스 · AI 지식] Day 10 · [네트워크/웹] IP 주소, 포트(Port), `localhost(127.0.0.1)` vs `0.0.0.0`, DNS와 방화벽의 동작 원리 (2026-12-27)",
+  "url": "https://dev.to/esslmj/ilil-it-rinugseu-ai-jisig-day-10-neteuweokeuweb-ip-juso-poteuport-localhost127001-vs-0000-2o4g",
+  "date": "2026-12-27T02:06:10.000Z",
+  "summary": "이 글은 Gemini로 자동 생성된 연구 브리핑입니다. [Day 10/24] 네트워크 심화: IP 주소, 포트, Localhost vs 0.0.0.0, DNS 및 방화벽 동작 원리 1. 핵심 개념 한눈에 보기 주소 지정 및 다중화(Multiplexing): IP 주소는 네트워크상 노드를 식별하고, 포트(Port)는 운영체제 커널의 전송 계층(Transport Layer)에서 소켓(Socket) 다중화를 통해 동일 호스트 내 다중 프로세스로 트래픽을 분배합니다. 바인딩 인터페이스 ( 127.0.0.1 vs 0.0.0.0 ): 127.0.0.1 (Loopback)은 커널 내부에서 패킷을 라우팅하여 외부 노출을 원천 차단하는 반면, 0.0.0.0 (INADDR_ANY)은 시스템의 모든 활성 네트워크…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F0odn5cxlcvexutdv3ari.png",
+  "fetched": "2026-12-27T02:11:03.309Z"
+ },
+ {
+  "id": "79c756bc348c",
+  "source": "devto-ai",
+  "title": "Claude Code Multi-Agent Deep Dive (3): When the Caller Should Wait",
+  "url": "https://dev.to/_94be737e156beb4d74df2/claude-code-multi-agent-deep-dive-3-when-the-caller-should-wait-1h8n",
+  "date": "2026-12-27T02:06:00.000Z",
+  "summary": "Editor's note: This is an AI-assisted English adaptation. It uses the current Claude Code docs for defaults and limits and identifies narrower tool-schema observations from the original research session. A documentation check can run while you review a diff. A benchmark that determines whether a change is ready to merge can't be treated as complete while it is still running. Both tasks can start…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fcbkkx6j13fwsehcfguc6.png",
+  "fetched": "2026-12-27T02:11:03.309Z"
+ },
+ {
+  "id": "0ecee9993921",
+  "source": "devto-ai",
+  "title": "AI UGC Ad Hooks: 9 Real Hooks That Actually Stop the Scroll (Disclosed AI Ads)",
+  "url": "https://dev.to/ethancoleai/ai-ugc-ad-hooks-9-real-hooks-that-actually-stop-the-scroll-disclosed-ai-ads-2c41",
+  "date": "2026-12-27T02:05:50.000Z",
+  "summary": "Most AI UGC ads do not fail because the video looks fake. They fail in the first two seconds, because the hook says nothing. AI UGC ad hooks are the boring part nobody wants to write, and they decide whether anyone watches the rest. Here are 9 real hooks for disclosed AI ads — no fake testimonials, no pretending a character bought anything. Steal the structure, keep the disclosure. 👉 Free…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Ftbfjaeeagzu6kpli5t2f.jpg",
+  "fetched": "2026-12-27T02:11:03.309Z"
+ },
+ {
+  "id": "771e1076e91f",
+  "source": "devto-ai",
+  "title": "Pourquoi Claude Code devient-il moins bon dans les longues sessions, et comment le voir venir dans osFoundry ?",
+  "url": "https://dev.to/bbt-fr/pourquoi-claude-code-devient-il-moins-bon-dans-les-longues-sessions-et-comment-le-voir-venir-dans-pkk",
+  "date": "2026-12-27T02:05:48.000Z",
+  "summary": "Au bout d'une heure, Claude Code propose une modification qu'il a déjà faite. Dix minutes plus tard, il ignore la seule règle donnée au départ. En général, rien n'est cassé. La session est trop pleine, ou elle vient d'être résumée pour faire de la place. Chaque symptôme a une cause différente, les voici donc un par un, avec le remède. Il oublie une règle donnée au début Cause. La conversation a…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto%2Cformat=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F6p99g0hzzp0ejqj3mjhp.jpg",
+  "fetched": "2026-12-27T02:11:03.309Z"
+ },
+ {
+  "id": "272cb8001e99",
+  "source": "devto-ai",
+  "title": "How to Become an AI Infrastructure & GPU Data Center Engineer in 2027: Skills, Rack Physics, and the NVIDIA NCA-AIIO Roadmap",
+  "url": "https://dev.to/asgacademy/how-to-become-an-ai-infrastructure-gpu-data-center-engineer-in-2027-skills-rack-physics-and-2o7n",
+  "date": "2026-12-27T02:05:42.000Z",
+  "summary": "By ASG Academy TL;DR AI infrastructure is its own career track. It combines data center facilities (power, cooling, floor load) with GPU systems and cluster networking (NVLink, InfiniBand, RDMA Ethernet). Most of the hard limits are physical: a rack designed for 8 kW cannot take four DGX H100 systems, which draw about 40 kW together. US pay, December 2026: AI Infrastructure Engineers average…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fvaow7mkhxyto99yezwhs.png",
+  "fetched": "2026-12-27T02:11:03.309Z"
+ },
+ {
+  "id": "55deddce65e8",
+  "source": "devto-ai",
+  "title": "Local LLM Harness: What 50 AI Coding Tools Record About Local Models",
+  "url": "https://dev.to/harnessmap/local-llm-harness-what-50-ai-coding-tools-record-about-local-models-i52",
+  "date": "2026-12-27T02:03:13.000Z",
+  "summary": "If you want a coding agent that uses a model on your own machine, the first problem is vocabulary. \"Local\" can mean the tool runs on your machine, the model runs on your machine, or the source code is open. A tool can be local in one sense and not the others. HarnessMap is an independent directory of AI coding tools. This post uses its dataset, data/tools.json , as of 2026-12-27 (JST) to separate…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F6roa79ivnt8a3beutuif.png",
+  "fetched": "2026-12-27T02:11:03.309Z"
+ },
+ {
+  "id": "9c6b1a3342c3",
+  "source": "devto-ai",
+  "title": "Nano Banana 3 vs GPT Image 2 vs Seedream 5.5: Running the Exact Same 3 Photo Edits Side by Side",
+  "url": "https://dev.to/qianlong_feng/nano-banana-3-vs-gpt-image-2-vs-seedream-55-running-the-exact-same-3-photo-edits-side-by-side-42lj",
+  "date": "2026-12-27T02:01:36.000Z",
+  "summary": "Disclosure: I build EditLoop, a multi-model AI photo editor where we ran these tests. Portions of this write-up were edited with AI assistance; all model runs, timings, and outputs were measured directly. When image-editing models ship every few weeks, it's hard to tell from cherry-picked launch demos which model actually holds up on everyday edits—or which one breaks unedited regions of a photo…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Flxdwqchx50e5arz9b9kd.png",
+  "fetched": "2026-12-27T02:11:03.309Z"
+ },
+ {
+  "id": "a176757d69db",
+  "source": "devto-ai",
+  "title": "MCP Config Loads, Then Fails at Connect: fastmcp #7339 to PR #7808",
+  "url": "https://dev.to/alvin_xiao_6aef4959f6e4f3/mcp-config-loads-then-fails-at-connect-fastmcp-7339-to-pr-7808-4l7e",
+  "date": "2026-12-27T02:00:23.000Z",
+  "summary": "A config that parses is not a config that connects. fastmcp issue #7339 is a clean example: an mcpServers stdio entry with a number or boolean under env loads into MCPConfig without complaint, then throws at connect time: RuntimeError: Client failed to connect: 2 validation errors for StdioServerParameters env.PORT Input should be a valid string [type=string_type, input_value=8080…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fia2becvf8mg5zwk4z7cb.png",
+  "fetched": "2026-12-27T02:11:03.309Z"
+ },
+ {
+  "id": "0f8b7c25e661",
+  "source": "devto-ai",
+  "title": "A Finish-Only Stream Still Needs a Role: Debugging litellm #56949",
+  "url": "https://dev.to/alvin_xiao_6aef4959f6e4f3/a-finish-only-stream-still-needs-a-role-debugging-litellm-56949-455k",
+  "date": "2026-12-27T02:00:19.000Z",
+  "summary": "An OpenAI-compatible stream that ends with a single finish chunk is legal. A gateway that forwards it without a role is not. The downstream client validates the turn, sees no role: assistant , and returns a 400 — which is where the retry loop starts. That is the failure from litellm issue #56949, fixed upstream in PR #57524 (merged, commit ae49155 ). The change touches one production file…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F09f9ye0ehakqpndhonjw.png",
+  "fetched": "2026-12-27T02:11:03.309Z"
+ },
+ {
+  "id": "7bfa6602aa95",
+  "source": "devto-ai",
+  "title": "Agent vs Automation Governance: Why Enterprises Are Solving the Wrong Problem",
+  "url": "https://dev.to/metechtech/agent-vs-automation-governance-why-enterprises-are-solving-the-wrong-problem-1e1e",
+  "date": "2026-12-27T02:00:03.000Z",
+  "summary": "Enterprise teams tell themselves they’re deploying autonomous AI agents. In reality, according to Deloitte’s research on enterprise AI trends, a significant share of what gets marketed as “agentic AI” is legacy automation wearing a conversational interface—and that distinction means the agent vs automation governance problem is not what most teams think it is. Google’s Gemini Enterprise Agent…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F62d6hw9a73agk0736atz.png",
+  "fetched": "2026-12-27T02:11:03.309Z"
+ },
+ {
+  "id": "932bb416aafe",
+  "source": "lobsters",
+  "title": "[sic] is by humans, for humans and about humans - statement of purpose",
+  "url": "https://sic.pm/about/purpose/",
+  "date": "2026-12-27T01:47:06.000Z",
+  "summary": "Comments",
+  "tags": [
+   "dev"
+  ],
+  "fetched": "2026-12-27T02:11:03.309Z"
+ },
+ {
+  "id": "824a42b3072c",
+  "source": "korben",
+  "title": "Bienvenue sur le nouveau Korben.info !",
+  "url": "https://korben.info/bienvenue-nouveau-korben-info.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+  "date": "2026-12-27T01:09:00.000Z",
+  "summary": "Bon j'espère que vous êtes en train de passer de bonnes fêtes de Noël ! Moi comme d'hab, c'est quand je suis en vacances que je bosse le plus... Et ça vous l'avez forcément remarqué en arrivant ici puisque le site a changé (un peu) de tête ! Nouveau look donc, mais surtout PLEIN de nouveaux trucs à découvrir ! En fait c'est surtout du côté des services que ça a le plus bougé. Je vous proposais…",
+  "tags": [
+   "dev",
+   "fr"
+  ],
+  "image": "https://korben.info/bienvenue-nouveau-korben-info/bienvenue-nouveau-korben-info-1-63876267.jpg",
+  "fetched": "2026-12-27T02:11:03.309Z"
+ },
+ {
+  "id": "08948c92f42a",
+  "source": "lobsters",
+  "title": "News/Merry Christmas 2026! NEVER SEEN",
+  "url": "https://hiddenpalace.org/News/Merry_Christmas_2026!_NEVER_SEEN",
+  "date": "2026-12-27T01:05:41.000Z",
+  "summary": "Comments",
+  "tags": [
+   "dev"
+  ],
+  "fetched": "2026-12-27T02:11:03.309Z"
+ },
+ {
   "id": "2dc2f7588790",
   "source": "devto-ai",
   "title": "My agent found no buildings there. It was looking underground.",
@@ -209,6 +415,20 @@
   "fetched": "2026-12-27T00:58:00.001Z"
  },
  {
+  "id": "7452ec745073",
+  "source": "vercel",
+  "title": "Auto Routing is now available on AI Gateway",
+  "url": "https://vercel.com/changelog/auto-routing-now-available-on-ai-gateway",
+  "date": "2026-12-26T23:44:00.000Z",
+  "summary": "",
+  "tags": [
+   "front",
+   "infra"
+  ],
+  "image": "https://assets.vercel.com/image/upload/contentful/image/e5382hct74si/Wc7wNlfz5AEp9cvoSpejG/4dd140cb00e8f0d4709a521f1384a50d/ai-gateway-auto-routing-og.png",
+  "fetched": "2026-12-27T02:11:03.309Z"
+ },
+ {
   "id": "bd1b88eef50f",
   "source": "yt-latent",
   "title": "Do AI Models Know When They’re Cheating? — Daniel Balsam, Goodfire CTO",
@@ -254,7 +474,7 @@
   "title": "Is buffer overflow detection already clean in Qwen3-32B?",
   "url": "https://www.lesswrong.com/posts/iq55dAWX7m2EYP6SZ/is-buffer-overflow-detection-already-clean-in-qwen3-32b",
   "date": "2026-12-26T21:18:28.000Z",
-  "summary": "Article URL: https://www.lesswrong.com/posts/iq55dAWX7m2EYP6SZ/is-buffer-overflow-detection-already-clean-in-qwen3-32b Comments URL: https://news.ycombinator.com/item?id=51066798 Points: 108 # Comments: 20",
+  "summary": "Article URL: https://www.lesswrong.com/posts/iq55dAWX7m2EYP6SZ/is-buffer-overflow-detection-already-clean-in-qwen3-32b Comments URL: https://news.ycombinator.com/item?id=51066798 Points: 120 # Comments: 24",
   "tags": [
    "dev",
    "ia"
@@ -463,7 +683,7 @@
   "title": "UK Pirate Radio – Archive of British pirate radio stations",
   "url": "https://ukpirateradio.co.uk/",
   "date": "2026-12-26T20:44:20.000Z",
-  "summary": "Article URL: https://ukpirateradio.co.uk/ Comments URL: https://news.ycombinator.com/item?id=51066416 Points: 118 # Comments: 36",
+  "summary": "Article URL: https://ukpirateradio.co.uk/ Comments URL: https://news.ycombinator.com/item?id=51066416 Points: 130 # Comments: 39",
   "tags": [
    "dev",
    "ia"
@@ -477,7 +697,7 @@
   "title": "C/C++: Faster Than Light Compiler",
   "url": "https://rysana.com/ftlc",
   "date": "2026-12-26T20:23:20.000Z",
-  "summary": "Article URL: https://rysana.com/ftlc Comments URL: https://news.ycombinator.com/item?id=51066178 Points: 102 # Comments: 69",
+  "summary": "Article URL: https://rysana.com/ftlc Comments URL: https://news.ycombinator.com/item?id=51066178 Points: 120 # Comments: 87",
   "tags": [
    "dev",
    "ia"
@@ -557,7 +777,7 @@
   "title": "Proxmox VE flaw lets container console users run commands as root on the host",
   "url": "https://www.stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root",
   "date": "2026-12-26T17:35:31.000Z",
-  "summary": "Article URL: https://www.stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root Comments URL: https://news.ycombinator.com/item?id=51063954 Points: 137 # Comments: 63",
+  "summary": "Article URL: https://www.stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root Comments URL: https://news.ycombinator.com/item?id=51063954 Points: 146 # Comments: 74",
   "tags": [
    "dev",
    "ia"
@@ -794,7 +1014,7 @@
   "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
   "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
   "date": "2026-12-26T16:19:19.000Z",
-  "summary": "Article URL: https://epoch.ai/data-insights/laptop-open-models-eci-gap Comments URL: https://news.ycombinator.com/item?id=51062875 Points: 748 # Comments: 319",
+  "summary": "Article URL: https://epoch.ai/data-insights/laptop-open-models-eci-gap Comments URL: https://news.ycombinator.com/item?id=51062875 Points: 794 # Comments: 334",
   "tags": [
    "dev",
    "ia"
@@ -862,7 +1082,7 @@
   "title": "If using Opus 5.6, check your projects and skills with a different provider",
   "url": "https://www.reddit.com/r/claude/comments/1ytw0ew/warning_if_you_have_been_using_opus_56_check_your/",
   "date": "2026-12-26T15:33:02.000Z",
-  "summary": "Article URL: https://www.reddit.com/r/claude/comments/1ytw0ew/warning_if_you_have_been_using_opus_56_check_your/ Comments URL: https://news.ycombinator.com/item?id=51062162 Points: 510 # Comments: 256",
+  "summary": "Article URL: https://www.reddit.com/r/claude/comments/1ytw0ew/warning_if_you_have_been_using_opus_56_check_your/ Comments URL: https://news.ycombinator.com/item?id=51062162 Points: 532 # Comments: 276",
   "tags": [
    "dev",
    "ia"
@@ -972,7 +1192,7 @@
   "title": "The bitter lesson of biology: Compute doesn’t always win",
   "url": "https://aaronfeller.substack.com/p/the-bitter-lesson-of-biology",
   "date": "2026-12-26T14:51:39.000Z",
-  "summary": "Article URL: https://aaronfeller.substack.com/p/the-bitter-lesson-of-biology Comments URL: https://news.ycombinator.com/item?id=51061657 Points: 248 # Comments: 293",
+  "summary": "Article URL: https://aaronfeller.substack.com/p/the-bitter-lesson-of-biology Comments URL: https://news.ycombinator.com/item?id=51061657 Points: 273 # Comments: 321",
   "tags": [
    "dev",
    "ia"
@@ -1012,7 +1232,7 @@
   "title": "Simpler, Faster, Alternative to Nix",
   "url": "https://namios.dev/#",
   "date": "2026-12-26T13:08:10.000Z",
-  "summary": "Article URL: https://namios.dev/# Comments URL: https://news.ycombinator.com/item?id=51060641 Points: 317 # Comments: 161",
+  "summary": "Article URL: https://namios.dev/# Comments URL: https://news.ycombinator.com/item?id=51060641 Points: 323 # Comments: 170",
   "tags": [
    "dev",
    "ia"
@@ -1106,7 +1326,7 @@
   "title": "London's facial recognition cameras blur the lines between security and privacy",
   "url": "https://www.cnn.com/2026/12/24/europe/london-facial-recognition-cameras-surveillance-intl-gbr",
   "date": "2026-12-26T11:10:31.000Z",
-  "summary": "Article URL: https://www.cnn.com/2026/12/24/europe/london-facial-recognition-cameras-surveillance-intl-gbr Comments URL: https://news.ycombinator.com/item?id=51059804 Points: 123 # Comments: 146",
+  "summary": "Article URL: https://www.cnn.com/2026/12/24/europe/london-facial-recognition-cameras-surveillance-intl-gbr Comments URL: https://news.ycombinator.com/item?id=51059804 Points: 131 # Comments: 151",
   "tags": [
    "dev",
    "ia"
@@ -1120,7 +1340,7 @@
   "title": "Show HN: Touch screens for Home Assistant – esphome / lvgl",
   "url": "https://github.com/MaxGramser/homeassistant_espscreen",
   "date": "2026-12-26T10:26:18.000Z",
-  "summary": "Best solution so far for configuring touch screens for Home Assistant - easy and beautiful! Would anyone recommend another solution? Comments URL: https://news.ycombinator.com/item?id=51059526 Points: 223 # Comments: 63",
+  "summary": "Best solution so far for configuring touch screens for Home Assistant - easy and beautiful! Would anyone recommend another solution? Comments URL: https://news.ycombinator.com/item?id=51059526 Points: 229 # Comments: 64",
   "tags": [
    "dev",
    "ia"
@@ -1439,7 +1659,7 @@
   "title": "Abandonment of safe medical advice by LLMs under patient resistance",
   "url": "https://www.science.org/doi/10.1126/science.ael6556?referrer=https%3A%2F%2Fvix.ing%2F",
   "date": "2026-12-26T06:21:09.000Z",
-  "summary": "Article URL: https://www.science.org/doi/10.1126/science.ael6556?referrer=https%3A%2F%2Fvix.ing%2F Comments URL: https://news.ycombinator.com/item?id=51058031 Points: 179 # Comments: 191",
+  "summary": "Article URL: https://www.science.org/doi/10.1126/science.ael6556?referrer=https%3A%2F%2Fvix.ing%2F Comments URL: https://news.ycombinator.com/item?id=51058031 Points: 184 # Comments: 197",
   "tags": [
    "dev",
    "ia"
@@ -1453,7 +1673,7 @@
   "title": "Pebble mosaic found at the school where Aristotle taught Alexander the Great",
   "url": "https://archaeologymag.com/2026/12/pebble-mosaic-found-at-the-school-mieza-greece/",
   "date": "2026-12-26T06:07:48.000Z",
-  "summary": "Article URL: https://archaeologymag.com/2026/12/pebble-mosaic-found-at-the-school-mieza-greece/ Comments URL: https://news.ycombinator.com/item?id=51057952 Points: 153 # Comments: 35",
+  "summary": "Article URL: https://archaeologymag.com/2026/12/pebble-mosaic-found-at-the-school-mieza-greece/ Comments URL: https://news.ycombinator.com/item?id=51057952 Points: 169 # Comments: 44",
   "tags": [
    "dev",
    "ia"
@@ -1898,7 +2118,7 @@
   "title": "Pill designed to remove radioactive metals well tolerated in first human trial",
   "url": "https://www.michiganmedicine.org/health-lab/pill-designed-remove-radioactive-metals-well-tolerated-first-human-trial",
   "date": "2026-12-26T00:31:37.000Z",
-  "summary": "Article URL: https://www.michiganmedicine.org/health-lab/pill-designed-remove-radioactive-metals-well-tolerated-first-human-trial Comments URL: https://news.ycombinator.com/item?id=51055663 Points: 244 # Comments: 57",
+  "summary": "Article URL: https://www.michiganmedicine.org/health-lab/pill-designed-remove-radioactive-metals-well-tolerated-first-human-trial Comments URL: https://news.ycombinator.com/item?id=51055663 Points: 256 # Comments: 58",
   "tags": [
    "dev",
    "ia"
@@ -2189,7 +2409,7 @@
   "title": "Roughly Here: Finds where you are from network delay alone",
   "url": "https://roughlyhere.com/",
   "date": "2026-12-25T20:55:43.000Z",
-  "summary": "Article URL: https://roughlyhere.com/ Comments URL: https://news.ycombinator.com/item?id=51053815 Points: 203 # Comments: 91",
+  "summary": "Article URL: https://roughlyhere.com/ Comments URL: https://news.ycombinator.com/item?id=51053815 Points: 224 # Comments: 97",
   "tags": [
    "dev",
    "ia"
@@ -2287,7 +2507,7 @@
   "title": "CosyAI: Cooperative Self-Hosting",
   "url": "https://cosyai.org/cooperative-self-hosting/",
   "date": "2026-12-25T19:23:56.000Z",
-  "summary": "Article URL: https://cosyai.org/cooperative-self-hosting/ Comments URL: https://news.ycombinator.com/item?id=51052870 Points: 107 # Comments: 34",
+  "summary": "Article URL: https://cosyai.org/cooperative-self-hosting/ Comments URL: https://news.ycombinator.com/item?id=51052870 Points: 116 # Comments: 35",
   "tags": [
    "dev",
    "ia"
@@ -2341,7 +2561,7 @@
   "title": "Project Skymetal: Incrementally Porting Bazel from Java to Rust",
   "url": "https://github.com/bazelbuild/bazel/issues/32824",
   "date": "2026-12-25T19:02:26.000Z",
-  "summary": "Article URL: https://github.com/bazelbuild/bazel/issues/32824 Comments URL: https://news.ycombinator.com/item?id=51052680 Points: 115 # Comments: 21",
+  "summary": "Article URL: https://github.com/bazelbuild/bazel/issues/32824 Comments URL: https://news.ycombinator.com/item?id=51052680 Points: 136 # Comments: 24",
   "tags": [
    "dev",
    "ia"
@@ -5517,7 +5737,7 @@
   "title": "We Built the Saturn V",
   "url": "https://www.smithsonianmag.com/air-space-magazine/we-built-saturn-v-180964759/",
   "date": "2026-12-24T02:53:05.000Z",
-  "summary": "Article URL: https://www.smithsonianmag.com/air-space-magazine/we-built-saturn-v-180964759/ Comments URL: https://news.ycombinator.com/item?id=51032454 Points: 108 # Comments: 33",
+  "summary": "Article URL: https://www.smithsonianmag.com/air-space-magazine/we-built-saturn-v-180964759/ Comments URL: https://news.ycombinator.com/item?id=51032454 Points: 120 # Comments: 38",
   "tags": [
    "dev",
    "ia"
