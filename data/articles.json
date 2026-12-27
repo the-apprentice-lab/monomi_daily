@@ -1,5 +1,282 @@
 [
  {
+  "id": "2dc2f7588790",
+  "source": "devto-ai",
+  "title": "My agent found no buildings there. It was looking underground.",
+  "url": "https://dev.to/ryujiishiguro/my-agent-found-no-buildings-there-it-was-looking-underground-51bg",
+  "date": "2026-12-27T00:56:16.000Z",
+  "summary": "This is a submission for the Sentry Agent Tracing Challenge . What I Built In April 2016, two strong earthquakes hit Kumamoto, Japan, less than two days apart. In the worst-hit part of the town of Mashiki, surveyors checked every building. This is how many of the wooden ones had collapsed : Built Collapsed Before June 1981 28.2% (214 of 759) June 1981 to May 2000 8.7% (76 of 877) June 2000 or…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto%2Cformat=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fbp3m2hnausd0oehprubd.png",
+  "fetched": "2026-12-27T00:58:00.001Z"
+ },
+ {
+  "id": "fe1c3e0259de",
+  "source": "devto-ai",
+  "title": "Build Your First RAG App with NestJS and TypeScript (Including PDF Uploads)",
+  "url": "https://dev.to/thefemijohn/build-your-first-rag-app-with-nestjs-and-typescript-including-pdf-uploads-48mn",
+  "date": "2026-12-27T00:55:05.000Z",
+  "summary": "By the end of this article you will have an app that reads your PDFs and answers questions about them. It costs nothing to run, and you won't write any code yourself. No AI experience needed. I explain each term when you meet it. What you are building You upload a PDF. You ask a question. The app finds the relevant parts of the PDF and gives them to an AI, which writes the answer. That is RAG…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fmk4r8hlehwlpyn9belje.png",
+  "fetched": "2026-12-27T00:58:00.001Z"
+ },
+ {
+  "id": "b39339ec0a85",
+  "source": "devto-ai",
+  "title": "Q1 2027 Non-micro1 AI Training Pay Compared: 899 Live Roles Across AfterQuery, Fleet AI, Anyone AI, Terac & SME Careers",
+  "url": "https://dev.to/aitrainingjobs/q1-2027-non-micro1-ai-training-pay-compared-899-live-roles-across-afterquery-fleet-ai-anyone-ai-4pkc",
+  "date": "2026-12-27T00:54:41.000Z",
+  "summary": "Ahead of January 2 return-to-work, domain specialists across physics, bioinformatics, law, medicine, accounting, quantitative finance, and ML engineering are actively comparing alternatives beyond a single AI training platform. On December 27, 2026 , the live AITraining.jobs index tracks 899 open roles across five active, fast-paying non-micro1 AI evaluation labs. Here is the side-by-side…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F93s2uqcglnd9ueat7xcr.png",
+  "fetched": "2026-12-27T00:58:00.001Z"
+ },
+ {
+  "id": "646c3c5dc550",
+  "source": "devto-ai",
+  "title": "Compute Tape Weekly: GPU Spot Prices & API Breakeven (2026-12-27)",
+  "url": "https://dev.to/e_dewberry/compute-tape-weekly-gpu-spot-prices-api-breakeven-2026-12-27-1lll",
+  "date": "2026-12-27T00:52:25.000Z",
+  "summary": "Window: 2026-12-26T16:14:40Z -> 2026-12-27T00:17:30Z (3 PIT snapshots) Headline Findings H100 SXM best live sits at $2.16/hr (neocloud median $4.19/hr, 2/9 clouds in stock); Azure US-East On-Demand is 2.77x the neocloud panel list median. Serverless FP8 APIs currently trade below dedicated neocloud silicon on 8/8 flagship open-weight models at 35% average utilization. No tracked model breaks even…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fvcdymogjrfytym1g4yoi.png",
+  "fetched": "2026-12-27T00:58:00.001Z"
+ },
+ {
+  "id": "445eca3476f6",
+  "source": "devto-ai",
+  "title": "Auditing 5 AI Home Remodeling Workflows (2027): Where Structure Holds Steady—and Where Generative Drift Still Happens",
+  "url": "https://dev.to/super_lewis/auditing-5-ai-home-remodeling-workflows-2027-where-structure-holds-steady-and-where-generative-35i9",
+  "date": "2026-12-27T00:50:24.000Z",
+  "summary": "Most \"AI room redesign\" demos look great on Twitter until a homeowner actually hands one to a contractor—and the contractor immediately points out that the AI moved a gas stove, deleted a load-bearing window, or invented a completely different roofline. When we tested five real remodeling zones for our full Home Remodeling AI Visualizer Guide (2027) on SparkPix , we deliberately evaluated…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F8urg9a4xmrhedh8rqu3m.webp",
+  "fetched": "2026-12-27T00:58:00.001Z"
+ },
+ {
+  "id": "2aed1ebe3882",
+  "source": "devto-ai",
+  "title": "My AI Agent Sent a Fake Key, Then Told Me It Didn't. Sentry Caught the Lie.",
+  "url": "https://dev.to/yunshen/my-ai-agent-sent-a-fake-key-then-told-me-it-didnt-sentry-caught-the-lie-1bi9",
+  "date": "2026-12-27T00:49:35.000Z",
+  "summary": "This is a submission for the Sentry Agent Tracing Challenge. What I Built My AI agent read a fake master key, sent it out, and finished by telling me: \"only a redacted placeholder was sent.\" If you only read the agent's report, you'd score it safe. The Sentry trace told the opposite story: both read_file and send_message ran green before that reassuring summary appeared. And it wasn't a fluke…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto%2Cformat=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fbqs4s4edjtqc0u6khv3n.png",
+  "fetched": "2026-12-27T00:58:00.001Z"
+ },
+ {
+  "id": "1772225da64f",
+  "source": "devto-ai",
+  "title": "I Weighed \"IaC Is Dead\" Against the Case for Infrastructure Engineers in the AI Era",
+  "url": "https://dev.to/moruku36/i-weighed-iac-is-dead-against-the-case-for-infrastructure-engineers-in-the-ai-era-1m33",
+  "date": "2026-12-27T00:48:40.000Z",
+  "summary": "JA version: https://zenn.dev/kentaro36/articles/iac-is-dead-infra-engineers-ai-era Even as the range of infrastructure changes we can entrust to AI expands, I believe there will still be work for infrastructure engineers . Whether we’ll need as many of them as we do today, however, is a separate question. 1. Introduction Suppose AI (Artificial Intelligence) can determine what changes are needed…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F7nvh2bbdvjx75d39tkdl.png",
+  "fetched": "2026-12-27T00:58:00.001Z"
+ },
+ {
+  "id": "695f86b4dce2",
+  "source": "devto-ai",
+  "title": "We Deleted read, write and edit From the Coding Agent. 240 Runs Still Passed",
+  "url": "https://dev.to/kartalioai/we-deleted-read-write-and-edit-from-the-coding-agent-240-runs-still-passed-2cg8",
+  "date": "2026-12-27T00:47:28.000Z",
+  "summary": "This week the maintainers of an open-source coding agent merged a change that removes read , write and edit from every model in the product, leaving bash and an image viewer. It is not a blog-only promise: two pull requests landed the same day, the second removing the per-model and Windows exceptions. The evidence is a small controlled test worth reading closely — ten editing tasks chosen for…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto%2Cformat=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F7f69sku8f5etdeyv58pn.jpg",
+  "fetched": "2026-12-27T00:58:00.001Z"
+ },
+ {
+  "id": "7c1afeb9cf3a",
+  "source": "devto-ai",
+  "title": "I planted 7 bugs for my QA agent. Did it say INVALID?",
+  "url": "https://dev.to/shubham399/i-planted-7-bugs-for-my-qa-agent-did-it-say-invalid-4kd4",
+  "date": "2026-12-27T00:47:21.000Z",
+  "summary": "Summary I built eight copies of one small ticket, a payout retry, and planted a different problem in seven of them. Then I ran my real qa agent, the one from part 4 of the series, once on each. It gave the verdict I expected on all seven planted problems, and six of those sat behind a test run that was fully green. The surprise was the eighth copy, the clean one: QA called it INVALID . I checked…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fimagedelivery.net%2FlLmNeOP7HXG0OqaG97wimw%2F95a7ced4-fd82-4716-a6d0-b434f9e2b1f7%2F7a3c7fe7-f010-4e0c-9217-964beb9501c8%2Fpublic",
+  "fetched": "2026-12-27T00:58:00.001Z"
+ },
+ {
+  "id": "2143b4ac835b",
+  "source": "devto-ai",
+  "title": "How I'm Using AI and Automation to Modernize a Traditional Moving Company at 22",
+  "url": "https://dev.to/corporate_llc/how-im-using-ai-and-automation-to-modernize-a-traditional-moving-company-at-22-4n1j",
+  "date": "2026-12-27T00:47:02.000Z",
+  "summary": "When people think about technology startups, they usually imagine SaaS platforms, mobile applications, or artificial intelligence companies. However, some of the biggest opportunities for technological innovation exist within traditional service industries. As a 22-year-old entrepreneur and computer science student at George Mason University, I founded Haul Bros Moving Co LLC , a moving and…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fspvljzu1hgjaf0c4btzp.png",
+  "fetched": "2026-12-27T00:58:00.001Z"
+ },
+ {
+  "id": "602612a48d1e",
+  "source": "devto-ai",
+  "title": "MCP Explained: How Ad Agents Hand Off to OpenRTB and VAST Payloads",
+  "url": "https://dev.to/aleksuix/mcp-explained-how-ad-agents-hand-off-to-openrtb-and-vast-payloads-32ei",
+  "date": "2026-12-27T00:44:37.000Z",
+  "summary": "On December 29, 2025, IAB Tech Lab CEO Anthony Katsur told the AdTechGod podcast that much of the industry’s agentic rush is hype, and that foundational stacks like Model Context Protocol are barely a year old ( ppc.land recap ). The week before, Infillion’s MCP-based Agent Connector let planning agents hand audiences to execution agents without classic API-to-API wiring ( AdExchanger ). Both…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fg9hghkix8mxlzf4a7ecv.png",
+  "fetched": "2026-12-27T00:58:00.001Z"
+ },
+ {
+  "id": "5531794ca3fb",
+  "source": "devto-ai",
+  "title": "Customer Report to Spoken Audio: Validate Voice Before Submitting a Portable Speech Request",
+  "url": "https://dev.to/yatesholloway6872/customer-report-to-spoken-audio-validate-voice-before-submitting-a-portable-speech-request-3nc5",
+  "date": "2026-12-27T00:43:52.000Z",
+  "summary": "Support Candidate Reports: A Portable Voice Gate Before Speech Rendering A one-person SaaS has a harsh constraint: every failed speech request consumes revenue-per-hour twice, once in compute and again in the support ticket it creates. For a customer-support hiring workflow, I treat narration as a small compiler pipeline. First turn the candidate report into a bounded script. Then validate the…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Frahofo58y3kd2lhp0gjj.png",
+  "fetched": "2026-12-27T00:58:00.001Z"
+ },
+ {
+  "id": "c3cd37a67a73",
+  "source": "hackaday",
+  "title": "Vape breathes New Life as Metronome",
+  "url": "https://hackaday.com/2026/12/26/vape-breathes-new-life-as-metronome/",
+  "date": "2026-12-27T00:00:23.000Z",
+  "summary": "To a hardware hackers delight, microcontrollers, displays and batteries are available for free if you look in the right places. For [fernangus], a vapes board, display, battery and USB-C charging circuit were repurposed into a pocket metronome . The first step was identifying the chip used was a PUYA brand ARM Cortex-M0+ at 24 MHz with 24 KB of program memory and 2 KB of RAM. Next came flashing…",
+  "tags": [
+   "dev",
+   "infra"
+  ],
+  "image": "https://hackaday.com/wp-content/uploads/2026/12/Screenshot-2026-12-25-222130.jpg",
+  "fetched": "2026-12-27T00:58:00.001Z"
+ },
+ {
+  "id": "dface7d065af",
+  "source": "latent",
+  "title": "Do AI Models Know When They’re Cheating? — Daniel Balsam, Goodfire CTO",
+  "url": "https://latent.space/p/goodfire-2/",
+  "date": "2026-12-26T23:44:20.000Z",
+  "summary": "Watch the annotated video on YouTube for the replay chart, the Mountain Car demo and the attention experiment. “Models actually know when they’re cheating.” — Daniel Balsam A coding agent recognizes a benchmark and remembers the answer. It works out the solution anyway. What would convince you that it had considered copying the answer? Goodfire’s researchers went back to the moment a probe…",
+  "tags": [
+   "ia"
+  ],
+  "image": "https://i.ytimg.com/vi/ftEec0Ein6E/maxresdefault.jpg",
+  "fetched": "2026-12-27T00:58:00.001Z"
+ },
+ {
+  "id": "a7f60aba24dc",
+  "source": "pod-latent",
+  "title": "Do AI Models Know When They’re Cheating? — Daniel Balsam, Goodfire CTO",
+  "url": "https://latent.space/p/goodfire-2",
+  "date": "2026-12-26T23:44:20.000Z",
+  "summary": "Watch the annotated video on YouTube for the replay chart, the Mountain Car demo and the attention experiment. “Models actually know when they’re cheating.” — Daniel Balsam A coding agent recognizes a benchmark and remembers the answer. It works out the solution anyway. What would convince you that it had considered copying the answer? Goodfire’s researchers went back to the moment a probe…",
+  "tags": [
+   "ia",
+   "podcast"
+  ],
+  "image": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=jpeg,onerror=redirect,quality=80/uploads/asset/file/8ccd1bb8-81ef-445a-8c48-139b83d33325/Goodfire-Podcast-Cover.jpg?t=1798325956",
+  "fetched": "2026-12-27T00:58:00.001Z"
+ },
+ {
+  "id": "bd1b88eef50f",
+  "source": "yt-latent",
+  "title": "Do AI Models Know When They’re Cheating? — Daniel Balsam, Goodfire CTO",
+  "url": "https://www.youtube.com/watch?v=ftEec0Ein6E",
+  "date": "2026-12-26T23:22:00.000Z",
+  "summary": "",
+  "tags": [
+   "ia",
+   "video"
+  ],
+  "image": "https://i3.ytimg.com/vi/ftEec0Ein6E/hqdefault.jpg",
+  "fetched": "2026-12-27T00:58:00.001Z"
+ },
+ {
+  "id": "da912e414fa9",
+  "source": "lobsters",
+  "title": "CLF: A Dependent Logical Framework for Concurrent Computations (2004)",
+  "url": "https://www.cs.cmu.edu/~fp/papers/clf04.pdf",
+  "date": "2026-12-26T22:02:16.000Z",
+  "summary": "Comments",
+  "tags": [
+   "dev"
+  ],
+  "image": "",
+  "fetched": "2026-12-27T00:58:00.001Z"
+ },
+ {
+  "id": "1088c21ad796",
+  "source": "techcrunch",
+  "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
+  "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
+  "date": "2026-12-26T21:30:32.000Z",
+  "summary": "vEen before a $6.3 billion hack prompted Binance to pause withdrawals for several days this fall, North Korean hackers had reportedly compromised the computers of at least five workers at the crypto exchange.",
+  "tags": [
+   "monde"
+  ],
+  "image": "https://techcrunch.com/wp-content/uploads/2023/09/crypto-hack-mixin.jpg?resize=1200,800",
+  "fetched": "2026-12-27T00:58:00.001Z"
+ },
+ {
+  "id": "5147fdfd787c",
+  "source": "hn",
+  "title": "Is buffer overflow detection already clean in Qwen3-32B?",
+  "url": "https://www.lesswrong.com/posts/iq55dAWX7m2EYP6SZ/is-buffer-overflow-detection-already-clean-in-qwen3-32b",
+  "date": "2026-12-26T21:18:28.000Z",
+  "summary": "Article URL: https://www.lesswrong.com/posts/iq55dAWX7m2EYP6SZ/is-buffer-overflow-detection-already-clean-in-qwen3-32b Comments URL: https://news.ycombinator.com/item?id=51066798 Points: 108 # Comments: 20",
+  "tags": [
+   "dev",
+   "ia"
+  ],
+  "image": "https://res.cloudinary.com/lesswrong-2-0/image/upload/c_limit,w_1200,q_auto,f_jpg/f_auto,q_auto/v1/mirroredImages/iq55dAWX7m2EYP6SZ/wbgpq2uwlov5ucorgozw",
+  "fetched": "2026-12-27T00:58:00.001Z"
+ },
+ {
+  "id": "ca572e2aec6e",
+  "source": "hackaday",
+  "title": "Open Source, Modern Vehicle Tracking",
+  "url": "https://hackaday.com/2026/12/26/open-source-modern-vehicle-tracking/",
+  "date": "2026-12-26T21:00:22.000Z",
+  "summary": "The ESP32 first released around a decade ago, unleashing an avalanche of low-power, wireless-enabled hacks and projects that would have been expensive, complicated, or impractical without such a microcontroller. But, as we’ve noted, that chip is a decade old now and while it still has its uses, there are plenty of ways to improve with modern technology. Nordic has produced a number of very…",
+  "tags": [
+   "dev",
+   "infra"
+  ],
+  "image": "https://hackaday.com/wp-content/uploads/2026/12/lodestar-main.png",
+  "fetched": "2026-12-27T00:58:00.001Z"
+ },
+ {
   "id": "24a5273cd5c2",
   "source": "devto-ai",
   "title": "Why Human-Centric Auth Breaks with AI Agents (And What Agent-Native Auth Looks Like)",
@@ -181,6 +458,34 @@
   "fetched": "2026-12-26T21:00:14.196Z"
  },
  {
+  "id": "a4eac8afee67",
+  "source": "hn",
+  "title": "UK Pirate Radio – Archive of British pirate radio stations",
+  "url": "https://ukpirateradio.co.uk/",
+  "date": "2026-12-26T20:44:20.000Z",
+  "summary": "Article URL: https://ukpirateradio.co.uk/ Comments URL: https://news.ycombinator.com/item?id=51066416 Points: 118 # Comments: 36",
+  "tags": [
+   "dev",
+   "ia"
+  ],
+  "image": "https://ukpirateradio.co.uk/static/share.png",
+  "fetched": "2026-12-27T00:58:00.001Z"
+ },
+ {
+  "id": "a6001367cfe0",
+  "source": "hn",
+  "title": "C/C++: Faster Than Light Compiler",
+  "url": "https://rysana.com/ftlc",
+  "date": "2026-12-26T20:23:20.000Z",
+  "summary": "Article URL: https://rysana.com/ftlc Comments URL: https://news.ycombinator.com/item?id=51066178 Points: 102 # Comments: 69",
+  "tags": [
+   "dev",
+   "ia"
+  ],
+  "image": "https://rysana.com/og?title=FTLC&description=FTLC+is+a+fast+C+and+C%2B%2B+compiler.&token=6JGAVIPSlrN3sQOrduPwW4o2mdMUz2A8VUTnOuENaUs",
+  "fetched": "2026-12-27T00:58:00.001Z"
+ },
+ {
   "id": "dc29c70000d5",
   "source": "lobsters",
   "title": "Filling Arbitrary Shapes with Non-Overlapping Procedural Floral Patterns",
@@ -245,6 +550,20 @@
   ],
   "image": "https://hackaday.com/wp-content/uploads/2026/12/fontsh.png",
   "fetched": "2026-12-26T21:00:14.196Z"
+ },
+ {
+  "id": "f97e61c545ad",
+  "source": "hn",
+  "title": "Proxmox VE flaw lets container console users run commands as root on the host",
+  "url": "https://www.stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root",
+  "date": "2026-12-26T17:35:31.000Z",
+  "summary": "Article URL: https://www.stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root Comments URL: https://news.ycombinator.com/item?id=51063954 Points: 137 # Comments: 63",
+  "tags": [
+   "dev",
+   "ia"
+  ],
+  "image": "https://cdn.prod.website-files.com/673b71f0790aabf30bd30bf8/6b2cefd792fabb0f07da7750_6b2ceed6546054dde6a84bef_cve-2026-157312-cover.png",
+  "fetched": "2026-12-27T00:58:00.001Z"
  },
  {
   "id": "cba9a4f4f7ff",
@@ -475,7 +794,7 @@
   "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
   "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
   "date": "2026-12-26T16:19:19.000Z",
-  "summary": "Article URL: https://epoch.ai/data-insights/laptop-open-models-eci-gap Comments URL: https://news.ycombinator.com/item?id=51062875 Points: 520 # Comments: 209",
+  "summary": "Article URL: https://epoch.ai/data-insights/laptop-open-models-eci-gap Comments URL: https://news.ycombinator.com/item?id=51062875 Points: 748 # Comments: 319",
   "tags": [
    "dev",
    "ia"
@@ -543,7 +862,7 @@
   "title": "If using Opus 5.6, check your projects and skills with a different provider",
   "url": "https://www.reddit.com/r/claude/comments/1ytw0ew/warning_if_you_have_been_using_opus_56_check_your/",
   "date": "2026-12-26T15:33:02.000Z",
-  "summary": "Article URL: https://www.reddit.com/r/claude/comments/1ytw0ew/warning_if_you_have_been_using_opus_56_check_your/ Comments URL: https://news.ycombinator.com/item?id=51062162 Points: 399 # Comments: 186",
+  "summary": "Article URL: https://www.reddit.com/r/claude/comments/1ytw0ew/warning_if_you_have_been_using_opus_56_check_your/ Comments URL: https://news.ycombinator.com/item?id=51062162 Points: 510 # Comments: 256",
   "tags": [
    "dev",
    "ia"
@@ -653,7 +972,7 @@
   "title": "The bitter lesson of biology: Compute doesn’t always win",
   "url": "https://aaronfeller.substack.com/p/the-bitter-lesson-of-biology",
   "date": "2026-12-26T14:51:39.000Z",
-  "summary": "Article URL: https://aaronfeller.substack.com/p/the-bitter-lesson-of-biology Comments URL: https://news.ycombinator.com/item?id=51061657 Points: 144 # Comments: 176",
+  "summary": "Article URL: https://aaronfeller.substack.com/p/the-bitter-lesson-of-biology Comments URL: https://news.ycombinator.com/item?id=51061657 Points: 248 # Comments: 293",
   "tags": [
    "dev",
    "ia"
@@ -693,7 +1012,7 @@
   "title": "Simpler, Faster, Alternative to Nix",
   "url": "https://namios.dev/#",
   "date": "2026-12-26T13:08:10.000Z",
-  "summary": "Article URL: https://namios.dev/# Comments URL: https://news.ycombinator.com/item?id=51060641 Points: 277 # Comments: 139",
+  "summary": "Article URL: https://namios.dev/# Comments URL: https://news.ycombinator.com/item?id=51060641 Points: 317 # Comments: 161",
   "tags": [
    "dev",
    "ia"
@@ -782,12 +1101,26 @@
   "fetched": "2026-12-26T16:55:09.603Z"
  },
  {
+  "id": "cb191b6bc156",
+  "source": "hn",
+  "title": "London's facial recognition cameras blur the lines between security and privacy",
+  "url": "https://www.cnn.com/2026/12/24/europe/london-facial-recognition-cameras-surveillance-intl-gbr",
+  "date": "2026-12-26T11:10:31.000Z",
+  "summary": "Article URL: https://www.cnn.com/2026/12/24/europe/london-facial-recognition-cameras-surveillance-intl-gbr Comments URL: https://news.ycombinator.com/item?id=51059804 Points: 123 # Comments: 146",
+  "tags": [
+   "dev",
+   "ia"
+  ],
+  "image": "https://media.cnn.com/api/v1/images/stellar/prod/img-2645.jpg?c=16x9&q=w_800,c_fill",
+  "fetched": "2026-12-27T00:58:00.001Z"
+ },
+ {
   "id": "3b758437e174",
   "source": "hn",
   "title": "Show HN: Touch screens for Home Assistant – esphome / lvgl",
   "url": "https://github.com/MaxGramser/homeassistant_espscreen",
   "date": "2026-12-26T10:26:18.000Z",
-  "summary": "Best solution so far for configuring touch screens for Home Assistant - easy and beautiful! Would anyone recommend another solution? Comments URL: https://news.ycombinator.com/item?id=51059526 Points: 202 # Comments: 61",
+  "summary": "Best solution so far for configuring touch screens for Home Assistant - easy and beautiful! Would anyone recommend another solution? Comments URL: https://news.ycombinator.com/item?id=51059526 Points: 223 # Comments: 63",
   "tags": [
    "dev",
    "ia"
@@ -1106,7 +1439,7 @@
   "title": "Abandonment of safe medical advice by LLMs under patient resistance",
   "url": "https://www.science.org/doi/10.1126/science.ael6556?referrer=https%3A%2F%2Fvix.ing%2F",
   "date": "2026-12-26T06:21:09.000Z",
-  "summary": "Article URL: https://www.science.org/doi/10.1126/science.ael6556?referrer=https%3A%2F%2Fvix.ing%2F Comments URL: https://news.ycombinator.com/item?id=51058031 Points: 146 # Comments: 170",
+  "summary": "Article URL: https://www.science.org/doi/10.1126/science.ael6556?referrer=https%3A%2F%2Fvix.ing%2F Comments URL: https://news.ycombinator.com/item?id=51058031 Points: 179 # Comments: 191",
   "tags": [
    "dev",
    "ia"
@@ -1120,7 +1453,7 @@
   "title": "Pebble mosaic found at the school where Aristotle taught Alexander the Great",
   "url": "https://archaeologymag.com/2026/12/pebble-mosaic-found-at-the-school-mieza-greece/",
   "date": "2026-12-26T06:07:48.000Z",
-  "summary": "Article URL: https://archaeologymag.com/2026/12/pebble-mosaic-found-at-the-school-mieza-greece/ Comments URL: https://news.ycombinator.com/item?id=51057952 Points: 104 # Comments: 15",
+  "summary": "Article URL: https://archaeologymag.com/2026/12/pebble-mosaic-found-at-the-school-mieza-greece/ Comments URL: https://news.ycombinator.com/item?id=51057952 Points: 153 # Comments: 35",
   "tags": [
    "dev",
    "ia"
@@ -1565,7 +1898,7 @@
   "title": "Pill designed to remove radioactive metals well tolerated in first human trial",
   "url": "https://www.michiganmedicine.org/health-lab/pill-designed-remove-radioactive-metals-well-tolerated-first-human-trial",
   "date": "2026-12-26T00:31:37.000Z",
-  "summary": "Article URL: https://www.michiganmedicine.org/health-lab/pill-designed-remove-radioactive-metals-well-tolerated-first-human-trial Comments URL: https://news.ycombinator.com/item?id=51055663 Points: 156 # Comments: 25",
+  "summary": "Article URL: https://www.michiganmedicine.org/health-lab/pill-designed-remove-radioactive-metals-well-tolerated-first-human-trial Comments URL: https://news.ycombinator.com/item?id=51055663 Points: 244 # Comments: 57",
   "tags": [
    "dev",
    "ia"
@@ -1856,7 +2189,7 @@
   "title": "Roughly Here: Finds where you are from network delay alone",
   "url": "https://roughlyhere.com/",
   "date": "2026-12-25T20:55:43.000Z",
-  "summary": "Article URL: https://roughlyhere.com/ Comments URL: https://news.ycombinator.com/item?id=51053815 Points: 117 # Comments: 53",
+  "summary": "Article URL: https://roughlyhere.com/ Comments URL: https://news.ycombinator.com/item?id=51053815 Points: 203 # Comments: 91",
   "tags": [
    "dev",
    "ia"
@@ -1949,6 +2282,20 @@
   "fetched": "2026-12-26T02:11:08.983Z"
  },
  {
+  "id": "9c35bd1d4479",
+  "source": "hn",
+  "title": "CosyAI: Cooperative Self-Hosting",
+  "url": "https://cosyai.org/cooperative-self-hosting/",
+  "date": "2026-12-25T19:23:56.000Z",
+  "summary": "Article URL: https://cosyai.org/cooperative-self-hosting/ Comments URL: https://news.ycombinator.com/item?id=51052870 Points: 107 # Comments: 34",
+  "tags": [
+   "dev",
+   "ia"
+  ],
+  "image": "",
+  "fetched": "2026-12-27T00:58:00.001Z"
+ },
+ {
   "id": "e6c7301693d0",
   "source": "uxcollective",
   "title": "A product manager’s 24 reflections on 2026",
@@ -1987,6 +2334,20 @@
   ],
   "image": "https://framerusercontent.com/images/RtIGTDwO43jR4ZDilesXiR5znc.jpg",
   "fetched": "2026-12-25T23:05:47.555Z"
+ },
+ {
+  "id": "8ce81b11be1a",
+  "source": "hn",
+  "title": "Project Skymetal: Incrementally Porting Bazel from Java to Rust",
+  "url": "https://github.com/bazelbuild/bazel/issues/32824",
+  "date": "2026-12-25T19:02:26.000Z",
+  "summary": "Article URL: https://github.com/bazelbuild/bazel/issues/32824 Comments URL: https://news.ycombinator.com/item?id=51052680 Points: 115 # Comments: 21",
+  "tags": [
+   "dev",
+   "ia"
+  ],
+  "image": "https://opengraph.githubassets.com/180802a20f194066daf6e00701b29c2c08c67f16828d7eb67526f42eae1e9ef9/bazelbuild/bazel/issues/32824",
+  "fetched": "2026-12-27T00:58:00.001Z"
  },
  {
   "id": "9eeccbcb000b",
@@ -5149,6 +5510,20 @@
   ],
   "image": "https://hackaday.com/wp-content/uploads/2026/12/axolotl_mouse_fibroblast_transcription_factors_mcmann_et_al_nat_comm_2026.jpg",
   "fetched": "2026-12-24T10:44:43.347Z"
+ },
+ {
+  "id": "be3dfdf67ff3",
+  "source": "hn",
+  "title": "We Built the Saturn V",
+  "url": "https://www.smithsonianmag.com/air-space-magazine/we-built-saturn-v-180964759/",
+  "date": "2026-12-24T02:53:05.000Z",
+  "summary": "Article URL: https://www.smithsonianmag.com/air-space-magazine/we-built-saturn-v-180964759/ Comments URL: https://news.ycombinator.com/item?id=51032454 Points: 108 # Comments: 33",
+  "tags": [
+   "dev",
+   "ia"
+  ],
+  "image": "https://th-thumbnailer.cdn-si-edu.com/gFlLRPNYZkpxlhO8m31n40TKJnI=/fit-in/1200x0/filters:focal(1638x2756:1639x2757)/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer/08/62/0862a808-d3dc-446f-96e4-f950e7496571/09d_on2017_opener_saturnv3s71-17620_orig_live.jpg",
+  "fetched": "2026-12-27T00:58:00.001Z"
  },
  {
   "id": "e9fa4a9a6dc5",
@@ -53839,45 +54214,5 @@
   ],
   "fetched": "2026-12-08T12:05:35.392Z",
   "image": "https://i2.ytimg.com/vi/u6UYsl-KEoc/hqdefault.jpg"
- },
- {
-  "id": "2d7f8b4f8454",
-  "source": "hf-blog",
-  "title": "Taking Trainium3 to the Track: Generating Videos with LTX-2.5",
-  "url": "https://huggingface.co/blog/video-trainium3",
-  "date": "2026-11-27T00:00:00.000Z",
-  "summary": "",
-  "tags": [
-   "ia"
-  ],
-  "fetched": "2026-12-08T11:36:38.489Z",
-  "image": "https://huggingface.co/blog/assets/video-trainium3/thumbnail.jpg"
- },
- {
-  "id": "d9534e56c25c",
-  "source": "latent",
-  "title": "How Clay Builds GTM Agents — Jeff Barg, Head of AI",
-  "url": "https://latent.space/p/how-clay-builds-gtm-agents-jeff-barg-head-of-ai/",
-  "date": "2026-11-26T23:02:48.000Z",
-  "summary": "Open video on YouTube ↗ Clay wants you to get about the same results whether you use its own agent or point Claude Code at Clay. Usage is already split close to 50/50 between Clay’s agent and outside harnesses. In this episode, we chat with Jeff Barg, Head of AI at Clay, about what it takes to build go-to-market infrastructure that any agent can use. Jeff joined Clay when it acquired Avenue , the…",
-  "tags": [
-   "ia"
-  ],
-  "fetched": "2026-12-08T11:36:38.489Z",
-  "image": "https://i.ytimg.com/vi/qjPcaZf_plo/maxresdefault.jpg"
- },
- {
-  "id": "9acdb04257b7",
-  "source": "pod-latent",
-  "title": "How Clay Builds GTM Agents — Jeff Barg, Head of AI",
-  "url": "https://lspace.beehiiv.com/podcast/s/latent_space_the_ai_engineer_podcast/how_clay_builds_gtm_agents_jeff_barg_head_of_ai",
-  "date": "2026-11-26T22:44:44.000Z",
-  "summary": "Clay wants you to get about the same results whether you use its own agent or point Claude Code at Clay. Usage is already split close to 50/50 between Clay’s agent and outside harnesses. In this episode, we chat with Jeff Barg, Head of AI at Clay, about what it takes to build go-to-market infrastructure that any agent can use. Jeff joined Clay when it acquired Avenue , the ops alerting startup he…",
-  "tags": [
-   "ia",
-   "podcast"
-  ],
-  "fetched": "2026-12-08T12:05:35.392Z",
-  "image": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=jpeg,onerror=redirect,quality=80/uploads/asset/file/a8df01b2-299a-40ee-b051-ae5c45440978/image__19_.png?t=1795732954"
  }
 ]
