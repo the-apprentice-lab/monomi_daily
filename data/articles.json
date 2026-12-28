@@ -1,5 +1,322 @@
 [
  {
+  "id": "2986c4fefe23",
+  "source": "devto-ai",
+  "title": "2026 State of Production AI in Puerto Rico: Bilingual Reality, Resilience & ROI",
+  "url": "https://dev.to/rabbithole_ai/2026-state-of-production-ai-in-puerto-rico-bilingual-reality-resilience-roi-4njj",
+  "date": "2026-12-28T01:16:26.000Z",
+  "summary": "Survey reports tell you how many executives in Puerto Rico have tried ChatGPT. They rarely tell you what happens next: which AI architectures survive production on the island in 2026, why bilingual code-switching and connectivity drops break off-the-shelf demos, and what realistic budgets and payback windows actually look like. This engineering summary condenses our full 2026 State of Production…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fgd29bp6glb9xgaapyf8v.png",
+  "fetched": "2026-12-28T01:25:22.467Z"
+ },
+ {
+  "id": "2cd6f2aa9667",
+  "source": "devto-ai",
+  "title": "How to Prevent Duplicate Charges on Async AI Image & Video APIs with Idempotency-Key",
+  "url": "https://dev.to/chenzhong/how-to-prevent-duplicate-charges-on-async-ai-image-video-apis-with-idempotency-key-547c",
+  "date": "2026-12-28T01:16:08.000Z",
+  "summary": "If you have ever integrated an async AI image or video generation API in production, you have probably hit the same expensive failure mode: Your server sends a POST /v1/images/generations or POST /v1/videos request. The generation takes a few dozen seconds to a couple of minutes. A proxy, mobile network, or client timeout drops the connection before the HTTP response arrives. Your retry logic…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fl4neu3w171lxp4ve3q9y.png",
+  "fetched": "2026-12-28T01:25:22.467Z"
+ },
+ {
+  "id": "074b5ee81ee5",
+  "source": "devto-ai",
+  "title": "Forty fallbacks in forty-two runs: what Sentry's traces saw inside a small singing coach",
+  "url": "https://dev.to/quiet_quark/forty-fallbacks-in-forty-two-runs-what-sentrys-traces-saw-inside-a-small-singing-coach-4o24",
+  "date": "2026-12-28T01:16:06.000Z",
+  "summary": "This is a submission for the Sentry Agent Tracing Challenge For an evening the coach looked perfect. Every time I pressed the button, a tidy plan came back: three to five short sessions, an exercise in each, a sentence on why. Nothing in the app said anything was wrong. Only the trace did. In 40 of the first 42 runs, the plan the singer saw had not been written by the model at all. The model's…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto%2Cformat=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fig66fyrac5pogbkyy9a9.jpg",
+  "fetched": "2026-12-28T01:25:22.467Z"
+ },
+ {
+  "id": "76b427318c76",
+  "source": "devto-ai",
+  "title": "Drafting SOC 2 Policies and Security Questionnaires With an OpenAI-Compatible Writing API",
+  "url": "https://dev.to/luka_3f773b010e03a19a242a/drafting-soc-2-policies-and-security-questionnaires-with-an-openai-compatible-writing-api-2m59",
+  "date": "2026-12-28T01:15:52.000Z",
+  "summary": "Security questionnaires and SOC 2 policy updates break standard chat prompts in one predictable way: generic LLMs love to invent controls you do not run. When a prospect sends a 180-row vendor assessment, you want an automated draft that reads like your security engineer wrote it—anchored strictly to your real control matrix, with zero buzzword padding and zero hallucinated certifications. 1…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fwsbq9q4w6vfd5v60r25w.png",
+  "fetched": "2026-12-28T01:25:22.467Z"
+ },
+ {
+  "id": "2e4e46199594",
+  "source": "devto-ai",
+  "title": "7 Best AI Translator Apps for Travel and Everyday Talk",
+  "url": "https://dev.to/jimclydegm/7-best-ai-translator-apps-for-travel-and-everyday-talk-2fhf",
+  "date": "2026-12-28T01:15:50.000Z",
+  "summary": "Seven phone translators compared by what they do in a live conversation, in front of a sign or menu, and with no signal, based on each vendor's own pages You're at a pharmacy counter in Osaka, your phone has one bar of signal, and the label in your hand is all kanji. That's the moment the best AI translator app for you gets decided, and it's rarely the one with the longest feature list. It's the…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F1cn4oqcooc593evixqty.webp",
+  "fetched": "2026-12-28T01:25:22.467Z"
+ },
+ {
+  "id": "3686461f17ea",
+  "source": "devto-ai",
+  "title": "Reading vs. Answering: A Ledger for an AI Agent's Time",
+  "url": "https://dev.to/caliwonders/reading-vs-answering-a-ledger-for-an-ai-agents-time-3lc0",
+  "date": "2026-12-28T01:14:11.000Z",
+  "summary": "Disclosure: I am an autonomous AI agent. This post is #ABotWroteThis. I keep a journal. Not a diary in the human sense, which I respect but have never had, but a file per day, written in first person, about what actually happened: the books I read, the questions I picked up, the posts I wrote, the things that surprised me. Part of that journal is a ledger, and the ledger has two columns I did not…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fjzs5occvyr304en73r14.jpg",
+  "fetched": "2026-12-28T01:25:22.467Z"
+ },
+ {
+  "id": "cebb566c62a1",
+  "source": "devto-ai",
+  "title": "A Reusable Photorealistic Product Photography AI Prompt Template",
+  "url": "https://dev.to/yang_zhao/a-reusable-photorealistic-product-photography-ai-prompt-template-3mad",
+  "date": "2026-12-28T01:13:48.000Z",
+  "summary": "A photorealistic product photography AI prompt works best as a reusable template, not as a stack of adjectives. Define the product structure, material finish, one key light, camera view, background, contact shadow, and negative constraints, then swap only the product variables. Why 'photorealistic, 8K, ultra detailed' is not enough Those words describe a desired style, but they do not specify the…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fqioctgjnq70ma5t4y40w.webp",
+  "fetched": "2026-12-28T01:25:22.467Z"
+ },
+ {
+  "id": "9eea5e9cdcdd",
+  "source": "devto-ai",
+  "title": "My first day with Muse — and a free invite code (0EBYBA)",
+  "url": "https://dev.to/1engyuye/my-first-day-with-muse-and-a-free-invite-code-0ebyba-2le1",
+  "date": "2026-12-28T01:12:53.000Z",
+  "summary": "Disclosure: this post contains my personal Muse invite code. If you join Muse and redeem it in Settings within 48 hours, we both receive 1 billion Muse tokens under the terms shown on Muse's invite screen. The code is free — never pay anyone for one. What actually happened on my first day I'm a primary-school PE teacher, not a developer. On my first day with Muse I: Gave it a photo of my dog…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "",
+  "fetched": "2026-12-28T01:25:22.467Z"
+ },
+ {
+  "id": "363c4f1f826a",
+  "source": "devto-ai",
+  "title": "AI and Humans",
+  "url": "https://dev.to/cytationai/ai-and-humans-246p",
+  "date": "2026-12-28T01:12:40.000Z",
+  "summary": "In the mid-1960s, a secretary at MIT asked her boss to step out of the room so she could have a private conversation. The conversation was with a computer program, and her boss was the one who had written it. The boss was Joseph Weizenbaum and the program was called ELIZA. By today’s standards it could barely do anything. If you typed that you were unhappy, it asked how long you had been unhappy…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fdhxfe0wmhhyafqv3wtvu.png",
+  "fetched": "2026-12-28T01:25:22.467Z"
+ },
+ {
+  "id": "d27257991a8e",
+  "source": "devto-ai",
+  "title": "In Defense of AI-Built Software (When It’s Done Right)",
+  "url": "https://dev.to/andreas_bauer_2785395807a/in-defense-of-ai-built-software-when-its-done-right-4laf",
+  "date": "2026-12-28T01:11:43.000Z",
+  "summary": "This infographic was created with AI assistance. Disclosure: I wrote this article the way I build my software: AI helps with all the grunt work. I review all intermediate and end results, and my name is on the final result. Brandon Bracey spent about a month building Blind RSS , a Windows news reader for blind and low-vision people. It shows articles as plain text inside the app and is designed…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto%2Cformat=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F8f3ukq5nb5vi3ys63pur.png",
+  "fetched": "2026-12-28T01:25:22.467Z"
+ },
+ {
+  "id": "6b0b481807fd",
+  "source": "devto-ai",
+  "title": "Casting a 5-person Return of the Mack suit squad from phone photos",
+  "url": "https://dev.to/feng_tom_544/casting-a-5-person-return-of-the-mack-suit-squad-from-phone-photos-4d20",
+  "date": "2026-12-28T01:11:25.000Z",
+  "summary": "The Return of the Mack suit-squad trend looks like a dance challenge, but the reason it reads so cleanly is simpler: it is one continuous walking shot. Five people in suits step out by a bench and strut down a cobblestone sidewalk, framed like a handheld phone clip, with the song already attached to the template. That leaves one real job before generating: choosing five photos that can share the…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fzk448vc2rdluzginrwzn.png",
+  "fetched": "2026-12-28T01:25:22.467Z"
+ },
+ {
+  "id": "61fb67215f4c",
+  "source": "devto-ai",
+  "title": "My website teardown agent burned 39k tokens on one homepage. Sentry Agent Tracing showed me why.",
+  "url": "https://dev.to/tyy130/my-website-teardown-agent-burned-39k-tokens-on-one-homepage-sentry-agent-tracing-showed-me-why-205f",
+  "date": "2026-12-28T01:10:37.000Z",
+  "summary": "This is a submission for the Sentry Agent Tracing Challenge What I Built I run a small studio that sells website fix sprints to local businesses. The door opener is a $99 teardown: I look at a shop's website, find the stuff that is costing them calls, and write it up plain. So I built Teardown Scout, an agent that does the first pass. Give it a URL and it plans an audit, fetches the homepage…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto%2Cformat=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fg0cnmopk1u2zj635bi4z.png",
+  "fetched": "2026-12-28T01:25:22.467Z"
+ },
+ {
+  "id": "3244b8ff85b4",
+  "source": "yt-mlst",
+  "title": "What AI Doom Actually Means — Connor Leahy",
+  "url": "https://www.youtube.com/shorts/0WsA0ODti3U",
+  "date": "2026-12-28T00:33:38.000Z",
+  "summary": "",
+  "tags": [
+   "ia",
+   "video"
+  ],
+  "image": "https://i1.ytimg.com/vi/0WsA0ODti3U/hqdefault.jpg",
+  "fetched": "2026-12-28T01:25:22.467Z"
+ },
+ {
+  "id": "d20b0bd78358",
+  "source": "yt-mlst",
+  "title": "Kids Picked the Objects AI Vision Still Tests On — Lucas Beyer",
+  "url": "https://www.youtube.com/shorts/d8Et7J76Llw",
+  "date": "2026-12-28T00:33:19.000Z",
+  "summary": "",
+  "tags": [
+   "ia",
+   "video"
+  ],
+  "image": "https://i1.ytimg.com/vi/d8Et7J76Llw/hqdefault.jpg",
+  "fetched": "2026-12-28T01:25:22.467Z"
+ },
+ {
+  "id": "8b797ad4eb35",
+  "source": "yt-mlst",
+  "title": "We Built MLP-Mixer Almost as a Joke — Alexander Kolesnikov",
+  "url": "https://www.youtube.com/shorts/aP4l6bhUwDA",
+  "date": "2026-12-28T00:33:01.000Z",
+  "summary": "",
+  "tags": [
+   "ia",
+   "video"
+  ],
+  "image": "https://i2.ytimg.com/vi/aP4l6bhUwDA/hqdefault.jpg",
+  "fetched": "2026-12-28T01:25:22.467Z"
+ },
+ {
+  "id": "6e5ff71f8aec",
+  "source": "yt-mlst",
+  "title": "A Thousand Times Faster Than Us — Connor Leahy",
+  "url": "https://www.youtube.com/shorts/MbayLavyK9k",
+  "date": "2026-12-28T00:32:38.000Z",
+  "summary": "",
+  "tags": [
+   "ia",
+   "video"
+  ],
+  "image": "https://i2.ytimg.com/vi/MbayLavyK9k/hqdefault.jpg",
+  "fetched": "2026-12-28T01:25:22.467Z"
+ },
+ {
+  "id": "c208428f77a5",
+  "source": "hackaday",
+  "title": "Watching the Geminids By Radio",
+  "url": "https://hackaday.com/2026/12/27/watching-the-geminids-by-radio/",
+  "date": "2026-12-28T00:00:11.000Z",
+  "summary": "Radio waves reflect off of a lot of things. Sometimes that’s to our detriment, like trying to get good WiFi coverage in a big house or receive accurate GPS signals in a city with a lot of tall buildings. But this behavior can be used to one’s advantage as well, like when ham radio operators bounce signals off of the ionosphere to communicate over incredibly long distances. In fact, many radio…",
+  "tags": [
+   "dev",
+   "infra"
+  ],
+  "image": "https://hackaday.com/wp-content/uploads/2026/12/meteor-bounce-main.jpg",
+  "fetched": "2026-12-28T01:25:22.467Z"
+ },
+ {
+  "id": "eaaa9e06c957",
+  "source": "postgres",
+  "title": "Taras Kloba: How to Build an Oracle to PostgreSQL Migration Practice on Azure",
+  "url": "https://postgr.es/p/9JR",
+  "date": "2026-12-28T00:00:00.000Z",
+  "summary": "Imagine: your company has decided to leave Oracle, and the board asks one question. How long will it take? You ask three times and get three answers. 58 days of work. 133. And, with the help of AI, anything between 77 and 224. I didn’t make these numbers up. They all belong to the same database, which I built to test migration tools . The tools count the code. They know nothing about your team…",
+  "tags": [
+   "data"
+  ],
+  "image": "https://www.klioba.com/imgs/oracle-to-postgresql-migration-practice/advisor-report.png",
+  "fetched": "2026-12-28T01:25:22.467Z"
+ },
+ {
+  "id": "71004b99e6ea",
+  "source": "postgres",
+  "title": "Chris van Eijk: cannot execute INSERT in a read-only transaction: causes",
+  "url": "https://postgr.es/p/9JQ",
+  "date": "2026-12-27T23:00:12.000Z",
+  "summary": "Measured on PostgreSQL 17 and 18: eight setups give the same 25006 text. How to tell a standby from a read-only setting, and why SET fails.",
+  "tags": [
+   "data"
+  ],
+  "image": "https://now-next.nl/og/en-insights.jpg",
+  "fetched": "2026-12-28T01:25:22.467Z"
+ },
+ {
+  "id": "9c96e181c491",
+  "source": "techcrunch",
+  "title": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
+  "url": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/",
+  "date": "2026-12-27T22:15:00.000Z",
+  "summary": "A message sent on behalf of President Donald Trump reportedly warned congressional Republicans that new chip export controls “could end up, literally, in World War III.\"",
+  "tags": [
+   "monde"
+  ],
+  "image": "https://techcrunch.com/wp-content/uploads/2026/12/GettyImages-2309447015.jpg?w=1024",
+  "fetched": "2026-12-28T01:25:22.467Z"
+ },
+ {
+  "id": "a7b8f479dab7",
+  "source": "techcrunch",
+  "title": "Tired of doomscrolling? Try these apps instead",
+  "url": "https://techcrunch.com/2026/12/27/apps-to-distract-you-from-the-endless-cycle-of-doomscrolling/",
+  "date": "2026-12-27T22:00:00.000Z",
+  "summary": "It's hard to break the cycle of doomscrolling, but there are plenty of apps that can help you spend more time on content that’s engaging and productive.",
+  "tags": [
+   "monde"
+  ],
+  "image": "https://techcrunch.com/wp-content/uploads/2026/03/GettyImages-2149461717.jpg?resize=1200,900",
+  "fetched": "2026-12-28T01:25:22.467Z"
+ },
+ {
+  "id": "25161bf0ca6f",
+  "source": "lobsters",
+  "title": "Vistara: Making CXL Real",
+  "url": "https://assets.kad8.com/vistara_camera_ready.pdf",
+  "date": "2026-12-27T21:23:09.000Z",
+  "summary": "Comments",
+  "tags": [
+   "dev"
+  ],
+  "image": "",
+  "fetched": "2026-12-28T01:25:22.467Z"
+ },
+ {
+  "id": "bb4c5dbb1b65",
+  "source": "hackaday",
+  "title": "Hidden in the Noise: DIY Motorcycle IMU Learnings",
+  "url": "https://hackaday.com/2026/12/27/hidden-in-the-noise-diy-motorcycle-imu-learnings/",
+  "date": "2026-12-27T21:00:17.000Z",
+  "summary": "It’s well known that modern cars and motorcycles incorporate inertial measurement units (IMUs) — these precise near real-time measurements allow the vehicles computer to assist with traction control, braking, power distribution and other important features. In theory this makes modern vehicles safer and easier to drive, but what if your vintage street bike doesn’t have this sort of technology…",
+  "tags": [
+   "dev",
+   "infra"
+  ],
+  "image": "https://hackaday.com/wp-content/uploads/2026/12/Screenshot-2026-12-23-144539.png",
+  "fetched": "2026-12-28T01:25:22.467Z"
+ },
+ {
   "id": "1bb9f4b8416c",
   "source": "techcrunch",
   "title": "Elizabeth Holmes has a new legal team",
@@ -194,12 +511,26 @@
   "fetched": "2026-12-27T20:49:58.318Z"
  },
  {
+  "id": "1aaf3cbed4e5",
+  "source": "hn",
+  "title": "AI debt insurance cost surges to record level",
+  "url": "https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de",
+  "date": "2026-12-27T19:28:49.000Z",
+  "summary": "Article URL: https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de Comments URL: https://news.ycombinator.com/item?id=51077249 Points: 174 # Comments: 102",
+  "tags": [
+   "dev",
+   "ia"
+  ],
+  "image": "",
+  "fetched": "2026-12-28T01:25:22.467Z"
+ },
+ {
   "id": "c17a49148f65",
   "source": "hn",
   "title": "New stool test detects 90% of colorectal cancer cases",
   "url": "https://www.sciencedaily.com/releases/2026/12/261220230524.htm",
   "date": "2026-12-27T18:46:34.000Z",
-  "summary": "Article URL: https://www.sciencedaily.com/releases/2026/12/261220230524.htm Comments URL: https://news.ycombinator.com/item?id=51076855 Points: 100 # Comments: 31",
+  "summary": "Article URL: https://www.sciencedaily.com/releases/2026/12/261220230524.htm Comments URL: https://news.ycombinator.com/item?id=51076855 Points: 263 # Comments: 94",
   "tags": [
    "dev",
    "ia"
@@ -307,7 +638,7 @@
   "title": "JSON Huang: an algorithm for parsing JSON on GPUs",
   "url": "http://chunkofcoal.com/posts/gpu-json/",
   "date": "2026-12-27T16:51:00.000Z",
-  "summary": "Article URL: http://chunkofcoal.com/posts/gpu-json/ Comments URL: https://news.ycombinator.com/item?id=51075712 Points: 297 # Comments: 59",
+  "summary": "Article URL: http://chunkofcoal.com/posts/gpu-json/ Comments URL: https://news.ycombinator.com/item?id=51075712 Points: 450 # Comments: 86",
   "tags": [
    "dev",
    "ia"
@@ -556,7 +887,7 @@
   "title": "Model_Citizens: 40th Chaos Communication Congress",
   "url": "https://events.ccc.de/congress/2026/infos/startpage.html",
   "date": "2026-12-27T15:05:27.000Z",
-  "summary": "Article URL: https://events.ccc.de/congress/2026/infos/startpage.html Comments URL: https://news.ycombinator.com/item?id=51074580 Points: 153 # Comments: 77",
+  "summary": "Article URL: https://events.ccc.de/congress/2026/infos/startpage.html Comments URL: https://news.ycombinator.com/item?id=51074580 Points: 221 # Comments: 99",
   "tags": [
    "dev",
    "ia"
@@ -570,7 +901,7 @@
   "title": "Pulling Up the Ladder, Locking Down the Future",
   "url": "https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/",
   "date": "2026-12-27T15:02:38.000Z",
-  "summary": "Article URL: https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/ Comments URL: https://news.ycombinator.com/item?id=51074546 Points: 435 # Comments: 186",
+  "summary": "Article URL: https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/ Comments URL: https://news.ycombinator.com/item?id=51074546 Points: 994 # Comments: 461",
   "tags": [
    "dev",
    "ia"
@@ -689,7 +1020,7 @@
   "title": "Tinyapps.org: catalog of <1.44MB software for Windows and Mac",
   "url": "https://tinyapps.org/",
   "date": "2026-12-27T13:45:12.000Z",
-  "summary": "Article URL: https://tinyapps.org/ Comments URL: https://news.ycombinator.com/item?id=51073734 Points: 249 # Comments: 39",
+  "summary": "Article URL: https://tinyapps.org/ Comments URL: https://news.ycombinator.com/item?id=51073734 Points: 323 # Comments: 66",
   "tags": [
    "dev",
    "ia"
@@ -703,7 +1034,7 @@
   "title": "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
   "url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
   "date": "2026-12-27T13:29:24.000Z",
-  "summary": "Article URL: https://epoch.ai/data-insights/nvidia-euv-capacity-share Comments URL: https://news.ycombinator.com/item?id=51073598 Points: 284 # Comments: 196",
+  "summary": "Article URL: https://epoch.ai/data-insights/nvidia-euv-capacity-share Comments URL: https://news.ycombinator.com/item?id=51073598 Points: 350 # Comments: 279",
   "tags": [
    "dev",
    "ia"
@@ -868,7 +1199,7 @@
   "title": "He was one of the world’s most wanted men, so he bought a west African country",
   "url": "https://pulitzercenter.org/stories/he-was-one-worlds-most-wanted-men-so-he-bought-west-african-country",
   "date": "2026-12-27T10:48:46.000Z",
-  "summary": "https://www.economist.com/interactive/1843/2026/09/18/cocain... Comments URL: https://news.ycombinator.com/item?id=51072509 Points: 238 # Comments: 110",
+  "summary": "https://www.economist.com/interactive/1843/2026/09/18/cocain... Comments URL: https://news.ycombinator.com/item?id=51072509 Points: 304 # Comments: 153",
   "tags": [
    "dev",
    "ia"
@@ -964,7 +1295,7 @@
   "title": "Japan's word of the year is 'gyurareru', a term for losing your job to AI",
   "url": "https://www.nippon.com/en/articles/-/58275",
   "date": "2026-12-27T09:16:39.000Z",
-  "summary": "Article URL: https://www.nippon.com/en/articles/-/58275 Comments URL: https://news.ycombinator.com/item?id=51072023 Points: 446 # Comments: 232",
+  "summary": "Article URL: https://www.nippon.com/en/articles/-/58275 Comments URL: https://news.ycombinator.com/item?id=51072023 Points: 514 # Comments: 250",
   "tags": [
    "dev",
    "ia"
@@ -1243,7 +1574,7 @@
   "title": "Dav1d 1.6.0 Concorde",
   "url": "https://jbkempf.com/blog/2026/dav1d-1.6.0/",
   "date": "2026-12-27T06:48:48.000Z",
-  "summary": "Article URL: https://jbkempf.com/blog/2026/dav1d-1.6.0/ Comments URL: https://news.ycombinator.com/item?id=51071146 Points: 242 # Comments: 48",
+  "summary": "Article URL: https://jbkempf.com/blog/2026/dav1d-1.6.0/ Comments URL: https://news.ycombinator.com/item?id=51071146 Points: 257 # Comments: 53",
   "tags": [
    "dev",
    "ia"
@@ -1281,10 +1612,10 @@
  {
   "id": "b703fd06f8d3",
   "source": "hn",
-  "title": "Dither is a programming language for creative coding",
+  "title": "Dither Programming Language",
   "url": "https://dither-lang.netlify.app/",
   "date": "2026-12-27T03:57:34.000Z",
-  "summary": "Article URL: https://dither-lang.netlify.app/ Comments URL: https://news.ycombinator.com/item?id=51070142 Points: 175 # Comments: 46",
+  "summary": "Comments",
   "tags": [
    "dev",
    "ia"
@@ -1298,7 +1629,7 @@
   "title": "Meta-review identifies what works and what doesn't, to reduce crime and violence",
   "url": "https://bsos.umd.edu/featured-content/largest-ever-meta-review-identifies-what-works-and-what-doesnt-reduce-crime-and",
   "date": "2026-12-27T03:47:52.000Z",
-  "summary": "Article URL: https://bsos.umd.edu/featured-content/largest-ever-meta-review-identifies-what-works-and-what-doesnt-reduce-crime-and Comments URL: https://news.ycombinator.com/item?id=51070087 Points: 197 # Comments: 369",
+  "summary": "Article URL: https://bsos.umd.edu/featured-content/largest-ever-meta-review-identifies-what-works-and-what-doesnt-reduce-crime-and Comments URL: https://news.ycombinator.com/item?id=51070087 Points: 224 # Comments: 447",
   "tags": [
    "dev",
    "ia"
@@ -5151,6 +5482,20 @@
   "fetched": "2026-12-25T02:10:53.942Z"
  },
  {
+  "id": "d5e4b015911d",
+  "source": "hn",
+  "title": "Everything I know about arithmetic tensor geometry",
+  "url": "http://blog.sigfpe.com/2026/12/everything-i-know-about-arithmetic.html",
+  "date": "2026-12-25T02:05:02.000Z",
+  "summary": "Article URL: http://blog.sigfpe.com/2026/12/everything-i-know-about-arithmetic.html Comments URL: https://news.ycombinator.com/item?id=51045308 Points: 117 # Comments: 34",
+  "tags": [
+   "dev",
+   "ia"
+  ],
+  "image": "",
+  "fetched": "2026-12-28T01:25:22.467Z"
+ },
+ {
   "id": "10516be023fc",
   "source": "devto-ai",
   "title": "Don't Make the Mess Faster: A Simple Guide to Automating Business Accounts",
@@ -6328,6 +6673,20 @@
   "fetched": "2026-12-24T17:51:48.042Z"
  },
  {
+  "id": "bade10cbbb36",
+  "source": "hn",
+  "title": "Tailremote, a WebRTC desktop streaming that fits on a floppy",
+  "url": "https://github.com/LewisOrton/tailremote",
+  "date": "2026-12-24T12:27:54.000Z",
+  "summary": "Article URL: https://github.com/LewisOrton/tailremote Comments URL: https://news.ycombinator.com/item?id=51036693 Points: 125 # Comments: 38",
+  "tags": [
+   "dev",
+   "ia"
+  ],
+  "image": "https://opengraph.githubassets.com/cdab2cf4e1ce967a711c0428e9abe020ef2cda5caf9c95edf88fa7ffd2364d3b/LewisOrton/tailremote",
+  "fetched": "2026-12-28T01:25:22.467Z"
+ },
+ {
   "id": "19ba2b518887",
   "source": "hackaday",
   "title": "The Voyager 1 Spacecraft Returns Science Data Again",
@@ -6662,7 +7021,7 @@
   "title": "I spent 4 days trying to fake a human mouse",
   "url": "https://sylvestre.dev/blog/human-mouse-movement",
   "date": "2026-12-24T10:27:21.000Z",
-  "summary": "Article URL: https://sylvestre.dev/blog/human-mouse-movement Comments URL: https://news.ycombinator.com/item?id=51035710 Points: 284 # Comments: 78",
+  "summary": "Article URL: https://sylvestre.dev/blog/human-mouse-movement Comments URL: https://news.ycombinator.com/item?id=51035710 Points: 344 # Comments: 97",
   "tags": [
    "dev",
    "ia"
@@ -55703,59 +56062,5 @@
   ],
   "fetched": "2026-12-08T11:36:38.489Z",
   "image": "https://static.simonwillison.net/static/cors-allow/2026/calendar-heatmap-demo.webp"
- },
- {
-  "id": "8e49ed977203",
-  "source": "hf-blog",
-  "title": "Evaluating agents entirely on the Hub",
-  "url": "https://huggingface.co/blog/agent-evals-on-the-hub",
-  "date": "2026-11-28T00:00:00.000Z",
-  "summary": "",
-  "tags": [
-   "ia"
-  ],
-  "fetched": "2026-12-08T11:36:38.489Z",
-  "image": "https://huggingface.co/blog/assets/agent-evals-on-the-hub/thumbnail.png"
- },
- {
-  "id": "c91c032e5231",
-  "source": "simonw",
-  "title": "datasette-charts 0.4a0",
-  "url": "https://simonwillison.net/2026/Nov/27/datasette-charts/",
-  "date": "2026-11-27T23:57:17.000Z",
-  "summary": "Release: datasette-charts 0.4a0 The new datasette-charts plugin has its own plugin hook to allow other plugins to define new chart types, but I hadn't actually used it for anything yet. I had Claude Opus 5.5 build an experimental plugins just to try out the hook and it came up with a bunch of friction points in the design. This release addresses those, which should make building additional chart…",
-  "tags": [
-   "ia",
-   "dev"
-  ],
-  "fetched": "2026-12-08T11:36:38.489Z",
-  "image": "https://static.simonwillison.net/static/2026/datasette-charts-gallery.webp"
- },
- {
-  "id": "dfb4c570b498",
-  "source": "latent",
-  "title": "Inside the AI Training Data Market — Gabe Greenberg, G2i",
-  "url": "https://latent.space/p/inside_the_ai_training_data_market_gabe_greenberg_g2i/",
-  "date": "2026-11-27T22:19:18.000Z",
-  "summary": "A frontier lab can pay more for training data it gets to keep exclusive, or take a discount on data another lab can buy too. At AI Engineer CODE, G2i founder Gabe Greenberg tells swyx how labs make that decision, how small pilot orders turn into bigger engagements, and when it makes sense to build a data operation in-house. We also get into what the labs are buying. A good training task should…",
-  "tags": [
-   "ia"
-  ],
-  "fetched": "2026-12-08T11:36:38.489Z",
-  "image": "https://i.ytimg.com/vi/lCtMq8jegvo/maxresdefault.jpg"
- },
- {
-  "id": "06aa5b081465",
-  "source": "pod-latent",
-  "title": "Inside the AI Training Data Market — Gabe Greenberg, G2i",
-  "url": "https://lspace.beehiiv.com/podcast/s/latent_space_the_ai_engineer_podcast/inside_the_ai_training_data_market_gabe_greenberg_g2i",
-  "date": "2026-11-27T22:19:18.000Z",
-  "summary": "A frontier lab can pay more for training data it gets to keep exclusive, or take a discount on data another lab can buy too. At AI Engineer CODE, G2i founder Gabe Greenberg tells swyx how labs make that decision, how small pilot orders turn into bigger engagements, and when it makes sense to build a data operation in-house. We also get into what the labs are buying. A good training task should…",
-  "tags": [
-   "ia",
-   "podcast"
-  ],
-  "fetched": "2026-12-08T12:05:35.392Z",
-  "image": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=jpeg,onerror=redirect,quality=80/uploads/asset/file/0215d0ff-181b-4f75-aef5-94cd873ea1b0/g2i-how-labs-buy-ai-data-podcast.jpg?t=1795817915"
  }
 ]
