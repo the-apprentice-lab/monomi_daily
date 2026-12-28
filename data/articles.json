@@ -1,5 +1,423 @@
 [
  {
+  "id": "c8d3fb8f11a4",
+  "source": "devto-ai",
+  "title": "Route OpenAI-Compatible Chat Across Providers with AISIX",
+  "url": "https://dev.to/yilialinn/route-openai-compatible-chat-across-providers-with-aisix-2e45",
+  "date": "2026-12-28T10:00:04.000Z",
+  "summary": "Originally published by API7.ai on API7.ai on 2026-12-08. This republication was prepared with AI assistance. The original article’s drafting process has not been verified. AISIX AI Gateway lets an application use one OpenAI-compatible Chat Completions endpoint for multiple LLM providers. Set the OpenAI SDK’s base URL to the gateway origin followed by /v1 , send an AISIX caller API key, and use a…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F9nr80etq8rahx6vobayg.png",
+  "fetched": "2026-12-28T10:00:45.925Z"
+ },
+ {
+  "id": "a60fb2f8b871",
+  "source": "devto-ai",
+  "title": "AI Agent Memory Infrastructure Is Forcing a Complete Cloud Rearchitecture",
+  "url": "https://dev.to/metechtech/ai-agent-memory-infrastructure-is-forcing-a-complete-cloud-rearchitecture-45l5",
+  "date": "2026-12-28T10:00:03.000Z",
+  "summary": "The cloud infrastructure you built for humans is obsolete. When AI can generate production code in seconds but your deployment pipeline takes three minutes, your bottleneck isn’t compute—it’s architecture. Three companies just demonstrated what happens when you stop optimizing for human developers and start optimizing for agents: Cloudflare built AI agent memory infrastructure as a managed…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Flyujbubonxqly2ttzt9m.png",
+  "fetched": "2026-12-28T10:00:45.925Z"
+ },
+ {
+  "id": "6464fae64151",
+  "source": "devto-ai",
+  "title": "Claude Desktop and a folder outside it: pulling shared rules into CLAUDE.md",
+  "url": "https://dev.to/robswierk/claude-desktop-and-a-folder-outside-it-pulling-shared-rules-into-claudemd-30d1",
+  "date": "2026-12-28T10:00:00.000Z",
+  "summary": "On 2026-12-25 we shipped a change to one of our projects that had been idle since 9 October 2026: 8 files changed, 304 lines added, 23 removed. Part of it concerns Claude. The CLAUDE.md now pulls in the rules of our shared node through a single @ line, because that folder lies outside Claude Desktop. The commit message states that reason in one clause and says nothing more about how Claude…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fln52f6eijg0rhshzr3v5.png",
+  "fetched": "2026-12-28T10:00:45.925Z"
+ },
+ {
+  "id": "23a2f7dabf80",
+  "source": "devto-ai",
+  "title": "Chatbot Data Breach: Why a Chat Widget Is Also a Data Store",
+  "url": "https://dev.to/sauliussteponkus/chatbot-data-breach-why-a-chat-widget-is-also-a-data-store-570k",
+  "date": "2026-12-28T10:00:00.000Z",
+  "summary": "People type things into website chat windows that they would never put in a contact form: order numbers, delivery addresses, account questions, sometimes something personal. All of that text has to be stored somewhere. Often it is stored not by the business that runs the website, but by the chatbot provider whose widget sits in the corner of the page. A breach at a Japanese chatbot provider shows…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fplanas.aisys.lt%2Fuploads%2F2026%2F12%2F23%2F4825ac3d4ca42cfa4ddeb78cf687a4ab.png",
+  "fetched": "2026-12-28T10:00:45.925Z"
+ },
+ {
+  "id": "a17262ad0e84",
+  "source": "devto-ai",
+  "title": "Familienstreits sind konstruktionsbedingt ungewinnbar. Das ist kein Fehler deiner Familie — es ist eine fehlende Institution.",
+  "url": "https://dev.to/debatora/familienstreits-sind-konstruktionsbedingt-ungewinnbar-das-ist-kein-fehler-deiner-familie-es-ist-1gg3",
+  "date": "2026-12-28T10:00:00.000Z",
+  "summary": "Jede Familie hat den Streit. Nicht einen Streit — den Streit. Der jedes Jahr in derselben Form wiederkommt, mit denselben Beats, wo beide Seiten Zeilen liefern, die sie offensichtlich seit Jahren geprobt haben, und niemand jemals auch nur einen Punkt zugestanden hat. Der Streit besteht nicht, weil deine Familie schlecht streitet. Er besteht, weil er strukturell ungewinnbar ist — und ungewinnbare…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fz6ymx7trw3p7gvax8cj0.png",
+  "fetched": "2026-12-28T10:00:45.925Z"
+ },
+ {
+  "id": "d33db09a9d3c",
+  "source": "devto-ai",
+  "title": "Legacy Code Is Not Dead. AI Just Made It Readable Again",
+  "url": "https://dev.to/faraz_farhan_83ed23a154a2/legacy-code-is-not-dead-ai-just-made-it-readable-again-5em6",
+  "date": "2026-12-28T10:00:00.000Z",
+  "summary": "Every company has a file nobody wants to open. AI just gave us a flashlight for it. You know the file. It was written by someone who left years ago. The function names made sense in a meeting nobody recorded. A comment says do not touch this, with no reason attached. The business still depends on it every single day, which is exactly why everyone is afraid of it. For a long time, the plan was…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fbax97gsomufnf4v8mc94.webp",
+  "fetched": "2026-12-28T10:00:45.925Z"
+ },
+ {
+  "id": "fd3a3b706217",
+  "source": "devto-ai",
+  "title": "6 Data Governance Tools Compared for Data and AI",
+  "url": "https://dev.to/rajeev_gupta_388f9db57d79/6-data-governance-tools-compared-for-data-and-ai-2j0k",
+  "date": "2026-12-28T10:00:00.000Z",
+  "summary": "When a customer record changes in Salesforce, should the update appear in QuickBooks, Microsoft D365, Shopify, or your warehouse? Which system owns the field? Who approves access? What happens when the values do not match? These questions sit at the center of effective data management. Data governance tools help answer them by documenting definitions, ownership, quality rules, lineage, privacy…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fmiro.medium.com%2Fv2%2Fresize%3Afit%3A1400%2F1%2AJK66BWExEKhShHIUp2WyYA.png",
+  "fetched": "2026-12-28T10:00:45.925Z"
+ },
+ {
+  "id": "ddec5afe6fcd",
+  "source": "devto-ai",
+  "title": "Playwright MCP vs a Hosted Browser Agent: 8 Tasks Tested",
+  "url": "https://dev.to/kevin_menesesgonzlez/playwright-mcp-vs-a-hosted-browser-agent-8-tasks-tested-4n5p",
+  "date": "2026-12-28T10:00:00.000Z",
+  "summary": "Sponsored by TinyFish. TinyFish paid for this article and saw it before it went live. The test, the tasks and the scores are mine, and both tools ran the same test. You add Playwright MCP to Claude Code and ask it to fill a form. It works. Then you look at the session: 30 tool calls, and the page was read back into the context after almost every one. That's the trade with Playwright MCP . Claude…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto%2Cformat=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F794ywcmnk8t81k5jnyk1.png",
+  "fetched": "2026-12-28T10:00:45.925Z"
+ },
+ {
+  "id": "5d3cd7b5bfcc",
+  "source": "devto-ai",
+  "title": "Adding Images to Your AI Feature? 5 Multimodal Pitfalls Nobody Warns You About",
+  "url": "https://dev.to/novaastrax/adding-images-to-your-ai-feature-5-multimodal-pitfalls-nobody-warns-you-about-21fg",
+  "date": "2026-12-28T09:59:48.000Z",
+  "summary": "Adding image input to an AI feature looks like a one-line change: send the picture along with the prompt, get a smarter answer. In practice, multimodal input introduces failure modes that text-only features never had. Here are the five that bite first. 1. The image is resized before the model sees it Most multimodal models downscale images internally, often to a fixed grid. Small text in a…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F1zzleip8g3et1eq707h8.png",
+  "fetched": "2026-12-28T10:00:45.925Z"
+ },
+ {
+  "id": "532244e90462",
+  "source": "devto-ai",
+  "title": "Shipping a Production Python FastMCP Server (Streamable HTTP, API-Key Auth & Rate Limits)",
+  "url": "https://dev.to/trung_dang/shipping-a-production-python-fastmcp-server-streamable-http-api-key-auth-rate-limits-197f",
+  "date": "2026-12-28T09:59:18.000Z",
+  "summary": "Almost every Model Context Protocol (MCP) tutorial stops at a local stdio script running on your laptop. The moment you try to deploy a remote MCP server for teams or paying SaaS users, four production pitfalls hit immediately: Corrupted JSON-RPC frames from print() : Any accidental write to stdout breaks MCP transports — all structured logs must route strictly to stderr . Missing ASGI auth &…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fk32qfpr6mkjpsdymyrsz.png",
+  "fetched": "2026-12-28T10:00:45.925Z"
+ },
+ {
+  "id": "327901bc9348",
+  "source": "devto-ai",
+  "title": "Best SwitchyOmega Alternatives in 2027: 5 Browser Proxy Extensions Compared",
+  "url": "https://dev.to/ipfoxy/best-switchyomega-alternatives-in-2027-5-browser-proxy-extensions-compared-a8o",
+  "date": "2026-12-28T09:59:00.000Z",
+  "summary": "Using different proxy locations in the same browser can be a hassle. One website needs a Japan proxy, another requires a US connection, and switching to a Korea-based workflow means configuring everything again. If you used SwitchyOmega, this probably sounds familiar. But with the original project no longer maintained, Chrome users need an alternative. Can tools like ZeroOmega and FoxyProxy fill…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto%2Cformat=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fok1vcjx1i2c77oi7ovfp.png",
+  "fetched": "2026-12-28T10:00:45.925Z"
+ },
+ {
+  "id": "15427edb1136",
+  "source": "devto-ai",
+  "title": "How to Implement Authentication and Authorization for AI Agents",
+  "url": "https://dev.to/kami_butt_69b922ade8de012/how-to-implement-authentication-and-authorization-for-ai-agents-3980",
+  "date": "2026-12-28T09:59:00.000Z",
+  "summary": "Most agent security advice is theatre. You write \"you may only read the calendar\" in a system prompt, hand the agent a credential that can delete the calendar, and call it guardrails. It isn't. It's a polite request stapled to a loaded key. If the credential can write, the system can write — whatever the prompt says. Prompt injection, a poisoned web page, a manipulative email: any of them can…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F9h8m0xyiurl7rr9fy4ct.jpg",
+  "fetched": "2026-12-28T10:00:45.925Z"
+ },
+ {
+  "id": "228c9267733c",
+  "source": "lobsters",
+  "title": "Abolish AI – There are many who reject the logic of the machine. You are not alone",
+  "url": "https://abolish-ai.net/",
+  "date": "2026-12-28T09:13:31.000Z",
+  "summary": "Comments",
+  "tags": [
+   "dev"
+  ],
+  "image": "",
+  "fetched": "2026-12-28T10:00:45.925Z"
+ },
+ {
+  "id": "12f57a43fe92",
+  "source": "hackaday",
+  "title": "Reverse-Engineering an Ultra-Optimized Panel Voltage Meter",
+  "url": "https://hackaday.com/2026/12/28/reverse-engineering-an-ultra-optimized-panel-voltage-meter/",
+  "date": "2026-12-28T09:00:35.000Z",
+  "summary": "Although panel voltage meters do not seem like such an exciting component in general, the round, 22 mm voltage display that [Big Clive] had recently in for a teardown and reverse-engineering session does provide a good example of how one can optimize such a device to minimize cost and used space. Only a total of nine components are involved, including the tri-state multiplexed display and the…",
+  "tags": [
+   "dev",
+   "infra"
+  ],
+  "image": "https://hackaday.com/wp-content/uploads/2026/12/optimised_panel_voltage_meter_schematic_big_clive_youtube.jpg",
+  "fetched": "2026-12-28T10:00:45.925Z"
+ },
+ {
+  "id": "809fd6d1763a",
+  "source": "korben",
+  "title": "Windows 3.1 - Le code source a fuité",
+  "url": "https://korben.info/windows-3-1-code-source-fuite.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+  "date": "2026-12-28T08:44:53.000Z",
+  "summary": "Le code source de Windows 3.1, sorti en 1992, est maintenant disponible sur le net dans son intégralité depuis le 25 décembre. Sacré cadeau de Noël ! En effet, quelqu'un a déposé sur Internet Archive l'image d'un CD gravé, et même si sa fiche parle d'OS/2, le système d'exploitation d'IBM, c'est bien le code de Windows 3.1 qu'on y trouve. Après c'est moins bizarre que ça en a l'air, puisque les…",
+  "tags": [
+   "dev",
+   "fr"
+  ],
+  "image": "https://korben.info/windows-3-1-code-source-fuite/windows-3-1-code-source-fuite-1-88f095a9.png",
+  "fetched": "2026-12-28T10:00:45.925Z"
+ },
+ {
+  "id": "c449e0904fd9",
+  "source": "korben",
+  "title": "Odysseus - Retrouvez les colonnes du Finder sous Linux",
+  "url": "https://korben.info/odysseus-gestionnaire-fichiers-linux.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+  "date": "2026-12-28T08:08:30.000Z",
+  "summary": "Odysseus sous Linux est un gestionnaire de fichiers qui reprend fièrement l'allure de Fichiers (alias Nautilus, l'explorateur de GNOME), et y ajoute la vue en colonnes du Finder de macOS. Ainsi, quand vous débarquez dans un dossier, son contenu s'ouvre dans la colonne d'à côté, et les dossiers parents restent visibles quand même. Et c'est cool parce que tout peut se piloter là-dedans avec les…",
+  "tags": [
+   "dev",
+   "fr"
+  ],
+  "image": "https://korben.info/odysseus-gestionnaire-fichiers-linux/odysseus-gestionnaire-fichiers-linux-1-29806c7f.png",
+  "fetched": "2026-12-28T10:00:45.925Z"
+ },
+ {
+  "id": "c6c20fc5e561",
+  "source": "frenchweb",
+  "title": "CES 2027 : le guide indispensable pour ne pas passer à côté de l’essentiel",
+  "url": "https://www.frenchweb.fr/ces-2027-le-guide-indispensable-pour-ne-pas-passer-a-cote-de-l-essentiel/900000128?utm_source=rss&utm_medium=syndication&utm_campaign=flux_general&utm_content=article",
+  "date": "2026-12-28T08:01:22.000Z",
+  "summary": "IN THE LOOP · La rédaction de FRENCHWEB · 28/12/2026 Crédit : FRENCHWEB — illustration générée par IA Du 6 au 9 janvier, Las Vegas accueillera le CES 2027. Pour préparer le salon ou suivre les innovations à distance, la rédaction de FRENCHWEB a recensé 362 entreprises et 503 innovations et références, et conçu 20 parcours thématiques. Lire l’article sur FRENCHWEB.FR → Depuis 2008, FrenchWeb…",
+  "tags": [
+   "french",
+   "monde",
+   "fr"
+  ],
+  "image": "https://www.frenchweb.fr/wp-content/uploads/editorial/9a45bb7058a4b7d6714a082db2ad699077e1457c1d89ac2a3f3fca5263d6b16e.jpg",
+  "fetched": "2026-12-28T10:00:45.925Z"
+ },
+ {
+  "id": "5228ff23fb6c",
+  "source": "maddyness",
+  "title": "La prospection téléphonique B2B n'est pas morte : les entreprises ont simplement oublié comment parler à leurs prospects",
+  "url": "https://www.maddyness.com/2026/12/28/prospection-telephonique-b2b-conversation-commerciale/",
+  "date": "2026-12-28T08:00:51.000Z",
+  "summary": "L’article La prospection téléphonique B2B n'est pas morte : les entreprises ont simplement oublié comment parler à leurs prospects est apparu en premier sur Maddyness - Le média pour comprendre l'économie de demain .",
+  "tags": [
+   "french",
+   "monde",
+   "fr"
+  ],
+  "image": "https://www.maddyness.com/app/uploads/2026/12/Illus-V5-2026-12-27T175333.286.png",
+  "fetched": "2026-12-28T10:00:45.925Z"
+ },
+ {
+  "id": "2259b000597d",
+  "source": "korben",
+  "title": "Dope OS - Doom dans un GIF, et comment y mettre votre jeu",
+  "url": "https://korben.info/dope-os-linux-doom-gif.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+  "date": "2026-12-28T07:44:27.000Z",
+  "summary": "Trop marrant ce truc vous allez voir ! Dope OS n'est pas un Linux pour drogué mais un vrai petit Linux équipé du jeu Doom qui a la particularité d'être contenu entièrement (l'OS + le jeu) dans un GIF animé ! Oui, cette matrice est folle ! Vous ouvrez l'image et elle s'anime comme n'importe quel GIF sauf que si vous remplacez l'extension .gif par .html et que vous l'ouvrez dans votre navigateur…",
+  "tags": [
+   "dev",
+   "fr"
+  ],
+  "image": "https://korben.info/dope-os-linux-doom-gif/dope-os-linux-doom-gif-1-be509b98.png",
+  "fetched": "2026-12-28T10:00:45.925Z"
+ },
+ {
+  "id": "d026d5f2b16f",
+  "source": "hn",
+  "title": "I'm Exhausted",
+  "url": "https://news.ycombinator.com/item?id=51083345",
+  "date": "2026-12-28T07:38:47.000Z",
+  "summary": "I'll most likely end this post by blaming everything on AI, but I know very well that isn't the case. Yes, a huge change is happening. I've been working in software for 15 years, and some habits need to change. The way we do our work is quite literally changing fast. The scary part is that this change is happening blindly. There are no rules, no order, nothing. Nobody knows who is doing what…",
+  "tags": [
+   "dev",
+   "ia"
+  ],
+  "image": "",
+  "fetched": "2026-12-28T10:00:45.925Z"
+ },
+ {
+  "id": "dab7bf677e16",
+  "source": "yt-mlst",
+  "title": "ChatGPT Is a Rock of Uranium Ore — Connor Leahy",
+  "url": "https://www.youtube.com/shorts/c_40MUJu67Q",
+  "date": "2026-12-28T06:36:18.000Z",
+  "summary": "",
+  "tags": [
+   "ia",
+   "video"
+  ],
+  "image": "https://i4.ytimg.com/vi/c_40MUJu67Q/hqdefault.jpg",
+  "fetched": "2026-12-28T10:00:45.925Z"
+ },
+ {
+  "id": "434c3818c44b",
+  "source": "yt-mlst",
+  "title": "A 10% Chance of Killing Your Kids — Connor Leahy",
+  "url": "https://www.youtube.com/shorts/gOinftthJkY",
+  "date": "2026-12-28T06:34:58.000Z",
+  "summary": "",
+  "tags": [
+   "ia",
+   "video"
+  ],
+  "image": "https://i4.ytimg.com/vi/gOinftthJkY/hqdefault.jpg",
+  "fetched": "2026-12-28T10:00:45.925Z"
+ },
+ {
+  "id": "21c4d14e6093",
+  "source": "lobsters",
+  "title": "FM Radio Cartridge for Game Boy",
+  "url": "https://epbarger.github.io/electronics/2026/08/25/game-boy-fm-radio-cartridge.html",
+  "date": "2026-12-28T06:20:18.000Z",
+  "summary": "Comments",
+  "tags": [
+   "dev"
+  ],
+  "image": "",
+  "fetched": "2026-12-28T10:00:45.925Z"
+ },
+ {
+  "id": "aed02cad5f76",
+  "source": "hackaday",
+  "title": "Floptini: USB Floppy Controller on a Pico 2",
+  "url": "https://hackaday.com/2026/12/27/floptini-usb-floppy-controller-on-a-pico-2/",
+  "date": "2026-12-28T06:00:33.000Z",
+  "summary": "The Floptini project by [Andrew Lynch] promises to be not just a way to connect typical 34-pin Shugart floppy disk drives via USB to PCs as a mass-storage device, but also to provide access to the raw magnetic flux data of the floppy disk. For the brains on the custom PCB we find an RP2350-based Pico 2 board, which uses the PIO peripheral to handle the MFM-related timing for the on-disk data…",
+  "tags": [
+   "dev",
+   "infra"
+  ],
+  "image": "https://hackaday.com/wp-content/uploads/2026/12/floptini.png",
+  "fetched": "2026-12-28T10:00:45.925Z"
+ },
+ {
+  "id": "a4e5423187a3",
+  "source": "lobsters",
+  "title": "30 years on Linux, and where I'm going from there",
+  "url": "https://chronicles.mad-scientist.club/tales/xxx/",
+  "date": "2026-12-28T05:02:39.000Z",
+  "summary": "Comments",
+  "tags": [
+   "dev"
+  ],
+  "image": "",
+  "fetched": "2026-12-28T10:00:45.925Z"
+ },
+ {
+  "id": "6350f3781f98",
+  "source": "lobsters",
+  "title": "cargo-portable: Cross-compile portable Rust binaries without Docker, gcc, or preinstalled cross-compiler sysroot",
+  "url": "https://cargo-portable.netlify.app/",
+  "date": "2026-12-28T03:42:03.000Z",
+  "summary": "Comments",
+  "tags": [
+   "dev"
+  ],
+  "image": "",
+  "fetched": "2026-12-28T10:00:45.925Z"
+ },
+ {
+  "id": "552d8657e627",
+  "source": "hackaday",
+  "title": "Hackaday Links: December 27, 2026",
+  "url": "https://hackaday.com/2026/12/27/hackaday-links-december-27-2026/",
+  "date": "2026-12-28T03:00:31.000Z",
+  "summary": "If you’ve found yourself thinking that what they’re charging for storage these days is highway robbery, you may be more right than you realized: A group of well-organized thieves has been targeting shipments of SD cards and other tech hardware. The U.S. Department of Justice reports that the accused surveilled warehouses to see when trucks loaded with valuable hardware were leaving, and then…",
+  "tags": [
+   "dev",
+   "infra"
+  ],
+  "image": "https://hackaday.com/wp-content/uploads/2014/11/had-links-banner.jpg",
+  "fetched": "2026-12-28T10:00:45.925Z"
+ },
+ {
+  "id": "5a36439b6361",
+  "source": "hn",
+  "title": "Writing Leads to Thinking",
+  "url": "https://www.historians.org/perspectives-article/how-writing-leads-to-thinking-february-2010/",
+  "date": "2026-12-28T02:59:06.000Z",
+  "summary": "Article URL: https://www.historians.org/perspectives-article/how-writing-leads-to-thinking-february-2010/ Comments URL: https://news.ycombinator.com/item?id=51081074 Points: 388 # Comments: 96",
+  "tags": [
+   "dev",
+   "ia"
+  ],
+  "image": "",
+  "fetched": "2026-12-28T10:00:45.925Z"
+ },
+ {
+  "id": "5837efec41d7",
+  "source": "hn",
+  "title": "Anthropic engineer confirms putting a trojan in Claude Desktop",
+  "url": "https://twitter.com/addyosmani/status/2137276318526148657",
+  "date": "2026-12-28T02:32:15.000Z",
+  "summary": "Article URL: https://twitter.com/addyosmani/status/2137276318526148657 Comments URL: https://news.ycombinator.com/item?id=51080837 Points: 1407 # Comments: 399",
+  "tags": [
+   "dev",
+   "ia"
+  ],
+  "image": "",
+  "fetched": "2026-12-28T10:00:45.925Z"
+ },
+ {
+  "id": "0c31ac91734c",
+  "source": "hn",
+  "title": "Researchers use RH lean formalization to leap frog Qwens's math abilities",
+  "url": "https://arxiv.org/abs/2612.32252",
+  "date": "2026-12-28T01:49:16.000Z",
+  "summary": "Article URL: https://arxiv.org/abs/2612.32252 Comments URL: https://news.ycombinator.com/item?id=51080492 Points: 113 # Comments: 47",
+  "tags": [
+   "dev",
+   "ia"
+  ],
+  "image": "",
+  "fetched": "2026-12-28T10:00:45.925Z"
+ },
+ {
   "id": "2986c4fefe23",
   "source": "devto-ai",
   "title": "2026 State of Production AI in Puerto Rico: Bilingual Reality, Resilience & ROI",
@@ -68,6 +486,20 @@
   ],
   "image": "https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F1cn4oqcooc593evixqty.webp",
   "fetched": "2026-12-28T01:25:22.467Z"
+ },
+ {
+  "id": "aa21764f8b92",
+  "source": "hn",
+  "title": "Ask HN: What are you building in your Christmas holidays?",
+  "url": "https://news.ycombinator.com/item?id=51080177",
+  "date": "2026-12-28T01:14:56.000Z",
+  "summary": "I've started working on my Commander Keen FPS puzzle quake like platformer remake, and it's tons of fun to work on! Still early stage, lots of bugs included, but that's what we're building things like this for, right? Video: https://www.youtube.com/watch?v=cS_yhG3PGwI PS: Also, belated Merry Christmas everyone! Comments URL: https://news.ycombinator.com/item?id=51080177 Points: 123 # Comments: 324",
+  "tags": [
+   "dev",
+   "ia"
+  ],
+  "image": "",
+  "fetched": "2026-12-28T10:00:45.925Z"
  },
  {
   "id": "3686461f17ea",
@@ -168,6 +600,34 @@
   "fetched": "2026-12-28T01:25:22.467Z"
  },
  {
+  "id": "612274d9094c",
+  "source": "hn",
+  "title": "M4 Max on Linux: up to 2.8× the battery life",
+  "url": "https://axxzywastaken.github.io/aurora-feed/",
+  "date": "2026-12-28T00:56:44.000Z",
+  "summary": "Article URL: https://axxzywastaken.github.io/aurora-feed/ Comments URL: https://news.ycombinator.com/item?id=51080048 Points: 498 # Comments: 260",
+  "tags": [
+   "dev",
+   "ia"
+  ],
+  "image": "",
+  "fetched": "2026-12-28T10:00:45.925Z"
+ },
+ {
+  "id": "ca62b21c918e",
+  "source": "hn",
+  "title": "Ansible Galaxy down over 24 hours, no ETA for recovery",
+  "url": "https://status.ansible.community",
+  "date": "2026-12-28T00:46:43.000Z",
+  "summary": "Article URL: https://status.ansible.community Comments URL: https://news.ycombinator.com/item?id=51079983 Points: 152 # Comments: 61",
+  "tags": [
+   "dev",
+   "ia"
+  ],
+  "image": "",
+  "fetched": "2026-12-28T10:00:45.925Z"
+ },
+ {
   "id": "3244b8ff85b4",
   "source": "yt-mlst",
   "title": "What AI Doom Actually Means — Connor Leahy",
@@ -224,6 +684,20 @@
   "fetched": "2026-12-28T01:25:22.467Z"
  },
  {
+  "id": "bf6f5d0bfc6e",
+  "source": "hn",
+  "title": "AI in 2050: Three obsessions and a utopia",
+  "url": "https://royalsociety.org/opinions/2026/12/ai-in-2050-three-obsessions-and-a-utopia/",
+  "date": "2026-12-28T00:19:36.000Z",
+  "summary": "Article URL: https://royalsociety.org/opinions/2026/12/ai-in-2050-three-obsessions-and-a-utopia/ Comments URL: https://news.ycombinator.com/item?id=51079804 Points: 130 # Comments: 80",
+  "tags": [
+   "dev",
+   "ia"
+  ],
+  "image": "https://royalsociety.org/-/media/opinions/2026/12/ai-perspectives-ai-in-2050.jpg",
+  "fetched": "2026-12-28T10:00:45.925Z"
+ },
+ {
   "id": "c208428f77a5",
   "source": "hackaday",
   "title": "Watching the Geminids By Radio",
@@ -249,6 +723,20 @@
   ],
   "image": "https://www.klioba.com/imgs/oracle-to-postgresql-migration-practice/advisor-report.png",
   "fetched": "2026-12-28T01:25:22.467Z"
+ },
+ {
+  "id": "594b78570a58",
+  "source": "hn",
+  "title": "Anthropic engineer: \"Claude should be allowed to kill in some circumstances\"",
+  "url": "https://twitter.com/nicodalporto/status/2137242152950452287",
+  "date": "2026-12-27T23:05:55.000Z",
+  "summary": "Article URL: https://twitter.com/nicodalporto/status/2137242152950452287 Comments URL: https://news.ycombinator.com/item?id=51079241 Points: 382 # Comments: 303",
+  "tags": [
+   "dev",
+   "ia"
+  ],
+  "image": "",
+  "fetched": "2026-12-28T10:00:45.925Z"
  },
  {
   "id": "71004b99e6ea",
@@ -638,7 +1126,7 @@
   "title": "JSON Huang: an algorithm for parsing JSON on GPUs",
   "url": "http://chunkofcoal.com/posts/gpu-json/",
   "date": "2026-12-27T16:51:00.000Z",
-  "summary": "Article URL: http://chunkofcoal.com/posts/gpu-json/ Comments URL: https://news.ycombinator.com/item?id=51075712 Points: 450 # Comments: 86",
+  "summary": "Article URL: http://chunkofcoal.com/posts/gpu-json/ Comments URL: https://news.ycombinator.com/item?id=51075712 Points: 571 # Comments: 103",
   "tags": [
    "dev",
    "ia"
@@ -887,7 +1375,7 @@
   "title": "Model_Citizens: 40th Chaos Communication Congress",
   "url": "https://events.ccc.de/congress/2026/infos/startpage.html",
   "date": "2026-12-27T15:05:27.000Z",
-  "summary": "Article URL: https://events.ccc.de/congress/2026/infos/startpage.html Comments URL: https://news.ycombinator.com/item?id=51074580 Points: 221 # Comments: 99",
+  "summary": "Article URL: https://events.ccc.de/congress/2026/infos/startpage.html Comments URL: https://news.ycombinator.com/item?id=51074580 Points: 275 # Comments: 123",
   "tags": [
    "dev",
    "ia"
@@ -898,10 +1386,10 @@
  {
   "id": "df8609354b33",
   "source": "hn",
-  "title": "Pulling Up the Ladder, Locking Down the Future",
+  "title": "Pulling up the ladder, locking down the future",
   "url": "https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/",
   "date": "2026-12-27T15:02:38.000Z",
-  "summary": "Article URL: https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/ Comments URL: https://news.ycombinator.com/item?id=51074546 Points: 994 # Comments: 461",
+  "summary": "Article URL: https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/ Comments URL: https://news.ycombinator.com/item?id=51074546 Points: 1460 # Comments: 622",
   "tags": [
    "dev",
    "ia"
@@ -1020,7 +1508,7 @@
   "title": "Tinyapps.org: catalog of <1.44MB software for Windows and Mac",
   "url": "https://tinyapps.org/",
   "date": "2026-12-27T13:45:12.000Z",
-  "summary": "Article URL: https://tinyapps.org/ Comments URL: https://news.ycombinator.com/item?id=51073734 Points: 323 # Comments: 66",
+  "summary": "Article URL: https://tinyapps.org/ Comments URL: https://news.ycombinator.com/item?id=51073734 Points: 385 # Comments: 81",
   "tags": [
    "dev",
    "ia"
@@ -1034,7 +1522,7 @@
   "title": "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
   "url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
   "date": "2026-12-27T13:29:24.000Z",
-  "summary": "Article URL: https://epoch.ai/data-insights/nvidia-euv-capacity-share Comments URL: https://news.ycombinator.com/item?id=51073598 Points: 350 # Comments: 279",
+  "summary": "Article URL: https://epoch.ai/data-insights/nvidia-euv-capacity-share Comments URL: https://news.ycombinator.com/item?id=51073598 Points: 406 # Comments: 316",
   "tags": [
    "dev",
    "ia"
@@ -2881,6 +3369,19 @@
   "fetched": "2026-12-26T16:55:09.603Z"
  },
  {
+  "id": "4997b3ced73c",
+  "source": "postgres",
+  "title": "Mayur B.: From PostgreSQL to the Bishop of Myra",
+  "url": "https://postgr.es/p/9JS",
+  "date": "2026-12-26T14:20:23.000Z",
+  "summary": "I set out to cut Santa’s NAT Gateway bill. Turns out a fourth-century bishop had solved the egress problem with a window. When parents tell their kids “Santa’s watching”, I hope he is. I’d hate for him to miss the kid who breaks the last biscuit in two, carefully compares the halves and gives his little sister the bigger one. I’ve spent 15 years monitoring production systems, though. I know how…",
+  "tags": [
+   "data"
+  ],
+  "image": "https://cdn-images-1.medium.com/max/792/1*WyAZY0O720EZXaDkI2uz-w.png",
+  "fetched": "2026-12-28T10:00:45.925Z"
+ },
+ {
   "id": "0e34bc7fc1b2",
   "source": "lobsters",
   "title": "Publishing Git repos with a static site generator",
@@ -3284,7 +3785,7 @@
   "title": "Pour ne plus manquer les jeux gratuits d'Epic Games, Steam, GOG et itch.io",
   "url": "https://korben.info/page-jeux-gratuits-epic-steam-gog.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
   "date": "2026-12-26T07:43:25.000Z",
-  "summary": "Si vous avez déjà raté de justesse l'un de ces jeux offerts sur Epic Games, Steam, GOG et itch.io, alors je vous invite à mettre ma page des jeux gratuits dans vos favoris. Elle rassemble les jeux payants que donnent Epic Games, Steam, GOG et itch.io, et le premier affiché tout en haut est celui qui va bientôt redevenir payant. A la base, je me suis fait cette page parce que je ratais tout le…",
+  "summary": "Si vous avez déjà raté de justesse l'un de ces jeux offerts sur Epic Games, Steam, GOG et itch.io, alors je vous invite à mettre ma page des jeux gratuits dans vos favoris. Elle rassemble les jeux payants que donnent Epic Games, Steam, GOG et itch.io, et le premier affiché tout en haut est celui qui va bientôt redevenir payant. À la base, je me suis fait cette page parce que je ratais tout le…",
   "tags": [
    "dev",
    "fr"
@@ -5487,7 +5988,7 @@
   "title": "Everything I know about arithmetic tensor geometry",
   "url": "http://blog.sigfpe.com/2026/12/everything-i-know-about-arithmetic.html",
   "date": "2026-12-25T02:05:02.000Z",
-  "summary": "Article URL: http://blog.sigfpe.com/2026/12/everything-i-know-about-arithmetic.html Comments URL: https://news.ycombinator.com/item?id=51045308 Points: 117 # Comments: 34",
+  "summary": "Article URL: http://blog.sigfpe.com/2026/12/everything-i-know-about-arithmetic.html Comments URL: https://news.ycombinator.com/item?id=51045308 Points: 173 # Comments: 44",
   "tags": [
    "dev",
    "ia"
@@ -9053,10 +9554,10 @@
  {
   "id": "010a5c45c2bc",
   "source": "hn",
-  "title": "\"I Built a Camera Lens That Works Like the Human Eye\" [video]",
+  "title": "I built a camera lens that works like the human eye [video]",
   "url": "https://www.youtube.com/watch?v=C0heNYbhG3s",
   "date": "2026-12-23T14:53:05.000Z",
-  "summary": "Article URL: https://www.youtube.com/watch?v=C0heNYbhG3s Comments URL: https://news.ycombinator.com/item?id=51023882 Points: 118 # Comments: 13",
+  "summary": "Article URL: https://www.youtube.com/watch?v=C0heNYbhG3s Comments URL: https://news.ycombinator.com/item?id=51023882 Points: 180 # Comments: 17",
   "tags": [
    "dev",
    "ia"
@@ -27530,10 +28031,10 @@
  {
   "id": "c8dcb5dbcc86",
   "source": "lobsters",
-  "title": "Feed readers have design issues",
+  "title": "Why people don't use RSS readers",
   "url": "https://dynomight.net/feed-readers/",
   "date": "2026-12-16T21:10:20.000Z",
-  "summary": "Comments",
+  "summary": "Article URL: https://dynomight.net/feed-readers/ Comments URL: https://news.ycombinator.com/item?id=51080118 Points: 163 # Comments: 76",
   "tags": [
    "dev"
   ],
@@ -55977,90 +56478,5 @@
   ],
   "fetched": "2026-12-08T12:05:35.392Z",
   "image": "https://media.rss.com/ship-it-weekly/ep_cover_20261128_164124_d4b192734776f06546d3b96b14b0e003.jpg"
- },
- {
-  "id": "03ae51522c06",
-  "source": "simonw",
-  "title": "datasette-charts-pie 0.1a0",
-  "url": "https://simonwillison.net/2026/Nov/28/datasette-charts-pie/",
-  "date": "2026-11-28T06:28:23.000Z",
-  "summary": "Release: datasette-charts-pie 0.1a0 I don't like pie charts or donut charts, so I left them out of datasette-charts - but then I needed to build a plugin to exercise the ability to add new chart types... and here we are! Here are live demos (in Datasette Lite) of Pie , Donut , Sunburst , Rose . Tags: datasette-charts , datasette , visualization",
-  "tags": [
-   "ia",
-   "dev"
-  ],
-  "fetched": "2026-12-08T11:36:38.489Z",
-  "image": "https://raw.githubusercontent.com/datasette/datasette-charts-pie/refs/heads/main/screenshots/pie.png"
- },
- {
-  "id": "cbdbaeb245c2",
-  "source": "pod-techcafe",
-  "title": "IA de la semaine, retour des navettes et disparition des étoiles",
-  "url": "https://techcafe.fr/ia-de-la-semaine-retour-des-navettes-et-disparition-des-etoiles/",
-  "date": "2026-11-28T06:00:00.000Z",
-  "summary": "Nouveaux modèles d'IA pour la vidéo, lancement d’Oh la la Mini par OVH, et questions autour des agents IA et des data centers spatiaux. On parle aussi d'un foie maintenu en vie sept semaines hors d'un corps humain, de Dream Chaser, Voyager 1, mais aussi de la disparition lente mais ineluctable des étoiles dans le ciel des villes. 📱 Rappel Patreon sur WhatsApp ✉️ Rappel Patreon par mail ❤️ Me…",
-  "tags": [
-   "monde",
-   "ia",
-   "podcast"
-  ],
-  "fetched": "2026-12-08T12:05:35.392Z",
-  "image": "https://static.audiomeans.fr/img/episode/2c3139fb-5a36-4089-bb09-12014c7010e1.jpg"
- },
- {
-  "id": "b3f7b7858897",
-  "source": "pod-shipit",
-  "title": "Azure API Management Flaw Exploited to Steal Secrets, Two Critical vCenter Bypasses, Rackspace Spot Breach & NGINX2Root and Ruby2Shell",
-  "url": "https://rss.com/podcasts/ship-it-weekly/3364293",
-  "date": "2026-11-28T04:00:15.000Z",
-  "summary": "This week on Ship It Weekly , attackers used a flaw in Azure API Management's Classic tiers to read customer secrets, and Microsoft's fix doesn't invalidate anything taken before it shipped. VMware vCenter got two critical authentication bypasses in five days, the first exploited since September. Rackspace is shutting down Spot on December 8 after an attacker read Secrets inside customer…",
-  "tags": [
-   "devops",
-   "infra",
-   "podcast"
-  ],
-  "fetched": "2026-12-08T12:05:35.392Z",
-  "image": "https://media.rss.com/ship-it-weekly/ep_cover_20261128_033854_6a36c547c76e5c5f85e93bdc6444d1d6.jpg"
- },
- {
-  "id": "81d5f7e4acaf",
-  "source": "latent",
-  "title": "[AINews] Inside the exploding Coding Data Market",
-  "url": "https://latent.space/p/ainews-inside-the-exploding-coding-data-market/",
-  "date": "2026-11-28T03:45:59.000Z",
-  "summary": "There’s a lot of online drama around potential Claude sabotage and general trust in Anthropic , but we’re hesitant to give it more full title story treatment at this point barring further evidence (see below). In it’s place we’re choosing to highlight the coding data market, which has multiple ~1 year old statups all making $~100m/year in data contracts for frontier labs: View post on X ↗…",
-  "tags": [
-   "ia"
-  ],
-  "fetched": "2026-12-08T11:36:38.489Z",
-  "image": "https://latent.space/og/card/post/ainews-inside-the-exploding-coding-data-market/353a74dbcb51d41e0871a51b6cff5c7d403b2ff7f2063e90aa727d3724d75178.png"
- },
- {
-  "id": "1c1d18e64a8e",
-  "source": "yt-latent",
-  "title": "Inside the AI Training Data Market — Gabe Greenberg, G2i",
-  "url": "https://www.youtube.com/watch?v=lCtMq8jegvo",
-  "date": "2026-11-28T03:18:18.000Z",
-  "summary": "",
-  "tags": [
-   "ia",
-   "video"
-  ],
-  "fetched": "2026-12-08T12:05:35.392Z",
-  "image": "https://i1.ytimg.com/vi/lCtMq8jegvo/hqdefault.jpg"
- },
- {
-  "id": "60df473c175f",
-  "source": "simonw",
-  "title": "datasette-charts 0.5a0",
-  "url": "https://simonwillison.net/2026/Nov/28/datasette-charts/",
-  "date": "2026-11-28T02:50:55.000Z",
-  "summary": "Release: datasette-charts 0.5a0 After some extensive prototyping, I added three new chart types to Datasette Charts: Calendar heatmaps , where density of dates over a year is represented as a heatmap calendar. Box plots , capturing the variance of a numeric value by representing the quartiles, median, minimum and maximum values. Active over time , which detects start / end date pairs and uses…",
-  "tags": [
-   "ia",
-   "dev"
-  ],
-  "fetched": "2026-12-08T11:36:38.489Z",
-  "image": "https://static.simonwillison.net/static/cors-allow/2026/calendar-heatmap-demo.webp"
  }
 ]
