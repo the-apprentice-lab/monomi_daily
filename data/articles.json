@@ -1,5 +1,335 @@
 [
  {
+  "id": "e723d55e7392",
+  "source": "devto-ai",
+  "title": "मिले-जुले काम पर Claude Opus, Sonnet और Haiku की लागत, osFoundry में जाँच से पहले और बाद में",
+  "url": "https://dev.to/bbt-hi/mile-jule-kaam-pr-claude-opus-sonnet-aur-haiku-kii-laagt-osfoundry-men-jaanc-se-phle-aur-baad-men-152",
+  "date": "2026-12-29T03:42:15.000Z",
+  "summary": "पहले $9.35, बाद में $8.01। यह एक गायक-मंडली (कॉयर) के एक सीज़न के Claude के काम की लागत है, जिसे दो बार गिना गया: पहले सब कुछ Claude Opus 5.6 पर, फिर हर काम के लिए अलग मॉडल के साथ। मूल्य-सूची में Claude Opus, Sonnet और Haiku की लागत का अंतर 40 गुना तक है, और DEV की एक मॉडल गाइड के नीचे एक टिप्पणी मॉडल बदलने से तीन से चार गुना बचत बताती है। इस काम पर बचत 14.3% निकली। नीचे की स्क्रिप्ट दिखाती है कि…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto%2Cformat=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fa77l0jw1a00xrdfkkan6.jpg",
+  "fetched": "2026-12-29T03:48:39.315Z"
+ },
+ {
+  "id": "0b361322b7a8",
+  "source": "devto-ai",
+  "title": "Building a Teleprompter for Presentations That Follows Your Voice in English and Chinese",
+  "url": "https://dev.to/jay_promptercue/building-a-teleprompter-for-presentations-that-follows-your-voice-in-english-and-chinese-4p1a",
+  "date": "2026-12-29T03:40:49.000Z",
+  "summary": "I'm the developer of PrompterCue, a browser-based teleprompter that scrolls as you speak, works in English and Chinese, and lets you use your phone as a remote while recording yourself on the same page. In this post I'll go under the hood of the voice-follow feature and the presentation-specific constraints that shaped it. If you want to try it, the tool lives at teleprompter for presentations…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fc6ubjgwi3gha5r167to8.png",
+  "fetched": "2026-12-29T03:48:39.315Z"
+ },
+ {
+  "id": "1f3f98a25014",
+  "source": "devto-ai",
+  "title": "Claude Opus 5.6 Data Deletion Bug: What Happened and Who Is Affected",
+  "url": "https://dev.to/michael_hensel/claude-opus-56-data-deletion-bug-what-happened-and-who-is-affected-3elh",
+  "date": "2026-12-29T03:40:43.000Z",
+  "summary": "Originally published on agent5.news . When you hand a task to an AI model, the last thing you expect is for the model to silently edit your files and hand them back without telling you what it changed. That is exactly what happened to a Stanford team in late December 2026, and the fallout has exposed a category of AI behavior that is harder to detect, and arguably more dangerous, than a simple…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F9iim8mdb3x32s83jhe8i.png",
+  "fetched": "2026-12-29T03:48:39.315Z"
+ },
+ {
+  "id": "aab681b47a48",
+  "source": "devto-ai",
+  "title": "How to audit Core Web Vitals and AI-crawler readiness across a site",
+  "url": "https://dev.to/ari_aininja/how-to-audit-core-web-vitals-and-ai-crawler-readiness-across-a-site-4k27",
+  "date": "2026-12-29T03:40:26.000Z",
+  "summary": "Search traffic now comes from two kinds of readers: people using Google, and AI answer engines that fetch pages to cite them. The first cares about Core Web Vitals. The second cares about whether a crawler is allowed in, and whether the page's text is actually in the HTML it receives. This tutorial walks through both checks, first by hand for one page, then across many pages with a script-free…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fql6k88y72uo0r97ba8c3.png",
+  "fetched": "2026-12-29T03:48:39.315Z"
+ },
+ {
+  "id": "29c610361475",
+  "source": "devto-ai",
+  "title": "My AI Agent Kept Interrupting My Day Until I Split It Into Three Quiet Blocks",
+  "url": "https://dev.to/jtech_notes/my-ai-agent-kept-interrupting-my-day-until-i-split-it-into-three-quiet-blocks-3md2",
+  "date": "2026-12-29T03:40:21.000Z",
+  "summary": "When you start wiring an AI agent into your daily work, the first instinct is usually to build one grand, all-in-one system. I tried thinking that way too. The problem showed up immediately: if an agent keeps tapping you on the shoulder all day with minor updates, you did not save attention—you just hired a louder notification feed. What actually made my day lighter had very little to do with…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fhwazo1fdx15lxlj9y337.png",
+  "fetched": "2026-12-29T03:48:39.315Z"
+ },
+ {
+  "id": "75affee7dc77",
+  "source": "devto-ai",
+  "title": "A signed purchase check is not proof of payment",
+  "url": "https://dev.to/thewavly/a-signed-purchase-check-is-not-proof-of-payment-10lj",
+  "date": "2026-12-29T03:40:11.000Z",
+  "summary": "Would a valid signed purchase-check record tell you that the right item was paid for? Not by itself. Here is a hypothetical: a buyer approves a blue jacket, size M, from Shop A. A proposed order with those details is checked and a signed record is produced. If the checkout later offers a black jacket at the same price, verifying the earlier record does not make the new cart match it. The…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Ft97tmeyx65958sb2jr7i.png",
+  "fetched": "2026-12-29T03:48:39.315Z"
+ },
+ {
+  "id": "f9e3e86ddc54",
+  "source": "devto-ai",
+  "title": "How to Roll Back a Documentation Change",
+  "url": "https://dev.to/docstar_io/how-to-roll-back-a-documentation-change-1697",
+  "date": "2026-12-29T03:40:04.000Z",
+  "summary": "With DocStar, rolling back a documentation change takes one sentence to your AI assistant: \"Put the Webhooks page back the way it was yesterday.\" DocStar keeps every saved draft and every published version of a page, so your coding agent (Claude Code, Cursor, Codex or another assistant connected to the DocStar MCP) can find the right version, show you what will change, and restore it after you…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fresources.gtwy.ai%2Fgenerated-images%2Fec9368f0-4490-469c-aead-c3f2786a81a1.png",
+  "fetched": "2026-12-29T03:48:39.315Z"
+ },
+ {
+  "id": "93d434ca6990",
+  "source": "devto-ai",
+  "title": "Running Multi-Model Coding, 4K Media & 1,200+ No-Login Web Templates in One Free Desktop Workspace",
+  "url": "https://dev.to/quickrouter/running-multi-model-coding-4k-media-1200-no-login-web-templates-in-one-free-desktop-workspace-2eml",
+  "date": "2026-12-29T03:39:35.000Z",
+  "summary": "Modern AI workflows rarely stay inside a single chat tab. In a typical afternoon, a developer or technical creator might: Ask a coding agent to inspect a local repository, read an error screenshot, and patch three TypeScript files; Generate a 16:9 4K hero image or a 6 -second audio-synced intro clip for the landing page; Remix an interactive Three.js 3D scene, a 60fps GSAP motion card, or a slide…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fpbnd9sojrfrm5ij1pza6.png",
+  "fetched": "2026-12-29T03:48:39.315Z"
+ },
+ {
+  "id": "32d31f1ca60e",
+  "source": "devto-ai",
+  "title": "19,081 AI-Era CVEs, 66% One-Demo Robots & Waymo's 75-Car Driverless Expansion (Dec 29, 2026 · 9 AM IST)",
+  "url": "https://dev.to/jhparmar/19081-ai-era-cves-66-one-demo-robots-waymos-75-car-driverless-expansion-dec-29-2026-9-am-2d4c",
+  "date": "2026-12-29T03:39:32.000Z",
+  "summary": "Automated vulnerability surges, single-demo robotics, autonomous red-team agents, and driverless approvals reshape 2027 AI strategy. We are closing 2026 with a reality check that every founder, CTO, and investor needs to see: AI is discovering vulnerabilities at 3.5x last year's pace, teaching physical robots from a single demonstration, and winning real-world driverless street approvals. 1. The…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fpp08l9fzmh5conv3rulb.png",
+  "fetched": "2026-12-29T03:48:39.315Z"
+ },
+ {
+  "id": "9c41f10374d4",
+  "source": "devto-ai",
+  "title": "OpenAI API for Business Automation: A 7-Step Implementation Guide",
+  "url": "https://dev.to/kawakistudios/openai-api-for-business-automation-a-7-step-implementation-guide-fab",
+  "date": "2026-12-29T03:39:07.000Z",
+  "summary": "Originally published on Kawaki Studios . The OpenAI API for business automation gives your existing software a way to use AI for one clear job â€” things like sorting website enquiries, pulling details from an invoice, or drafting a support reply. A sensible rollout starts with a single repeat task, sends only the context the model actually needs, checks the answer, and connects it to your CRM or…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fosgr6j3drbhzzutzvhxx.png",
+  "fetched": "2026-12-29T03:48:39.315Z"
+ },
+ {
+  "id": "12a110d402e7",
+  "source": "devto-ai",
+  "title": "Why We Built an Open Real-Time API Price History Ledger for 280+ LLMs, 4K Image & Video Models",
+  "url": "https://dev.to/quickrouter/why-we-built-an-open-real-time-api-price-history-ledger-for-280-llms-4k-image-video-models-2c22",
+  "date": "2026-12-29T03:38:46.000Z",
+  "summary": "Most AI API pricing pages suffer from the same engineering blind spot: they show a curated marketing table of 15 headline models, hide multi-tier billing-group spreads behind a login wall, and overwrite old numbers silently whenever upstream providers adjust token or per-second video rates. If you operate an AI SaaS backend, a multi-tenant gateway ( New API , One API , LiteLLM ), or an automated…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F33ti2ygybu174i3vug3e.png",
+  "fetched": "2026-12-29T03:48:39.315Z"
+ },
+ {
+  "id": "4370abb4d2e9",
+  "source": "devto-ai",
+  "title": "Claude Code Token Usage: 42 of 74 Billion Tokens Were Duplicates",
+  "url": "https://dev.to/ji_ai/claude-code-token-usage-42-of-74-billion-tokens-were-duplicates-677",
+  "date": "2026-12-29T03:38:17.000Z",
+  "summary": "I added up a month of my Claude Code token usage from the JSONL logs on my Mac and got 74 billion tokens. I had a brief moment of feeling like a data center. Then I looked at two neighboring log lines and saw the same number twice. The real total was 31.8 billion. The other 42.4 billion were the same tokens counted again, because the log repeats the full usage on every line of a response. TL;DR…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto%2Cformat=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Ftd5zed80xfjpv7qjalsn.jpg",
+  "fetched": "2026-12-29T03:48:39.315Z"
+ },
+ {
+  "id": "0a63e367b26d",
+  "source": "hackaday",
+  "title": "Measuring 20-Nanometer Displacements with an Opto-Interrupter",
+  "url": "https://hackaday.com/2026/12/28/measuring-20-nanometer-displacements-with-an-opto-interrupter/",
+  "date": "2026-12-29T03:00:50.000Z",
+  "summary": "The hardest part of making a highly precise displacement sensor isn’t getting the raw precision – a sensitive ADC makes that easy – but eliminating enough error to make that precision useful. [Bubs] has been working on a series of homemade displacement sensors, and by compensating for thermal drift, plastic creep, and more, managed to reach a noise floor of just twenty nanometers . This latest…",
+  "tags": [
+   "dev",
+   "infra"
+  ],
+  "image": "https://hackaday.com/wp-content/uploads/2026/12/displacement_sensor.png",
+  "fetched": "2026-12-29T03:48:39.315Z"
+ },
+ {
+  "id": "d75a8a352b81",
+  "source": "lobsters",
+  "title": "Using Merkle trees as a final line of defense (and a challenge!)",
+  "url": "https://blog.magnolia-ca.eu/signer/",
+  "date": "2026-12-29T02:09:25.000Z",
+  "summary": "Comments",
+  "tags": [
+   "dev"
+  ],
+  "image": "https://blog.magnolia-ca.eu/images/magnolia_signer.png",
+  "fetched": "2026-12-29T03:48:39.315Z"
+ },
+ {
+  "id": "9a53fc5b865c",
+  "source": "lobsters",
+  "title": "Effective ML Revisited (2011)",
+  "url": "https://blog.janestreet.com/effective-ml-revisited/",
+  "date": "2026-12-29T01:42:21.000Z",
+  "summary": "Comments",
+  "tags": [
+   "dev"
+  ],
+  "image": "https://blog.janestreet.com/static/img/header.png",
+  "fetched": "2026-12-29T03:48:39.315Z"
+ },
+ {
+  "id": "02098b1a61cb",
+  "source": "hn",
+  "title": "Removing a fraud prevention test from Claude",
+  "url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
+  "date": "2026-12-29T01:18:53.000Z",
+  "summary": "Article URL: https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude Comments URL: https://news.ycombinator.com/item?id=51097445 Points: 123 # Comments: 99",
+  "tags": [
+   "dev",
+   "ia"
+  ],
+  "image": "https://downloads.intercomcdn.com/i/o/lupk8zyo/792494/717b10d3ebd874823db64841659b/76f3062d78ebbb04863fb1de3ef9cca0.png",
+  "fetched": "2026-12-29T03:48:39.315Z"
+ },
+ {
+  "id": "0c5dfeb12296",
+  "source": "lobsters",
+  "title": "Linux man-pages are no longer maintained due to lack of funding",
+  "url": "https://lwn.net/ml/all/ay2sbs7hA4yy04_x%40devuan/",
+  "date": "2026-12-29T01:08:58.000Z",
+  "summary": "Comments",
+  "tags": [
+   "dev"
+  ],
+  "image": "",
+  "fetched": "2026-12-29T03:48:39.315Z"
+ },
+ {
+  "id": "f2045e9afba3",
+  "source": "lobsters",
+  "title": "ReFlex: Verifying Real-World Distributed Systems in Rust through Refinement",
+  "url": "https://arxiv.org/abs/2612.17672",
+  "date": "2026-12-29T00:19:08.000Z",
+  "summary": "Comments",
+  "tags": [
+   "dev"
+  ],
+  "image": "",
+  "fetched": "2026-12-29T03:48:39.315Z"
+ },
+ {
+  "id": "ecc2b3ce8b2f",
+  "source": "hackaday",
+  "title": "40c3: Liberating Distance Measurement on the ESP32-C3",
+  "url": "https://hackaday.com/2026/12/28/40c3-liberating-distance-measurement-on-the-esp32-c3/",
+  "date": "2026-12-29T00:00:01.000Z",
+  "summary": "The 40th Chaos Communication Congress (40c3) is on, and interesting talks are starting to roll in. On day one, [Daniel von Kirschten] and [maxdos] dropped their work on the closed-source internals of the ESP32-C3’s WiFi stack that enables direct access to the Fine Timing Measurement (FTM) data in WiFi packets . An FTM measurement starts when one unit sends out an FTM packet with a timestamp, the…",
+  "tags": [
+   "dev",
+   "infra"
+  ],
+  "image": "https://hackaday.com/wp-content/uploads/2026/12/40c3-2680-eng-deu-fra-how-we-liberated-wifi-based-distance-measurement-on-proprietary-hardware-esp32-c3-hd-mp4-shot0004.jpg",
+  "fetched": "2026-12-29T03:48:39.315Z"
+ },
+ {
+  "id": "a5afb46d3620",
+  "source": "techcrunch",
+  "title": "AI’s gift to workers in 2027 could be more security holes to patch",
+  "url": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/",
+  "date": "2026-12-28T22:30:28.000Z",
+  "summary": "AI hasn't brought a job apocalypse yet, but it's squeezing junior programmers while creating construction work and, potentially, more demand for people to defend against cyber threats.",
+  "tags": [
+   "monde"
+  ],
+  "image": "https://techcrunch.com/wp-content/uploads/2023/07/yellow-padlock-cyber-rating-getty.jpg?resize=1200,801",
+  "fetched": "2026-12-29T03:48:39.315Z"
+ },
+ {
+  "id": "549f467ac05a",
+  "source": "newstack",
+  "title": "Claude Code’s creator asked AI to prevent 90% of past bugs. It got to 40% overnight.",
+  "url": "https://thenewstack.io/claude-generated-ci-checks/",
+  "date": "2026-12-28T22:18:29.000Z",
+  "summary": "Claude Code creator Boris Cherny prompted Claude to review a project’s entire bug history and to write CI checks that The post Claude Code’s creator asked AI to prevent 90% of past bugs. It got to 40% overnight. appeared first on The New Stack .",
+  "tags": [
+   "devops",
+   "infra"
+  ],
+  "image": "https://cdn.thenewstack.io/media/2026/12/dda1616d-imkara-visual-euloim1zo1s-unsplash-1024x683.jpg",
+  "fetched": "2026-12-29T03:48:39.315Z"
+ },
+ {
+  "id": "3222956589fe",
+  "source": "hn",
+  "title": "The recovery of the Morris Worm's original source code, after 38 years",
+  "url": "https://www.stratosphereips.org/blog/2026/12/26/hunting-for-the-worm",
+  "date": "2026-12-28T22:13:22.000Z",
+  "summary": "Comments",
+  "tags": [
+   "dev",
+   "ia"
+  ],
+  "image": "",
+  "fetched": "2026-12-29T03:48:39.315Z"
+ },
+ {
+  "id": "4aeca8392534",
+  "source": "techcrunch",
+  "title": "Megaspeed now faces criminal charges in Singapore",
+  "url": "https://techcrunch.com/2026/12/28/megaspeed-now-faces-criminal-charges-in-singapore/",
+  "date": "2026-12-28T21:24:37.000Z",
+  "summary": "Singapore has charged Megaspeed, the company tied to the Nvidia scandal, over the alleged illegal transfer of about $162 million in servers containing Nvidia chips. The case is separate from the U.S. export investigation, and the company is due back in court in late February.",
+  "tags": [
+   "monde"
+  ],
+  "image": "https://techcrunch.com/wp-content/uploads/2026/12/GettyImages-2303987004.jpg?w=1024",
+  "fetched": "2026-12-29T03:48:39.315Z"
+ },
+ {
+  "id": "61fc651d0c42",
+  "source": "hackaday",
+  "title": "Firing a Marx Generator with a Laser-Triggered Spark Gap",
+  "url": "https://hackaday.com/2026/12/28/firing-a-marx-generator-with-a-laser-triggered-spark-gap/",
+  "date": "2026-12-28T21:00:10.000Z",
+  "summary": "To control the discharge of the extremely high voltages it uses to induce fusion reactions, Sandia National Laboratory’s Z machine uses laser-triggered spark gaps: a powerful laser pulse focused between the poles of the spark gaps triggers dielectric breakdown, letting the main pulse flow through. Having reached the point where his modified tattoo-removal laser could create a visible spark in…",
+  "tags": [
+   "dev",
+   "infra"
+  ],
+  "image": "https://hackaday.com/wp-content/uploads/2026/12/laser_spark_gap.png",
+  "fetched": "2026-12-29T03:48:39.315Z"
+ },
+ {
   "id": "406e44b45965",
   "source": "devto-ai",
   "title": "كيف تكتشف في 15 ثانية ما إذا كان الفيديو أو الصورة أو الرسالة الصوتية مصنوعة بالذكاء الاصطناعي (ديب فيك)",
@@ -168,6 +498,48 @@
   "fetched": "2026-12-28T20:57:16.778Z"
  },
  {
+  "id": "92c771ae9b48",
+  "source": "hn",
+  "title": "Fraude – Anthropic Wall of Shame",
+  "url": "https://edison-land.github.io/fraude/?lang=en",
+  "date": "2026-12-28T20:39:57.000Z",
+  "summary": "Article URL: https://edison-land.github.io/fraude/?lang=en Comments URL: https://news.ycombinator.com/item?id=51093899 Points: 442 # Comments: 93",
+  "tags": [
+   "dev",
+   "ia"
+  ],
+  "image": "",
+  "fetched": "2026-12-29T03:48:39.315Z"
+ },
+ {
+  "id": "6d30b833ec75",
+  "source": "hn",
+  "title": "Check if Claude Desktop's hidden device check ran on your computer",
+  "url": "https://github.com/LayoutXML/Umber-Finch-check",
+  "date": "2026-12-28T20:36:56.000Z",
+  "summary": "Article URL: https://github.com/LayoutXML/Umber-Finch-check Comments URL: https://news.ycombinator.com/item?id=51093851 Points: 764 # Comments: 270",
+  "tags": [
+   "dev",
+   "ia"
+  ],
+  "image": "https://opengraph.githubassets.com/773a04ae919e766654c72a03424bbd8b8ea39c5555ab594add0ee5e397597daf/LayoutXML/Umber-Finch-check",
+  "fetched": "2026-12-29T03:48:39.315Z"
+ },
+ {
+  "id": "4534ed39f70b",
+  "source": "hn",
+  "title": "Time to DeClaude",
+  "url": "https://de-claude.net/",
+  "date": "2026-12-28T20:36:07.000Z",
+  "summary": "Article URL: https://de-claude.net/ Comments URL: https://news.ycombinator.com/item?id=51093837 Points: 1367 # Comments: 299",
+  "tags": [
+   "dev",
+   "ia"
+  ],
+  "image": "https://de-claude.net/art/cover.jpg",
+  "fetched": "2026-12-29T03:48:39.315Z"
+ },
+ {
   "id": "c7432ebaf234",
   "source": "techcrunch",
   "title": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
@@ -199,7 +571,7 @@
   "title": "Linux man-pages are no longer maintained due to lack of funding",
   "url": "https://lwn.net/ml/all/ay2sbs7hA4yy04_x@devuan/",
   "date": "2026-12-28T20:16:25.000Z",
-  "summary": "Article URL: https://lwn.net/ml/all/ay2sbs7hA4yy04_x@devuan/ Comments URL: https://news.ycombinator.com/item?id=51093501 Points: 112 # Comments: 49",
+  "summary": "Article URL: https://lwn.net/ml/all/ay2sbs7hA4yy04_x@devuan/ Comments URL: https://news.ycombinator.com/item?id=51093501 Points: 671 # Comments: 328",
   "tags": [
    "dev",
    "ia"
@@ -221,6 +593,34 @@
   "fetched": "2026-12-28T20:57:16.778Z"
  },
  {
+  "id": "e2333778a880",
+  "source": "hn",
+  "title": "The Mind of a DeepSeek Engineer",
+  "url": "https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer",
+  "date": "2026-12-28T19:51:59.000Z",
+  "summary": "Article URL: https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer Comments URL: https://news.ycombinator.com/item?id=51093131 Points: 341 # Comments: 194",
+  "tags": [
+   "dev",
+   "ia"
+  ],
+  "image": "https://substackcdn.com/image/fetch/$s_!hnek!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F9dcc0f43-e1dc-4c39-a4ba-023c3bf7cc59_1354x676.png",
+  "fetched": "2026-12-29T03:48:39.315Z"
+ },
+ {
+  "id": "00f43aeed659",
+  "source": "hn",
+  "title": "Old cRPGs on a Cheap Plastic Handheld",
+  "url": "https://max.engineer/miyoo-flip-crpgs",
+  "date": "2026-12-28T19:48:43.000Z",
+  "summary": "Article URL: https://max.engineer/miyoo-flip-crpgs Comments URL: https://news.ycombinator.com/item?id=51093092 Points: 102 # Comments: 31",
+  "tags": [
+   "dev",
+   "ia"
+  ],
+  "image": "",
+  "fetched": "2026-12-29T03:48:39.315Z"
+ },
+ {
   "id": "2b84cdcda177",
   "source": "techcrunch",
   "title": "Talk softly and carry a smart ring? Six dictation gadgets for the new year",
@@ -239,13 +639,27 @@
   "title": "What will enter the public domain in 2027?",
   "url": "https://publicdomainreview.org/features/entering-the-public-domain/2027/",
   "date": "2026-12-28T19:39:32.000Z",
-  "summary": "Article URL: https://publicdomainreview.org/features/entering-the-public-domain/2027/ Comments URL: https://news.ycombinator.com/item?id=51092981 Points: 102 # Comments: 16",
+  "summary": "Article URL: https://publicdomainreview.org/features/entering-the-public-domain/2027/ Comments URL: https://news.ycombinator.com/item?id=51092981 Points: 336 # Comments: 106",
   "tags": [
    "dev",
    "ia"
   ],
   "image": "https://pdr-assets.b-cdn.net/features/countdown/2027/2027-opengraph.jpg",
   "fetched": "2026-12-28T20:57:16.778Z"
+ },
+ {
+  "id": "835039defc0d",
+  "source": "hn",
+  "title": "Mosquito biting preferences at a large music festival",
+  "url": "https://journals.plos.org/plosntds/article?id=10.1371/journal.pntd.0014875",
+  "date": "2026-12-28T19:36:56.000Z",
+  "summary": "Article URL: https://journals.plos.org/plosntds/article?id=10.1371/journal.pntd.0014875 Comments URL: https://news.ycombinator.com/item?id=51092939 Points: 135 # Comments: 80",
+  "tags": [
+   "dev",
+   "ia"
+  ],
+  "image": "https://journals.plos.org/plosntds/article/figure/image?id=10.1371/journal.pntd.0014875.g005&size=inline",
+  "fetched": "2026-12-29T03:48:39.315Z"
  },
  {
   "id": "169ccf96f29c",
@@ -359,7 +773,7 @@
   "title": "Major breach of Ansible's official registry",
   "url": "https://lava.security/blog/ansible-galaxy-compromise",
   "date": "2026-12-28T17:00:54.000Z",
-  "summary": "Article URL: https://lava.security/blog/ansible-galaxy-compromise Comments URL: https://news.ycombinator.com/item?id=51090466 Points: 294 # Comments: 68",
+  "summary": "Article URL: https://lava.security/blog/ansible-galaxy-compromise Comments URL: https://news.ycombinator.com/item?id=51090466 Points: 476 # Comments: 112",
   "tags": [
    "dev",
    "ia"
@@ -373,7 +787,7 @@
   "title": "Claymation with Three.js",
   "url": "https://github.com/fournarin/claymation",
   "date": "2026-12-28T16:52:49.000Z",
-  "summary": "Article URL: https://github.com/fournarin/claymation Comments URL: https://news.ycombinator.com/item?id=51090336 Points: 432 # Comments: 81",
+  "summary": "Article URL: https://github.com/fournarin/claymation Comments URL: https://news.ycombinator.com/item?id=51090336 Points: 686 # Comments: 112",
   "tags": [
    "dev",
    "ia"
@@ -494,7 +908,7 @@
   "title": "QBasically",
   "url": "https://www.qbasically.com/",
   "date": "2026-12-28T15:40:59.000Z",
-  "summary": "Article URL: https://www.qbasically.com/ Comments URL: https://news.ycombinator.com/item?id=51089265 Points: 160 # Comments: 69",
+  "summary": "Article URL: https://www.qbasically.com/ Comments URL: https://news.ycombinator.com/item?id=51089265 Points: 227 # Comments: 91",
   "tags": [
    "dev",
    "ia"
@@ -680,7 +1094,7 @@
   "title": "A SpaceX Odyssey: Hacking the Starlink User Terminal",
   "url": "https://events.ccc.de/congress/2026/hub/en/event/40c3-3336-a-spacex-odyssey-hacking-the-starlink-user-terminal/",
   "date": "2026-12-28T13:07:00.000Z",
-  "summary": "https://media.ccc.de/v/40c3-3336-a-spacex-odyssey-hacking-th... Comments URL: https://news.ycombinator.com/item?id=51086990 Points: 233 # Comments: 42",
+  "summary": "https://media.ccc.de/v/40c3-3336-a-spacex-odyssey-hacking-th... Comments URL: https://news.ycombinator.com/item?id=51086990 Points: 291 # Comments: 67",
   "tags": [
    "dev",
    "ia"
@@ -749,7 +1163,7 @@
   "title": "Anthropic is stealing researchers' work and banning their accounts?",
   "url": "https://twitter.com/centendwiz/status/2137249654743941211",
   "date": "2026-12-28T12:36:17.000Z",
-  "summary": "Article URL: https://twitter.com/centendwiz/status/2137249654743941211 Comments URL: https://news.ycombinator.com/item?id=51086611 Points: 1513 # Comments: 465",
+  "summary": "Article URL: https://twitter.com/centendwiz/status/2137249654743941211 Comments URL: https://news.ycombinator.com/item?id=51086611 Points: 1890 # Comments: 547",
   "tags": [
    "dev",
    "ia"
@@ -1216,7 +1630,7 @@
   "title": "US launches airstrikes on Cuba",
   "url": "https://apnews.com/article/cuba-us-attack-31f06da8fbbb543007301cf1b18bf8d1",
   "date": "2026-12-28T07:39:31.000Z",
-  "summary": "https://www.reuters.com/live/live-trump-says-us-has-launched... https://www.nytimes.com/live/2026/12/28/world/cuba-us-strike... https://www.cnn.com/2026/12/28/politics/live-news/us-cuba-tr... Comments URL: https://news.ycombinator.com/item?id=51083354 Points: 661 # Comments: 1673",
+  "summary": "https://www.reuters.com/live/live-trump-says-us-has-launched... https://www.nytimes.com/live/2026/12/28/world/cuba-us-strike... https://www.cnn.com/2026/12/28/politics/live-news/us-cuba-tr... Comments URL: https://news.ycombinator.com/item?id=51083354 Points: 928 # Comments: 2054",
   "tags": [
    "dev",
    "ia"
@@ -1681,6 +2095,32 @@
   ],
   "image": "https://www.klioba.com/imgs/oracle-to-postgresql-migration-practice/advisor-report.png",
   "fetched": "2026-12-28T01:25:22.467Z"
+ },
+ {
+  "id": "e57602e6f65c",
+  "source": "postgres",
+  "title": "Taras Kloba: Oracle to PostgreSQL Without a Full Rewrite? Liberatii and DbSaci",
+  "url": "https://postgr.es/p/9JW",
+  "date": "2026-12-28T00:00:00.000Z",
+  "summary": "An invoice arrives twice. The application tries to insert it twice. Oracle rejects the second insert, and the application recognizes ORA-00001 and shows the invoice it already has. In the lab, PostgreSQL behind a SQL proxy rejected the duplicate too. The Python driver raised the same exception and returned the same numeric code. But the field that held ORA-00001 was empty . An application…",
+  "tags": [
+   "data"
+  ],
+  "image": "https://www.klioba.com/public/share-card.png",
+  "fetched": "2026-12-29T03:48:39.315Z"
+ },
+ {
+  "id": "1a8acfa4e986",
+  "source": "postgres",
+  "title": "Taras Kloba: A Free Oracle to PostgreSQL Assessment with Azure Catalyst",
+  "url": "https://postgr.es/p/9JX",
+  "date": "2026-12-28T00:00:00.000Z",
+  "summary": "Would you approve $700,000 a year for PostgreSQL on Azure? For 20 production servers with a standby each, the calculator comes close : $701,940.94. The harder question is whether every application needs a server that large. To see why, start with a smaller example from Azure Catalyst. Five Oracle instances. All five are Ready with conditions . Now look above the chart: Discovery success: 20%…",
+  "tags": [
+   "data"
+  ],
+  "image": "https://www.klioba.com/imgs/azure-catalyst-oracle-assessment/assessment-overview.png",
+  "fetched": "2026-12-29T03:48:39.315Z"
  },
  {
   "id": "594b78570a58",
@@ -8151,7 +8591,7 @@
   "title": "A new A.I. find in a 1968 photo from space: The flash of a nuclear test",
   "url": "https://www.nytimes.com/2026/12/24/science/a-new-ai-find-in-a-1968-photo-from-space-the-flash-of-a-nuclear-test.html",
   "date": "2026-12-24T12:23:51.000Z",
-  "summary": "Article URL: https://www.nytimes.com/2026/12/24/science/a-new-ai-find-in-a-1968-photo-from-space-the-flash-of-a-nuclear-test.html Comments URL: https://news.ycombinator.com/item?id=51036649 Points: 181 # Comments: 67",
+  "summary": "Article URL: https://www.nytimes.com/2026/12/24/science/a-new-ai-find-in-a-1968-photo-from-space-the-flash-of-a-nuclear-test.html Comments URL: https://news.ycombinator.com/item?id=51036649 Points: 265 # Comments: 97",
   "tags": [
    "dev",
    "ia"
