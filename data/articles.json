@@ -1,5 +1,430 @@
 [
  {
+  "id": "071bac4c6b03",
+  "source": "devto-ai",
+  "title": "Your AI-built MVP scores 0/100: 54 rules to run before you launch a vibe-coded app",
+  "url": "https://dev.to/ellootools/your-ai-built-mvp-scores-0100-54-rules-to-run-before-you-launch-a-vibe-coded-app-17jc",
+  "date": "2026-12-30T01:54:02.000Z",
+  "summary": "A demo that works is not a product that is safe to launch. I ran a local 54-rule audit over a deliberately messy 9-file \"vibe-coded\" sample — a React + Supabase + Stripe webhook + Express project, 186 lines — and it came back 0/100, BLOCKED : 11 critical, 16 high, 19 medium and 2 low findings (48 total) covering 36 of the 54 rules. A 6-file clean reference of the same stack scored 100/100, READY…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F5btq31w2i72hmzngewyw.png",
+  "fetched": "2026-12-30T01:59:37.239Z"
+ },
+ {
+  "id": "e5eb40e76af9",
+  "source": "devto-ai",
+  "title": "LLM API Failover and Load Balancing: What Happens When an Upstream Goes Down",
+  "url": "https://dev.to/amberlynx/llm-api-failover-and-load-balancing-what-happens-when-an-upstream-goes-down-15h",
+  "date": "2026-12-30T01:53:09.000Z",
+  "summary": "Disclosure: I work on XingHeng ( https://newapi.xinghengcode.shop ), a unified AI model API gateway. This explains a common gateway pattern and describes XingHeng where noted. It is not an independent benchmark, and it quotes no prices, uptime figures, or performance numbers. Most LLM integrations start as a single call to a single provider. That works until the first incident: the provider…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F9g6tnc24ul9jqpfyef2e.png",
+  "fetched": "2026-12-30T01:59:37.239Z"
+ },
+ {
+  "id": "df0a0b54c4b7",
+  "source": "devto-ai",
+  "title": "Why Do AI-Written Changelogs and PR Descriptions Sound So Generic? (Before & After Workflow)",
+  "url": "https://dev.to/jiao_huang/why-do-ai-written-changelogs-and-pr-descriptions-sound-so-generic-before-after-workflow-31jd",
+  "date": "2026-12-30T01:52:49.000Z",
+  "summary": "Your AI-generated changelog and pull request descriptions list every commit accurately — and still read like a robot summarized a Jira board. Reviewers skim past boilerplate phrases like \"This update introduces seamless enhancements to optimize workflow efficiency\" because nothing tells them what actually changed for users or callers. A quick before-and-after Before (raw LLM draft): This release…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto%2Cformat=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fxr4q2199r2gi75gm7xm7.png",
+  "fetched": "2026-12-30T01:59:37.239Z"
+ },
+ {
+  "id": "6b271dca261a",
+  "source": "devto-ai",
+  "title": "How to Write Text That Sounds Great When Spoken by AI",
+  "url": "https://dev.to/voice_developer/how-to-write-text-that-sounds-great-when-spoken-by-ai-5dap",
+  "date": "2026-12-30T01:51:41.000Z",
+  "summary": "Why the Text Matters When Your AI Voice Speaks When you think about voice‑AI, you’re probably picturing a slick voice that can read any paragraph with perfect intonation. The reality is a bit more nuanced: the text you feed into the TTS engine has a huge impact on how natural the output sounds. A poorly structured sentence can make even the most advanced neural network sound robotic or confused…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F4tsn70tmqg067c8ck18b.png",
+  "fetched": "2026-12-30T01:59:37.239Z"
+ },
+ {
+  "id": "9a3408324cde",
+  "source": "devto-ai",
+  "title": "Comparing LLM Token & API Costs Across 8 Models in One Static JS Tool",
+  "url": "https://dev.to/sabbbchwq/comparing-llm-token-api-costs-across-8-models-in-one-static-js-tool-4441",
+  "date": "2026-12-30T01:51:25.000Z",
+  "summary": "When you're prototyping an AI feature or running agent loops, API pricing differences across providers aren't obvious from raw per-million-token marketing tables—especially when output tokens cost 3x–5x more than input tokens and your prompt-to-completion ratio shifts in production. Comparing GPT, Claude, Gemini, and DeepSeek side by side before shipping helps you avoid surprise monthly API bills…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F24fv7phpgcwvwcsgnkt2.png",
+  "fetched": "2026-12-30T01:59:37.239Z"
+ },
+ {
+  "id": "f5f60025c653",
+  "source": "devto-ai",
+  "title": "A SQL JOIN Matched 99.99% of Rows and Dropped the Winner. Here's the dbt Test That Caught It",
+  "url": "https://dev.to/arisyndata/a-sql-join-matched-9999-of-rows-and-dropped-the-winner-heres-the-dbt-test-that-caught-it-4gjg",
+  "date": "2026-12-30T01:51:19.000Z",
+  "summary": "I asked for the top three schools by score. My query returned River (94%), Lake (91%) and Pine (87%). I checked all three scores against the source. Every one was correct. Maple scored 98%. It never made the list. The bug took one character to introduce. Maple’s ID was 04271 in the school directory and 4271 in the scores feed. Both columns were strings, so an inner JOIN quietly dropped Maple…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto%2Cformat=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fb0whq7iiyg1uauqknrjr.jpg",
+  "fetched": "2026-12-30T01:59:37.239Z"
+ },
+ {
+  "id": "7d1b5e7a4266",
+  "source": "devto-ai",
+  "title": "Markdown Chunking for RAG Compared: 5 Python Splitters Measured at a 256-Token Budget",
+  "url": "https://dev.to/tidybytetools/markdown-chunking-for-rag-compared-5-python-splitters-measured-at-a-256-token-budget-pm0",
+  "date": "2026-12-30T01:50:23.000Z",
+  "summary": "Most RAG tutorials treat Markdown chunking as a one-liner: pick a text splitter, pass chunk_size=256 , and embed the output. In practice, Markdown has structure that plain text does not — fenced code blocks (with backticks or tildes), multi-row GFM tables, YAML frontmatter, and nested heading hierarchies. When a splitter ignores that structure, it slices code blocks in half, turns # comments…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fychn7c9ya46m2wspsk94.png",
+  "fetched": "2026-12-30T01:59:37.239Z"
+ },
+ {
+  "id": "06ae580b4354",
+  "source": "devto-ai",
+  "title": "The Best Thing I Did in 2026 Was Permit Myself to Experiment",
+  "url": "https://dev.to/lilymercy/the-best-thing-i-did-in-2026-was-permit-myself-to-experiment-2324",
+  "date": "2026-12-30T01:48:28.000Z",
+  "summary": "I've been reflecting on 2026, and I think one of the best things I did for myself this year was experiment. And when I say I experimented, I mean I experimented A LOT. I built and published multiple mobile apps, participated in hackathons, built my first game, experimented with AI agents, gave my first conference talk, and somehow ended up creating educational content on TikTok. Some of these…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fd49lqh0sehqzdnnjrg0g.png",
+  "fetched": "2026-12-30T01:59:37.239Z"
+ },
+ {
+  "id": "a42546b7e254",
+  "source": "devto-ai",
+  "title": "A SQL JOIN Matched 99.99% of Rows and Dropped the Winner. Here's the dbt Test That Caught It",
+  "url": "https://dev.to/arisyn/a-sql-join-matched-9999-of-rows-and-dropped-the-winner-heres-the-dbt-test-that-caught-it-421f",
+  "date": "2026-12-30T01:48:09.000Z",
+  "summary": "I asked for the top three schools by score. My query returned River (94%), Lake (91%) and Pine (87%). I checked all three scores against the source. Every one was correct. Maple scored 98%. It never made the list. The bug took one character to introduce. Maple’s ID was 04271 in the school directory and 4271 in the scores feed. Both columns were strings, so an inner JOIN quietly dropped Maple…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto%2Cformat=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fdt1gc7ahxp7oqx83v52b.png",
+  "fetched": "2026-12-30T01:59:37.239Z"
+ },
+ {
+  "id": "c6c16ba86cfa",
+  "source": "devto-ai",
+  "title": "How AI Voice Is Transforming the Podcast Industry",
+  "url": "https://dev.to/voice_developer/how-ai-voice-is-transforming-the-podcast-industry-53eb",
+  "date": "2026-12-30T01:46:28.000Z",
+  "summary": "The Rise of AI‑Generated Voices in Podcasting Podcasters have always chased two things: quality and speed . In the past, that meant investing in a professional studio, hiring voice talent, or spending hours editing raw recordings. Today, advances in text‑to‑speech (TTS) and voice cloning are rewriting the rulebook. With a few lines of code you can generate a full‑length episode, experiment with…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F5s046731ujk2hje09mwj.png",
+  "fetched": "2026-12-30T01:59:37.239Z"
+ },
+ {
+  "id": "e4852bb6123a",
+  "source": "devto-ai",
+  "title": "Run a CrewAI crew on DeepSeek",
+  "url": "https://dev.to/sunsiyuan/run-a-crewai-crew-on-deepseek-opl",
+  "date": "2026-12-30T01:46:27.000Z",
+  "summary": "Disclosure: I run HaryAI, one of the providers used below. CrewAI agents take an LLM object, and that object accepts a custom base URL. DeepSeek's API speaks the OpenAI format, so moving a crew onto DeepSeek comes down to three arguments: model , base_url and api_key . Your agents, tasks and tools stay as they are. Below is a small crew with one tool, small enough to show whether the whole path…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fgqucl5hotnxszdumbp47.png",
+  "fetched": "2026-12-30T01:59:37.239Z"
+ },
+ {
+  "id": "5b0bb6423951",
+  "source": "devto-ai",
+  "title": "Check Your AI-Built Site's 404 Page and Broken Links Before Launch",
+  "url": "https://dev.to/mrsaadweb/check-your-ai-built-sites-404-page-and-broken-links-before-launch-23ji",
+  "date": "2026-12-30T01:45:51.000Z",
+  "summary": "AI tools can generate a polished homepage in minutes, but they rarely think about the pages visitors reach by accident. A mistyped URL, an old bookmark, or a renamed service page can land someone on a blank screen or a default error page with no way back. That small dead end quietly costs trust, especially for a business site. Here is a short checklist I use before calling a site ready. 1. Visit…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fmxvuxulbhq6gy3l0v5k3.png",
+  "fetched": "2026-12-30T01:59:37.239Z"
+ },
+ {
+  "id": "fa9536db0a90",
+  "source": "lobsters",
+  "title": "Latch",
+  "url": "https://latch.starlightnet.work/",
+  "date": "2026-12-30T01:35:53.000Z",
+  "summary": "Comments",
+  "tags": [
+   "dev"
+  ],
+  "image": "",
+  "fetched": "2026-12-30T01:59:37.239Z"
+ },
+ {
+  "id": "6edbe0fca0af",
+  "source": "lobsters",
+  "title": "I'm Leaving GitHub, Personally",
+  "url": "https://matthewsanabria.com/posts/leaving-github-personally/",
+  "date": "2026-12-30T01:32:46.000Z",
+  "summary": "Comments",
+  "tags": [
+   "dev"
+  ],
+  "image": "https://matthewsanabria.com/posts/leaving-github-personally/feature.jpg",
+  "fetched": "2026-12-30T01:59:37.239Z"
+ },
+ {
+  "id": "1651f3127d97",
+  "source": "simonw",
+  "title": "Jarvis",
+  "url": "https://simonwillison.net/2026/Dec/30/jarvis/",
+  "date": "2026-12-30T01:28:11.000Z",
+  "summary": "Using OpenAI's Skydive to voice control Bambu Studio on my Mac, describing a simple 3D object out loud which it then models and sends to the printer , is the most Tony Stark Jarvis experience I've ever had. Tags: generative-ai , openai , 3d-printing , ai , llms",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "",
+  "fetched": "2026-12-30T01:59:37.239Z"
+ },
+ {
+  "id": "01bbc1661e75",
+  "source": "simonw",
+  "title": "Quoting Amos Wenger",
+  "url": "https://simonwillison.net/2026/Dec/30/amos-wenger/",
+  "date": "2026-12-30T01:19:23.000Z",
+  "summary": "I did enjoy writing code by hand, just like I enjoyed arguing over the merits of zero-based indexing over one-based indexing, in my twenties. Your mileage may vary: you’re entitled to your own deeply held convictions no matter your age. For me, it feels like I’ve graduated to a new level of agency. I never wanted to be a software engineer, or an artisanal coder. As a kid? I wanted to be an…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "",
+  "fetched": "2026-12-30T01:59:37.239Z"
+ },
+ {
+  "id": "fe00794231f4",
+  "source": "techcrunch",
+  "title": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
+  "url": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/",
+  "date": "2026-12-30T00:02:26.000Z",
+  "summary": "If you think anything is private anymore, ask Alexandr Wang how his day is going.",
+  "tags": [
+   "monde"
+  ],
+  "image": "https://techcrunch.com/wp-content/uploads/2026/12/Alexandr-Wang.jpg?w=1024",
+  "fetched": "2026-12-30T01:59:37.239Z"
+ },
+ {
+  "id": "5672cbe4c513",
+  "source": "hackaday",
+  "title": "40c3: Key Knowledge in Lockpicking",
+  "url": "https://hackaday.com/2026/12/29/40c3-key-knowledge-in-lockpicking/",
+  "date": "2026-12-30T00:00:03.000Z",
+  "summary": "[Cameron], [mh], and [Ray] took us on a three-stop tour of the current state of the art in lockpicking , and if you’re pick-curious, you should absolutely give this talk a watch. From padlocks to high-security locks, all the way up to ultrawideband remote car keys, it’s all here. [Ray] starts off with “traditional” lockpicking, but moves pretty quickly beyond picks and tension wrenches to bump…",
+  "tags": [
+   "dev",
+   "infra"
+  ],
+  "image": "https://hackaday.com/wp-content/uploads/2026/12/40c3-3381-eng-deu-pol-key-knowledge-for-model-citizens-lockpicking-hd-mp4-shot0010_featured.png",
+  "fetched": "2026-12-30T01:59:37.239Z"
+ },
+ {
+  "id": "46ddb5d571c3",
+  "source": "hn",
+  "title": "Happy 17th Birthday to Krebsonsecurity.com",
+  "url": "https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/",
+  "date": "2026-12-29T23:33:38.000Z",
+  "summary": "Article URL: https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/ Comments URL: https://news.ycombinator.com/item?id=51111927 Points: 105 # Comments: 6",
+  "tags": [
+   "dev",
+   "ia"
+  ],
+  "image": "",
+  "fetched": "2026-12-30T01:59:37.239Z"
+ },
+ {
+  "id": "5138f338ef81",
+  "source": "verge",
+  "title": "Trump’s strikes on Cuba put key energy shipping routes at risk",
+  "url": "https://www.theverge.com/news/1063453/cuba-us-strikes-energy-gas-shipping-costs",
+  "date": "2026-12-29T23:24:45.000Z",
+  "summary": "The Trump administration's attacks on Cuban military facilities this week suddenly thrust the security of major oil and gas shipping lanes into question. The US is the world's biggest exporter of liquefied natural gas (LNG) used for electricity and heating, and nearly all of it leaves from the Gulf Coast and passes near Cuba. The […]",
+  "tags": [
+   "monde"
+  ],
+  "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-1240122286.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+  "fetched": "2026-12-30T01:59:37.239Z"
+ },
+ {
+  "id": "64ebc72ed8fe",
+  "source": "techcrunch",
+  "title": "We dug, we pestered, we published: our favorite scoops of 2026",
+  "url": "https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026/",
+  "date": "2026-12-29T23:23:56.000Z",
+  "summary": "Below is a list of some of our favorites that covered cybersecurity and defense, AI, EVs and autonomous vehicles, venture capital, and climate tech.",
+  "tags": [
+   "monde"
+  ],
+  "image": "https://techcrunch.com/wp-content/uploads/2026/12/news-illustration-Getty.jpg?resize=1200,933",
+  "fetched": "2026-12-30T01:59:37.239Z"
+ },
+ {
+  "id": "a1ef2229990f",
+  "source": "newstack",
+  "title": "A single chat request stalled a Node.js health check for 8 seconds — before the AI model was even called",
+  "url": "https://thenewstack.io/vercel-sdk-event-loop/",
+  "date": "2026-12-29T22:55:45.000Z",
+  "summary": "Vercel has patched a bug in its open source AI SDK that, under certain conditions, permitted a single chat request The post A single chat request stalled a Node.js health check for 8 seconds — before the AI model was even called appeared first on The New Stack .",
+  "tags": [
+   "devops",
+   "infra"
+  ],
+  "image": "https://cdn.thenewstack.io/media/2026/12/3bd0c9a4-getty-images-5sjdqfx79oc-unsplash-1024x682.jpg",
+  "fetched": "2026-12-30T01:59:37.239Z"
+ },
+ {
+  "id": "f8c877cc7fa4",
+  "source": "verge",
+  "title": "Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work",
+  "url": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording",
+  "date": "2026-12-29T22:44:41.000Z",
+  "summary": "Alexandr Wang, Meta's 29-year-old AI chief, told a room of startup founders at a private event this year that the AI his company and others are developing would \"obviously\" outrun their capabilities at some point, reports The New York Times. In a recording obtained by the paper, he said, \"We're such retards. Humans are so […]",
+  "tags": [
+   "monde"
+  ],
+  "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2279132351.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+  "fetched": "2026-12-30T01:59:37.239Z"
+ },
+ {
+  "id": "ac01b6bf785c",
+  "source": "yt-bytebytego",
+  "title": "ByteByteGo Live Stream",
+  "url": "https://www.youtube.com/watch?v=PTllXbHx4zA",
+  "date": "2026-12-29T22:11:48.000Z",
+  "summary": "",
+  "tags": [
+   "infra",
+   "video"
+  ],
+  "image": "https://i1.ytimg.com/vi/PTllXbHx4zA/hqdefault.jpg",
+  "fetched": "2026-12-30T01:59:37.239Z"
+ },
+ {
+  "id": "a94292768676",
+  "source": "hn",
+  "title": "Why is everyone making the same game?",
+  "url": "https://hkattelu.com/blog/why-is-everyone-making-the-same-game/",
+  "date": "2026-12-29T22:09:08.000Z",
+  "summary": "Article URL: https://hkattelu.com/blog/why-is-everyone-making-the-same-game/ Comments URL: https://news.ycombinator.com/item?id=51110905 Points: 281 # Comments: 204",
+  "tags": [
+   "dev",
+   "ia"
+  ],
+  "image": "https://hkattelu.com/images/mirage/neon-breaker-zh_hu_6cf982bcfb24e77e.jpg",
+  "fetched": "2026-12-30T01:59:37.239Z"
+ },
+ {
+  "id": "7413416011aa",
+  "source": "latent",
+  "title": "The Future of Computing Is a Conversation — Kwindla Hultman Kramer, Deepgram",
+  "url": "https://latent.space/p/dailygram/",
+  "date": "2026-12-29T21:57:06.000Z",
+  "summary": "You ask a conference concierge which talk to go to next. It finds the right session and gives you the right room number. How long did you spend listening to dead air? Kwindla Hultman Kramer, co-founder of Daily and Head of Open Source at Deepgram, built a voice benchmark around the AI Engineer World’s Fair concierge. His target is a first answer token within 1.5 seconds at the 95th percentile…",
+  "tags": [
+   "ia"
+  ],
+  "image": "https://i.ytimg.com/vi/Qsw8ZwEOick/maxresdefault.jpg",
+  "fetched": "2026-12-30T01:59:37.239Z"
+ },
+ {
+  "id": "c19e9894d10f",
+  "source": "pod-latent",
+  "title": "The Future of Computing Is a Conversation — Kwindla Hultman Kramer, Deepgram",
+  "url": "https://latent.space/p/dailygram",
+  "date": "2026-12-29T21:57:06.000Z",
+  "summary": "You ask a conference concierge which talk to go to next. It finds the right session and gives you the right room number. How long did you spend listening to dead air? Kwindla Hultman Kramer, co-founder of Daily and Head of Open Source at Deepgram, built a voice benchmark around the AI Engineer World’s Fair concierge. His target is a first answer token within 1.5 seconds at the 95th percentile…",
+  "tags": [
+   "ia",
+   "podcast"
+  ],
+  "image": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=jpeg,onerror=redirect,quality=80/uploads/asset/file/34b5465d-aff4-4d41-a927-ca1fbf9ee8e6/Podcast-A.jpg?t=1798580985",
+  "fetched": "2026-12-30T01:59:37.239Z"
+ },
+ {
+  "id": "bb9ad0313bb5",
+  "source": "yt-latent",
+  "title": "What Comes After Apps? The 5 Primitives of AI-Native Software — Deepgram’s Kwindla Kramer",
+  "url": "https://www.youtube.com/watch?v=Qsw8ZwEOick",
+  "date": "2026-12-29T21:56:58.000Z",
+  "summary": "",
+  "tags": [
+   "ia",
+   "video"
+  ],
+  "image": "https://i2.ytimg.com/vi/Qsw8ZwEOick/hqdefault.jpg",
+  "fetched": "2026-12-30T01:59:37.239Z"
+ },
+ {
+  "id": "8f206ced244b",
+  "source": "interconnects",
+  "title": "2026 Interconnects year in review",
+  "url": "https://www.interconnects.ai/p/2026-interconnects-year-in-review",
+  "date": "2026-12-29T21:40:05.000Z",
+  "summary": "This was an unexpected transition year for me. I left Ai2 , where I felt we were going from strength to strength in building great Olmo models, to my new path at Trillium Labs . This took much longer than I expected. I’ve learned many lessons on how long it takes, and how much hard work it takes, to get momentum on new impactful things. In this time, from when I knew I was bound to leave Ai2 and…",
+  "tags": [
+   "ia"
+  ],
+  "image": "https://substackcdn.com/image/fetch/$s_!DWEd!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F43917ec8-bed5-4c69-9e1c-d2c9f80963fc_1024x768.jpeg",
+  "fetched": "2026-12-30T01:59:37.239Z"
+ },
+ {
+  "id": "d43342805447",
+  "source": "lobsters",
+  "title": "BeanDeck: a Z80 SBC \"cyber deck\"",
+  "url": "https://painfuldiodes.wordpress.com/2026/01/22/beandeck-z80-cyberdeck/",
+  "date": "2026-12-29T21:27:00.000Z",
+  "summary": "Comments",
+  "tags": [
+   "dev"
+  ],
+  "image": "https://i0.wp.com/painfuldiodes.wordpress.com/wp-content/uploads/2026/01/img_1617_cropped.jpg?fit=1200%2C1121&#038;ssl=1",
+  "fetched": "2026-12-30T01:59:37.239Z"
+ },
+ {
+  "id": "37cdce14ce99",
+  "source": "hackaday",
+  "title": "How To Detect Microwave Popcorn Pops Reliably",
+  "url": "https://hackaday.com/2026/12/29/how-to-detect-microwave-popcorn-pops-reliably/",
+  "date": "2026-12-29T21:00:08.000Z",
+  "summary": "The key to an ideal batch of microwave popcorn is knowing when to stop; the idea is to get the process as complete as possible without a risk of overheating. Some fancy microwaves use a microphone to automate this process, but most do not. This led [Amarendra] to wonder how hard it would be to use a microphone to detect pops ? Happily, [Amarendra] found it’s not too hard to detect the rate of…",
+  "tags": [
+   "dev",
+   "infra"
+  ],
+  "image": "https://hackaday.com/wp-content/uploads/2026/10/popcorn-banner.png",
+  "fetched": "2026-12-30T01:59:37.239Z"
+ },
+ {
   "id": "77bc6e2e9f0d",
   "source": "devto-ai",
   "title": "A Practical Checklist for Reliable AI Image Workflows",
@@ -68,6 +493,20 @@
   ],
   "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fr8vokvn7xr0svdk1xmdb.png",
   "fetched": "2026-12-29T20:53:33.940Z"
+ },
+ {
+  "id": "81e160dd4034",
+  "source": "hn",
+  "title": "Ask HN: Best short but information dense books?",
+  "url": "https://news.ycombinator.com/item?id=51109767",
+  "date": "2026-12-29T20:50:58.000Z",
+  "summary": "For example one I came across that I found really great is called The Machinery of Life It basically explains how proteins are made and lots of different cellular machinery/processes in about 150 pages with a bunch of visualizations Any other books like this where it’s information dense but short and not just a textbook? To put it like karpathy, a high “eurekas per second” Comments URL…",
+  "tags": [
+   "dev",
+   "ia"
+  ],
+  "image": "",
+  "fetched": "2026-12-30T01:59:37.239Z"
  },
  {
   "id": "8b5de65302d8",
@@ -208,12 +647,26 @@
   "fetched": "2026-12-29T20:53:33.940Z"
  },
  {
+  "id": "e14ef341ecf1",
+  "source": "hn",
+  "title": "oss-security - CVE-2026-157840 \"ConfusedTCP\": Linux remote kernel memory corruption on default configuration from v3.6 (2012-09-30) to v7.4",
+  "url": "https://www.openwall.com/lists/oss-security/2026/12/29/9",
+  "date": "2026-12-29T20:17:47.000Z",
+  "summary": "Comments",
+  "tags": [
+   "dev",
+   "ia"
+  ],
+  "image": "",
+  "fetched": "2026-12-30T01:59:37.239Z"
+ },
+ {
   "id": "9228559bb965",
   "source": "techcrunch",
   "title": "XPeng CEO says humanoid robots could become more profitable than its cars",
   "url": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/",
   "date": "2026-12-29T20:15:00.000Z",
-  "summary": "XPeng founder and CEO Xiaopeng He told TechCrunch that he expects the company’s humanoid robotics business to generate more profit than its automotive business within three to four years.",
+  "summary": "XPeng founder and CEO He Xiaopeng told TechCrunch that he expects the company’s humanoid robotics business to generate more profit than its automotive business within three to four years.",
   "tags": [
    "monde"
   ],
@@ -259,6 +712,34 @@
   ],
   "image": "https://hackaday.com/wp-content/uploads/2026/12/goes-main.jpg",
   "fetched": "2026-12-29T20:53:33.940Z"
+ },
+ {
+  "id": "398585670b88",
+  "source": "hn",
+  "title": "We have forgotten that privacy is a means, not a goal [video]",
+  "url": "https://media.ccc.de/v/40c3-3134-we-have-forgotten-that-privacy-is-a-means-not-a-goal",
+  "date": "2026-12-29T19:14:09.000Z",
+  "summary": "Article URL: https://media.ccc.de/v/40c3-3134-we-have-forgotten-that-privacy-is-a-means-not-a-goal Comments URL: https://news.ycombinator.com/item?id=51108394 Points: 150 # Comments: 72",
+  "tags": [
+   "dev",
+   "ia"
+  ],
+  "image": "https://static.media.ccc.de/media/congress/2026/3134-a5644f1f-1c1b-55ed-97ce-54d251b867d6_preview.jpg",
+  "fetched": "2026-12-30T01:59:37.239Z"
+ },
+ {
+  "id": "bf0067a8e875",
+  "source": "hn",
+  "title": "Troomi: \"Military-grade security\" for kids, zero-grade security in practice",
+  "url": "https://pentester.ca/blog/troomi",
+  "date": "2026-12-29T19:11:52.000Z",
+  "summary": "Article URL: https://pentester.ca/blog/troomi Comments URL: https://news.ycombinator.com/item?id=51108351 Points: 109 # Comments: 39",
+  "tags": [
+   "dev",
+   "ia"
+  ],
+  "image": "https://pentester.ca/assets/images/blogs/troomi/blogHeader.png",
+  "fetched": "2026-12-30T01:59:37.239Z"
  },
  {
   "id": "63bafd31e8f3",
@@ -370,6 +851,20 @@
   "fetched": "2026-12-29T20:53:33.940Z"
  },
  {
+  "id": "afa079acf892",
+  "source": "hn",
+  "title": "Japan engineer behind QR code drew inspiration from Go board games with father",
+  "url": "https://mainichi.jp/english/articles/20261228/p2a/00m/0na/011000c",
+  "date": "2026-12-29T17:06:32.000Z",
+  "summary": "Article URL: https://mainichi.jp/english/articles/20261228/p2a/00m/0na/011000c Comments URL: https://news.ycombinator.com/item?id=51106581 Points: 159 # Comments: 16",
+  "tags": [
+   "dev",
+   "ia"
+  ],
+  "image": "https://cdn.mainichi.jp/vol1/2026/12/28/20261228p2a00m0na008000p/0c10.jpg?1",
+  "fetched": "2026-12-30T01:59:37.239Z"
+ },
+ {
   "id": "f5a7e982cfaf",
   "source": "lobsters",
   "title": "niri v26.12 released",
@@ -388,7 +883,7 @@
   "title": "Europe's Electricity, Live",
   "url": "https://380kv.eu/",
   "date": "2026-12-29T16:56:17.000Z",
-  "summary": "Article URL: https://380kv.eu/ Comments URL: https://news.ycombinator.com/item?id=51106419 Points: 368 # Comments: 149",
+  "summary": "Article URL: https://380kv.eu/ Comments URL: https://news.ycombinator.com/item?id=51106419 Points: 588 # Comments: 239",
   "tags": [
    "dev",
    "ia"
@@ -562,7 +1057,7 @@
   "title": "Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s",
   "url": "https://github.com/simeronAI/marlin",
   "date": "2026-12-29T15:45:09.000Z",
-  "summary": "Article URL: https://github.com/simeronAI/marlin Comments URL: https://news.ycombinator.com/item?id=51105330 Points: 338 # Comments: 91",
+  "summary": "Article URL: https://github.com/simeronAI/marlin Comments URL: https://news.ycombinator.com/item?id=51105330 Points: 449 # Comments: 115",
   "tags": [
    "dev",
    "ia"
@@ -683,7 +1178,7 @@
   "title": "1700 rave tapes uploaded to the Internet Archive",
   "url": "https://boingboing.net/2026/12/27/1700-rave-tapes-uploaded-to-the-internet-archive.html",
   "date": "2026-12-29T14:34:50.000Z",
-  "summary": "Article URL: https://boingboing.net/2026/12/27/1700-rave-tapes-uploaded-to-the-internet-archive.html Comments URL: https://news.ycombinator.com/item?id=51104263 Points: 202 # Comments: 66",
+  "summary": "Article URL: https://boingboing.net/2026/12/27/1700-rave-tapes-uploaded-to-the-internet-archive.html Comments URL: https://news.ycombinator.com/item?id=51104263 Points: 364 # Comments: 117",
   "tags": [
    "dev",
    "ia"
@@ -708,7 +1203,7 @@
  {
   "id": "4079601c7c4d",
   "source": "hn",
-  "title": "Google says attacker copied Gemini 4 Hydrogen and Carbon code",
+  "title": "Unauthorized exfiltration from a testing environment",
   "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
   "date": "2026-12-29T14:16:35.000Z",
   "summary": "Comments",
@@ -1066,7 +1561,7 @@
   "title": "Langlands reciprocity for GL_n over number fields and Grand Riemann Hypothesis",
   "url": "https://github.com/constantterm/gln",
   "date": "2026-12-29T11:58:22.000Z",
-  "summary": "Article URL: https://github.com/constantterm/gln Comments URL: https://news.ycombinator.com/item?id=51102377 Points: 243 # Comments: 165",
+  "summary": "https://www.scientificamerican.com/article/was-maths-grand-u... Comments URL: https://news.ycombinator.com/item?id=51102377 Points: 293 # Comments: 203",
   "tags": [
    "dev",
    "ia"
@@ -1495,6 +1990,20 @@
   ],
   "image": "https://opengraph.githubassets.com/e3d67c8d31e99c0176820fe5b8f5e8e10fe7e840b3b7218163a66c9446db9d21/MrMEEE/bumblebee-Old-and-abbandoned/issues/123",
   "fetched": "2026-12-29T12:53:42.576Z"
+ },
+ {
+  "id": "0fb2b8443f32",
+  "source": "hn",
+  "title": "EWM – Emacs Wayland Manager",
+  "url": "https://codeberg.org/ezemtsov/ewm",
+  "date": "2026-12-29T05:16:12.000Z",
+  "summary": "Article URL: https://codeberg.org/ezemtsov/ewm Comments URL: https://news.ycombinator.com/item?id=51099258 Points: 104 # Comments: 10",
+  "tags": [
+   "dev",
+   "ia"
+  ],
+  "image": "",
+  "fetched": "2026-12-30T01:59:37.239Z"
  },
  {
   "id": "3aee9ed1a953",
@@ -59317,115 +59826,5 @@
   ],
   "fetched": "2026-12-08T11:36:38.489Z",
   "image": "https://assets.vercel.com/image/upload/contentful/image/e5382hct74si/6jdShxl4WfElEYrQ8bvg8l/7f66461219e6eccd345c7bb6e9f2d1e6/vercel_firewall_CLI.png"
- },
- {
-  "id": "42e75c4eeacc",
-  "source": "openai",
-  "title": "People must remain in control of the future",
-  "url": "https://openai.com/index/people-must-remain-in-control-of-the-future",
-  "date": "2026-11-30T00:00:00.000Z",
-  "summary": "OpenAI proposes a starting point for shared AI safety standards to help ensure people remain in control as AI becomes more capable.",
-  "tags": [
-   "ia"
-  ],
-  "fetched": "2026-12-08T11:36:38.489Z",
-  "image": "https://images.ctfassets.net/kftzwdyauwt9/5n2KVQ4CyOWOTzT21PYhHW/dc7a8045acfed908f9ba8079288a3494/people-must-remain-in-control-of-the-future-seo.png?w=1600&h=900&fit=fill"
- },
- {
-  "id": "e1c113cf7eac",
-  "source": "openai",
-  "title": "Smart Biz iT builds a cyber coach for small businesses with dots",
-  "url": "https://openai.com/business/customer-stories/smart-biz-it-dots",
-  "date": "2026-11-30T00:00:00.000Z",
-  "summary": "Founder Shawn Thornton’s dot coordinates tasks and follow-ups and catches issues, helping his small team serve clients while developing SecuriNav.",
-  "tags": [
-   "ia"
-  ],
-  "fetched": "2026-12-08T11:36:38.489Z",
-  "image": "https://images.ctfassets.net/kftzwdyauwt9/3wpZ4EhQxXBbBI7CUXgvAD/b7e797bbef2740be65994083bbd7b984/smart-biz-it-dots-social.png?w=1600&h=900&fit=fill"
- },
- {
-  "id": "d103f00c5a5c",
-  "source": "vercel",
-  "title": "Vercel Connect adds a managed AWS connector",
-  "url": "https://vercel.com/changelog/vercel-connect-adds-a-managed-aws-connector",
-  "date": "2026-11-30T00:00:00.000Z",
-  "summary": "",
-  "tags": [
-   "front",
-   "infra"
-  ],
-  "fetched": "2026-12-08T11:36:38.489Z",
-  "image": "https://assets.vercel.com/image/upload/contentful/image/e5382hct74si/34VnZxJ4z3lVgbUc1oeaBb/b2f6e69a2374ed8d13d218386059a88d/og-connect-aws-triangle.png"
- },
- {
-  "id": "9cca5721f0cb",
-  "source": "vercel",
-  "title": "Vercel Sandbox adds session lifecycle webhooks",
-  "url": "https://vercel.com/changelog/vercel-sandbox-adds-session-lifecycle-webhooks",
-  "date": "2026-11-30T00:00:00.000Z",
-  "summary": "",
-  "tags": [
-   "front",
-   "infra"
-  ],
-  "fetched": "2026-12-08T11:36:38.489Z",
-  "image": "https://assets.vercel.com/image/upload/contentful/image/e5382hct74si/5NmuhrZ7FqHxJpxPftZhBK/e4e95e22b986526b7b9db2ddeb38c037/sandbox-lifecycle-webhooks-og.png"
- },
- {
-  "id": "fdab0ec34597",
-  "source": "vercel",
-  "title": "Step 5 now available on AI Gateway",
-  "url": "https://vercel.com/changelog/step-5-now-available-on-ai-gateway",
-  "date": "2026-11-30T00:00:00.000Z",
-  "summary": "",
-  "tags": [
-   "front",
-   "infra"
-  ],
-  "fetched": "2026-12-08T11:36:38.489Z",
-  "image": "https://assets.vercel.com/image/upload/contentful/image/e5382hct74si/7j8mZuCava3hzXtnYmLwPg/35f35053f5e998131580efd736d1e773/image__117_.png"
- },
- {
-  "id": "3396c2fd2501",
-  "source": "vercel",
-  "title": "Centralized firewall management now in public beta",
-  "url": "https://vercel.com/changelog/centralized-firewall-management-now-in-public-beta",
-  "date": "2026-11-30T00:00:00.000Z",
-  "summary": "",
-  "tags": [
-   "front",
-   "infra"
-  ],
-  "fetched": "2026-12-08T11:36:38.489Z",
-  "image": "https://assets.vercel.com/image/upload/contentful/image/e5382hct74si/caa14c6c57c6296d340da1bd/517e03097cf2660d56f3e670e486d5df/centralized-firewall-management-og.png"
- },
- {
-  "id": "c14e84e29b08",
-  "source": "simonw",
-  "title": "Lenny's Podcast: Coding is solved—now what do we do?",
-  "url": "https://simonwillison.net/2026/Nov/29/lennys-podcast/",
-  "date": "2026-11-29T23:58:09.000Z",
-  "summary": "I made my second appearance on Lenny Rachitsky's podcast this morning (recorded on the 16th of November), a follow-up to our conversation back in April . We talked about what has changed in software engineering over the past twelve months thanks to widespread adoption of coding agents. At one point Lenny asked me if I think we will continue to need experienced engineers, and I said: There are so…",
-  "tags": [
-   "ia",
-   "dev"
-  ],
-  "fetched": "2026-12-08T11:36:38.489Z",
-  "image": "https://img.youtube.com/vi/izuAcwXLDso/maxresdefault.jpg"
- },
- {
-  "id": "ce156a41a2a4",
-  "source": "simonw",
-  "title": "sqlite-utils 4.2.2",
-  "url": "https://simonwillison.net/2026/Nov/29/sqlite-utils/",
-  "date": "2026-11-29T22:28:22.000Z",
-  "summary": "Release: sqlite-utils 4.2.2 A pretty sizable bugfix release for sqlite-utils , featuring contributions from Sanidhya Saluja, Caldera, Ilya Khalafi, Syed Ahnaf Raza, Pengyi Peng, Agustin Saiz, Yewan Moon, Zihan Dai, Tanbir Hossain Ramim, Peter Olkhovets, and LucioLiu. Tags: sqlite-utils , sqlite",
-  "tags": [
-   "ia",
-   "dev"
-  ],
-  "fetched": "2026-12-08T11:36:38.489Z",
-  "image": ""
  }
 ]
