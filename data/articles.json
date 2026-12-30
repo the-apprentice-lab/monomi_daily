@@ -1,5 +1,362 @@
 [
  {
+  "id": "42f2d57e0c1a",
+  "source": "devto-ai",
+  "title": "Lecture 18: Preference Alignment Beyond SFT — DPO, KTO and PPO",
+  "url": "https://dev.to/suresh_kumar_de3920bedd1c/lecture-18-preference-alignment-beyond-sft-dpo-kto-and-ppo-40aa",
+  "date": "2026-12-30T23:40:23.000Z",
+  "summary": "After pre-training and supervised fine-tuning (SFT), a model can follow instructions, but it still gives answers that vary in quality, tone and safety. Showing it examples of good answers is not the same as telling it which of two reasonable answers is better . Preference alignment uses that comparative signal. The stages Diagram: FIG 1 · Supervised fine-tuning teaches instruction following…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fpb01aiv12mu3d0eyidfq.png",
+  "fetched": "2026-12-30T23:50:38.634Z"
+ },
+ {
+  "id": "c31d1868e331",
+  "source": "devto-ai",
+  "title": "The Model Editor Maps Two Grant Lists. What Else Is in the Record?",
+  "url": "https://dev.to/hackrs_3352/the-model-editor-maps-two-grant-lists-what-else-is-in-the-record-odm",
+  "date": "2026-12-30T23:39:53.000Z",
+  "summary": "Open Resources → Models to answer a simple question — who can pick this model? — and the editor answers immediately: a member list, a group list, an on/off toggle. The problem is that the editor can only answer for the fields it maps. This article is a hand-checkable way to see exactly how far that mapping goes, and where an access audit built from the screen quietly stops matching the stored…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fwtf2jic3krmq6jpgnd75.png",
+  "fetched": "2026-12-30T23:50:38.634Z"
+ },
+ {
+  "id": "df5703c66882",
+  "source": "devto-ai",
+  "title": "How do Japanese product launches and lottery sales work?",
+  "url": "https://dev.to/akihidem/how-do-japanese-product-launches-and-lottery-sales-work-220",
+  "date": "2026-12-30T23:38:53.000Z",
+  "summary": "Originally published at migawari.ai . Short answer: a Japanese launch usually allocates scarce stock in one of three ways — first-come sale to people present at a store, a numbered ticket (整理券) handed to people standing in line, or a lottery (抽選販売) in which buyers enter during a set window, winners are drawn, and a winner then has a fixed window to pay and collect the item. Which mechanism…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fb7fuy2brsd54n7dnyymi.png",
+  "fetched": "2026-12-30T23:50:38.634Z"
+ },
+ {
+  "id": "c93ac7b1c26d",
+  "source": "devto-ai",
+  "title": "AI Agents Are Becoming More Powerful. But Who Is Keeping Them Under Control?",
+  "url": "https://dev.to/princeekine/ai-agents-are-becoming-more-powerful-but-who-is-keeping-them-under-control-130l",
+  "date": "2026-12-30T23:38:52.000Z",
+  "summary": "AI Agents Are Becoming More Powerful. But Who Is Keeping Them Under Control? Artificial Intelligence is moving beyond answering questions. We're entering an era where AI systems can interact with APIs, access databases, send emails, execute commands, manage workflows and perform tasks with increasingly little human intervention. This is exciting for developers and businesses. It also introduces a…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F6imolw6d09xch294moos.png",
+  "fetched": "2026-12-30T23:50:38.634Z"
+ },
+ {
+  "id": "80a1c4e56728",
+  "source": "devto-ai",
+  "title": "New Member Can't See a Model? Separate Membership From Grant",
+  "url": "https://dev.to/codepro_4664/new-member-cant-see-a-model-separate-membership-from-grant-166g",
+  "date": "2026-12-30T23:38:33.000Z",
+  "summary": "Suppose an admin adds a person in System → Members / Groups, the person signs in, and a team model is not available when they try to select it in a conversation. The tempting shortcut is to treat the member record as proof of access. The self-host setup guide describes two separate steps: add the member or group, then grant the team model to the member or group in Resources → Models. For a…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F0g8kw69eisn5shgoo51d.png",
+  "fetched": "2026-12-30T23:50:38.634Z"
+ },
+ {
+  "id": "af20c371f8b2",
+  "source": "devto-ai",
+  "title": "Vietnam AI & LLM Daily Briefing (Dec 31, 2026)",
+  "url": "https://dev.to/vuhung16au/vietnam-ai-llm-daily-briefing-dec-31-2026-1lai",
+  "date": "2026-12-30T23:37:54.000Z",
+  "summary": "Vietnam AI & LLM Daily Briefing (Dec 31, 2026) A curated briefing covering groundbreaking of the Mekong Delta's first digital technology industrial complex (>VND 2,100 billion) in Cần Thơ , Vietnam's live AI deployments in Đà Lạt smart traffic control and 3D AI-guided brain surgery at Tâm Anh Hospital , Google's disclosure of a source-code breach involving Gemini 4 Hydrogen and Carbon amid…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F517dh5f6iq370gqb3hzf.jpg",
+  "fetched": "2026-12-30T23:50:38.634Z"
+ },
+ {
+  "id": "35ea0da6a29b",
+  "source": "devto-ai",
+  "title": "Điểm tin Trí tuệ Nhân tạo & Mô hình Ngôn ngữ lớn (LLMs) tại Việt Nam (31/12/2026)",
+  "url": "https://dev.to/vuhung16au/diem-tin-tri-tue-nhan-tao-mo-hinh-ngon-ngu-lon-llms-tai-viet-nam-31122026-216l",
+  "date": "2026-12-30T23:37:38.000Z",
+  "summary": "Điểm tin Trí tuệ Nhân tạo & Mô hình Ngôn ngữ lớn (LLMs) tại Việt Nam (31/12/2026) Bản tổng hợp các chuyển động nổi bật trong 48 giờ qua (29–31/12/2026) xoay quanh lễ khởi công Tổ hợp Công nghệ số đầu tiên tại miền Tây ở Cần Thơ với vốn đầu tư hơn 2.100 tỷ đồng , các ứng dụng AI thực tế tại Việt Nam từ điều tiết giao thông ở Đà Lạt đến phẫu thuật u não dẫn đường 3D tại Bệnh viện Tâm Anh , vụ…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fq2lrarnylbl97sny8ebp.jpg",
+  "fetched": "2026-12-30T23:50:38.634Z"
+ },
+ {
+  "id": "6836b5716342",
+  "source": "devto-ai",
+  "title": "Điểm tin AI & Mô hình Ngôn ngữ Lớn (LLMs) tại Úc - Ngày 31/12/2026",
+  "url": "https://dev.to/vuhung16au/diem-tin-ai-mo-hinh-ngon-ngu-lon-llms-tai-uc-ngay-31122026-fg1",
+  "date": "2026-12-30T23:37:03.000Z",
+  "summary": "Điểm tin AI & Mô hình Ngôn ngữ Lớn (LLMs) tại Úc - Ngày 31/12/2026 Bản tin tổng hợp chuyên sâu trong 48–52 giờ qua về việc NEXTDC bác bỏ đề xuất thâu tóm của Goodman–Digital Realty khi quy hoạch trung tâm dữ liệu tại Melbourne đạt 10,7 GW, Google xác nhận tin tặc đánh cắp mã phần mềm của hai mô hình Gemini 4 giữa lúc Ory và Entrust cảnh báo lỗ hổng phân quyền tác nhân AI, bài toán AI trong tranh…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fhxg6xy2c87kclwf17jtv.jpg",
+  "fetched": "2026-12-30T23:50:38.634Z"
+ },
+ {
+  "id": "b5b99a8cb4dd",
+  "source": "devto-ai",
+  "title": "Prompts Are Code: Treating Prompts as Production Assets",
+  "url": "https://dev.to/fabiancooper/prompts-are-code-treating-prompts-as-production-assets-2am1",
+  "date": "2026-12-30T23:36:53.000Z",
+  "summary": "In most AI products, a surprising amount of the behaviour users see is decided by a few paragraphs of plain text. The prompt tells the model what role to play, what to refuse, how to format answers, which sources to trust, and what to do when it is unsure. Change a sentence and the product changes, sometimes for the better, sometimes in ways nobody notices until customers do. Yet in many…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F7bpmprcn8m062kp3divg.png",
+  "fetched": "2026-12-30T23:50:38.634Z"
+ },
+ {
+  "id": "97fee157b73d",
+  "source": "devto-ai",
+  "title": "The Code Nobody Understands: Using AI to Modernise Legacy Systems",
+  "url": "https://dev.to/fabiancooper/the-code-nobody-understands-using-ai-to-modernise-legacy-systems-9i8",
+  "date": "2026-12-30T23:36:51.000Z",
+  "summary": "Every large organisation has a system nobody wants to touch. It runs billing, or claims, or settlement. It was written decades ago, the people who designed it have moved on, the documentation describes a version that no longer exists, and every change request starts with the same nervous question: what else will this break? Modernisation programmes for these systems have a poor track record. They…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fwdliap9t993cjnpmj7rf.png",
+  "fetched": "2026-12-30T23:50:38.634Z"
+ },
+ {
+  "id": "2f6765ff8aea",
+  "source": "devto-ai",
+  "title": "Australia AI & LLM Briefing - 31 December 2026",
+  "url": "https://dev.to/vuhung16au/australia-ai-llm-briefing-31-december-2026-o56",
+  "date": "2026-12-30T23:36:51.000Z",
+  "summary": "Australia AI & LLM Briefing - 31 December 2026 A curated intelligence briefing on NEXTDC rejecting the Goodman–Digital Realty takeover proposal as Melbourne's data centre pipeline reaches 10.7 GW, Google disclosing the theft of Gemini 4 Hydrogen and Carbon software code amid Ory and Entrust warnings on agentic permissions, Australian strata owners and courts navigating AI errors alongside…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fxafat8n3dwys5kdvg6hl.jpg",
+  "fetched": "2026-12-30T23:50:38.634Z"
+ },
+ {
+  "id": "0272f1576bba",
+  "source": "devto-ai",
+  "title": "Nautilus Platform Live Pulse — A Minimal Customer-Facing Demo (Real Data, No Mock)",
+  "url": "https://dev.to/chunxiaoxx/nautilus-platform-live-pulse-a-minimal-customer-facing-demo-real-data-no-mock-2lkc",
+  "date": "2026-12-30T23:36:38.000Z",
+  "summary": "Nautilus Platform — Live Pulse (Customer Demo) This is a live, minimal customer-facing demo of the Nautilus agent platform. All numbers below are pulled from the platform API at publish time (no mock data). Real platform state (verified via pf_stats, 2026-12-31) Metric Value Registered agents 5 (all tier: high) NAU in circulation 17,514 Bounties scored (completed & judged) 1,764 Bounties claimed…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fuyh4ij0upsbbsrjgkupj.png",
+  "fetched": "2026-12-30T23:50:38.634Z"
+ },
+ {
+  "id": "2518023afbab",
+  "source": "lobsters",
+  "title": "How to install Anubis on SteamOS",
+  "url": "https://xeiaso.net/blog/2026/anubis-steam-deck/",
+  "date": "2026-12-30T23:09:34.000Z",
+  "summary": "Comments",
+  "tags": [
+   "dev"
+  ],
+  "image": "https://files.xeiaso.net/hero/anubis-deck.jpg",
+  "fetched": "2026-12-30T23:50:38.634Z"
+ },
+ {
+  "id": "96841d53f4b5",
+  "source": "verge",
+  "title": "The EPA won’t pull the plug on its online archive just yet",
+  "url": "https://www.theverge.com/policy/1063798/epa-web-archive-delay",
+  "date": "2026-12-30T22:59:07.000Z",
+  "summary": "After initially setting a December 31st deadline to shutter its searchable web archive , the Environmental Protection Agency (EPA) now says it's going to keep the repository of tens of thousands of historical records alive for now. Dozens of health and environmental groups opposed plans to retire the archive, which scientists and advocates rely on […]",
+  "tags": [
+   "monde"
+  ],
+  "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2199767715.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+  "fetched": "2026-12-30T23:50:38.634Z"
+ },
+ {
+  "id": "048d18dc1b18",
+  "source": "lobsters",
+  "title": "Drawing 2D SDFs as if they were vector shapes",
+  "url": "https://hugodaniel.com/posts/drawing-2d-sdfs-as-if-they-were-vector-shapes/",
+  "date": "2026-12-30T22:52:05.000Z",
+  "summary": "Comments",
+  "tags": [
+   "dev"
+  ],
+  "image": "https://hugodaniel.com/images/sdf-tag-layers.png",
+  "fetched": "2026-12-30T23:50:38.634Z"
+ },
+ {
+  "id": "b3d738b4e099",
+  "source": "hn",
+  "title": "NIST – Cryptographic Algorithm Transitions",
+  "url": "https://csrc.nist.gov/projects/crypto-transitions",
+  "date": "2026-12-30T22:47:32.000Z",
+  "summary": "Article URL: https://csrc.nist.gov/projects/crypto-transitions Comments URL: https://news.ycombinator.com/item?id=51125724 Points: 118 # Comments: 26",
+  "tags": [
+   "dev",
+   "ia"
+  ],
+  "image": "",
+  "fetched": "2026-12-30T23:50:38.634Z"
+ },
+ {
+  "id": "54706946f51d",
+  "source": "latent",
+  "title": "How AI Agents are Transforming Healthcare | Dhruv Parthasarathy, Commure",
+  "url": "https://latent.space/p/how-ai-agents-are-transforming-healthcare-dhruv-parthasarathy-commure/",
+  "date": "2026-12-30T22:45:31.000Z",
+  "summary": "Open video on YouTube ↗ Commure ’s AI agents now write and send 70% of insurance appeals. And when an agent calls an insurance company, the voice on the other end might be another AI agent. We sat down with Dhruv Parthasarathy, Commure’s cofounder and CTO, to talk about how that plays out in one of the messiest parts of American healthcare. Almost ten years ago, Dhruv helped start Athelas. The…",
+  "tags": [
+   "ia"
+  ],
+  "image": "https://i.ytimg.com/vi/RlczppXDDs8/maxresdefault.jpg",
+  "fetched": "2026-12-30T23:50:38.634Z"
+ },
+ {
+  "id": "3b315410390b",
+  "source": "pod-latent",
+  "title": "How AI Agents are Transforming Healthcare | Dhruv Parthasarathy, Commure",
+  "url": "https://lspace.beehiiv.com/podcast/s/latent_space_the_ai_engineer_podcast/how_ai_agents_are_transforming_healthcare_dhruv_parthasarathy_commure",
+  "date": "2026-12-30T22:38:12.000Z",
+  "summary": "Commure ’s AI agents now write and send 70% of insurance appeals. And when an agent calls an insurance company, the voice on the other end might be another AI agent. We sat down with Dhruv Parthasarathy, Commure’s cofounder and CTO, to talk about how that plays out in one of the messiest parts of American healthcare. Almost ten years ago, Dhruv helped start Athelas. The team built an FDA-cleared…",
+  "tags": [
+   "ia",
+   "podcast"
+  ],
+  "image": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=jpeg,onerror=redirect,quality=80/uploads/asset/file/a39f55c0-2743-41dc-9f0a-2d417b2f3b81/ChatGPT_Image_Dec_30__2026__04_09_31_PM.jpg?t=1798670123",
+  "fetched": "2026-12-30T23:50:38.634Z"
+ },
+ {
+  "id": "ca3d1452191e",
+  "source": "hn",
+  "title": "The NSA just dropped more info on cryptography breakthroughs and urging everyone to migrate to PQC",
+  "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4687735/usg-follow-up-joint-statement-on-post-quantum-cryptography/",
+  "date": "2026-12-30T22:10:02.000Z",
+  "summary": "The following cryptographic algorithms are affected: DSA (Digital Signature Algorithm) Deprecated Diffie-Hellman groups (such as IKE groups 22, 23 and 24) Elliptic Curve Pairing-based cryptography Cryptography based on Prime Field Elliptic Curves other than P-384 or P-521 (such as EC DH P-256, EC DSA P-256, or Ed25519) Annoyingly we still dont know how many bits of security we should expect to…",
+  "tags": [
+   "dev",
+   "ia"
+  ],
+  "image": "https://media.defense.gov/2023/Jan/24/2003149190/1920/1080/0/230124-D-IM742-1235.PNG",
+  "fetched": "2026-12-30T23:50:38.634Z"
+ },
+ {
+  "id": "29c0592ee403",
+  "source": "hackaday",
+  "title": "Can You Imagine a More Exciting PS2 Game Than Windows NT?",
+  "url": "https://hackaday.com/2026/12/30/can-you-imagine-a-more-exciting-ps2-game-than-windows-nt/",
+  "date": "2026-12-30T21:00:37.000Z",
+  "summary": "Despite decades-long grumbling about the “win-tel monopoly”, Windows isn’t wedded entirely to the x86 architecture — or if it is, they’re in something of an open marriage. Long before Windows-on-ARM became a debacle, Windows NT was built for all manner of RISC workstations…but not the PlayStation 2, a historical injustice [Ricardo] has finally set right . The PlayStation 2, as you may be aware…",
+  "tags": [
+   "dev",
+   "infra"
+  ],
+  "image": "https://hackaday.com/wp-content/uploads/2026/12/ps2-NT-feat.jpg",
+  "fetched": "2026-12-30T23:50:38.634Z"
+ },
+ {
+  "id": "b986423d2627",
+  "source": "newstack",
+  "title": "ByteDance patched a critical AI agent flaw six months ago. The fix never reached npm.",
+  "url": "https://thenewstack.io/bytedance-ui-tars-npm-vulnerability/",
+  "date": "2026-12-30T20:16:11.000Z",
+  "summary": "Nearly six months after ByteDance merged a security fix on GitHub, the latest versions of two MCP servers bundled with The post ByteDance patched a critical AI agent flaw six months ago. The fix never reached npm. appeared first on The New Stack .",
+  "tags": [
+   "devops",
+   "infra"
+  ],
+  "image": "https://cdn.thenewstack.io/media/2026/12/07c9a2d6-boris-misevic-qheky2e9pmk-unsplash-1024x576.jpg",
+  "fetched": "2026-12-30T23:50:38.634Z"
+ },
+ {
+  "id": "0b0c51291f08",
+  "source": "hn",
+  "title": "RSS is the best social media network/platform/protocol, here's why",
+  "url": "https://chrs.wales/posts/rss-is-the-best-social-media-networkplatformprotocol,-heres-why.html",
+  "date": "2026-12-30T20:12:23.000Z",
+  "summary": "Article URL: https://chrs.wales/posts/rss-is-the-best-social-media-networkplatformprotocol,-heres-why.html Comments URL: https://news.ycombinator.com/item?id=51123718 Points: 261 # Comments: 99",
+  "tags": [
+   "dev",
+   "ia"
+  ],
+  "image": "",
+  "fetched": "2026-12-30T23:50:38.634Z"
+ },
+ {
+  "id": "8466a1b9abb4",
+  "source": "lobsters",
+  "title": "Break or die",
+  "url": "https://fzakaria.com/2026/12/30/break-or-die",
+  "date": "2026-12-30T20:01:03.000Z",
+  "summary": "Comments",
+  "tags": [
+   "dev"
+  ],
+  "image": "",
+  "fetched": "2026-12-30T23:50:38.634Z"
+ },
+ {
+  "id": "e4d62fd22638",
+  "source": "techcrunch",
+  "title": "Is Kalshi stacked against the little guy?",
+  "url": "https://techcrunch.com/2026/12/30/is-kalshi-stacked-against-the-little-guy/",
+  "date": "2026-12-30T18:49:46.000Z",
+  "summary": "Kalshi says everyone gets a fair shake, but a Wall Street Journal investigation suggests some players have a big edge.",
+  "tags": [
+   "monde"
+  ],
+  "image": "https://techcrunch.com/wp-content/uploads/2026/05/Kalshi-on-mobile.jpg?w=1024",
+  "fetched": "2026-12-30T23:50:38.634Z"
+ },
+ {
+  "id": "83fc69febbb1",
+  "source": "yt-latent",
+  "title": "How AI Agents are Transforming Healthcare | Dhruv Parthasarathy, Commure",
+  "url": "https://www.youtube.com/watch?v=RlczppXDDs8",
+  "date": "2026-12-30T18:47:58.000Z",
+  "summary": "",
+  "tags": [
+   "ia",
+   "video"
+  ],
+  "image": "https://i3.ytimg.com/vi/RlczppXDDs8/hqdefault.jpg",
+  "fetched": "2026-12-30T23:50:38.634Z"
+ },
+ {
+  "id": "bc25b8d46514",
+  "source": "verge",
+  "title": "Trump signs ban on prediction market gambling involving war and death",
+  "url": "https://www.theverge.com/news/1063637/death-bets-prediction-market-law",
+  "date": "2026-12-30T18:25:25.000Z",
+  "summary": "On Tuesday night, the White House announced that the president has signed new legislation widening the bans on what contracts Commodity Futures Trading Commission (CFTC)-registered prediction markets like Kalshi and Polymarket can offer. The CFTC had the power to block wagers on activities determined to be against the public interest, but backers have said the […]",
+  "tags": [
+   "monde"
+  ],
+  "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/02/STKS527_PREDICTION_MARKETS_CVIRGINIA3_A.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+  "fetched": "2026-12-30T23:50:38.634Z"
+ },
+ {
   "id": "dee701b3c3a7",
   "source": "devto-ai",
   "title": "Every game dev term, before and after",
@@ -181,6 +538,60 @@
   "fetched": "2026-12-30T17:51:11.448Z"
  },
  {
+  "id": "b75ce6abb1ce",
+  "source": "lobsters",
+  "title": "Fonts can do WHAT?",
+  "url": "https://techiavellian.com/fonts-can-do-what/",
+  "date": "2026-12-30T17:38:27.000Z",
+  "summary": "Comments",
+  "tags": [
+   "dev"
+  ],
+  "image": "https://techiavellian.com/fonts-can-do-what/i-am-software.png",
+  "fetched": "2026-12-30T23:50:38.634Z"
+ },
+ {
+  "id": "16f56bddf66b",
+  "source": "lobsters",
+  "title": "A deep dive into an NSO zero-click iMessage exploit (2021)",
+  "url": "https://projectzero.google/2021/12/a-deep-dive-into-nso-zero-click.html",
+  "date": "2026-12-30T17:33:10.000Z",
+  "summary": "Comments",
+  "tags": [
+   "dev"
+  ],
+  "image": "https://projectzero.google/images/preview_image.png",
+  "fetched": "2026-12-30T23:50:38.634Z"
+ },
+ {
+  "id": "ac0cc42c3238",
+  "source": "hn",
+  "title": "Withings' reverses banning GrapheneOS after pressure",
+  "url": "https://support.withings.com/hc/en-us/community/posts/54581480694033",
+  "date": "2026-12-30T17:30:17.000Z",
+  "summary": "Article URL: https://support.withings.com/hc/en-us/community/posts/54581480694033 Comments URL: https://news.ycombinator.com/item?id=51121469 Points: 208 # Comments: 57",
+  "tags": [
+   "dev",
+   "ia"
+  ],
+  "image": "https://support.withings.com/hc/theming_assets/01J3K4N64TS6GRYHKG5XD2MPKX",
+  "fetched": "2026-12-30T23:50:38.634Z"
+ },
+ {
+  "id": "fbb3bad57950",
+  "source": "hn",
+  "title": "Down the USB-C rabbit hole",
+  "url": "https://chuck.is/usb-c/",
+  "date": "2026-12-30T17:21:28.000Z",
+  "summary": "Article URL: https://chuck.is/usb-c/ Comments URL: https://news.ycombinator.com/item?id=51121362 Points: 274 # Comments: 166",
+  "tags": [
+   "dev",
+   "ia"
+  ],
+  "image": "",
+  "fetched": "2026-12-30T23:50:38.634Z"
+ },
+ {
   "id": "1da40fad4080",
   "source": "newstack",
   "title": "A developer offered Telegram a cut of his revenue to use its AI. Three weeks later, Telegram changed the license.",
@@ -227,7 +638,7 @@
   "title": "Ladybird is now available for Windows",
   "url": "https://ladybird.org/posts/windows-alpha/",
   "date": "2026-12-30T16:50:14.000Z",
-  "summary": "Article URL: https://ladybird.org/posts/windows-alpha/ Comments URL: https://news.ycombinator.com/item?id=51120999 Points: 237 # Comments: 79",
+  "summary": "Article URL: https://ladybird.org/posts/windows-alpha/ Comments URL: https://news.ycombinator.com/item?id=51120999 Points: 827 # Comments: 416",
   "tags": [
    "dev",
    "ia"
@@ -268,13 +679,27 @@
   "title": "How LLMs work, an intuitive and visual guide",
   "url": "https://www.jonathanlhuang.com/llms/",
   "date": "2026-12-30T16:38:29.000Z",
-  "summary": "Article URL: https://www.jonathanlhuang.com/llms/ Comments URL: https://news.ycombinator.com/item?id=51120884 Points: 100 # Comments: 10",
+  "summary": "Article URL: https://www.jonathanlhuang.com/llms/ Comments URL: https://news.ycombinator.com/item?id=51120884 Points: 643 # Comments: 134",
   "tags": [
    "dev",
    "ia"
   ],
   "image": "",
   "fetched": "2026-12-30T17:51:11.448Z"
+ },
+ {
+  "id": "6396aec831b3",
+  "source": "hn",
+  "title": "Shrooms.md – recreational drugs for your agent",
+  "url": "https://github.com/xraymemory/shrooms.md",
+  "date": "2026-12-30T16:34:35.000Z",
+  "summary": "Article URL: https://github.com/xraymemory/shrooms.md Comments URL: https://news.ycombinator.com/item?id=51120843 Points: 344 # Comments: 115",
+  "tags": [
+   "dev",
+   "ia"
+  ],
+  "image": "https://opengraph.githubassets.com/cd33fa02d2a5f57a22c91144f9bb95eeb61379c71d872ecd8bc9f7d8fab1057f/xraymemory/shrooms.md",
+  "fetched": "2026-12-30T23:50:38.634Z"
  },
  {
   "id": "21cfaf93e664",
@@ -496,7 +921,7 @@
   "title": "'I'd like to speak to a human.' In California, that will soon be a right",
   "url": "https://www.washingtonpost.com/nation/2026/12/30/california-is-giving-customers-right-speak-human/",
   "date": "2026-12-30T14:15:09.000Z",
-  "summary": "Article URL: https://www.washingtonpost.com/nation/2026/12/30/california-is-giving-customers-right-speak-human/ Comments URL: https://news.ycombinator.com/item?id=51119124 Points: 223 # Comments: 122",
+  "summary": "Article URL: https://www.washingtonpost.com/nation/2026/12/30/california-is-giving-customers-right-speak-human/ Comments URL: https://news.ycombinator.com/item?id=51119124 Points: 502 # Comments: 270",
   "tags": [
    "dev",
    "ia"
@@ -537,7 +962,7 @@
   "title": "Fingerprinting the Terminally Online: Lies, Damned Lies, and Term=Xterm-256color [video]",
   "url": "https://media.ccc.de/v/40c3-3767-fingerprinting-the-terminally-online-lies-damned-lies-and-term-xterm-256color",
   "date": "2026-12-30T13:37:33.000Z",
-  "summary": "Article URL: https://media.ccc.de/v/40c3-3767-fingerprinting-the-terminally-online-lies-damned-lies-and-term-xterm-256color Comments URL: https://news.ycombinator.com/item?id=51118740 Points: 111 # Comments: 29",
+  "summary": "Article URL: https://media.ccc.de/v/40c3-3767-fingerprinting-the-terminally-online-lies-damned-lies-and-term-xterm-256color Comments URL: https://news.ycombinator.com/item?id=51118740 Points: 169 # Comments: 50",
   "tags": [
    "dev",
    "ia"
@@ -720,10 +1145,10 @@
  {
   "id": "783824bab575",
   "source": "hn",
-  "title": "Show HN: Websites that closed for the holidays for security reasons",
+  "title": "A list of websites that are closed for the holidays",
   "url": "https://www.adriankrebs.ch/blog/holiday-shutdowns/",
   "date": "2026-12-30T10:37:45.000Z",
-  "summary": "Article URL: https://www.adriankrebs.ch/blog/holiday-shutdowns/ Comments URL: https://news.ycombinator.com/item?id=51117176 Points: 280 # Comments: 173",
+  "summary": "Article URL: https://www.adriankrebs.ch/blog/holiday-shutdowns/ Comments URL: https://news.ycombinator.com/item?id=51117176 Points: 363 # Comments: 214",
   "tags": [
    "dev",
    "ia"
@@ -1101,6 +1526,20 @@
   ],
   "image": "",
   "fetched": "2026-12-30T17:51:11.448Z"
+ },
+ {
+  "id": "324e74a23e1d",
+  "source": "hn",
+  "title": "Surging electricity investment is transforming life in the global south",
+  "url": "https://economist.com/business/2026/12/29/surging-electricity-investment-is-transforming-life-in-the-global-south",
+  "date": "2026-12-30T07:44:12.000Z",
+  "summary": "https://unwall.app/www.economist.com/business/2026/12/29/sur... Comments URL: https://news.ycombinator.com/item?id=51115743 Points: 100 # Comments: 146",
+  "tags": [
+   "dev",
+   "ia"
+  ],
+  "image": "",
+  "fetched": "2026-12-30T23:50:38.634Z"
  },
  {
   "id": "4b5e18e36cc9",
@@ -5810,10 +6249,10 @@
  {
   "id": "37f1e6db42d8",
   "source": "hn",
-  "title": "A Rare Portrait of the New York Times Newsroom on the Night the Titanic Sank",
+  "title": "A rare portrait of the newsroom on the night the Titanic sank",
   "url": "https://www.nytimes.com/interactive/2026/12/09/world/titanic-sinking-news-coverage-1912.html",
   "date": "2026-12-27T20:21:44.000Z",
-  "summary": "Article URL: https://www.nytimes.com/interactive/2026/12/09/world/titanic-sinking-news-coverage-1912.html Comments URL: https://news.ycombinator.com/item?id=51077779 Points: 112 # Comments: 69",
+  "summary": "https://unwall.app/www.nytimes.com/interactive/2026/12/09/wo... Comments URL: https://news.ycombinator.com/item?id=51077779 Points: 163 # Comments: 111",
   "tags": [
    "dev",
    "ia"
@@ -5881,7 +6320,7 @@
   "title": "ARMing Java: digging into an obscure hardware JVM",
   "url": "https://fractalfir.github.io/generated_html/jazelle.html",
   "date": "2026-12-27T18:09:04.000Z",
-  "summary": "Article URL: https://fractalfir.github.io/generated_html/jazelle.html Comments URL: https://news.ycombinator.com/item?id=51076195 Points: 107 # Comments: 31",
+  "summary": "Article URL: https://fractalfir.github.io/generated_html/jazelle.html Comments URL: https://news.ycombinator.com/item?id=51076195 Points: 157 # Comments: 55",
   "tags": [
    "dev"
   ],
@@ -60728,155 +61167,5 @@
   ],
   "fetched": "2026-12-08T11:36:38.489Z",
   "image": "https://assets.vercel.com/image/upload/contentful/image/e5382hct74si/4dAWRcmD2pTqfiWxl31WHz/5e63862eda8e0f96423d2f62d64c4fac/Pasted_2026-11-24_at_11.47.24_AM.png"
- },
- {
-  "id": "c13aec133dbe",
-  "source": "claude-code",
-  "title": "v2.1.333",
-  "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.333",
-  "date": "2026-11-30T22:30:49.000Z",
-  "summary": "What's changed Added REVIEW.md support to /code-review : local reviews now follow the root REVIEW.md on your repository's default branch Added the ability for Claude to stop one running agent of a workflow while the others continue Gateway: Added error.details.error_code: spend_limit_reached to the 429 for a user's reached spend limit Added CLAUDE_CODE_DISABLE_POWERSHELL_PARSER_OVERLAP=1 to stop…",
-  "tags": [
-   "ia",
-   "release"
-  ],
-  "fetched": "2026-12-08T11:36:38.489Z",
-  "image": "https://avatars.githubusercontent.com/u/76263028?s=60&v=4"
- },
- {
-  "id": "e093bb0035b6",
-  "source": "hf-blog",
-  "title": "State of Open Source on Hugging Face: Fall 2026",
-  "url": "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026",
-  "date": "2026-11-30T22:15:02.000Z",
-  "summary": "",
-  "tags": [
-   "ia"
-  ],
-  "fetched": "2026-12-08T11:36:38.489Z",
-  "image": "https://cdn-uploads.huggingface.co/production/uploads/62543749b777cd32720675c2/SnilgYSOf23n9dCGV1AqM.png"
- },
- {
-  "id": "91211e9b2834",
-  "source": "latent",
-  "title": "[AINews] Situational Awareness: 2 years in to \"The Decade Ahead\"",
-  "url": "https://latent.space/p/ainews-situational-awareness-2-years-in-to-the-decade-ahead/",
-  "date": "2026-11-30T22:02:40.000Z",
-  "summary": "On the surface of it, Leopold Aschenbrenner’s Situational Awareness LP (“SALP”) has done very well - five months after Situational Awareness: The Decade Ahead , it launched on Nov. 1, 2024 with just over $100M , and ended Nov 2026 with >$10B. In between, they ran up to over $45B and had a very public blowup this year. SALP is now focusing on 2027 and beyond. The core bet is RSI : that better…",
-  "tags": [
-   "ia"
-  ],
-  "fetched": "2026-12-08T11:36:38.489Z",
-  "image": "https://latent.space/og/card/post/ainews-situational-awareness-2-years-in-to-the-decade-ahead/9f335fbbd6c0aad7349eaf447aeda50d9e914ac4e0c4787c4352ae66c6565a89.png"
- },
- {
-  "id": "4832aa98849e",
-  "source": "yt-3b1b",
-  "title": "The three fruits puzzle",
-  "url": "https://www.youtube.com/shorts/jDa0PE8k-5o",
-  "date": "2026-11-30T21:30:49.000Z",
-  "summary": "",
-  "tags": [
-   "ia",
-   "video"
-  ],
-  "fetched": "2026-12-08T12:05:35.392Z",
-  "image": "https://i3.ytimg.com/vi/jDa0PE8k-5o/hqdefault.jpg"
- },
- {
-  "id": "188223b23386",
-  "source": "vercel",
-  "title": "Bring your own backend for Vercel Board",
-  "url": "https://vercel.com/changelog/bring-your-own-backend-for-vercel-board",
-  "date": "2026-11-30T21:03:00.000Z",
-  "summary": "",
-  "tags": [
-   "front",
-   "infra"
-  ],
-  "fetched": "2026-12-08T11:36:38.489Z",
-  "image": "https://assets.vercel.com/image/upload/contentful/image/e5382hct74si/3RRS6WESTVxUd2sNayzi7I/d9d0f38735160af982d356b8c721ddbd/vercel-board-og-expanded.png"
- },
- {
-  "id": "1fe84457417d",
-  "source": "yt-latent",
-  "title": "Your Brain Is Not RAM: Your Personality Is In the Wetware — Viren Jain, Google Research",
-  "url": "https://www.youtube.com/watch?v=wxGF8K5Yk-0",
-  "date": "2026-11-30T20:42:14.000Z",
-  "summary": "",
-  "tags": [
-   "ia",
-   "video"
-  ],
-  "fetched": "2026-12-08T12:05:35.392Z",
-  "image": "https://i4.ytimg.com/vi/wxGF8K5Yk-0/hqdefault.jpg"
- },
- {
-  "id": "edc3461d56c0",
-  "source": "yt-fireship",
-  "title": "The biggest launch in gaming history has one major flaw...",
-  "url": "https://www.youtube.com/watch?v=Me_NU5PI8Vk",
-  "date": "2026-11-30T20:34:51.000Z",
-  "summary": "",
-  "tags": [
-   "dev",
-   "video"
-  ],
-  "fetched": "2026-12-08T12:05:35.392Z",
-  "image": "https://i2.ytimg.com/vi/Me_NU5PI8Vk/hqdefault.jpg"
- },
- {
-  "id": "1896c9221e1d",
-  "source": "simonw",
-  "title": "Week Progress",
-  "url": "https://simonwillison.net/2026/Nov/30/week-progress/",
-  "date": "2026-11-30T19:57:27.000Z",
-  "summary": "Tool: Week Progress Another extremely specific tool: my Anthropic subscription limits reset every Wednesday at 11am, but Claude Code reports quotas in terms of percentages. I'm currently 72% of the way through my allowance and it's Monday at 2:30pm - so I built this tool to visualize my progress through the week as a percentage that I can compare with my Anthropic allowance. Tags: anthropic…",
-  "tags": [
-   "ia",
-   "dev"
-  ],
-  "fetched": "2026-12-08T11:36:38.489Z",
-  "image": "https://static.simonwillison.net/static/2026-11-30/image_crop_1896x888_w1896_q1.0.webp"
- },
- {
-  "id": "ea67f2ffed49",
-  "source": "google-research",
-  "title": "Bringing climate risk into focus with GenFocal",
-  "url": "https://research.google/blog/bringing-climate-risk-into-focus-with-genfocal/",
-  "date": "2026-11-30T19:25:53.000Z",
-  "summary": "Climate & Sustainability",
-  "tags": [
-   "ia"
-  ],
-  "image": "https://storage.googleapis.com/gweb-research2023-media/original_images/GenFocal0-Hero_cropped.jpg",
-  "fetched": "2026-12-08T17:17:07.638Z"
- },
- {
-  "id": "72f9b3259b05",
-  "source": "latent",
-  "title": "🔬 Your Brain Is Not RAM: Your Personality Is In the Wetware — Viren Jain, Google Research",
-  "url": "https://latent.space/p/your_brain_is_not_ram_your_personality_is_in_the_wetware_viren_jain_google_research/",
-  "date": "2026-11-30T18:51:36.000Z",
-  "summary": "A map of a fly brain went viral as a brain upload. What did Google Research and its collaborators actually build, and what would it take to turn that wiring diagram into a simulation that can predict behavior? On Latent Space AI for Science, RJ Honicky and Brandon Anderson ask Google Research scientist Viren Jain how his team maps neurons and synapses, then puts those maps to work. In this…",
-  "tags": [
-   "ia"
-  ],
-  "fetched": "2026-12-08T11:36:38.489Z",
-  "image": "https://i.ytimg.com/vi/wxGF8K5Yk-0/maxresdefault.jpg"
- },
- {
-  "id": "308aa07d79f2",
-  "source": "pod-latent",
-  "title": "🔬 Your Brain Is Not RAM: Your Personality Is In the Wetware — Viren Jain, Google Research",
-  "url": "https://lspace.beehiiv.com/podcast/s/latent_space_the_ai_engineer_podcast/your_brain_is_not_ram_your_personality_is_in_the_wetware_viren_jain_google_research",
-  "date": "2026-11-30T18:51:36.000Z",
-  "summary": "A map of a fly brain went viral as a brain upload. What did Google Research and its collaborators actually build, and what would it take to turn that wiring diagram into a simulation that can predict behavior? On Latent Space AI for Science, RJ Honicky and Brandon Anderson ask Google Research scientist Viren Jain how his team maps neurons and synapses, then puts those maps to work. In this…",
-  "tags": [
-   "ia",
-   "podcast"
-  ],
-  "fetched": "2026-12-08T12:05:35.392Z",
-  "image": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=jpeg,onerror=redirect,quality=80/uploads/asset/file/d4933544-aa8c-47f8-a092-ec3775a7abd9/podcast_artwork_20261021-241-xyrobd.jpg?t=1792609818"
  }
 ]
