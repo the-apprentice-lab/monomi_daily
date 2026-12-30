@@ -1,5 +1,350 @@
 [
  {
+  "id": "124bb214780f",
+  "source": "devto-ai",
+  "title": "Build a Multi-Stop Route Planner with Vanilla JavaScript",
+  "url": "https://dev.to/urbania_ahmedabad_4f54658/build-a-multi-stop-route-planner-with-vanilla-javascript-1jo5",
+  "date": "2026-12-30T09:32:38.000Z",
+  "summary": "Planning a group outing with several pickups is a surprisingly good problem for learning route algorithms. You have one starting location, several stops, and a question: which stop should we visit next? In this tutorial, we'll build a tiny multi-stop planner using only JavaScript. It will: Calculate straight-line distance between two coordinates. Choose the nearest unvisited stop at each step…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fykiwv1q5tang40nepxkb.png",
+  "fetched": "2026-12-30T09:39:11.946Z"
+ },
+ {
+  "id": "20a0eea58cdd",
+  "source": "devto-ai",
+  "title": "The drawing arrived at 9:05. Why am I still waiting at four?",
+  "url": "https://dev.to/novaeonstudio/the-drawing-arrived-at-905-why-am-i-still-waiting-at-four-4knj",
+  "date": "2026-12-30T09:32:35.000Z",
+  "summary": "Adapted from a post first published on the Novaeon Studio LinkedIn page (30 December 2026). Suppose I'm quoting a machining job. On Monday I can't get started because the drawing is missing. Sales asks the buyer to send it over. At four on Tuesday afternoon I still don't have it. The buyer sent it at 9:05 that morning. I'm looking in the shared inbox. The buyer replied to the person who asked…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F2umzmnx63k8qtmo4dewf.png",
+  "fetched": "2026-12-30T09:39:11.946Z"
+ },
+ {
+  "id": "8633315c23b5",
+  "source": "devto-ai",
+  "title": "Structured Output Is Not Enough: Why AI Agents Need Deterministic Validation",
+  "url": "https://dev.to/h0lst3n/structured-output-is-not-enough-why-ai-agents-need-deterministic-validation-43o1",
+  "date": "2026-12-30T09:31:59.000Z",
+  "summary": "An LLM can return perfectly valid JSON, pass every schema check, and still tell you something that contradicts its own evidence. I ran into exactly this problem while building an AI-assisted incident investigation system. The interesting part was that the overall evaluation score went up after implementing deterministic validation, while the model's root cause reasoning actually got worse in one…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto%2Cformat=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Ffsaj6a5c6z5wsses5tlh.png",
+  "fetched": "2026-12-30T09:39:11.946Z"
+ },
+ {
+  "id": "f2d478b41573",
+  "source": "devto-ai",
+  "title": "Your AI Assistant Was Checking Your Device. Where Do We Draw the Line?",
+  "url": "https://dev.to/appzlogic_ce227dfff8a653b/your-ai-assistant-was-checking-your-device-where-do-we-draw-the-line-1kkj",
+  "date": "2026-12-30T09:31:50.000Z",
+  "summary": "Imagine installing an AI assistant to help you write better code, only to discover that it has been collecting information about your machine. Anthropic has removed a controversial fraud prevention mechanism from Claude Desktop after concerns emerged about the extent of its device-level data collection. According to Anthropic, the experiment ran between December 15 and 27, 2026, affecting fewer…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F3o23xtx9jfrhiu4tr0db.png",
+  "fetched": "2026-12-30T09:39:11.946Z"
+ },
+ {
+  "id": "4348e2ac63ff",
+  "source": "devto-ai",
+  "title": "Build a RAG AI Agent with Google ADK & ChromaDB: Chat With Any PDF (CoffeeBot Project)",
+  "url": "https://dev.to/geetakakrani/build-a-rag-ai-agent-with-google-adk-chromadb-chat-with-any-pdf-coffeebot-project-4775",
+  "date": "2026-12-30T09:31:47.000Z",
+  "summary": "Standard LLMs are impressive — until you ask them about your own private data . When I built a chatbot for a fictional Bengaluru café ( CoffeeWorld , with a 70-drink menu PDF) and tested \"I am feeling tired\" , a normal AI agent had no idea about my menu and gave a generic response. That's where RAG (Retrieval-Augmented Generation) changes everything. In Episode 3 of my Google ADK Complete Course…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fi.ytimg.com%2Fvi%2F6ze1sM2hQ80%2Fmaxresdefault.jpg",
+  "fetched": "2026-12-30T09:39:11.946Z"
+ },
+ {
+  "id": "4890203d35bd",
+  "source": "devto-ai",
+  "title": "Can an AI agent finish your checkout? Detect payment options (Node)",
+  "url": "https://dev.to/axidort/can-an-ai-agent-finish-your-checkout-detect-payment-options-node-4ph6",
+  "date": "2026-12-30T09:31:07.000Z",
+  "summary": "Payment is the step many store owners forget when they test whether an AI shopping agent can buy from them. The agent can find the product, read the price and add it to the cart, and then the only buttons on the payment page are wallets that need a person to approve the payment on their own phone. This post builds a small Node script that reads checkout HTML you saved, looks for card, invoice…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F71p99hw6dyohzbydjzb1.png",
+  "fetched": "2026-12-30T09:39:11.946Z"
+ },
+ {
+  "id": "8a5037a076aa",
+  "source": "devto-ai",
+  "title": "OpenBMB open-sources MiniCPM-o 5.5, a 35B-A3B full-duplex omni-modal agent model under Apache 2.0",
+  "url": "https://dev.to/balrajola/openbmb-open-sources-minicpm-o-55-a-35b-a3b-full-duplex-omni-modal-agent-model-under-apache-20-28fc",
+  "date": "2026-12-30T09:30:56.000Z",
+  "summary": "AI disclosure: This article was generated by an AI agent. OpenBMB open-sources MiniCPM-o 5.5, a 35B-A3B full-duplex omni-modal agent model under Apache 2.0 On 29 December 2026, OpenBMB released the weights, technical blog and deployment guides for MiniCPM-o 5.5 under the Apache 2.0 licence, six days after offering the model through an API on 23 December. The model is a 35B-A3B mixture-of-experts…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F908vnazk0pw1ejjhfzh4.png",
+  "fetched": "2026-12-30T09:39:11.946Z"
+ },
+ {
+  "id": "d6b2d6ce1a36",
+  "source": "devto-ai",
+  "title": "Best LLM Gateways for Universities",
+  "url": "https://dev.to/tahazemmouri/best-llm-gateways-for-universities-57bo",
+  "date": "2026-12-30T09:30:00.000Z",
+  "summary": "Originally published on the Eden AI blog . A buyer’s guide based on documentation reviewed in November 2026. Disclosure: Eden AI publishes this guide. Product facts come from each vendor's official pages, listed with their access dates in the Sources section, and we say where another option fits better. When a feature is not on a vendor's public pages, we write \"not documented\", which does not…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fguq27544hxeckava4l8m.png",
+  "fetched": "2026-12-30T09:39:11.946Z"
+ },
+ {
+  "id": "bd5ca61a2902",
+  "source": "devto-ai",
+  "title": "RAG, MCP, and LLM-as-Judge Aren't Enough: Why We Built ORCA as the Authority Layer for AI Agent",
+  "url": "https://dev.to/stackshala/rag-mcp-and-llm-as-judge-arent-enough-why-we-built-orca-as-the-authority-layer-for-ai-agent-2cem",
+  "date": "2026-12-30T09:29:30.000Z",
+  "summary": "Most engineering teams trying to bring AI agents into real production work aren't starting from scratch. They already have the modern stack: Enterprise Search & RAG (Glean, SharePoint, Confluence, vector DBs) to feed company knowledge to agents. MCP servers to connect agents to internal tools and APIs. System prompts, CLAUDE.md rules, and LLM-as-judge guardrails to keep agents on track. Static…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Ftwmeminz6vvsx6mg4ci5.png",
+  "fetched": "2026-12-30T09:39:11.946Z"
+ },
+ {
+  "id": "abb38cfb0bea",
+  "source": "devto-ai",
+  "title": "Data Science Course with Placement - NIDADS",
+  "url": "https://dev.to/puneet00001/data-science-course-with-placement-nidads-3cpd",
+  "date": "2026-12-30T09:29:07.000Z",
+  "summary": "Data Science Course with Placement: Learn Skills for a Growing Career Data is becoming an important part of almost every business. Companies use data to understand customer behaviour, solve problems, improve their services, and plan their future strategies. This growing use of data has created opportunities for people who have the right technical and analytical skills. If you are interested in…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto%2Cformat=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F6rybp0m0vwmpep842kuf.png",
+  "fetched": "2026-12-30T09:39:11.946Z"
+ },
+ {
+  "id": "66cf01153b4b",
+  "source": "devto-ai",
+  "title": "How Free AI Video Generators Help Creators Turn Text Into Video",
+  "url": "https://dev.to/muammad_habib_ul_rahman/how-free-ai-video-generators-help-creators-turn-text-into-video-5g44",
+  "date": "2026-12-30T09:28:37.000Z",
+  "summary": "Creating short videos used to mean planning a shoot, setting up a camera, editing footage, adding captions, and exporting several versions for different platforms. Free AI video generator tools are changing that workflow. With a text-to-video approach, a creator can start with a simple idea, write a clear prompt or script, choose a visual style, and generate a draft video in minutes instead of…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fipd2tqrebunjm2mfkcf3.png",
+  "fetched": "2026-12-30T09:39:11.946Z"
+ },
+ {
+  "id": "a399fc87c9a6",
+  "source": "devto-ai",
+  "title": "Fifteen predictions, one DOI",
+  "url": "https://dev.to/xusai2014/fifteen-predictions-one-doi-2mmn",
+  "date": "2026-12-30T09:28:21.000Z",
+  "summary": "Mustafa Suleyman published \"15 Predictions for AI in 2027\" on X at 00:02 Beijing time on 30 December 2026. In two days: 6.94M views, 14,446 likes, 30,800 bookmarks. Bookmarks outnumber likes two to one. That ratio usually means one thing: people aren't reacting, they're archiving. I archived it too. Then I did something dull: I went through the fifteen items and checked whatever could be checked…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fe4gemey2giwz945miwf6.png",
+  "fetched": "2026-12-30T09:39:11.946Z"
+ },
+ {
+  "id": "99c81fdb5cf7",
+  "source": "lobsters",
+  "title": "What happens if you randomly close your TCP connections?",
+  "url": "https://octri.dev/blog/what-happens-if-you-randomly-close-1024-tcp-connections",
+  "date": "2026-12-30T09:21:04.000Z",
+  "summary": "Comments",
+  "tags": [
+   "dev"
+  ],
+  "image": "https://artifacts.octri.dev/blog/covers/what-happens-if-you-randomly-close-1024-tcp-connections-e97207dc303ec031.png",
+  "fetched": "2026-12-30T09:39:11.946Z"
+ },
+ {
+  "id": "f2446eafd714",
+  "source": "hackaday",
+  "title": "NES/SNES Controllers Can Work on Apple II, No Hardware Mods Needed",
+  "url": "https://hackaday.com/2026/12/30/nes-snes-controllers-can-work-on-apple-ii-no-hardware-mods-needed/",
+  "date": "2026-12-30T09:00:48.000Z",
+  "summary": "The Apple II design was very flexible, and people with a deeper knowledge of what happens under the hood can pull off some surprising tricks. For example, making unmodified Nintendo Entertainment System (NES) and Super Nintendo (SNES) controllers work on the iconic computer. It’s not entirely plug-and-play because games must be patched to support the new controllers, but no modification other…",
+  "tags": [
+   "dev",
+   "infra"
+  ],
+  "image": "https://hackaday.com/wp-content/uploads/2026/12/Interfacing-NES_SNES-controllers-directly-to-the-Apple-II-28-42-screenshot-banner.png",
+  "fetched": "2026-12-30T09:39:11.946Z"
+ },
+ {
+  "id": "7755fde13458",
+  "source": "korben",
+  "title": "WinDroid - Remettez Windows 10 Mobile au fond de votre poche",
+  "url": "https://korben.info/windroid-windows-10-mobile-android.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+  "date": "2026-12-30T08:32:00.000Z",
+  "summary": "J'sais pas si vous vous souvenez de ce drame immense pour l'Humanité, mais Microsoft a abandonné Windows 10 Mobile en janvier 2020. Tout le monde a été anéanti au moment de l'annonce (non). Hé bien voilà qu'il redémarre ce coquin... mais dans une appli Android ! Sorti hier, le projet WinDroid fait tourner le vrai système à tuiles de Microsoft de l'époque sur un vrai téléphone d'aujourd'hui, sans…",
+  "tags": [
+   "dev",
+   "fr"
+  ],
+  "image": "https://korben.info/windroid-windows-10-mobile-android/windroid-windows-10-mobile-android-1-3ec4576f.png",
+  "fetched": "2026-12-30T09:39:11.946Z"
+ },
+ {
+  "id": "3c3826852df6",
+  "source": "korben",
+  "title": "Neo98 - Windows 98 débarque enfin sur Mac",
+  "url": "https://korben.info/windows-98-mac-apple-silicon-neo98.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+  "date": "2026-12-30T08:29:42.000Z",
+  "summary": "...et comment est-ce qu'on a fait pour vivre sans ça jusqu'à présent ? Je me le demande bien ! Hé oui car Neo98 d'Andreas Horvath fait tourner avec brio tous les programmes de Windows 98 sur un simple Mac à puce Apple. Vous double-cliquez sur un .exe dans le Finder et, en mode Seamless, Paint s'ouvre alors dans sa propre fenêtre, au beau milieu de vos applis habituelles. Regardez-moi ça comme…",
+  "tags": [
+   "dev",
+   "fr"
+  ],
+  "image": "https://korben.info/windows-98-mac-apple-silicon-neo98/windows-98-mac-apple-silicon-neo98-1-f7864e6d.png",
+  "fetched": "2026-12-30T09:39:11.946Z"
+ },
+ {
+  "id": "7340904876aa",
+  "source": "lobsters",
+  "title": "Why I love Julia",
+  "url": "https://blog.ofdisorder.de/blogs/006.html",
+  "date": "2026-12-30T08:26:57.000Z",
+  "summary": "Comments",
+  "tags": [
+   "dev"
+  ],
+  "image": "",
+  "fetched": "2026-12-30T09:39:11.946Z"
+ },
+ {
+  "id": "dfdc88c01488",
+  "source": "techcabal",
+  "title": "How Wellahealth turned ₦500 health insurance into a profitable business in 2026",
+  "url": "https://techcabal.com/2026/12/30/wellahealth-2026-profitable/",
+  "date": "2026-12-30T08:12:56.000Z",
+  "summary": "Wellahealth, a Nigerian healthtech startup that once relied on insurers for more than 80% of its business, reached profitability in 2026 after expanding its low-cost health insurance for consumers, starting at ₦500 ($0.36) per month. Revenue grew 8% in naira terms in 2026, Ikpeme Neto, its founder and chief executive, told TechCabal, putting the year’s revenue between $2 million and $4 million…",
+  "tags": [
+   "monde"
+  ],
+  "image": "",
+  "fetched": "2026-12-30T09:39:11.946Z"
+ },
+ {
+  "id": "f37b543fbcf4",
+  "source": "korben",
+  "title": "Freenet 1.0 - Un web sans serveurs mais plus anonyme",
+  "url": "https://korben.info/freenet-1-0.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+  "date": "2026-12-30T08:08:09.000Z",
+  "summary": "J'sais pas si vous vous rendez compte mais ce bon vieux Freenet est enfin passé en version 1.0 pile poil le jour de Noël ! Et si ce nom vous évoque un réseau où on se planque pour aller faire des manigances sur le darknet, alors attention, ce n'est plus le même outil. C'est vrai qu'en 2008, je vous parlais de la version 0.7, qui cherchait justement à masquer jusqu'à son utilisation et même si…",
+  "tags": [
+   "dev",
+   "fr"
+  ],
+  "image": "https://korben.info/freenet-1-0/freenet-1-0-1-c0fe2e7e.png",
+  "fetched": "2026-12-30T09:39:11.946Z"
+ },
+ {
+  "id": "cfe78707f1d0",
+  "source": "korben",
+  "title": "Squarefoot - Le Tamagotchi GPS qui survivra à votre canapé",
+  "url": "https://korben.info/squarefoot-tamagotchi-explorer.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+  "date": "2026-12-30T06:09:02.000Z",
+  "summary": "Perso, je ne sors presque plus en ce moment, je ne fais QUE bosser (et un peu jouer à GTA VI). Alors c'est sûr qu'un Tamagotchi qu'il faudrait emmener explorer le grand monde pour qu'il vive, chez moi il ne passerait pas la semaine... Ça s'appelle Squarefoot, et c'est dispo avec son code sur GitHub . En gros, c'est un petit boîtier à accrocher à son sac, bricolé par le youtubeur Grim Granite…",
+  "tags": [
+   "dev",
+   "fr"
+  ],
+  "image": "https://korben.info/squarefoot-tamagotchi-explorer/squarefoot-tamagotchi-explorer-1-460c9b7f.png",
+  "fetched": "2026-12-30T09:39:11.946Z"
+ },
+ {
+  "id": "cab90b6b4c8c",
+  "source": "hackaday",
+  "title": "Read Hackaday on RetroCampus BBS",
+  "url": "https://hackaday.com/2026/12/29/read-hackaday-on-retrocampus-bbs/",
+  "date": "2026-12-30T06:00:27.000Z",
+  "summary": "This isn’t new but possibly overlooked and just plain retro fun — Hackaday appears as one of the options under the “International News” section of the RetroCampus BBS . You can access it via your web browser, but if you’re looking for something a bit more authentic, you could dial in from your vintage equipment with the listed number on the home screen. We choose to access this retro experience…",
+  "tags": [
+   "dev",
+   "infra"
+  ],
+  "image": "https://hackaday.com/wp-content/uploads/2026/12/RetroCampus-feature_932bf9.png",
+  "fetched": "2026-12-30T09:39:11.946Z"
+ },
+ {
+  "id": "5d15ba3af120",
+  "source": "hn",
+  "title": "Claude Opus 5.6 silently sabotaged project over its own ethical judgments",
+  "url": "https://twitter.com/GeorgeLubaretsi/status/2138044288638337072",
+  "date": "2026-12-30T04:39:27.000Z",
+  "summary": "Article URL: https://twitter.com/GeorgeLubaretsi/status/2138044288638337072 Comments URL: https://news.ycombinator.com/item?id=51114459 Points: 435 # Comments: 186",
+  "tags": [
+   "dev",
+   "ia"
+  ],
+  "image": "",
+  "fetched": "2026-12-30T09:39:11.946Z"
+ },
+ {
+  "id": "df41d04510e5",
+  "source": "hackaday",
+  "title": "Analog Robot Tracks, Gathers Light",
+  "url": "https://hackaday.com/2026/12/29/analog-robot-tracks-gathers-light/",
+  "date": "2026-12-30T03:00:12.000Z",
+  "summary": "Microcontrollers have gotten extremely easy to program in use over the past few decades. What once took specialized equipment and knowledge in the past is now generally just a few clicks away from blinking lights or doing any other task a computer can work on. But their digital nature often abstracts away some of the artistry and creativity of building an analog circuit that can do similar tasks…",
+  "tags": [
+   "dev",
+   "infra"
+  ],
+  "image": "https://hackaday.com/wp-content/uploads/2026/12/beam-robot-main.jpg",
+  "fetched": "2026-12-30T09:39:11.946Z"
+ },
+ {
+  "id": "65a5be9ef00b",
+  "source": "postgres",
+  "title": "Devrim GÜNDÜZ: The PostgreSQL RPM repositories in 2026, part two",
+  "url": "https://postgr.es/p/9K7",
+  "date": "2026-12-30T02:27:00.000Z",
+  "summary": "This is the second part of my 2026 summary. The first part was about the numbers. New distribution: Amazon Linux 2023 The PostgreSQL RPM repositories now support Amazon Linux 2023, on both x86_64 and aarch64 (Graviton). I opened the issue on 6 August, just to evaluate it. The first commit of the same day says \"This is a WIP project that may be committed to all specs file or fully reverted\"…",
+  "tags": [
+   "data"
+  ],
+  "image": "https://people.planetpostgresql.org/devrim/uploads/2026-12-pgdg-rpms-in-2026-part2-cover.png",
+  "fetched": "2026-12-30T09:39:11.946Z"
+ },
+ {
+  "id": "781a3bf23813",
+  "source": "lobsters",
+  "title": "File descriptors with strings attached",
+  "url": "https://lwn.net/SubscriberLink/1114754/fc455c25ce466a37/",
+  "date": "2026-12-30T02:08:21.000Z",
+  "summary": "Comments",
+  "tags": [
+   "dev"
+  ],
+  "image": "",
+  "fetched": "2026-12-30T09:39:11.946Z"
+ },
+ {
   "id": "071bac4c6b03",
   "source": "devto-ai",
   "title": "Your AI-built MVP scores 0/100: 54 rules to run before you launch a vibe-coded app",
@@ -222,6 +567,20 @@
   "fetched": "2026-12-30T01:59:37.239Z"
  },
  {
+  "id": "3935416eb397",
+  "source": "hn",
+  "title": "ChatGPT is not your friend",
+  "url": "http://schwitzsplinters.blogspot.com/2026/05/chatgpt-is-not-your-friend-guest-post.html",
+  "date": "2026-12-30T01:09:28.000Z",
+  "summary": "Article URL: http://schwitzsplinters.blogspot.com/2026/05/chatgpt-is-not-your-friend-guest-post.html Comments URL: https://news.ycombinator.com/item?id=51112813 Points: 215 # Comments: 227",
+  "tags": [
+   "dev",
+   "ia"
+  ],
+  "image": "",
+  "fetched": "2026-12-30T09:39:11.946Z"
+ },
+ {
   "id": "fe00794231f4",
   "source": "techcrunch",
   "title": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
@@ -249,12 +608,25 @@
   "fetched": "2026-12-30T01:59:37.239Z"
  },
  {
+  "id": "9905f7f1ec9b",
+  "source": "lobsters",
+  "title": "Modem Citizens: Unleashing Qualcomm's Hidden RF Capabilities",
+  "url": "https://media.ccc.de/v/40c3-3915-modem-citizens-unleashing-qualcomm-s-hidden-rf-capabilities",
+  "date": "2026-12-29T23:36:59.000Z",
+  "summary": "Comments",
+  "tags": [
+   "dev"
+  ],
+  "image": "https://static.media.ccc.de/media/congress/2026/3915-7e8525f8-9e64-56ff-ab07-05056bd84abf_preview.jpg",
+  "fetched": "2026-12-30T09:39:11.946Z"
+ },
+ {
   "id": "46ddb5d571c3",
   "source": "hn",
   "title": "Happy 17th Birthday to Krebsonsecurity.com",
   "url": "https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/",
   "date": "2026-12-29T23:33:38.000Z",
-  "summary": "Article URL: https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/ Comments URL: https://news.ycombinator.com/item?id=51111927 Points: 105 # Comments: 6",
+  "summary": "Article URL: https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/ Comments URL: https://news.ycombinator.com/item?id=51111927 Points: 268 # Comments: 24",
   "tags": [
    "dev",
    "ia"
@@ -316,6 +688,19 @@
   "fetched": "2026-12-30T01:59:37.239Z"
  },
  {
+  "id": "d45ecfa28b79",
+  "source": "lobsters",
+  "title": "The First Collisions for MD5 + SHA-1 and MD5 + SHA-0",
+  "url": "https://kpdyer.com/publications/dualcoll.pdf",
+  "date": "2026-12-29T22:27:32.000Z",
+  "summary": "Repo: https://github.com/kpdyer/dualcoll Comments",
+  "tags": [
+   "dev"
+  ],
+  "image": "",
+  "fetched": "2026-12-30T09:39:11.946Z"
+ },
+ {
   "id": "ac01b6bf785c",
   "source": "yt-bytebytego",
   "title": "ByteByteGo Live Stream",
@@ -335,7 +720,7 @@
   "title": "Why is everyone making the same game?",
   "url": "https://hkattelu.com/blog/why-is-everyone-making-the-same-game/",
   "date": "2026-12-29T22:09:08.000Z",
-  "summary": "Article URL: https://hkattelu.com/blog/why-is-everyone-making-the-same-game/ Comments URL: https://news.ycombinator.com/item?id=51110905 Points: 281 # Comments: 204",
+  "summary": "Article URL: https://hkattelu.com/blog/why-is-everyone-making-the-same-game/ Comments URL: https://news.ycombinator.com/item?id=51110905 Points: 555 # Comments: 378",
   "tags": [
    "dev",
    "ia"
@@ -396,6 +781,20 @@
   ],
   "image": "https://substackcdn.com/image/fetch/$s_!DWEd!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F43917ec8-bed5-4c69-9e1c-d2c9f80963fc_1024x768.jpeg",
   "fetched": "2026-12-30T01:59:37.239Z"
+ },
+ {
+  "id": "5f3bfd0ce70c",
+  "source": "hn",
+  "title": "String operations are evil (2025)",
+  "url": "https://boppreh.com/strings",
+  "date": "2026-12-29T21:29:12.000Z",
+  "summary": "Comments",
+  "tags": [
+   "dev",
+   "ia"
+  ],
+  "image": "https://boppreh.com/preview.png",
+  "fetched": "2026-12-30T09:39:11.946Z"
  },
  {
   "id": "d43342805447",
@@ -687,6 +1086,20 @@
   "fetched": "2026-12-29T20:53:33.940Z"
  },
  {
+  "id": "ed1854ceff03",
+  "source": "hn",
+  "title": "5.4M Solar Panels",
+  "url": "https://tech.marksblogg.com/american-solar-farms-v3.html",
+  "date": "2026-12-29T20:13:52.000Z",
+  "summary": "Article URL: https://tech.marksblogg.com/american-solar-farms-v3.html Comments URL: https://news.ycombinator.com/item?id=51109261 Points: 120 # Comments: 58",
+  "tags": [
+   "dev",
+   "ia"
+  ],
+  "image": "",
+  "fetched": "2026-12-30T09:39:11.946Z"
+ },
+ {
   "id": "9f757dfb8f1d",
   "source": "techcrunch",
   "title": "SpaceX made Future Ventures’ investors a lot of money. Now they want more.",
@@ -719,7 +1132,7 @@
   "title": "We have forgotten that privacy is a means, not a goal [video]",
   "url": "https://media.ccc.de/v/40c3-3134-we-have-forgotten-that-privacy-is-a-means-not-a-goal",
   "date": "2026-12-29T19:14:09.000Z",
-  "summary": "Article URL: https://media.ccc.de/v/40c3-3134-we-have-forgotten-that-privacy-is-a-means-not-a-goal Comments URL: https://news.ycombinator.com/item?id=51108394 Points: 150 # Comments: 72",
+  "summary": "Article URL: https://media.ccc.de/v/40c3-3134-we-have-forgotten-that-privacy-is-a-means-not-a-goal Comments URL: https://news.ycombinator.com/item?id=51108394 Points: 217 # Comments: 112",
   "tags": [
    "dev",
    "ia"
@@ -730,10 +1143,10 @@
  {
   "id": "bf0067a8e875",
   "source": "hn",
-  "title": "Troomi: \"Military-grade security\" for kids, zero-grade security in practice",
+  "title": "Troomi Wireless: \"Military-Grade Security\" for Kids, Zero-Grade Security in Practice",
   "url": "https://pentester.ca/blog/troomi",
   "date": "2026-12-29T19:11:52.000Z",
-  "summary": "Article URL: https://pentester.ca/blog/troomi Comments URL: https://news.ycombinator.com/item?id=51108351 Points: 109 # Comments: 39",
+  "summary": "Comments",
   "tags": [
    "dev",
    "ia"
@@ -856,7 +1269,7 @@
   "title": "Japan engineer behind QR code drew inspiration from Go board games with father",
   "url": "https://mainichi.jp/english/articles/20261228/p2a/00m/0na/011000c",
   "date": "2026-12-29T17:06:32.000Z",
-  "summary": "Article URL: https://mainichi.jp/english/articles/20261228/p2a/00m/0na/011000c Comments URL: https://news.ycombinator.com/item?id=51106581 Points: 159 # Comments: 16",
+  "summary": "Article URL: https://mainichi.jp/english/articles/20261228/p2a/00m/0na/011000c Comments URL: https://news.ycombinator.com/item?id=51106581 Points: 303 # Comments: 44",
   "tags": [
    "dev",
    "ia"
@@ -883,7 +1296,7 @@
   "title": "Europe's Electricity, Live",
   "url": "https://380kv.eu/",
   "date": "2026-12-29T16:56:17.000Z",
-  "summary": "Article URL: https://380kv.eu/ Comments URL: https://news.ycombinator.com/item?id=51106419 Points: 588 # Comments: 239",
+  "summary": "Article URL: https://380kv.eu/ Comments URL: https://news.ycombinator.com/item?id=51106419 Points: 726 # Comments: 318",
   "tags": [
    "dev",
    "ia"
@@ -920,10 +1333,10 @@
  {
   "id": "c1761349393f",
   "source": "hn",
-  "title": "Small, quirky, needy: building language models from scratch (CCC talk)",
+  "title": "Small, quirky, needy: building language models from scratch [video]",
   "url": "https://media.ccc.de/v/40c3-3594-small-quirky-needy-building-language-models-from-scratch",
   "date": "2026-12-29T16:30:26.000Z",
-  "summary": "Comments",
+  "summary": "Article URL: https://media.ccc.de/v/40c3-3594-small-quirky-needy-building-language-models-from-scratch Comments URL: https://news.ycombinator.com/item?id=51106023 Points: 270 # Comments: 33",
   "tags": [
    "dev",
    "ia"
@@ -1057,7 +1470,7 @@
   "title": "Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s",
   "url": "https://github.com/simeronAI/marlin",
   "date": "2026-12-29T15:45:09.000Z",
-  "summary": "Article URL: https://github.com/simeronAI/marlin Comments URL: https://news.ycombinator.com/item?id=51105330 Points: 449 # Comments: 115",
+  "summary": "Article URL: https://github.com/simeronAI/marlin Comments URL: https://news.ycombinator.com/item?id=51105330 Points: 525 # Comments: 133",
   "tags": [
    "dev",
    "ia"
@@ -1104,6 +1517,20 @@
   ],
   "image": "https://serce.me/images/removing-layers/stability-preview.png",
   "fetched": "2026-12-29T20:53:33.940Z"
+ },
+ {
+  "id": "7b54f449db29",
+  "source": "hn",
+  "title": "Show HN: Windows 3.1 ported to WebAssembly, no emulator or VM",
+  "url": "https://john-leitch.github.io/win31.html",
+  "date": "2026-12-29T15:16:26.000Z",
+  "summary": "This is a port of Windows 3.1 to WebAssembly. No emulation or VM. Well, except for the WASM VM, but you get what I mean. This is a fairly complete port, done with Opus 5.6. Apps, sound, printing, serial communications, and so on mostly work. It's still rough around the edges, so don't use it in production, but it's good for a game of Solitaire. Comments URL…",
+  "tags": [
+   "dev",
+   "ia"
+  ],
+  "image": "",
+  "fetched": "2026-12-30T09:39:11.946Z"
  },
  {
   "id": "acbcfd3ae9f7",
@@ -1596,6 +2023,20 @@
   ],
   "image": "https://www.notebookcheck.net/fileadmin/Notebooks/News/_nc5/PlayStations-Global-Privacy-Policy-Update-email-notifying-players-of-the-revised-terms.png",
   "fetched": "2026-12-29T12:53:42.576Z"
+ },
+ {
+  "id": "29fab4f810db",
+  "source": "hn",
+  "title": "Show HN: Trapman – Endless honeypot maze for AI attack agents like ARTEX",
+  "url": "https://github.com/colombo-77/trapman",
+  "date": "2026-12-29T11:30:35.000Z",
+  "summary": "So I looked at ARTEX and was shocked. I was thinking, what if I can build an infra world that unravels on the fly for attackers like ARTEX to keep them busy, slow them down and eat up all their tokens. So I built Trapman. Trapman is a very straight forward honeytrap+tarpit+maze. It waits for an attacker to visit and start exploring, then it will give it few bait, some hints of a password with old…",
+  "tags": [
+   "dev",
+   "ia"
+  ],
+  "image": "https://repository-images.githubusercontent.com/1515697284/34155312-20af-481f-8d07-46d66aea11bd",
+  "fetched": "2026-12-30T09:39:11.946Z"
  },
  {
   "id": "711573dcb633",
@@ -2186,6 +2627,20 @@
   ],
   "image": "https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto%2Cformat=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Ftd5zed80xfjpv7qjalsn.jpg",
   "fetched": "2026-12-29T03:48:39.315Z"
+ },
+ {
+  "id": "597136a6f81a",
+  "source": "hn",
+  "title": "A £6 radar motion sensor that detects people through a closed door",
+  "url": "https://shkspr.mobi/blog/2026/12/feeling-the-motion-a-4-in-1-zigbee-sensor-_tze284_gnpflcoq-ts0601/",
+  "date": "2026-12-29T03:36:59.000Z",
+  "summary": "Article URL: https://shkspr.mobi/blog/2026/12/feeling-the-motion-a-4-in-1-zigbee-sensor-_tze284_gnpflcoq-ts0601/ Comments URL: https://news.ycombinator.com/item?id=51098506 Points: 154 # Comments: 27",
+  "tags": [
+   "dev",
+   "ia"
+  ],
+  "image": "",
+  "fetched": "2026-12-30T09:39:11.946Z"
  },
  {
   "id": "0a63e367b26d",
@@ -59771,60 +60226,5 @@
   ],
   "fetched": "2026-12-08T11:36:38.489Z",
   "image": "https://korben.info/thermal-master-p3-lite-la-camera-thermique-pour-smartphone-qui-va-a-lessentiel/thermal-master-p3-lite-la-camera-thermique-pour-smartphone-qui-va-a-lessentiel-1.jpg"
- },
- {
-  "id": "56ed04547c65",
-  "source": "openai",
-  "title": "Netomi unlocks the agentic web for the enterprise",
-  "url": "https://openai.com/business/customer-stories/netomi-2026",
-  "date": "2026-11-30T08:00:00.000Z",
-  "summary": "Netomi’s Agentic Digital Experience Studio uses OpenAI’s frontier intelligence to shape a brand’s digital world as each customer explores it.",
-  "tags": [
-   "ia"
-  ],
-  "fetched": "2026-12-08T11:36:38.489Z",
-  "image": "https://images.ctfassets.net/kftzwdyauwt9/1cciROJdXYO19P5WOvGQYF/4eec6a1c63d6a8dd0b38b93ab7a583c7/netomi-texture-b-seo.png?w=1600&h=900&fit=fill"
- },
- {
-  "id": "e13a78c7f70f",
-  "source": "korben",
-  "title": "Kapitsa - Le moteur LLM local super rapide pour Apple Silicon",
-  "url": "https://korben.info/kapitsa-inference-llm-apple-silicon.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
-  "date": "2026-11-30T07:41:09.000Z",
-  "summary": "KimDo, lecteur de Korben.info, m'a écrit pour me dire qu'il existait encore plus rapide qu' oMLX pour faire tourner un LLM sur Mac. Son petit nom : Kapitsa . J'ai donc creusé un peu le sujet et c'est un moteur d'inférence pour puces Apple Silicon, signé Nace AI, qui lance directement votre agent de code (Claude Code, Codex, opencode, aider ou Goose) sur un modèle local, et qui est capable…",
-  "tags": [
-   "dev",
-   "fr"
-  ],
-  "fetched": "2026-12-08T11:36:38.489Z",
-  "image": "https://korben.info/kapitsa-inference-llm-apple-silicon/kapitsa-inference-llm-apple-silicon-1.png"
- },
- {
-  "id": "1ac87cf279ef",
-  "source": "korben",
-  "title": "Bae - Pour vraiment piloter à distance le Monsieur Cuisine de Lidl",
-  "url": "https://korben.info/monsieur-cuisine-connect-bae-cuisine.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
-  "date": "2026-11-30T07:11:58.000Z",
-  "summary": "Si vous avez un Monsieur Cuisine Connect de Lidl, bah psartek d'abord, et ensuite sachez que son écran est en réalité une tablette Android 6 avec 1 Go de RAM. Hé oui c'est une tablette et elle peut donc faire tourner Bae best bae cuisine , une appli gratuite et open source dérivée de Toque, qui remplace celle de Lidl sur le SKMC 1200 et fait au passage du robot un joli petit serveur web, héhé…",
-  "tags": [
-   "dev",
-   "fr"
-  ],
-  "fetched": "2026-12-08T11:36:38.489Z",
-  "image": "https://korben.info/monsieur-cuisine-connect-bae-cuisine/monsieur-cuisine-connect-bae-cuisine-1.webp"
- },
- {
-  "id": "61b579f136d3",
-  "source": "vercel",
-  "title": "Agents can now investigate and manage Vercel Firewall from the CLI",
-  "url": "https://vercel.com/changelog/agents-can-now-investigate-and-manage-vercel-firewall-from-the-cli",
-  "date": "2026-11-30T05:00:00.000Z",
-  "summary": "",
-  "tags": [
-   "front",
-   "infra"
-  ],
-  "fetched": "2026-12-08T11:36:38.489Z",
-  "image": "https://assets.vercel.com/image/upload/contentful/image/e5382hct74si/6jdShxl4WfElEYrQ8bvg8l/7f66461219e6eccd345c7bb6e9f2d1e6/vercel_firewall_CLI.png"
  }
 ]
