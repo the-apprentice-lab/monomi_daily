@@ -1,5 +1,268 @@
 [
  {
+  "id": "9023d414ee61",
+  "source": "devto-ai",
+  "title": "Stop Running 2 AI Agents in One Folder (A Practical Git Worktree Setup)",
+  "url": "https://dev.to/innovativeme-dev/stop-running-2-ai-agents-in-one-folder-a-practical-git-worktree-setup-4e3e",
+  "date": "2026-12-31T06:55:54.000Z",
+  "summary": "Running two AI coding agents inside the same local repository folder sounds efficient until one agent checks out a branch while the other is mid-edit. Suddenly you're staring at overwritten files, broken lockfiles, and mystery diffs that don't belong to either task. Why one checkout breaks with parallel agents Git tracks one working tree per clone by default. When you (or an agent) switch…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F7ios1s05cletteubi9re.png",
+  "fetched": "2026-12-31T06:57:34.300Z"
+ },
+ {
+  "id": "bab9d55f37fb",
+  "source": "devto-ai",
+  "title": "Integrating ByteDance Seedance 2.6 & 2.6 Flash Video APIs: Anti-Retry Polling, ComfyUI Recovery, and Billing Audit",
+  "url": "https://dev.to/yx_deng/integrating-bytedance-seedance-26-26-flash-video-apis-anti-retry-polling-comfyui-recovery-1cal",
+  "date": "2026-12-31T06:54:13.000Z",
+  "summary": "Wiring an async video model into production is nothing like calling a chat endpoint. When teams integrate bytedance/seedance-2.6 or bytedance/seedance-2.6-flash for the first time, the biggest bugs are rarely prompt quality. They are HTTP client auto-retries silently submitting the same 4K render three times during a timeout, mismatched first-frame payload schemas, and expired temporary MP4 links…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fc9buveg17ko8dhw8kmxd.jpg",
+  "fetched": "2026-12-31T06:57:34.300Z"
+ },
+ {
+  "id": "a791982fabaf",
+  "source": "devto-ai",
+  "title": "Cuántos avisos de aprobación cuesta una tarea de pantalla de 14 pasos con Claude y osFoundry Operator, calculado",
+  "url": "https://dev.to/bbt-es/cuantos-avisos-de-aprobacion-cuesta-una-tarea-de-pantalla-de-14-pasos-con-claude-y-osfoundry-km0",
+  "date": "2026-12-31T06:53:23.000Z",
+  "summary": "Ocho avisos, entre 32 y 80 segundos de atención de una persona, y más o menos una probabilidad entre ocho de que la pantalla cambiara mientras se leía uno de ellos. Esas son las cifras de una sola tarea de 14 pasos cuando cada escritura en la pantalla necesita un sí. La tarea y las cifras salen de un script pequeño (Python con la biblioteca estándar, tarda menos de un segundo). No llama a ningún…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto%2Cformat=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Faannacj3dugtfhqo4w7e.jpg",
+  "fetched": "2026-12-31T06:57:34.300Z"
+ },
+ {
+  "id": "3bb56f11ba0a",
+  "source": "devto-ai",
+  "title": "Why Coding Agents Lose Memory After /compact: 64,000-Token User Buffers, 16,000-Character Summaries, and Local Transcript Search",
+  "url": "https://dev.to/zzunkie/why-coding-agents-lose-memory-after-compact-64000-token-user-buffers-16000-character-5d9e",
+  "date": "2026-12-31T06:51:11.000Z",
+  "summary": "The usual warning about /compact is that your coding agent forgets the rules you gave it. We built a test to find the compaction where that happens, planting 12 project rules in Claude Code and Codex and checking them after every /compact . It never happened. Claude Code kept all 12 rules through eight compactions in a row, and Codex kept all 12 through the three we ran. Our own long…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto%2Cformat=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F2rc51cdi6rq134gvr8gj.png",
+  "fetched": "2026-12-31T06:57:34.300Z"
+ },
+ {
+  "id": "d3e01798c066",
+  "source": "devto-ai",
+  "title": "Trapping AI Scanners Without Burning Tokens: Introducing Honeyloop v1.1.0",
+  "url": "https://dev.to/arifjs/trapping-ai-scanners-without-burning-tokens-introducing-honeyloop-v110-3i7b",
+  "date": "2026-12-31T06:50:27.000Z",
+  "summary": "Put any fresh domain on the public internet and watch the access logs for ten minutes. Within moments, automated scanners start probing /.env , /.git/config , /wp-login.php , /actuator/env , /openapi.json , and now /mcp . Many modern recon bots no longer stop at static status-code checks. They parse JSON schemas, follow pagination cursors, submit credential pairs to login forms, and hand scraped…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fnf2gov2rhdahidii1m19.png",
+  "fetched": "2026-12-31T06:57:34.300Z"
+ },
+ {
+  "id": "a727ab9521e6",
+  "source": "devto-ai",
+  "title": "Best AI Video Extender & Outpainting Tools in 2027: Black Bars, Resolution, and Real Per-Clip Cost Tested",
+  "url": "https://dev.to/ethancaldwell_vid/best-ai-video-extender-outpainting-tools-in-2027-black-bars-resolution-and-real-per-clip-cost-1b6g",
+  "date": "2026-12-31T06:49:10.000Z",
+  "summary": "Searching for an \"AI video extender\" in 2027 pulls up two completely different categories of tools—and picking the wrong one wastes an hour and half your credit balance: Spatial Aspect-Ratio Expanders (Video Outpainting / Uncropping): Turn a vertical 9:16 TikTok/Reels clip into a 16:9 YouTube frame (or vice versa) by synthesizing matching background pixels outside the original borders—no awkward…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fp344qw2by2bqgkvnpsbr.png",
+  "fetched": "2026-12-31T06:57:34.300Z"
+ },
+ {
+  "id": "1c96f2523b2c",
+  "source": "devto-ai",
+  "title": "Image-to-3D API & STL Pipeline Benchmarks in 2027: Transparent Pricing, MCP Integration, and Real Mesh Gotchas",
+  "url": "https://dev.to/clairebennett_3d/image-to-3d-api-stl-pipeline-benchmarks-in-2027-transparent-pricing-mcp-integration-and-real-mci",
+  "date": "2026-12-31T06:49:00.000Z",
+  "summary": "If you are building an e-commerce 3D preview pipeline, a custom print-on-demand storefront, or an AI coding agent that outputs physical prototypes, you hit the same wall fast: most image-to-3D platforms hide true per-model API costs behind opaque enterprise tiers or expiring monthly credit buckets. In late 2026, I benchmarked five programmatic image-to-3D stacks heading into 2027— Meshy API…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fjq2iglzho55rf7co77ad.png",
+  "fetched": "2026-12-31T06:57:34.300Z"
+ },
+ {
+  "id": "9d030fc306fb",
+  "source": "devto-ai",
+  "title": "Flexible Navigation, Strict Checks: Inside Intent-Based Mobile Testing",
+  "url": "https://dev.to/qapilot/flexible-navigation-strict-checks-inside-intent-based-mobile-testing-103c",
+  "date": "2026-12-31T06:48:51.000Z",
+  "summary": "In my first post in this series, From Monkeys to Agents , I traced mobile testing from random taps to intent-based tests. The second, What Comes After the Test Script , looked at where it could go next. This post goes one level down into one of those architectures: the test that starts from an intent. Consider a simple example. A shopping app has a test that says: \"Apply the WELCOME10 coupon to…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fry4ztyjhy1tt6q0zlxhk.png",
+  "fetched": "2026-12-31T06:57:34.300Z"
+ },
+ {
+  "id": "d4e2f490801d",
+  "source": "devto-ai",
+  "title": "Your Trading Agent Bought Bitcoin Twice. TLA+ Knows Why.",
+  "url": "https://dev.to/copyleftdev/your-trading-agent-bought-bitcoin-twice-tla-knows-why-5ck3",
+  "date": "2026-12-31T06:48:47.000Z",
+  "summary": "The exchange answered my question perfectly. I’d asked a terrible question. Priya has hired the robot from the lobster roll incident to buy 0.010 BTC. I share your concerns about the hiring process. It’s a paper exercise. One approval, P-17 . Enough pretend cash to make the same mistake twice. The agent saves the client order ID before sending anything. It reuses that ID across attempts. It even…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto/https%3A%2F%2Fraw.githubusercontent.com%2Fcopyleftdev%2Fbitcoin-twice%2Fv1.0.0%2Fart%2Ftrading-agent%2Fbitcoin-twice-cinematic.webp",
+  "fetched": "2026-12-31T06:57:34.300Z"
+ },
+ {
+  "id": "44b4c999e581",
+  "source": "devto-ai",
+  "title": "Ask My 2026: I Turned My Developer Year Into a Search Box",
+  "url": "https://dev.to/khushali_ai_dev/ask-my-2026-i-turned-my-developer-year-into-a-search-box-4f05",
+  "date": "2026-12-31T06:47:39.000Z",
+  "summary": "I wrote the code. I had the requirement wrong. While building Skill Finder's employee-facing flow, I misunderstood part of how it was supposed to work. Once I saw the gap, I went back to the requirements and changed direction. It's a small moment, but it sums up my 2026. I started the year asking “How do I build this?” I'm ending it asking “Am I building the right thing, and can I trust it?” So I…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F01jrjb5iav58hvjr9cw5.gif",
+  "fetched": "2026-12-31T06:57:34.300Z"
+ },
+ {
+  "id": "ab69ac1ebf96",
+  "source": "devto-ai",
+  "title": "Halfturn vs Hi3D: API, Export Formats, and Pipeline Fit",
+  "url": "https://dev.to/maptomodel/halfturn-vs-hi3d-api-export-formats-and-pipeline-fit-28li",
+  "date": "2026-12-31T06:45:13.000Z",
+  "summary": "There are two very different kinds of “AI 3D tool” reviews. The first compares screenshots. The second asks whether the thing can be called from a script at 2 a.m. with 400 rows of input. Halfturn and Hi3D land on opposite sides of that question, and it is worth knowing which side you need before either demo impresses you. Short version: Hi3D is infrastructure-adjacent — an image-to-3D service…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fsfkt33lnl45uv7oxjgzf.jpg",
+  "fetched": "2026-12-31T06:57:34.300Z"
+ },
+ {
+  "id": "62a33a29134b",
+  "source": "devto-ai",
+  "title": "I built RepoAtlas to make unfamiliar codebases easier to understand",
+  "url": "https://dev.to/arthurxenon/i-built-repoatlas-to-make-unfamiliar-codebases-easier-to-understand-193h",
+  "date": "2026-12-31T06:43:26.000Z",
+  "summary": "Understanding a codebase is often harder than writing new code, especially when you're working with an unfamiliar repository or using AI coding agents. I wanted a way to explore the architecture of a project without manually opening dozens of files and tracing imports and function calls. That's why I started building RepoAtlas , my first open-source project. What is RepoAtlas? RepoAtlas is a…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F65akf7x30868q12zewhh.png",
+  "fetched": "2026-12-31T06:57:34.300Z"
+ },
+ {
+  "id": "cbb13dcdb247",
+  "source": "latent",
+  "title": "[AINews] Alibaba ships the #3 Image model (and the #1 TTS model): Qwen Image 3.5 and Qwen Audio 4... but no longer open",
+  "url": "https://latent.space/p/ainews-alibaba-ships-the-3-image-model-and-the-1-tts-model-qwen-image-3-5-and-qwen-audio-4-but-no-lo/",
+  "date": "2026-12-31T06:33:49.000Z",
+  "summary": "Longtime readers will know that we have been big Qwen fans in this house for being one of the top Chinese AI tigers . They have just released one of the best image models in the world… and the best TTS model period. After the personnel moves of the past year , the future was less certain, but the team continues to show that they can consistently ship at the frontier… just not releasing open…",
+  "tags": [
+   "ia"
+  ],
+  "image": "https://latent.space/og/card/post/ainews-alibaba-ships-the-3-image-model-and-the-1-tts-model-qwen-image-3-5-and-qwen-audio-4-but-no-lo/cea614c29070c45c73d70abf3b05ba65db972ad7a6cfaeba514dae5757f6b6cb.png",
+  "fetched": "2026-12-31T06:57:34.300Z"
+ },
+ {
+  "id": "5ebf15ea5d12",
+  "source": "hackaday",
+  "title": "Unboxing and Booting an Untouched, Nearly-Unknown PC From 1983",
+  "url": "https://hackaday.com/2026/12/30/unboxing-and-booting-an-untouched-nearly-unknown-pc-from-1983/",
+  "date": "2026-12-31T06:00:55.000Z",
+  "summary": "[Tech Tangents] has a real treat: a close look at the DOT personal computer by Computer Devices, Inc (CDI), including unboxing and booting up a completely unused one from 1983, which is something we certainly don’t see every day. DOT was an IBM PC compatible machine with an 8088 processor on the inside, running MS-DOS. That might not sound weird at all, but read on. Never heard of the DOT? You…",
+  "tags": [
+   "dev",
+   "infra"
+  ],
+  "image": "https://hackaday.com/wp-content/uploads/2026/12/Widescreen-CRT-PC-Portable-Computer-Devices-Dot-from-1983-43-59-screenshot-banner.png",
+  "fetched": "2026-12-31T06:57:34.300Z"
+ },
+ {
+  "id": "489bf7d77d5f",
+  "source": "hn",
+  "title": "Anthropic Claude Desktop Privacy Class Action Complaint",
+  "url": "https://www.hallattorneys.com/dockets/anthropic",
+  "date": "2026-12-31T05:56:02.000Z",
+  "summary": "Article URL: https://www.hallattorneys.com/dockets/anthropic Comments URL: https://news.ycombinator.com/item?id=51129158 Points: 141 # Comments: 27",
+  "tags": [
+   "dev",
+   "ia"
+  ],
+  "image": "https://www.hallattorneys.com/social-image",
+  "fetched": "2026-12-31T06:57:34.300Z"
+ },
+ {
+  "id": "390e8a7e6904",
+  "source": "hn",
+  "title": "Request Your Claude Data",
+  "url": "https://declauding.org/",
+  "date": "2026-12-31T04:22:03.000Z",
+  "summary": "Article URL: https://declauding.org/ Comments URL: https://news.ycombinator.com/item?id=51128612 Points: 208 # Comments: 22",
+  "tags": [
+   "dev",
+   "ia"
+  ],
+  "image": "https://declauding.org/social.png?v=3",
+  "fetched": "2026-12-31T06:57:34.300Z"
+ },
+ {
+  "id": "f44146527105",
+  "source": "hackaday",
+  "title": "FLOSS Weekly Episode 887: The Fractured Whiteboard",
+  "url": "https://hackaday.com/2026/12/30/floss-weekly-episode-887-the-fractured-whiteboard/",
+  "date": "2026-12-31T03:00:45.000Z",
+  "summary": "This week Jonathan chats with Lukas Niessen about ArchUnitTS, ArchUnitPython, and what unit testing does for a codebase. And why is a security company developing a set of Unit Testing tools? Watch to find out! https://github.com/LukasNiessen/ArchUnitTS https://github.com/LukasNiessen/ArchUnitPython https://www.archunit.net/ https://lukasniessen.com/ Did you know you can watch the live recording…",
+  "tags": [
+   "dev",
+   "infra"
+  ],
+  "image": "https://hackaday.com/wp-content/uploads/2021/06/Pipewire.jpg",
+  "fetched": "2026-12-31T06:57:34.300Z"
+ },
+ {
+  "id": "35ec2803aec7",
+  "source": "lobsters",
+  "title": "Multistep Machines",
+  "url": "https://blog.cofree.coffee/2026-12-30-multistep-machines/",
+  "date": "2026-12-31T03:00:43.000Z",
+  "summary": "I've been working through formalizing the category of Polynomial Functors in Agda. This is a notebook that came out of the work on using the structure on Poly to run Moore machines (and lenses in general). Comments",
+  "tags": [
+   "dev"
+  ],
+  "image": "",
+  "fetched": "2026-12-31T06:57:34.300Z"
+ },
+ {
+  "id": "17645780b8cf",
+  "source": "lobsters",
+  "title": "Introduction to Hyperdimensional Computing with Gistish",
+  "url": "https://alexalejandre.com/programming/lisp/gistish-intro/",
+  "date": "2026-12-31T02:27:41.000Z",
+  "summary": "Comments",
+  "tags": [
+   "dev"
+  ],
+  "image": "",
+  "fetched": "2026-12-31T06:57:34.300Z"
+ },
+ {
   "id": "7f60c81fd99a",
   "source": "devto-ai",
   "title": "Catching Newly Funded Startups & Competitor Churn Weeks Early with Python MCP, SEC Form D, and State Mini-TCPA",
@@ -168,6 +431,47 @@
   "fetched": "2026-12-31T02:10:53.804Z"
  },
  {
+  "id": "2c5548570aec",
+  "source": "lobsters",
+  "title": "What's under VLC's Santa Hat?",
+  "url": "https://priyavr.at/blog/vlc-santa-hat/",
+  "date": "2026-12-31T01:31:20.000Z",
+  "summary": "Comments",
+  "tags": [
+   "dev"
+  ],
+  "image": "https://priyavr.at/vlc-santa-hat/vlcKonami.webp",
+  "fetched": "2026-12-31T06:57:34.300Z"
+ },
+ {
+  "id": "9fcadfbba58d",
+  "source": "hn",
+  "title": "Computer, Please",
+  "url": "https://computerplease.dev/",
+  "date": "2026-12-31T01:19:32.000Z",
+  "summary": "Article URL: https://computerplease.dev/ Comments URL: https://news.ycombinator.com/item?id=51127216 Points: 133 # Comments: 43",
+  "tags": [
+   "dev",
+   "ia"
+  ],
+  "image": "",
+  "fetched": "2026-12-31T06:57:34.300Z"
+ },
+ {
+  "id": "30b54bd9c8ee",
+  "source": "hn",
+  "title": "Anthropic replaced the spyware Umber Finch with another: Glistening Summit",
+  "url": "https://www.reddit.com/r/Anthropic/comments/1yxbzbi/they_just_replaced_the_spyware_with_another/",
+  "date": "2026-12-31T01:14:32.000Z",
+  "summary": "Article URL: https://www.reddit.com/r/Anthropic/comments/1yxbzbi/they_just_replaced_the_spyware_with_another/ Comments URL: https://news.ycombinator.com/item?id=51127182 Points: 411 # Comments: 101",
+  "tags": [
+   "dev",
+   "ia"
+  ],
+  "image": "",
+  "fetched": "2026-12-31T06:57:34.300Z"
+ },
+ {
   "id": "e6a25d224b96",
   "source": "newstack",
   "title": "244,000 stars, just 28 commits: GitHub’s 10 hottest projects of 2026 are all about AI agents",
@@ -191,7 +495,8 @@
   "tags": [
    "dev"
   ],
-  "fetched": "2026-12-31T02:10:53.804Z"
+  "fetched": "2026-12-31T02:10:53.804Z",
+  "image": "https://media.fedia.io/c6/65/c6652efb0af8c36446ef3186b0ac2c15ad9c262735d2296f6db0c90586d56c4a.png"
  },
  {
   "id": "b17655aeefe9",
@@ -399,7 +704,8 @@
   "tags": [
    "dev"
   ],
-  "fetched": "2026-12-31T02:10:53.804Z"
+  "fetched": "2026-12-31T02:10:53.804Z",
+  "image": ""
  },
  {
   "id": "2518023afbab",
@@ -501,12 +807,13 @@
   "title": "BBB(3, 3) > 10 ↑↑↑ 3",
   "url": "https://nickdrozd.github.io/2026/12/08/beeping-busy-beaver-record.html",
   "date": "2026-12-30T22:09:49.000Z",
-  "summary": "Article URL: https://nickdrozd.github.io/2026/12/08/beeping-busy-beaver-record.html Comments URL: https://news.ycombinator.com/item?id=51125212 Points: 100 # Comments: 29",
+  "summary": "Article URL: https://nickdrozd.github.io/2026/12/08/beeping-busy-beaver-record.html Comments URL: https://news.ycombinator.com/item?id=51125212 Points: 151 # Comments: 44",
   "tags": [
    "dev",
    "ia"
   ],
-  "fetched": "2026-12-31T02:10:53.804Z"
+  "fetched": "2026-12-31T02:10:53.804Z",
+  "image": ""
  },
  {
   "id": "7cf1e042a0e8",
@@ -519,7 +826,8 @@
    "dev",
    "ia"
   ],
-  "fetched": "2026-12-31T02:10:53.804Z"
+  "fetched": "2026-12-31T02:10:53.804Z",
+  "image": ""
  },
  {
   "id": "29c0592ee403",
@@ -552,10 +860,10 @@
  {
   "id": "0b0c51291f08",
   "source": "hn",
-  "title": "RSS is the best social media network/platform/protocol, here's why",
+  "title": "RSS is the modern web at a more sensible pace",
   "url": "https://chrs.wales/posts/rss-is-the-best-social-media-networkplatformprotocol,-heres-why.html",
   "date": "2026-12-30T20:12:23.000Z",
-  "summary": "Article URL: https://chrs.wales/posts/rss-is-the-best-social-media-networkplatformprotocol,-heres-why.html Comments URL: https://news.ycombinator.com/item?id=51123718 Points: 322 # Comments: 125",
+  "summary": "Article URL: https://chrs.wales/posts/rss-is-the-best-social-media-networkplatformprotocol,-heres-why.html Comments URL: https://news.ycombinator.com/item?id=51123718 Points: 380 # Comments: 149",
   "tags": [
    "dev",
    "ia"
@@ -587,7 +895,8 @@
    "dev",
    "ia"
   ],
-  "fetched": "2026-12-31T02:10:53.804Z"
+  "fetched": "2026-12-31T02:10:53.804Z",
+  "image": "https://www.tgk.dev/og.png"
  },
  {
   "id": "e4d62fd22638",
@@ -628,6 +937,20 @@
   ],
   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/02/STKS527_PREDICTION_MARKETS_CVIRGINIA3_A.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
   "fetched": "2026-12-30T23:50:38.634Z"
+ },
+ {
+  "id": "0c281c74326e",
+  "source": "hn",
+  "title": "IBM ends U.S. visa sponsorship for most positions in its consulting division",
+  "url": "https://www.lawcommentary.com/articles/ibm-visa-green-card-sponsorship-december-31-deadline",
+  "date": "2026-12-30T17:52:33.000Z",
+  "summary": "Article URL: https://www.lawcommentary.com/articles/ibm-visa-green-card-sponsorship-december-31-deadline Comments URL: https://news.ycombinator.com/item?id=51121758 Points: 313 # Comments: 254",
+  "tags": [
+   "dev",
+   "ia"
+  ],
+  "image": "https://lawcommentary.sfo3.cdn.digitaloceanspaces.com/.cache/articles/01MAXMKWQN7VANSB1EQBWKW8JJ.jpeg/806d1cb4d0a91454",
+  "fetched": "2026-12-31T06:57:34.300Z"
  },
  {
   "id": "dee701b3c3a7",
@@ -856,7 +1179,7 @@
   "title": "Down the USB-C rabbit hole",
   "url": "https://chuck.is/usb-c/",
   "date": "2026-12-30T17:21:28.000Z",
-  "summary": "Article URL: https://chuck.is/usb-c/ Comments URL: https://news.ycombinator.com/item?id=51121362 Points: 319 # Comments: 192",
+  "summary": "Article URL: https://chuck.is/usb-c/ Comments URL: https://news.ycombinator.com/item?id=51121362 Points: 385 # Comments: 233",
   "tags": [
    "dev",
    "ia"
@@ -911,7 +1234,7 @@
   "title": "Ladybird is now available for Windows",
   "url": "https://ladybird.org/posts/windows-alpha/",
   "date": "2026-12-30T16:50:14.000Z",
-  "summary": "Article URL: https://ladybird.org/posts/windows-alpha/ Comments URL: https://news.ycombinator.com/item?id=51120999 Points: 930 # Comments: 460",
+  "summary": "Article URL: https://ladybird.org/posts/windows-alpha/ Comments URL: https://news.ycombinator.com/item?id=51120999 Points: 1060 # Comments: 490",
   "tags": [
    "dev",
    "ia"
@@ -952,12 +1275,13 @@
   "title": "Vegetables are now half as nutritious than 60 years ago",
   "url": "https://www.independent.co.uk/news/uk/home-news/vegetables-nutrition-carrots-soil-quality-decline-b3110058.html",
   "date": "2026-12-30T16:38:42.000Z",
-  "summary": "Article URL: https://www.independent.co.uk/news/uk/home-news/vegetables-nutrition-carrots-soil-quality-decline-b3110058.html Comments URL: https://news.ycombinator.com/item?id=51120890 Points: 128 # Comments: 45",
+  "summary": "Article URL: https://www.independent.co.uk/news/uk/home-news/vegetables-nutrition-carrots-soil-quality-decline-b3110058.html Comments URL: https://news.ycombinator.com/item?id=51120890 Points: 322 # Comments: 149",
   "tags": [
    "dev",
    "ia"
   ],
-  "fetched": "2026-12-31T02:10:53.804Z"
+  "fetched": "2026-12-31T02:10:53.804Z",
+  "image": "https://static.independent.co.uk/2026/12/15/09/01M9W7WF1FQQ5D1KJ2WS1AH1AK.jpg?trim=0,0,0,0&width=1200&height=800&crop=1200:800"
  },
  {
   "id": "067a916093b3",
@@ -965,7 +1289,7 @@
   "title": "How LLMs work, an intuitive and visual guide",
   "url": "https://www.jonathanlhuang.com/llms/",
   "date": "2026-12-30T16:38:29.000Z",
-  "summary": "Article URL: https://www.jonathanlhuang.com/llms/ Comments URL: https://news.ycombinator.com/item?id=51120884 Points: 749 # Comments: 164",
+  "summary": "Article URL: https://www.jonathanlhuang.com/llms/ Comments URL: https://news.ycombinator.com/item?id=51120884 Points: 915 # Comments: 194",
   "tags": [
    "dev",
    "ia"
@@ -979,7 +1303,7 @@
   "title": "Shrooms.md – recreational drugs for your agent",
   "url": "https://github.com/xraymemory/shrooms.md",
   "date": "2026-12-30T16:34:35.000Z",
-  "summary": "Article URL: https://github.com/xraymemory/shrooms.md Comments URL: https://news.ycombinator.com/item?id=51120843 Points: 402 # Comments: 130",
+  "summary": "Article URL: https://github.com/xraymemory/shrooms.md Comments URL: https://news.ycombinator.com/item?id=51120843 Points: 484 # Comments: 149",
   "tags": [
    "dev",
    "ia"
@@ -1248,7 +1572,7 @@
   "title": "Fingerprinting the Terminally Online: Lies, Damned Lies, and Term=Xterm-256color [video]",
   "url": "https://media.ccc.de/v/40c3-3767-fingerprinting-the-terminally-online-lies-damned-lies-and-term-xterm-256color",
   "date": "2026-12-30T13:37:33.000Z",
-  "summary": "Article URL: https://media.ccc.de/v/40c3-3767-fingerprinting-the-terminally-online-lies-damned-lies-and-term-xterm-256color Comments URL: https://news.ycombinator.com/item?id=51118740 Points: 181 # Comments: 52",
+  "summary": "Article URL: https://media.ccc.de/v/40c3-3767-fingerprinting-the-terminally-online-lies-damned-lies-and-term-xterm-256color Comments URL: https://news.ycombinator.com/item?id=51118740 Points: 193 # Comments: 53",
   "tags": [
    "dev",
    "ia"
@@ -6538,7 +6862,7 @@
   "title": "A rare portrait of the newsroom on the night the Titanic sank",
   "url": "https://www.nytimes.com/interactive/2026/12/09/world/titanic-sinking-news-coverage-1912.html",
   "date": "2026-12-27T20:21:44.000Z",
-  "summary": "https://unwall.app/www.nytimes.com/interactive/2026/12/09/wo... Comments URL: https://news.ycombinator.com/item?id=51077779 Points: 163 # Comments: 111",
+  "summary": "https://unwall.app/www.nytimes.com/interactive/2026/12/09/wo... Comments URL: https://news.ycombinator.com/item?id=51077779 Points: 178 # Comments: 122",
   "tags": [
    "dev",
    "ia"
@@ -6606,7 +6930,7 @@
   "title": "ARMing Java: digging into an obscure hardware JVM",
   "url": "https://fractalfir.github.io/generated_html/jazelle.html",
   "date": "2026-12-27T18:09:04.000Z",
-  "summary": "Article URL: https://fractalfir.github.io/generated_html/jazelle.html Comments URL: https://news.ycombinator.com/item?id=51076195 Points: 169 # Comments: 55",
+  "summary": "Article URL: https://fractalfir.github.io/generated_html/jazelle.html Comments URL: https://news.ycombinator.com/item?id=51076195 Points: 182 # Comments: 59",
   "tags": [
    "dev"
   ],
