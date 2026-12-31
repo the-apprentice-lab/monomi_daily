@@ -1,0 +1,80 @@
+{
+  "date": "2026-12-31",
+  "intro": "Le code de Gemini 4 aurait été volé chez Google, pendant qu'un modèle ouvert multimodal et une licence anti-Anthropic occupent la veille du jour.",
+  "themes": ["Sécurité", "Modèles ouverts", "Licences", "Plateformes", "French Tech"],
+  "sections": [
+    {
+      "title": "Google dit que le code de Gemini 4 a été volé, sans préciser pour les poids",
+      "theme": "Sécurité",
+      "text": "The New Stack rapporte que Google a déclaré que le code de Gemini 4 a été dérobé. Google n'a pas dit si les poids du modèle ont eux aussi été pris.\n\nThe Verge titre de son côté que le FBI enquête sur cette fuite de code. Les deux articles traitent du même événement, je n'en retiens qu'un seul comme source principale. Je n'ai pas pu ouvrir les pages complètes : ce texte s'en tient au titre et au résumé du flux.",
+      "url": "https://thenewstack.io/google-gemini-code-theft/",
+      "points": ["Code de Gemini 4 volé", "Poids : aucune précision de Google", "Le FBI enquête (The Verge)"],
+      "say": "Google dit que le code de Gemini 4 a été volé, sans dire si les poids du modèle le sont aussi. Selon The Verge, le FBI enquête.",
+      "schema": {
+        "title": "Ce que l'on sait, ce qui manque",
+        "mermaid": "flowchart TD\n  A[Vol du code Gemini 4] --> B[Annonce de Google]\n  A --> C[Enquête du FBI]\n  B --> D[Poids du modèle : inconnu]"
+      }
+    },
+    {
+      "title": "MiniCPM-o 5.5 : un modèle omni-modal full-duplex sous Apache 2.0",
+      "theme": "Modèles ouverts",
+      "text": "OpenBMB a publié le 29 décembre les poids de MiniCPM-o 5.5, six jours après une ouverture par API le 23 décembre. C'est un modèle à mélange d'experts de 35 milliards de paramètres, dont environ 3 milliards actifs par token. Code et poids sont sous licence Apache 2.0.\n\nIl prend en entrée texte, images, audio et vidéo, et produit du texte ou de la parole. Des formats GGUF, AWQ et GPTQ existent, et le déploiement est documenté avec vLLM, SGLang et llama.cpp.\n\nLes benchmarks viennent de l'éditeur et n'ont pas été reproduits de façon indépendante. Sur OmniInteract, le modèle reste derrière Doubao-Seed-Realtime-1.0.",
+      "url": "https://dev.to/balrajola/openbmb-open-sources-minicpm-o-55-a-35b-a3b-full-duplex-omni-modal-agent-model-under-apache-20-28fc",
+      "points": ["35B au total, 3B actifs", "Apache 2.0, poids publiés le 29/12", "Benchmarks non reproduits"],
+      "say": "OpenBMB ouvre les poids de MiniCPM-o 5.5, un modèle de 35 milliards de paramètres dont 3 milliards actifs, sous Apache 2.0. Les benchmarks viennent de l'éditeur seul."
+    },
+    {
+      "title": "Kimi K3.2 Flash arrive sur le niveau Audited ZDR d'AI Gateway",
+      "theme": "Plateformes",
+      "text": "Vercel ajoute Kimi K3.2 Flash, de Moonshot AI, au niveau Audited ZDR d'AI Gateway, sous l'identifiant moonshotai/kimi-k3.2-flash. Il fonctionne en mode Standard et en mode Strict.\n\nLes requêtes passent uniquement par des fournisseurs audités, y compris en cas de basculement, sans repli vers des points de terminaison non ZDR. Le tarif est de 0,30 dollar par million de tokens en entrée et 1,20 dollar en sortie, sans majoration de Vercel.\n\nL'option se règle par équipe, dans les paramètres Policies d'AI Gateway.",
+      "url": "https://vercel.com/changelog/kimi-k3-2-flash-now-available-on-audited-zdr-in-ai-gateway",
+      "points": ["Identifiant moonshotai/kimi-k3.2-flash", "0,30 $ en entrée, 1,20 $ en sortie", "Pas de repli hors ZDR"],
+      "say": "Kimi K3.2 Flash est disponible sur le niveau Audited ZDR d'AI Gateway. Les requêtes ne passent que par des fournisseurs audités, même en cas de basculement."
+    },
+    {
+      "title": "Le correctif de ByteDance n'a jamais atteint npm",
+      "theme": "Sécurité",
+      "text": "Près de six mois après la fusion d'un correctif de sécurité sur GitHub, les dernières versions de deux serveurs MCP livrés avec un agent de ByteDance restent concernées, d'après The New Stack. Le titre parle d'une faille critique d'agent IA.\n\nLe résumé du flux ne donne pas plus de détails et la page était inaccessible. Pour qui installe des serveurs MCP depuis npm, la leçon est de vérifier que la version publiée contient bien le correctif présent dans le dépôt.",
+      "url": "https://thenewstack.io/bytedance-ui-tars-npm-vulnerability/",
+      "points": ["Correctif fusionné sur GitHub", "Absent des versions npm", "Deux serveurs MCP concernés"],
+      "say": "ByteDance a corrigé une faille critique sur GitHub il y a près de six mois, mais le correctif n'est jamais arrivé dans les versions npm de deux serveurs MCP."
+    },
+    {
+      "title": "La licence « No Claude » dépasse 25 000 étoiles et ne cite plus Anthropic",
+      "theme": "Licences",
+      "text": "Une licence « No Claude » permet à n'importe qui d'utiliser le code, sauf Anthropic. Elle a atteint 25 000 étoiles GitHub en dix jours. Une version plus récente pourrait exclure aussi d'autres laboratoires d'IA, et ne nomme plus Anthropic, selon The New Stack.\n\nUn autre article du même média raconte qu'un développeur avait proposé à Telegram une part de ses revenus pour utiliser sa bibliothèque de reconnaissance vocale. Trois semaines plus tard, Telegram a changé la licence. Les deux histoires montrent que les licences de code lié à l'IA bougent vite.",
+      "url": "https://thenewstack.io/no-claude-license-mitnc/",
+      "points": ["25 000 étoiles en dix jours", "Une version exclut d'autres labos", "Telegram change sa licence"],
+      "say": "Une licence qui interdit l'usage du code à Anthropic a atteint 25 000 étoiles en dix jours. Telegram, de son côté, a changé la licence de sa bibliothèque vocale trois semaines après une offre de partage de revenus."
+    },
+    {
+      "title": "Faille du pilote touchpad ASUS : 239 modèles listés, des consignes contradictoires",
+      "theme": "French Tech",
+      "text": "Korben relève qu'ASUS a listé 239 modèles d'anciens ordinateurs portables qui pourraient embarquer une version vulnérable du pilote de touchpad. Lors de l'annonce du 28 décembre, la marque conseillait d'arrêter d'utiliser les machines concernées.\n\nSur la même page, le conseil a ensuite changé. Le titre de Korben répond à la question de jeter son ordinateur par la négative. Le détail des correctifs n'était pas lisible dans le résumé du flux.",
+      "url": "https://korben.info/asus-faille-touchpad-pilotes.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+      "points": ["239 modèles listés par ASUS", "Annonce initiale le 28 décembre", "Consigne ensuite adoucie"],
+      "say": "ASUS liste 239 modèles d'ordinateurs portables avec un pilote de touchpad vulnérable. Korben note que la consigne initiale, arrêter d'utiliser les machines, a changé depuis."
+    },
+    {
+      "title": "Freenet passe en version 1.0",
+      "theme": "French Tech",
+      "text": "Korben signale que Freenet est passé en version 1.0 le jour de Noël. Il insiste sur le fait que ce n'est plus l'outil de la version 0.7 dont il parlait en 2008, et le titre annonce un web sans serveurs mais plus anonyme.\n\nJe n'ai pas pu ouvrir la page du projet ni l'article complet. Le détail technique reste donc à vérifier à la source.",
+      "url": "https://korben.info/freenet-1-0.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+      "points": ["Version 1.0 le jour de Noël", "Web sans serveurs", "Différent de la 0.7 de 2008"],
+      "say": "Freenet est passé en version 1.0 le jour de Noël. Korben explique que l'outil n'a plus grand-chose à voir avec celui de 2008."
+    }
+  ],
+  "items": [
+    { "title": "Google says Gemini 4 code was stolen. It hasn't said whether the weights were, too.", "url": "https://thenewstack.io/google-gemini-code-theft/", "why": "Une fuite de code d'un grand modèle rappelle de revoir ce qui dépend d'un fournisseur unique." },
+    { "title": "Google's Gemini AI code breach is being investigated by the FBI", "url": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi", "why": "Même sujet vu par The Verge : le FBI enquête." },
+    { "title": "OpenBMB open-sources MiniCPM-o 5.5", "url": "https://dev.to/balrajola/openbmb-open-sources-minicpm-o-55-a-35b-a3b-full-duplex-omni-modal-agent-model-under-apache-20-28fc", "why": "Un modèle multimodal sous Apache 2.0 que l'on peut déployer soi-même avec llama.cpp ou vLLM." },
+    { "title": "Kimi K3.2 Flash now available on Audited ZDR in AI Gateway", "url": "https://vercel.com/changelog/kimi-k3-2-flash-now-available-on-audited-zdr-in-ai-gateway", "why": "Un modèle de plus derrière AI Gateway, avec un routage limité aux fournisseurs audités." },
+    { "title": "ByteDance patched a critical AI agent flaw six months ago. The fix never reached npm.", "url": "https://thenewstack.io/bytedance-ui-tars-npm-vulnerability/", "why": "À garder en tête avant d'installer un serveur MCP depuis npm." },
+    { "title": "The 'No Claude' license hit 25,000 GitHub stars in 10 days, but no longer names Anthropic", "url": "https://thenewstack.io/no-claude-license-mitnc/", "why": "Les licences de dépendances peuvent désormais exclure des usages liés à l'IA." },
+    { "title": "A developer offered Telegram a cut of his revenue to use its AI. Three weeks later, Telegram changed the license.", "url": "https://thenewstack.io/telegram-tinyasr-apache-license/", "why": "Rappelle de vérifier la licence d'une bibliothèque avant de bâtir un produit dessus." },
+    { "title": "Faille Touchpad ASUS - Faut-il jeter votre ordinateur portable ? (non)", "url": "https://korben.info/asus-faille-touchpad-pilotes.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal", "why": "Utile si un portable ASUS ancien traîne dans l'entourage." },
+    { "title": "Freenet 1.0 - Un web sans serveurs mais plus anonyme", "url": "https://korben.info/freenet-1-0.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal", "why": "Une piste pour suivre les approches de web décentralisé." },
+    { "title": "In 2027, more AI will run on your laptop", "url": "https://thenewstack.io/ai-models-predictions-2027/", "why": "Le résumé du flux dit que les modèles ouverts ont marqué 2026 : un signal pour l'IA en local." },
+    { "title": "244,000 stars, just 28 commits: GitHub's 10 hottest projects of 2026 are all about AI agents", "url": "https://thenewstack.io/github-stars-ai-agents/", "why": "Un panorama des projets open source les plus suivis de l'année, centré sur les agents." }
+  ]
+}

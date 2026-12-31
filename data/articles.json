@@ -1,5 +1,213 @@
 [
  {
+  "id": "7f60c81fd99a",
+  "source": "devto-ai",
+  "title": "Catching Newly Funded Startups & Competitor Churn Weeks Early with Python MCP, SEC Form D, and State Mini-TCPA",
+  "url": "https://dev.to/hetai/catching-newly-funded-startups-competitor-churn-weeks-early-with-python-mcp-sec-form-d-and-nl3",
+  "date": "2026-12-31T02:08:47.000Z",
+  "summary": "Most B2B outbound pipelines rely on static directory dumps — scraping \"all Shopify stores using Klaviyo\" or waiting for a Crunchbase funding announcement that 200 other SDRs receive on the same morning. When we audited high-converting RevOps workflows across Claude / Cursor MCP , n8n , and Clay , three real-time signal gaps stood out: SEC Form D Venture Filings Beat Tech Press by 2–4 Weeks…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fophx7hnmyz2m0vcb8qzx.png",
+  "fetched": "2026-12-31T02:10:53.804Z"
+ },
+ {
+  "id": "36ac6ed85a74",
+  "source": "devto-ai",
+  "title": "Catch Missing Grantee Fields in Shared Model Records",
+  "url": "https://dev.to/omarkhalil509/catch-missing-grantee-fields-in-shared-model-records-472j",
+  "date": "2026-12-31T02:08:36.000Z",
+  "summary": "When a model grant is reviewed from a ticket instead of the admin screen, a partial record can look complete. Someone pastes the enabled flag and one grantee list, and the reviewer assumes the other list was empty. The practical fix is to validate the record's shape before review: require both grantee lists plus enabled , and close the authorization object so camelCase typos are rejected. The…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F7tngv539im367pv0o1xt.png",
+  "fetched": "2026-12-31T02:10:53.804Z"
+ },
+ {
+  "id": "7ba76046a669",
+  "source": "devto-ai",
+  "title": "Missing user_ids and [] Produce the Same Editor State in MonkeyAI",
+  "url": "https://dev.to/chidibello415/missing-userids-and-produce-the-same-editor-state-in-monkeyai-4p78",
+  "date": "2026-12-31T02:08:22.000Z",
+  "summary": "When the member field for a MonkeyAI model grant looks empty in the editor, two different stored records can produce it: an absent authorization.user_ids key and an explicit empty array. Both map to memberIds: [] in editor state. The editor is useful for predicting what it will display; it is not evidence that the stored key was present, empty, or absent. Before you record a grant change or…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F4qj5ocvw1am7s5kamn1z.png",
+  "fetched": "2026-12-31T02:10:53.804Z"
+ },
+ {
+  "id": "7e2030fa2d59",
+  "source": "devto-ai",
+  "title": "Part 24: API-led layers: where agents and MCP servers sit",
+  "url": "https://dev.to/thasha/part-24-api-led-layers-where-agents-and-mcp-servers-sit-2ip5",
+  "date": "2026-12-31T02:07:15.000Z",
+  "summary": "Part 24 · Claude Architect Field Notes System, process, experience. Agents do not replace the layers; they join them. Part 23 was about agents started by an event. This part is about the layering most integration teams already have, and one decision inside it: when an agent needs tools, which layer do you put the MCP server on? Every platform now offers to turn an existing API into MCP tools in a…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto%2Cformat=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Frn7tep3o5zj5lcu8gpkt.png",
+  "fetched": "2026-12-31T02:10:53.804Z"
+ },
+ {
+  "id": "9ee37aae317f",
+  "source": "devto-ai",
+  "title": "Can my server handle another coding task?",
+  "url": "https://dev.to/someone_somewhere_05cad9e/can-my-server-handle-another-coding-task-3o7j",
+  "date": "2026-12-31T02:07:04.000Z",
+  "summary": "First published on openspec-ui.dev . A four-core VM shows a CPU warning at 91% load. The queued Codex turn says it is waiting for memory. Both readings can be right. Here is a way to reproduce the comparison on your own Linux server with AgentGate. Make the two readings comparable Open Resources as the owner. Choose One agent run and press Check before starting a build. Record the time and the…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto%2Cformat=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fmak7j0pbdqm55m7mj5km.png",
+  "fetched": "2026-12-31T02:10:53.804Z"
+ },
+ {
+  "id": "3a7d8d3a4488",
+  "source": "devto-ai",
+  "title": "A Missing Team Model After Sign-In: Check Enabled Before Grants",
+  "url": "https://dev.to/ayanaosei85/a-missing-team-model-after-sign-in-check-enabled-before-grants-255f",
+  "date": "2026-12-31T02:05:54.000Z",
+  "summary": "When a teammate reports that a team model is not available after sign-in, check two things before editing grants: whether the model is enabled and whether the member—or a group the member belongs to—is named in the model grant. Record both values first. MonkeyAI's self-host setup guide says that when a model is missing, check whether it is enabled and accessible to the member or group ( setup…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fcovgvyju84ugooboa9b5.png",
+  "fetched": "2026-12-31T02:10:53.804Z"
+ },
+ {
+  "id": "65a13d9384d1",
+  "source": "devto-ai",
+  "title": "Gemini in Docs has no close button, only detours",
+  "url": "https://dev.to/frankchu/gemini-in-docs-has-no-close-button-only-detours-33k0",
+  "date": "2026-12-31T02:03:24.000Z",
+  "summary": "Three clicks hide the Gemini box in Google Docs. Six steps in Gmail turn off the Workspace smart features behind it — and take your automatic flight-to-Calendar events with them. That gap is the whole story in TechCrunch's December 30 guide to removing the \"write with Gemini\" pop-up. The writer opened a Doc, found the prompt pinned to the bottom of the screen, and could not find a button to swipe…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fraw.githubusercontent.com%2Ffrankchu91%2FWhatTechPost%2Fmain%2Fpublished%2F2026-12-30-gemini-docs-no-close%2Fcover.png",
+  "fetched": "2026-12-31T02:10:53.804Z"
+ },
+ {
+  "id": "5c221fbb32e2",
+  "source": "devto-ai",
+  "title": "MonkeyAI Billing Filters: Selected Rows, Not a Cost Allocation",
+  "url": "https://dev.to/jamesclarke943/monkeyai-billing-filters-selected-rows-not-a-cost-allocation-42g",
+  "date": "2026-12-31T02:03:14.000Z",
+  "summary": "Suppose someone exports a billing view filtered to category model and entry type charge , then pastes the total into a cost review. The filter may have selected the right rows, but the total still depends on a calculation rule the filter does not define. In the cited snapshot of MonkeyAI's billing details page, category filters ( model , tool , environment , other ) and entry type filters (…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Ffpq38mykofrsck3mvkso.png",
+  "fetched": "2026-12-31T02:10:53.804Z"
+ },
+ {
+  "id": "7eb88c508def",
+  "source": "devto-ai",
+  "title": "Combining Agent Skills, MCP Gateways, and Genkan for a Self-Hosted AI Workspace",
+  "url": "https://dev.to/baboon/combining-agent-skills-mcp-gateways-and-genkan-for-a-self-hosted-ai-workspace-o0o",
+  "date": "2026-12-31T02:02:57.000Z",
+  "summary": "Self-hosting AI tools quickly hits two practical bottlenecks: browser bookmarks sprawl across dozens of ports and reverse-proxied subdomains, while desktop coding agents slow down when too many Model Context Protocol (MCP) servers load every tool schema into the initial prompt. Pairing Genkan as a self-hosted threshold with MCP2Skill as a unified MCP gateway solves both problems without adding…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fxr6fxsfvfgqa0o3lbwta.jpg",
+  "fetched": "2026-12-31T02:10:53.804Z"
+ },
+ {
+  "id": "b7ed07bc5022",
+  "source": "devto-ai",
+  "title": "How to Get Cited by Perplexity AI in 2026: A Practical Checklist & 7 Verified Tracking Tools",
+  "url": "https://dev.to/aicitekit/how-to-get-cited-by-perplexity-ai-in-2026-a-practical-checklist-7-verified-tracking-tools-284a",
+  "date": "2026-12-31T02:02:55.000Z",
+  "summary": "How to Get Cited by Perplexity AI in 2026: A Practical Checklist & 7 Verified Tracking Tools Unlike ChatGPT's default conversational answers, Perplexity AI puts numbered inline citations front and center on almost every response — which makes it one of the highest-intent referral channels in AI search. But earning consistent Perplexity citations requires auditing two different layers: whether…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "",
+  "fetched": "2026-12-31T02:10:53.804Z"
+ },
+ {
+  "id": "1031abc9516d",
+  "source": "devto-ai",
+  "title": "Omitted or Empty? What a Model Grant Edit Cannot Tell You",
+  "url": "https://dev.to/harutozhou122/omitted-or-empty-what-a-model-grant-edit-cannot-tell-you-b5j",
+  "date": "2026-12-31T02:02:25.000Z",
+  "summary": "A model record in an admin editor can look fully reviewed — a list of groups, a list of members, a switch for enabled — while still not answering the question a reviewer actually asked: was this member's grant removed, or was it never recorded? The editor view is a rendering of stored fields, not a statement of who can reach the model. The takeaway: treat groupIds , memberIds and enabled as…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fg2m64vaf7w16hylmnx1c.png",
+  "fetched": "2026-12-31T02:10:53.804Z"
+ },
+ {
+  "id": "0d2897fcc6e4",
+  "source": "devto-ai",
+  "title": "Structured Outputs for LLM APIs: JSON Mode, Schema Enforcement, and Cross-Provider Reality",
+  "url": "https://dev.to/xsgunfzqkobl/structured-outputs-for-llm-apis-json-mode-schema-enforcement-and-cross-provider-reality-1719",
+  "date": "2026-12-31T02:02:22.000Z",
+  "summary": "Structured Outputs for LLM APIs: JSON Mode, Schema Enforcement, and Cross-Provider Reality You shipped a feature that asks a model for a JSON object. In testing it returned clean, parseable JSON every time. In production, one request out of twenty came back wrapped in a Markdown code fence, prefixed with \"Here's the JSON you asked for:\", or truncated halfway through because the model decided to…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fxo9cd9hi2gm8q199lqcb.png",
+  "fetched": "2026-12-31T02:10:53.804Z"
+ },
+ {
+  "id": "e6a25d224b96",
+  "source": "newstack",
+  "title": "244,000 stars, just 28 commits: GitHub’s 10 hottest projects of 2026 are all about AI agents",
+  "url": "https://thenewstack.io/github-stars-ai-agents/",
+  "date": "2026-12-31T00:16:29.000Z",
+  "summary": "2026 was a momentous year for open source software, with the rise of AI agents fundamentally changing how software is The post 244,000 stars, just 28 commits: GitHub’s 10 hottest projects of 2026 are all about AI agents appeared first on The New Stack .",
+  "tags": [
+   "devops",
+   "infra"
+  ],
+  "image": "https://cdn.thenewstack.io/media/2026/12/7d56bce8-depot-visual-rozmlqwaie4-unsplash-1024x614.jpg",
+  "fetched": "2026-12-31T02:10:53.804Z"
+ },
+ {
+  "id": "9850b68c763e",
+  "source": "lobsters",
+  "title": "I just stole $960 from the lemmy.1095.me spambots",
+  "url": "https://fedia.io/m/fediverse@lemmy.world/t/4716636",
+  "date": "2026-12-31T00:07:36.000Z",
+  "summary": "Comments",
+  "tags": [
+   "dev"
+  ],
+  "fetched": "2026-12-31T02:10:53.804Z"
+ },
+ {
+  "id": "b17655aeefe9",
+  "source": "hackaday",
+  "title": "FPGA Tetris Does It All Without a CPU",
+  "url": "https://hackaday.com/2026/12/30/fpga-tetris-does-it-all-without-a-cpu/",
+  "date": "2026-12-31T00:00:21.000Z",
+  "summary": "Most video games exist as code running on some sort of processor, but the original Pong was implemented entirely in hardwired digital logic. [Dilshan]’s Tetris on a field-programmable gate array (FPGA) is along those lines, because the entire game state along with every pixel and sound is generated entirely in Verilog. It’s a great example of the sort of thing an FPGA is capable of. The…",
+  "tags": [
+   "dev",
+   "infra"
+  ],
+  "image": "https://hackaday.com/wp-content/uploads/2026/12/fpgatetris-720p-banner.png",
+  "fetched": "2026-12-31T02:10:53.804Z"
+ },
+ {
   "id": "42f2d57e0c1a",
   "source": "devto-ai",
   "title": "Lecture 18: Preference Alignment Beyond SFT — DPO, KTO and PPO",
@@ -168,6 +376,32 @@
   "fetched": "2026-12-30T23:50:38.634Z"
  },
  {
+  "id": "4c79e05447b8",
+  "source": "vercel",
+  "title": "Kimi K3.2 Flash now available on Audited ZDR in AI Gateway",
+  "url": "https://vercel.com/changelog/kimi-k3-2-flash-now-available-on-audited-zdr-in-ai-gateway",
+  "date": "2026-12-30T23:23:00.000Z",
+  "summary": "",
+  "tags": [
+   "front",
+   "infra"
+  ],
+  "image": "https://assets.vercel.com/image/upload/contentful/image/e5382hct74si/225AWAIWv2RMha71Mbfsw/edfbfcc4a6f9ff01d4be571d03d672f4/Vercel_x_Moonshot.png",
+  "fetched": "2026-12-31T02:10:53.804Z"
+ },
+ {
+  "id": "a1cbc0b68041",
+  "source": "lobsters",
+  "title": "TinyGo on a Macintosh Plus",
+  "url": "https://dave.cheney.net/tinygo-m68k/",
+  "date": "2026-12-30T23:12:33.000Z",
+  "summary": "Comments",
+  "tags": [
+   "dev"
+  ],
+  "fetched": "2026-12-31T02:10:53.804Z"
+ },
+ {
   "id": "2518023afbab",
   "source": "lobsters",
   "title": "How to install Anubis on SteamOS",
@@ -209,10 +443,10 @@
  {
   "id": "b3d738b4e099",
   "source": "hn",
-  "title": "NIST – Cryptographic Algorithm Transitions",
+  "title": "Cryptographic Algorithm Transitions",
   "url": "https://csrc.nist.gov/projects/crypto-transitions",
   "date": "2026-12-30T22:47:32.000Z",
-  "summary": "Article URL: https://csrc.nist.gov/projects/crypto-transitions Comments URL: https://news.ycombinator.com/item?id=51125724 Points: 118 # Comments: 26",
+  "summary": "Comments",
   "tags": [
    "dev",
    "ia"
@@ -250,16 +484,42 @@
  {
   "id": "ca3d1452191e",
   "source": "hn",
-  "title": "The NSA just dropped more info on cryptography breakthroughs and urging everyone to migrate to PQC",
+  "title": "USG Follow-Up Joint Statement on Post Quantum Cryptography",
   "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4687735/usg-follow-up-joint-statement-on-post-quantum-cryptography/",
   "date": "2026-12-30T22:10:02.000Z",
-  "summary": "The following cryptographic algorithms are affected: DSA (Digital Signature Algorithm) Deprecated Diffie-Hellman groups (such as IKE groups 22, 23 and 24) Elliptic Curve Pairing-based cryptography Cryptography based on Prime Field Elliptic Curves other than P-384 or P-521 (such as EC DH P-256, EC DSA P-256, or Ed25519) Annoyingly we still dont know how many bits of security we should expect to…",
+  "summary": "Article URL: https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4687735/usg-follow-up-joint-statement-on-post-quantum-cryptography/ Comments URL: https://news.ycombinator.com/item?id=51125217 Points: 151 # Comments: 54",
   "tags": [
    "dev",
    "ia"
   ],
   "image": "https://media.defense.gov/2023/Jan/24/2003149190/1920/1080/0/230124-D-IM742-1235.PNG",
   "fetched": "2026-12-30T23:50:38.634Z"
+ },
+ {
+  "id": "babbf24b7bcf",
+  "source": "hn",
+  "title": "BBB(3, 3) > 10 ↑↑↑ 3",
+  "url": "https://nickdrozd.github.io/2026/12/08/beeping-busy-beaver-record.html",
+  "date": "2026-12-30T22:09:49.000Z",
+  "summary": "Article URL: https://nickdrozd.github.io/2026/12/08/beeping-busy-beaver-record.html Comments URL: https://news.ycombinator.com/item?id=51125212 Points: 100 # Comments: 29",
+  "tags": [
+   "dev",
+   "ia"
+  ],
+  "fetched": "2026-12-31T02:10:53.804Z"
+ },
+ {
+  "id": "7cf1e042a0e8",
+  "source": "hn",
+  "title": "Cryptography's Main-Character-Syndrome Problem",
+  "url": "https://www.metzdowd.com/pipermail/cryptography/2026-December/039869.html",
+  "date": "2026-12-30T21:55:29.000Z",
+  "summary": "Article URL: https://www.metzdowd.com/pipermail/cryptography/2026-December/039869.html Comments URL: https://news.ycombinator.com/item?id=51125003 Points: 143 # Comments: 76",
+  "tags": [
+   "dev",
+   "ia"
+  ],
+  "fetched": "2026-12-31T02:10:53.804Z"
  },
  {
   "id": "29c0592ee403",
@@ -295,7 +555,7 @@
   "title": "RSS is the best social media network/platform/protocol, here's why",
   "url": "https://chrs.wales/posts/rss-is-the-best-social-media-networkplatformprotocol,-heres-why.html",
   "date": "2026-12-30T20:12:23.000Z",
-  "summary": "Article URL: https://chrs.wales/posts/rss-is-the-best-social-media-networkplatformprotocol,-heres-why.html Comments URL: https://news.ycombinator.com/item?id=51123718 Points: 261 # Comments: 99",
+  "summary": "Article URL: https://chrs.wales/posts/rss-is-the-best-social-media-networkplatformprotocol,-heres-why.html Comments URL: https://news.ycombinator.com/item?id=51123718 Points: 322 # Comments: 125",
   "tags": [
    "dev",
    "ia"
@@ -315,6 +575,19 @@
   ],
   "image": "",
   "fetched": "2026-12-30T23:50:38.634Z"
+ },
+ {
+  "id": "c141d6cfdb6e",
+  "source": "hn",
+  "title": "Terminal Graphics Kit",
+  "url": "https://www.tgk.dev/",
+  "date": "2026-12-30T19:51:05.000Z",
+  "summary": "Article URL: https://www.tgk.dev/ Comments URL: https://news.ycombinator.com/item?id=51123381 Points: 114 # Comments: 59",
+  "tags": [
+   "dev",
+   "ia"
+  ],
+  "fetched": "2026-12-31T02:10:53.804Z"
  },
  {
   "id": "e4d62fd22638",
@@ -583,7 +856,7 @@
   "title": "Down the USB-C rabbit hole",
   "url": "https://chuck.is/usb-c/",
   "date": "2026-12-30T17:21:28.000Z",
-  "summary": "Article URL: https://chuck.is/usb-c/ Comments URL: https://news.ycombinator.com/item?id=51121362 Points: 274 # Comments: 166",
+  "summary": "Article URL: https://chuck.is/usb-c/ Comments URL: https://news.ycombinator.com/item?id=51121362 Points: 319 # Comments: 192",
   "tags": [
    "dev",
    "ia"
@@ -638,7 +911,7 @@
   "title": "Ladybird is now available for Windows",
   "url": "https://ladybird.org/posts/windows-alpha/",
   "date": "2026-12-30T16:50:14.000Z",
-  "summary": "Article URL: https://ladybird.org/posts/windows-alpha/ Comments URL: https://news.ycombinator.com/item?id=51120999 Points: 827 # Comments: 416",
+  "summary": "Article URL: https://ladybird.org/posts/windows-alpha/ Comments URL: https://news.ycombinator.com/item?id=51120999 Points: 930 # Comments: 460",
   "tags": [
    "dev",
    "ia"
@@ -674,12 +947,25 @@
   "fetched": "2026-12-30T17:51:11.448Z"
  },
  {
+  "id": "250f6ed88829",
+  "source": "hn",
+  "title": "Vegetables are now half as nutritious than 60 years ago",
+  "url": "https://www.independent.co.uk/news/uk/home-news/vegetables-nutrition-carrots-soil-quality-decline-b3110058.html",
+  "date": "2026-12-30T16:38:42.000Z",
+  "summary": "Article URL: https://www.independent.co.uk/news/uk/home-news/vegetables-nutrition-carrots-soil-quality-decline-b3110058.html Comments URL: https://news.ycombinator.com/item?id=51120890 Points: 128 # Comments: 45",
+  "tags": [
+   "dev",
+   "ia"
+  ],
+  "fetched": "2026-12-31T02:10:53.804Z"
+ },
+ {
   "id": "067a916093b3",
   "source": "hn",
   "title": "How LLMs work, an intuitive and visual guide",
   "url": "https://www.jonathanlhuang.com/llms/",
   "date": "2026-12-30T16:38:29.000Z",
-  "summary": "Article URL: https://www.jonathanlhuang.com/llms/ Comments URL: https://news.ycombinator.com/item?id=51120884 Points: 643 # Comments: 134",
+  "summary": "Article URL: https://www.jonathanlhuang.com/llms/ Comments URL: https://news.ycombinator.com/item?id=51120884 Points: 749 # Comments: 164",
   "tags": [
    "dev",
    "ia"
@@ -693,7 +979,7 @@
   "title": "Shrooms.md – recreational drugs for your agent",
   "url": "https://github.com/xraymemory/shrooms.md",
   "date": "2026-12-30T16:34:35.000Z",
-  "summary": "Article URL: https://github.com/xraymemory/shrooms.md Comments URL: https://news.ycombinator.com/item?id=51120843 Points: 344 # Comments: 115",
+  "summary": "Article URL: https://github.com/xraymemory/shrooms.md Comments URL: https://news.ycombinator.com/item?id=51120843 Points: 402 # Comments: 130",
   "tags": [
    "dev",
    "ia"
@@ -962,7 +1248,7 @@
   "title": "Fingerprinting the Terminally Online: Lies, Damned Lies, and Term=Xterm-256color [video]",
   "url": "https://media.ccc.de/v/40c3-3767-fingerprinting-the-terminally-online-lies-damned-lies-and-term-xterm-256color",
   "date": "2026-12-30T13:37:33.000Z",
-  "summary": "Article URL: https://media.ccc.de/v/40c3-3767-fingerprinting-the-terminally-online-lies-damned-lies-and-term-xterm-256color Comments URL: https://news.ycombinator.com/item?id=51118740 Points: 169 # Comments: 50",
+  "summary": "Article URL: https://media.ccc.de/v/40c3-3767-fingerprinting-the-terminally-online-lies-damned-lies-and-term-xterm-256color Comments URL: https://news.ycombinator.com/item?id=51118740 Points: 181 # Comments: 52",
   "tags": [
    "dev",
    "ia"
@@ -1148,7 +1434,7 @@
   "title": "A list of websites that are closed for the holidays",
   "url": "https://www.adriankrebs.ch/blog/holiday-shutdowns/",
   "date": "2026-12-30T10:37:45.000Z",
-  "summary": "Article URL: https://www.adriankrebs.ch/blog/holiday-shutdowns/ Comments URL: https://news.ycombinator.com/item?id=51117176 Points: 363 # Comments: 214",
+  "summary": "Article URL: https://www.adriankrebs.ch/blog/holiday-shutdowns/ Comments URL: https://news.ycombinator.com/item?id=51117176 Points: 371 # Comments: 225",
   "tags": [
    "dev",
    "ia"
@@ -6320,7 +6606,7 @@
   "title": "ARMing Java: digging into an obscure hardware JVM",
   "url": "https://fractalfir.github.io/generated_html/jazelle.html",
   "date": "2026-12-27T18:09:04.000Z",
-  "summary": "Article URL: https://fractalfir.github.io/generated_html/jazelle.html Comments URL: https://news.ycombinator.com/item?id=51076195 Points: 157 # Comments: 55",
+  "summary": "Article URL: https://fractalfir.github.io/generated_html/jazelle.html Comments URL: https://news.ycombinator.com/item?id=51076195 Points: 169 # Comments: 55",
   "tags": [
    "dev"
   ],
@@ -61069,103 +61355,5 @@
   ],
   "fetched": "2026-12-08T11:36:38.489Z",
   "image": "https://korben.info/wsa-next-android-15-windows-11/wsa-next-android-15-windows-11-1.png"
- },
- {
-  "id": "7bf28fedb3c0",
-  "source": "cloudflare",
-  "title": "Post-quantum cryptography is still safe",
-  "url": "https://blog.cloudflare.com/pq-is-still-safe/",
-  "date": "2026-12-01T01:04:14.000Z",
-  "summary": "Dec. 3, 2026: Based on our own risk analysis and the NSA’s joint statement, we have accelerated our timeline to be fully post-quantum from 2029 to 2027. The results we discuss below are still accurate. On November 30, Anthropic published four math papers about lattice-based cryptography , along with their Lean formalization. The main paper uncovers new strategies that may help tackle the…",
-  "tags": [
-   "infra",
-   "secu"
-  ],
-  "fetched": "2026-12-08T11:36:38.489Z",
-  "image": "https://blog.cloudflare.com/_emdash/api/media/file/01M8QJ2BNEMDMP808PM28XP20T.01M8QJ2BY9QBVTW97FQN9CP9NG.webp"
- },
- {
-  "id": "266dca0f2c56",
-  "source": "yt-mlst",
-  "title": "The creativity bottleneck is real",
-  "url": "https://www.youtube.com/shorts/2fslBcnoSJc",
-  "date": "2026-12-01T00:52:46.000Z",
-  "summary": "",
-  "tags": [
-   "ia",
-   "video"
-  ],
-  "fetched": "2026-12-08T12:05:35.392Z",
-  "image": "https://i3.ytimg.com/vi/2fslBcnoSJc/hqdefault.jpg"
- },
- {
-  "id": "6c1c45ac166e",
-  "source": "simonw",
-  "title": "datasette 1.0a45",
-  "url": "https://simonwillison.net/2026/Dec/1/datasette/",
-  "date": "2026-12-01T00:04:32.000Z",
-  "summary": "Release: datasette 1.0a45 This alpha introduces a major new feature: many-to-many relationship display and editing across both tables and row pages. The documentation has details and screenshots, or you can watch a demo video in the PR for the new feature . Here's what it looks like on a table: Tags: datasette",
-  "tags": [
-   "ia",
-   "dev"
-  ],
-  "fetched": "2026-12-08T11:36:38.489Z",
-  "image": "https://docs.datasette.io/en/latest/_images/many-to-many-table.webp"
- },
- {
-  "id": "ee2403b86864",
-  "source": "vercel",
-  "title": "GLM 5.4 now available on AI Gateway",
-  "url": "https://vercel.com/changelog/glm-5-4-now-available-on-ai-gateway",
-  "date": "2026-12-01T00:00:00.000Z",
-  "summary": "",
-  "tags": [
-   "front",
-   "infra"
-  ],
-  "fetched": "2026-12-08T11:36:38.489Z",
-  "image": "https://assets.vercel.com/image/upload/contentful/image/e5382hct74si/2yBj9453MO9LixivM0F6hJ/44c649339c3861343d50f4820f7230bc/image__86_.png"
- },
- {
-  "id": "04fec24ea577",
-  "source": "vercel",
-  "title": "Security Review now supports Deep Scans",
-  "url": "https://vercel.com/changelog/vercel-security-deep-scans",
-  "date": "2026-12-01T00:00:00.000Z",
-  "summary": "",
-  "tags": [
-   "front",
-   "infra"
-  ],
-  "fetched": "2026-12-08T11:36:38.489Z",
-  "image": "https://assets.vercel.com/image/upload/contentful/image/e5382hct74si/67DNKrXdJrBBxboEckL2sB/b38b6ebc78b429841922765a8e0fcbb9/security-review-now-supports-deep-scans.png"
- },
- {
-  "id": "55efa4c98098",
-  "source": "vercel",
-  "title": "Ergo 1.0 now available on AI Gateway",
-  "url": "https://vercel.com/changelog/ergo-1-0-now-available-on-ai-gateway",
-  "date": "2026-12-01T00:00:00.000Z",
-  "summary": "",
-  "tags": [
-   "front",
-   "infra"
-  ],
-  "fetched": "2026-12-08T11:36:38.489Z",
-  "image": "https://assets.vercel.com/image/upload/contentful/image/e5382hct74si/3iBM12RGVJHHMamt74nJ80/964f7cfece9a8d13e6b6937090ff3973/Vercel_x_Amazon.png"
- },
- {
-  "id": "8f97d386bde1",
-  "source": "vercel",
-  "title": "Vercel Egress Firewall is available in private beta",
-  "url": "https://vercel.com/changelog/vercel-egress-firewall-is-available-in-private-beta",
-  "date": "2026-12-01T00:00:00.000Z",
-  "summary": "",
-  "tags": [
-   "front",
-   "infra"
-  ],
-  "fetched": "2026-12-08T11:36:38.489Z",
-  "image": "https://assets.vercel.com/image/upload/contentful/image/e5382hct74si/4dAWRcmD2pTqfiWxl31WHz/5e63862eda8e0f96423d2f62d64c4fac/Pasted_2026-11-24_at_11.47.24_AM.png"
  }
 ]
