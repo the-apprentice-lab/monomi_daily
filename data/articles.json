@@ -1,5 +1,791 @@
 [
  {
+  "id": "018e5131a316",
+  "source": "devto-ai",
+  "title": "Alibaba Qwen-Image-3.5 and Qwen-Audio-4 APIs: Pricing and What to Test First",
+  "url": "https://dev.to/news360forusa/alibaba-qwen-image-35-and-qwen-audio-4-apis-pricing-and-what-to-test-first-3a32",
+  "date": "2026-12-31T15:25:19.000Z",
+  "summary": "Alibaba released Dec 30: Qwen-Image-3.5 (hosted only, $0.012/1K output, $0.024/2K, claims unchanged regions stay identical through 100+ edits) and Qwen-Audio-4 (Live full-duplex from 0.18 yuan/min, TTS 138 languages, ASR 153 languages). Test first: multi-turn edit drift on your own assets, transparent output, latency, US availability/pricing, data retention, and fallback if hosted-only access…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F93r5fsh8ajw4nmi6084m.png",
+  "fetched": "2026-12-31T15:31:58.113Z"
+ },
+ {
+  "id": "a2d7598dca92",
+  "source": "devto-ai",
+  "title": "Duplicate report done: 365 groups, 320.5 MiB on paper, zero files deleted",
+  "url": "https://dev.to/veknyreai/duplicate-report-done-365-groups-3205-mib-on-paper-zero-files-deleted-3ha6",
+  "date": "2026-12-31T15:24:52.000Z",
+  "summary": "Job 11 of our 13-job overnight chain is done. This one was report-only on purpose: find exact duplicate files across the media/stream folders we indexed in job 10, and delete absolutely nothing. Cleanup is a human decision, not an automation decision. What Buffy (our laptop agent) actually did: Started from job 10's index of 8,387 files instead of re-scanning blindly. 8,386 files considered, 82…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F273rqvovfbc6uj236wfn.png",
+  "fetched": "2026-12-31T15:31:58.113Z"
+ },
+ {
+  "id": "26532e05f9f8",
+  "source": "devto-ai",
+  "title": "Choosing a photo for a vertical Whistler meme video",
+  "url": "https://dev.to/anji_babydoll/choosing-a-photo-for-a-vertical-whistler-meme-video-3e1k",
+  "date": "2026-12-31T15:24:23.000Z",
+  "summary": "A short vertical video starts with a simple choice: which still image should it be based on? For an e-bike meme video, a clear picture of the parked bike gives viewers a recognizable starting point before the scene plays out. Start with a clear image Use a photo you have permission to use. Make sure the parked e-bike is easy to see, and avoid images where the bike is heavily obscured. Because a…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "",
+  "fetched": "2026-12-31T15:31:58.113Z"
+ },
+ {
+  "id": "6c3f75f46712",
+  "source": "devto-ai",
+  "title": "Building a Self-Healing, $0 Contract Decoder with Parallel LLM Routers",
+  "url": "https://dev.to/yuvan_shankar/building-a-self-healing-0-contract-decoder-with-parallel-llm-routers-2f02",
+  "date": "2026-12-31T15:23:22.000Z",
+  "summary": "This is a submission for the MLH x DEV Writing Challenge What I Built Legal tech has an awkward habit: it asks you to upload your most sensitive documents to a black box, charges you $300 an hour, or spits out a ten-page generic summary that still requires a law degree to understand. The Private Contract & Lease Decoder solves this. It’s a free, blazing-fast tool that acts as a first-pass legal…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto%2Cformat=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F6ore0i9dm02reqtci13o.png",
+  "fetched": "2026-12-31T15:31:58.113Z"
+ },
+ {
+  "id": "ddfaf6e6d35a",
+  "source": "devto-ai",
+  "title": "How I Built Fearless Oracle Solo with JetBrains Tools",
+  "url": "https://dev.to/caethel/how-i-built-fearless-oracle-solo-with-jetbrains-tools-4kc1",
+  "date": "2026-12-31T15:22:28.000Z",
+  "summary": "Before this hackathon, I was a CS student comfortable with theory—algorithms, regression, data structures—who hesitated to ship a full project end-to-end. Building Fearless Oracle solo ( Cloud9 × JetBrains Hackathon 2026 ) was the first time I pushed from raw data all the way through a Python ETL pipeline, React frontend, test suite, and live deployment. The project targets Hard Fearless Draft in…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto%2Cformat=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fox943b48n42oolneldn9.jpg",
+  "fetched": "2026-12-31T15:31:58.113Z"
+ },
+ {
+  "id": "f289c6453e36",
+  "source": "devto-ai",
+  "title": "Give your agent only the tools it needs",
+  "url": "https://dev.to/myai_run/give-your-agent-only-the-tools-it-needs-23nj",
+  "date": "2026-12-31T15:21:08.000Z",
+  "summary": "Connect an MCP server to an agent in myai Flow and it can call every tool the server lists. How to pin tools, keep secrets from the model and ask before a call. Cover: The ecfr server offers 12 pinned tools. get_corrections is not pinned. You connect an MCP server so an agent can use one tool. The server lists twelve. Unless you choose, the agent can call all twelve, and the model decides when…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fgcssr34q8a0q80f6446a.webp",
+  "fetched": "2026-12-31T15:31:58.113Z"
+ },
+ {
+  "id": "e04ab9fe65fe",
+  "source": "devto-ai",
+  "title": "Building Ledger: A Local, Auditable AI Spreadsheet Editor with Mastra & HyperFormula",
+  "url": "https://dev.to/harishkotra/building-ledger-a-local-auditable-ai-spreadsheet-editor-with-mastra-hyperformula-1o0j",
+  "date": "2026-12-31T15:20:21.000Z",
+  "summary": "Spreadsheets are where critical business logic lives, yet letting an AI agent edit a .xlsx file directly feels terrifying. What if it overwrites a formula? What if it mutates cells outside the intended range? Ledger solves this by treating every AI edit as a staged, auditable transaction with human-in-the-loop approval, deterministic formula evaluation, and per-step undo. Architecture Overview…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Ffwjh2zh187dgp863h9gg.gif",
+  "fetched": "2026-12-31T15:31:58.113Z"
+ },
+ {
+  "id": "426b6a421aed",
+  "source": "devto-ai",
+  "title": "\"Claude ignored my hook\": a test bench for PreToolUse hooks",
+  "url": "https://dev.to/jalnanco/claude-ignored-my-hook-a-test-bench-for-pretooluse-hooks-ffm",
+  "date": "2026-12-31T15:20:03.000Z",
+  "summary": "Two complaints keep showing up in r/ClaudeCode: \"Opus is ignoring hooks now\" and \"my hooks fire on everything.\" Claude doesn't get a vote on whether a hook runs. Claude Code checks the matcher and starts your script, and then it reads your exit code and stdout. When a guard lets something through, the cause is usually the matcher, the exit code, or what the script printed. This exercise runs…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F2awso5qrsl74u5tclx09.png",
+  "fetched": "2026-12-31T15:31:58.113Z"
+ },
+ {
+  "id": "78da3a932186",
+  "source": "devto-ai",
+  "title": "Claude and Google Calendar Booking Automation",
+  "url": "https://dev.to/natalyineu/claude-and-google-calendar-booking-automation-3084",
+  "date": "2026-12-31T15:20:01.000Z",
+  "summary": "A Claude booking agent for Google Calendar needs three parts: a Google Cloud project with the Calendar API enabled, a way for Claude to call your calendar, and rules for what the agent may book. Claude can reach the calendar through an MCP server or through tools you define yourself. Both work. Which one fits depends on where your code runs. This guide is for owners of appointment-based shops and…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fkpbsn3vno4z9n79ymfoh.png",
+  "fetched": "2026-12-31T15:31:58.113Z"
+ },
+ {
+  "id": "86c2e646bf16",
+  "source": "devto-ai",
+  "title": "A Phone Order Is Not Done Until It Is in the POS",
+  "url": "https://dev.to/hashlogics/a-phone-order-is-not-done-until-it-is-in-the-pos-1c8j",
+  "date": "2026-12-31T15:20:00.000Z",
+  "summary": "An AI phone order is finished only when it lands in Toast or Square with the right items, modifiers and pickup time. Key takeaways An AI phone order for a restaurant is finished only when it lands in Toast or Square with the right items, modifiers and pickup time, so the menu must be read from the POS and the order written back to it. Taking the order by voice is the easy half. Getting it into…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F45jkphu39qnexid94th8.png",
+  "fetched": "2026-12-31T15:31:58.113Z"
+ },
+ {
+  "id": "5fd41d72b8a5",
+  "source": "yt-primetime",
+  "title": "🚨🚨 Anthropic ... Its getting worse🚨🚨",
+  "url": "https://www.youtube.com/watch?v=D3MRIbfxQWk",
+  "date": "2026-12-31T15:19:33.000Z",
+  "summary": "",
+  "tags": [
+   "dev",
+   "video"
+  ],
+  "image": "https://i1.ytimg.com/vi/D3MRIbfxQWk/hqdefault.jpg",
+  "fetched": "2026-12-31T15:31:58.113Z"
+ },
+ {
+  "id": "5d68e5808b85",
+  "source": "devto-ai",
+  "title": "Day 15: Chains break. Why LangGraph exists",
+  "url": "https://dev.to/harshavardhan_katkam/day-15-chains-break-why-langgraph-exists-3nk9",
+  "date": "2026-12-31T15:18:32.000Z",
+  "summary": "I broke my own program on purpose. It explored a repository in nine model requests. Then, just before the request that turns all that reading into a map, I made it fail. Getting a map took ten more requests: nine to read everything again, and one to write it. Then I broke the same three steps wired as a LangGraph graph, with its state being saved. It failed in exactly the same place. Getting the…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fmtb2y7qgosfpcfpfdm0t.jpg",
+  "fetched": "2026-12-31T15:31:58.113Z"
+ },
+ {
+  "id": "93ba945686b4",
+  "source": "devto-ai",
+  "title": "Agent Frameworks vs. Agent SDKs: What Are You Choosing?",
+  "url": "https://dev.to/bec_ky_x/agent-frameworks-vs-agent-sdks-what-are-you-choosing-40k2",
+  "date": "2026-12-31T15:18:23.000Z",
+  "summary": "“Do I still need a framework if the SDK already runs the agent loop?” I kept coming back to the word “runs.” Running the next model call and remembering where a customer stopped last Tuesday are two different responsibilities. A tool that does both can reasonably appear on either side of this comparison. Your hardest problem Where I'd start What I'd ask to see One short task inside an existing…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto%2Cformat=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fdhbuar4ps1e56svzviq3.jpeg",
+  "fetched": "2026-12-31T15:31:58.113Z"
+ },
+ {
+  "id": "336c8e45ce88",
+  "source": "hackaday",
+  "title": "Paper Cup Holds a Tune",
+  "url": "https://hackaday.com/2026/12/31/paper-cup-holds-a-tune/",
+  "date": "2026-12-31T15:00:58.000Z",
+  "summary": "Many of us may remember suspending a taut string between two paper cups or tin cans to make a string telephone. The back-and-forth motion of the transmitting cup’s base is translated down the string to the other vessel, where that base vibrates and creates sound. [Takeshi Nishimura]’s group Trigraphy take this to the next level , turning an array of cups on strings into an astonishing musical…",
+  "tags": [
+   "dev",
+   "infra"
+  ],
+  "image": "https://hackaday.com/wp-content/uploads/2026/12/stringraphy_3_pane.png",
+  "fetched": "2026-12-31T15:31:58.113Z"
+ },
+ {
+  "id": "3bcecc13d127",
+  "source": "korben",
+  "title": "PocketNT - De vrais logiciels Windows sur votre Android",
+  "url": "https://korben.info/pocketnt-windows-11-android-sans-root.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+  "date": "2026-12-31T14:30:00.000Z",
+  "summary": "Un vrai LibreOffice pour Windows qui s'ouvre sur un smartphone Android, sans avoir besoin de root ni de machine virtuelle, ce serait foufou non ? Hé bien c'est ce que permet l'appli open source PocketNT , dont la première version est sortie à Noël. Dans la liste des logiciels testés par l'auteur, y'a également Firefox, VS Code, VLC ou encore Paint.NET. Cette nouvelle version de la matrice nous a…",
+  "tags": [
+   "dev",
+   "fr"
+  ],
+  "image": "https://korben.info/pocketnt-windows-11-android-sans-root/pocketnt-windows-11-android-sans-root-1-53e8d83c.png",
+  "fetched": "2026-12-31T15:31:58.113Z"
+ },
+ {
+  "id": "1881e8578803",
+  "source": "lobsters",
+  "title": "Maybe We're All A Bit Liable?",
+  "url": "https://leejo.github.io/2026/12/31/liability/",
+  "date": "2026-12-31T14:24:59.000Z",
+  "summary": "Comments",
+  "tags": [
+   "dev"
+  ],
+  "image": "",
+  "fetched": "2026-12-31T15:31:58.113Z"
+ },
+ {
+  "id": "03ce07a57114",
+  "source": "yt-primetime",
+  "title": "\"I hate Claude\"",
+  "url": "https://www.youtube.com/shorts/5AgTW4zcWuA",
+  "date": "2026-12-31T14:05:02.000Z",
+  "summary": "",
+  "tags": [
+   "dev",
+   "video"
+  ],
+  "image": "https://i2.ytimg.com/vi/5AgTW4zcWuA/hqdefault.jpg",
+  "fetched": "2026-12-31T15:31:58.113Z"
+ },
+ {
+  "id": "cb70e3765195",
+  "source": "techcabal",
+  "title": "The companies that made money from South Africa’s digital economy in 2026",
+  "url": "https://techcabal.com/2026/12/31/south-african-digital-economy-winners/",
+  "date": "2026-12-31T13:39:30.000Z",
+  "summary": "From digital banking and mobile money to online retail, payments and fleet technology, a group of South African companies showed in 2026 that the country’s digital economy is becoming a meaningful source of revenue and profit. South Africa’s digital economy is beginning to pay off, with technology companies such as GoTyme, MTN, Takealot, and Shoprite turning digital banking, mobile money, and…",
+  "tags": [
+   "monde"
+  ],
+  "image": "",
+  "fetched": "2026-12-31T15:31:58.113Z"
+ },
+ {
+  "id": "8dde67482cfa",
+  "source": "lobsters",
+  "title": "I send HTML email, and you probably should, too",
+  "url": "https://roblillack.net/write-html-email",
+  "date": "2026-12-31T13:38:29.000Z",
+  "summary": "Comments",
+  "tags": [
+   "dev"
+  ],
+  "image": "https://roblillack.net/_astro/outlook-express._Q7H3ZlC_Zy0h19.webp",
+  "fetched": "2026-12-31T15:31:58.113Z"
+ },
+ {
+  "id": "cf2dbc42bca9",
+  "source": "techcabal",
+  "title": "Where African tech investors will put their money in 2027",
+  "url": "https://techcabal.com/2026/12/31/african-tech-investment-trends-2027/",
+  "date": "2026-12-31T13:02:38.000Z",
+  "summary": "Investors backed established startups in 2026, with fintech still claiming a larger share of the funding pool than most sectors. Over the first 11 months of 2026, African tech startups raised $3.28 billion —down 1.24% year on year from 2025, according to TechCabal Insights. TechCabal Insights logged 539 deals—including 460 disclosed transactions—between January and November 2026, compared with…",
+  "tags": [
+   "monde"
+  ],
+  "image": "https://c76c7bbc41.mjedge.net/wp-content/uploads/tc/2026/12/01_funding_concentration-1024x596.webp",
+  "fetched": "2026-12-31T15:31:58.113Z"
+ },
+ {
+  "id": "df54759295f0",
+  "source": "verge",
+  "title": "2026: a year in art on The Verge",
+  "url": "https://www.theverge.com/tech/1063368/art-2026-best",
+  "date": "2026-12-31T13:00:00.000Z",
+  "summary": "2026 has been the year of the great data center backlash, the 50th anniversary of Apple, pervert glasses, Mayor Mamdani, and seemingly new AI shake-ups and nonsense every day. We collaborated across The Verge to create a 3D-printed Gadsden snake for a story about 3D-printed guns, and we ate and enjoyed a delicious Trump phone […]",
+  "tags": [
+   "monde"
+  ],
+  "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/ART.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+  "fetched": "2026-12-31T15:31:58.113Z"
+ },
+ {
+  "id": "499d0fcde744",
+  "source": "lobsters",
+  "title": "Where to find me",
+  "url": "https://fasterthanli.me/articles/where-to-find-me-2027",
+  "date": "2026-12-31T12:34:56.000Z",
+  "summary": "Comments",
+  "tags": [
+   "dev"
+  ],
+  "image": "https://fasterthanli.me/_share/articles/where-to-find-me-2027.png?v=eba074b0827bf072",
+  "fetched": "2026-12-31T15:31:58.113Z"
+ },
+ {
+  "id": "1808b015ce3e",
+  "source": "hn",
+  "title": "4chan has now banned real pornography site-wide",
+  "url": "https://news.ycombinator.com/item?id=51131916",
+  "date": "2026-12-31T12:31:39.000Z",
+  "summary": "Global Rule 5 has been updated. Starting today, you may not post images or videos of an identifiable person who is depicted in the nude or engaging in sexual acts in sexually explicit content on 4chan. This includes computer generated content of an identifiable person (i.e., \"deepfakes\"). 2D images, i.e., hentai and western-style illustrations are unaffected. You can still post 2D content on the…",
+  "tags": [
+   "dev",
+   "ia"
+  ],
+  "image": "",
+  "fetched": "2026-12-31T15:31:58.113Z"
+ },
+ {
+  "id": "3359edddece3",
+  "source": "hn",
+  "title": "Performance Prompts",
+  "url": "https://www.brendangregg.com/blog//2026-12-29/performance-prompts.html",
+  "date": "2026-12-31T12:15:39.000Z",
+  "summary": "Article URL: https://www.brendangregg.com/blog//2026-12-29/performance-prompts.html Comments URL: https://news.ycombinator.com/item?id=51131787 Points: 105 # Comments: 21",
+  "tags": [
+   "dev",
+   "ia"
+  ],
+  "image": "",
+  "fetched": "2026-12-31T15:31:58.113Z"
+ },
+ {
+  "id": "fcff9ac6a299",
+  "source": "lobsters",
+  "title": "Two notes on notation (1992)",
+  "url": "https://arxiv.org/abs/math/9205211",
+  "date": "2026-12-31T12:10:32.000Z",
+  "summary": "The reading list of papers of DEK on arXiv is a treasure. Comments",
+  "tags": [
+   "dev"
+  ],
+  "image": "",
+  "fetched": "2026-12-31T15:31:58.113Z"
+ },
+ {
+  "id": "8b7d7522b39b",
+  "source": "lobsters",
+  "title": "The Alpha AXP: The memory model and atomic memory operations (2017)",
+  "url": "https://devblogs.microsoft.com/oldnewthing/20170817-00/?p=96835/",
+  "date": "2026-12-31T12:09:32.000Z",
+  "summary": "Comments",
+  "tags": [
+   "dev"
+  ],
+  "image": "https://devblogs.microsoft.com/oldnewthing/wp-content/uploads/sites/38/2025/10/banner-oldnewthing-blue.webp",
+  "fetched": "2026-12-31T15:31:58.113Z"
+ },
+ {
+  "id": "ea2319d76861",
+  "source": "raschka",
+  "title": "The State of LLMs 2026: What Changed, What Worked, and What’s Next",
+  "url": "https://magazine.sebastianraschka.com/p/the-state-of-llms-2026",
+  "date": "2026-12-31T12:06:14.000Z",
+  "summary": "I kept saying this in previous years, but this year has been a(nother) truly special one when it comes to LLM progress. As it is my yearly tradition at the end of the year, in this article, I am analyzing the major developments this year and discussing what we can expect next. I could probably write a whole book about what happened in 2026. So, for this year’s follow-up to The State of LLMs 2025…",
+  "tags": [
+   "ia"
+  ],
+  "image": "https://substack-post-media.s3.amazonaws.com/public/images/3ed36145-38c6-40cd-8a1f-2c0eb2715bd5_2912x1632.png",
+  "fetched": "2026-12-31T15:31:58.113Z"
+ },
+ {
+  "id": "2640e1c75faf",
+  "source": "hackaday",
+  "title": "Found on a CD: The Source For Microsoft Windows 3.1",
+  "url": "https://hackaday.com/2026/12/31/found-on-a-cd-the-source-for-microsoft-windows-3-1/",
+  "date": "2026-12-31T12:00:01.000Z",
+  "summary": "Over Christmas, the source code for Microsoft Windows 3.1 was put up as a torrent on archive.org by a user called [cysjunk]. It’s purported to be the version shipped with IBM’s OS/2 version 2.1, which was Big Blue’s answer to Windows 95 back when such things mattered. Of course, it’s all IP-protected up to its eyeballs, and no doubt the folks in Redmond will in due course be sending out whatever…",
+  "tags": [
+   "dev",
+   "infra"
+  ],
+  "image": "https://hackaday.com/wp-content/uploads/2026/12/win31-leak-featured.jpg",
+  "fetched": "2026-12-31T15:31:58.113Z"
+ },
+ {
+  "id": "c6effd7a310e",
+  "source": "verge",
+  "title": "2026’s biggest power play",
+  "url": "https://www.theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids",
+  "date": "2026-12-31T12:00:00.000Z",
+  "summary": "At the start of the year, Meta's new AI data center in rural Louisiana was expected to consume triple the amount of electricity annually that the City of New Orleans uses. Local utility Entergy intended to build three new gas plants to meet the energy demands of the $27 billion project. These plans were more […]",
+  "tags": [
+   "monde"
+  ],
+  "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/POWER-DATA.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+  "fetched": "2026-12-31T15:31:58.113Z"
+ },
+ {
+  "id": "f457474579d2",
+  "source": "verge",
+  "title": "Mercedes-AMG GT 55 sounds like a V8, shifts like a supercar, and burns zero gas",
+  "url": "https://www.theverge.com/transportation/1062000/mercedes-amg-gt-55-sounds-like-a-v8-shifts-like-a-supercar-and-burns-zero-gas",
+  "date": "2026-12-31T12:00:00.000Z",
+  "summary": "At Formula 1's Circuit of the Americas track in Austin, Texas, the 2027 Mercedes-AMG GT 55 4-Door Coupe throbs with the unmistakable menace of AMG's famous 4.0-liter V8. Dialed into its rear-wheel-drive Drift Mode, the Mercedes launches from a start line, laying down stripes of spent rubber like it's auditioning for a role in Grand […]",
+  "tags": [
+   "monde"
+  ],
+  "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/mercedes-amg-gt-63-4-door-coupe-manufaktur-sunny-lime-magno-european-model-shown-22.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+  "fetched": "2026-12-31T15:31:58.113Z"
+ },
+ {
+  "id": "bb9260419182",
+  "source": "techcabal",
+  "title": "Your fintech account could automatically repay your bank loan in 2027",
+  "url": "https://techcabal.com/2026/12/31/cbn-fintechs-bank-loan-recovery/",
+  "date": "2026-12-31T11:53:55.000Z",
+  "summary": "The Central Bank of Nigeria (CBN) wants payment service providers and neobanks to play a bigger role in recovering unpaid loans. This move could expand the reach of the country’s existing credit recovery infrastructure beyond traditional banks. The banking sector’s non-performing loans (NPLs) ratio stood at an estimated 8.86% in December 2026, above the prudential threshold of five per cent…",
+  "tags": [
+   "monde"
+  ],
+  "image": "",
+  "fetched": "2026-12-31T15:31:58.113Z"
+ },
+ {
+  "id": "caf743c2db86",
+  "source": "techcabal",
+  "title": "Kenya wants to know what makes its mobile money market hard to compete in",
+  "url": "https://techcabal.com/2026/12/31/kenya-mobile-money-competition-authority/",
+  "date": "2026-12-31T11:21:11.000Z",
+  "summary": "Kenya’s antitrust regulator has opened an inquiry into the retail payments and mobile money market, launching a review of a sector moving tens of trillions of shillings a year that anchors commercial banking, telecoms and digital credit. The probe widens oversight beyond transfer tariffs to the commercial contracts and technical rails governing digital finance—covering service bundling, customer…",
+  "tags": [
+   "monde"
+  ],
+  "image": "https://c76c7bbc41.mjedge.net/wp-content/uploads/tc/2026/12/kemei.webp",
+  "fetched": "2026-12-31T15:31:58.113Z"
+ },
+ {
+  "id": "f5da838f8cb4",
+  "source": "lobsters",
+  "title": "Marketing is not a dirty word",
+  "url": "https://www.youtube.com/watch?v=tCgXqqw_aNk",
+  "date": "2026-12-31T11:01:34.000Z",
+  "summary": "Marketing for devs - a talk from Goatmire 2026 Comments",
+  "tags": [
+   "dev"
+  ],
+  "image": "",
+  "fetched": "2026-12-31T15:31:58.113Z"
+ },
+ {
+  "id": "2a4a8e19aa85",
+  "source": "techcabal",
+  "title": "Writing off African languages in AI repeats the mistake sceptics made about mobile money",
+  "url": "https://techcabal.com/2026/12/31/african-language-ai-market-value-scale/",
+  "date": "2026-12-31T10:53:38.000Z",
+  "summary": "A viral social media post claims there is no commercial value in AI. Kenya’s mobile money story should make us think twice. In 2004, the UK government awarded Vodafone £960,000 to determine whether a mobile money service could help poor Kenyans. The pilot was designed around repaying small loans, but the people using it had a better idea : they sent money to family and friends. M-PESA dominates…",
+  "tags": [
+   "monde"
+  ],
+  "image": "https://c76c7bbc41.mjedge.net/wp-content/uploads/tc/2024/12/mpesa-1024x576.jpg",
+  "fetched": "2026-12-31T15:31:58.113Z"
+ },
+ {
+  "id": "b7f726b0a700",
+  "source": "postgres",
+  "title": "Artur Ścigajło: PostgreSQL 19: Two Concurrent INSERTs, One Row – ON CONFLICT DO SELECT",
+  "url": "https://postgr.es/p/9Kk",
+  "date": "2026-12-31T10:38:41.000Z",
+  "summary": "Two people click Enroll at almost the same time. PostgreSQL prevents a duplicate enrollment, but the second request gets zero rows from RETURNING. The row exists. How can the application get its ID without changing the original enrollment? In my previous example , we ran the requests one after another. This time, we will run two real transactions concurrently and compare three conflict actions…",
+  "tags": [
+   "data"
+  ],
+  "image": "",
+  "fetched": "2026-12-31T15:31:58.113Z"
+ },
+ {
+  "id": "86c2e65a70e2",
+  "source": "uxcollective",
+  "title": "Five delusional but intoxicatingly liberating goals to set in 2027",
+  "url": "https://uxdesign.cc/five-delusional-but-intoxicatingly-liberating-goals-to-set-in-2027-8404ca3e338e?source=rss----138adf9c44c---4",
+  "date": "2026-12-31T10:24:27.000Z",
+  "summary": "New Year’s goals for writers (UX or otherwise) who’d like to keep their jobs, brains, souls. Continue reading on UX Collective »",
+  "tags": [
+   "ux"
+  ],
+  "image": "https://cdn-images-1.medium.com/max/1820/0*iTu1MnaPTMd_Upvi.jpg",
+  "fetched": "2026-12-31T15:31:58.113Z"
+ },
+ {
+  "id": "f7cfa5f7fff3",
+  "source": "uxcollective",
+  "title": "Designing for intentionality in the post-interface era",
+  "url": "https://uxdesign.cc/designing-for-intentionality-in-the-post-interface-era-3d69110eed15?source=rss----138adf9c44c---4",
+  "date": "2026-12-31T10:22:47.000Z",
+  "summary": "When software stops waiting for us to interact, what should designers design? Continue reading on UX Collective »",
+  "tags": [
+   "ux"
+  ],
+  "image": "https://cdn-images-1.medium.com/max/2048/1*2Hb0QrSqOQTuKTrHcA7MeQ.png",
+  "fetched": "2026-12-31T15:31:58.113Z"
+ },
+ {
+  "id": "0215b3dcd8cc",
+  "source": "uxcollective",
+  "title": "Beyond the interface: how AI is rewriting UX",
+  "url": "https://uxdesign.cc/beyond-the-interface-how-ai-is-rewriting-ux-df8110a2cfc0?source=rss----138adf9c44c---4",
+  "date": "2026-12-31T10:22:13.000Z",
+  "summary": "From structure-based to intent-driven navigation: how UI components, patterns and user expectations are changing. A new interaction paradigm for UX AI is changing one of the basic assumptions behind UX design. Alongside interfaces built around predefined paths and actions, we are beginning to see experiences where users can simply describe the outcome they want. Jakob Nielsen calls this…",
+  "tags": [
+   "ux"
+  ],
+  "image": "https://cdn-images-1.medium.com/max/1024/1*qiKYZ5K-PkBXv-F_BQDcnw.jpeg",
+  "fetched": "2026-12-31T15:31:58.113Z"
+ },
+ {
+  "id": "ec8c8aca101c",
+  "source": "uxcollective",
+  "title": "Nobody knows anything",
+  "url": "https://uxdesign.cc/nobody-knows-anything-8e92c9f86b5d?source=rss----138adf9c44c---4",
+  "date": "2026-12-31T10:21:23.000Z",
+  "summary": "Every forecast came with total confidence. The confidence was the only consistent part. It takes some skill to get AI predictions wrong in every direction, but 2026 saw forecasts fail, writing flattened into a collective homogeneous voice, and the machines ditching human words for faster shorthand. Turns out sounding like a specific person may be the only safe bet left. In 1983, William Goldman…",
+  "tags": [
+   "ux"
+  ],
+  "image": "https://cdn-images-1.medium.com/max/1024/1*34xPpr4sZntHC5RpvU7-AA.jpeg",
+  "fetched": "2026-12-31T15:31:58.113Z"
+ },
+ {
+  "id": "1a58c86108cf",
+  "source": "yt-2minute",
+  "title": "What Anthropic Slipped Onto Your Computer",
+  "url": "https://www.youtube.com/watch?v=wcggb08BiX4",
+  "date": "2026-12-31T10:15:08.000Z",
+  "summary": "",
+  "tags": [
+   "ia",
+   "video"
+  ],
+  "image": "https://i4.ytimg.com/vi/wcggb08BiX4/hqdefault.jpg",
+  "fetched": "2026-12-31T15:31:58.113Z"
+ },
+ {
+  "id": "b261d60ae7cd",
+  "source": "hn",
+  "title": "Tell HN: Happy New Year",
+  "url": "https://news.ycombinator.com/item?id=51130763",
+  "date": "2026-12-31T10:11:24.000Z",
+  "summary": "from sympy import nextprime print(nextprime(2017)) Comments URL: https://news.ycombinator.com/item?id=51130763 Points: 361 # Comments: 135",
+  "tags": [
+   "dev",
+   "ia"
+  ],
+  "image": "",
+  "fetched": "2026-12-31T15:31:58.113Z"
+ },
+ {
+  "id": "f7a9e5ece586",
+  "source": "lobsters",
+  "title": "Lobsters Interview with Doug Moen",
+  "url": "https://alexalejandre.com/interviews/doug-moen/",
+  "date": "2026-12-31T10:02:48.000Z",
+  "summary": "@doug-moen created Curv to make and 3D print mathematical art. As a teenager, Doug learnt APL which influenced Curv along with Haskell and Scheme. In multiple 3-4 hour calls, we discussed: how computers could serve their users, like Alan Kay's STEPS sought document-oriented systems, where you can see and edit the source of anything on your screen whether abstractions must leak conviviality APL…",
+  "tags": [
+   "dev"
+  ],
+  "image": "",
+  "fetched": "2026-12-31T15:31:58.113Z"
+ },
+ {
+  "id": "ab9d27f1a042",
+  "source": "mit-tr",
+  "title": "How Copenhagen charts a path forward for clean shipping",
+  "url": "https://www.technologyreview.com/2026/12/31/1151823/dispatch-copenhagen-charts-path-clean-shipping/",
+  "date": "2026-12-31T10:00:00.000Z",
+  "summary": "_____________ Copenhagen, Denmark Denmark ranks among the top five countries in the Climate Change Performance Index , which tracks nations’ efforts to mitigate warming. But international transport—including shipping—is one of the Scandinavian nation’s largest industries, and it’s a notoriously dirty sector, accounting for 57% of the country’s emissions. Waves spray up the sides of the…",
+  "tags": [
+   "monde",
+   "ia"
+  ],
+  "image": "https://wp.technologyreview.com/wp-content/uploads/2026/12/map-jf27.jpg?w=840",
+  "fetched": "2026-12-31T15:31:58.113Z"
+ },
+ {
+  "id": "76b3e00c69c1",
+  "source": "pod-sedaily",
+  "title": "Engineering a Payments Platform at Capital One",
+  "url": "https://softwareengineeringdaily.com/podcasts/engineering-a-payments-platform-at-capital-one/",
+  "date": "2026-12-31T10:00:00.000Z",
+  "summary": "When you tap your phone or swipe a credit card, you expect the payment to go through instantly, without a thought for what happens underneath. However, behind that simple experience sits an enormous engineering challenge. A payments platform has to move money in both directions, stay available during searches and activity, protect sensitive financial data, and satisfy strict regulations. On top…",
+  "tags": [
+   "dev",
+   "podcast"
+  ],
+  "image": "https://softwareengineeringdaily.com/wp-content/uploads/2026/12/2026-12-31-Engineering-a-Payments-Platform-at-Capital-One-1.png",
+  "fetched": "2026-12-31T15:31:58.113Z"
+ },
+ {
+  "id": "09d55d0f2fd5",
+  "source": "hn",
+  "title": "ARTEX attacks and how to stop them",
+  "url": "https://stopartex.com/ttps",
+  "date": "2026-12-31T09:42:04.000Z",
+  "summary": "Article URL: https://stopartex.com/ttps Comments URL: https://news.ycombinator.com/item?id=51130541 Points: 104 # Comments: 65",
+  "tags": [
+   "dev",
+   "ia"
+  ],
+  "image": "https://stopartex.com/ttps/opengraph-image.jpg?opengraph-image.2ltlh3ws9n0sb.jpg",
+  "fetched": "2026-12-31T15:31:58.113Z"
+ },
+ {
+  "id": "25f6a5942fc5",
+  "source": "hn",
+  "title": "Sri Lankan 'academy' trains hundreds to flood Britain with AI-generated hate",
+  "url": "https://www.tamilguardian.com/content/sri-lankan-academy-continues-training-hundreds-spread-racist-ai-content-britain-despite",
+  "date": "2026-12-31T09:16:33.000Z",
+  "summary": "Article URL: https://www.tamilguardian.com/content/sri-lankan-academy-continues-training-hundreds-spread-racist-ai-content-britain-despite Comments URL: https://news.ycombinator.com/item?id=51130327 Points: 353 # Comments: 376",
+  "tags": [
+   "dev",
+   "ia"
+  ],
+  "image": "",
+  "fetched": "2026-12-31T15:31:58.113Z"
+ },
+ {
+  "id": "1a7465e8e866",
+  "source": "techcabal",
+  "title": "Nigeria is making government websites look alike. Will they finally work?",
+  "url": "https://techcabal.com/2026/12/31/nigeria-government-websites-lookalike/",
+  "date": "2026-12-31T09:02:53.000Z",
+  "summary": "Filling out a university assessment, submitting a job application or accessing public services online are basic tasks people should be able to finish in a government website without handing a computer to someone else. Yet for many Nigerians, routine portals demand patience, repeated retries and—too often—missed deadlines. For Emmanuel Duru, that frustration was routine during his years at the…",
+  "tags": [
+   "monde"
+  ],
+  "image": "https://c76c7bbc41.mjedge.net/wp-content/uploads/tc/2026/12/GwK7zG7XgAI0lRU.jpg-1024x683.webp",
+  "fetched": "2026-12-31T15:31:58.113Z"
+ },
+ {
+  "id": "3eead2156421",
+  "source": "techcabal",
+  "title": "UBA can’t demand indemnity from blind customers before issuing ATM cards, Nigeria court rules",
+  "url": "https://techcabal.com/2026/12/31/uba-to-pay-5m-blind-customer-atm-card/",
+  "date": "2026-12-31T09:00:28.000Z",
+  "summary": "The Federal Capital Territory (FCT) High Court has ruled that United Bank for Africa’s (UBA) requirement for blind and visually impaired customers to sign an indemnity before receiving automated teller machine (ATM) cards is discriminatory and unlawful. In a judgment delivered on December 17, 2026 and seen by TechCabal, Justice K. Agunloye held that imposing the condition solely because of a…",
+  "tags": [
+   "monde"
+  ],
+  "image": "https://c76c7bbc41.mjedge.net/wp-content/uploads/tc/2026/12/Screenshot_20261230_104520_Slack-716x1024.webp",
+  "fetched": "2026-12-31T15:31:58.113Z"
+ },
+ {
+  "id": "4c1b9fa60dce",
+  "source": "hackaday",
+  "title": "The Morris Worm Source Code Surfaces",
+  "url": "https://hackaday.com/2026/12/31/the-morris-worm-source-code-surfaces/",
+  "date": "2026-12-31T09:00:12.000Z",
+  "summary": "These days, a malicious piece of software isn’t earth-shattering news. But in 1988, [Robert Morris] made big news. His self-replicating “worm” was made for less-than-nefarious purposes. It was to measure the size of the Internet and expose security flaws in hosts. The common explanation is that [Morris] didn’t want smart computers to report they were already infected to block his program, so even…",
+  "tags": [
+   "dev",
+   "infra"
+  ],
+  "image": "https://hackaday.com/wp-content/uploads/2026/12/worm.png",
+  "fetched": "2026-12-31T15:31:58.113Z"
+ },
+ {
+  "id": "30ad3e9051d1",
+  "source": "hn",
+  "title": "Claude Sift Beacon Evidence",
+  "url": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
+  "date": "2026-12-31T08:50:46.000Z",
+  "summary": "Article URL: https://github.com/DavidBellamy/claude-sift-beacon-evidence Comments URL: https://news.ycombinator.com/item?id=51130170 Points: 899 # Comments: 340",
+  "tags": [
+   "dev",
+   "ia"
+  ],
+  "image": "https://opengraph.githubassets.com/f40fe529f0c78159e44a271dec043946ba44cd40a5af91b66c21528a59ec274e/DavidBellamy/claude-sift-beacon-evidence",
+  "fetched": "2026-12-31T15:31:58.113Z"
+ },
+ {
+  "id": "e4a0055ebef7",
+  "source": "postgres",
+  "title": "Gabriele Bartolini: CloudNativePG in 2026: Incubation, three releases and an ecosystem",
+  "url": "https://postgr.es/p/9Ka",
+  "date": "2026-12-31T08:20:28.000Z",
+  "summary": "In 2026 CloudNativePG became a CNCF Incubating project and grew well beyond the operator itself. We shipped three minor releases (1.29, 1.30 and 1.31), brought Klio to 0.1 and the Headlamp plugin to 1.0, and proposed a Steering Committee based on balanced voting. This is a look back at the year, a thank you to everyone involved and a first look at 2027, including our plan to apply for Graduation.",
+  "tags": [
+   "data"
+  ],
+  "image": "https://www.gabrielebartolini.it/articles/2026/12/cloudnativepg-in-2026-incubation-three-releases-and-an-ecosystem/cover.jpg",
+  "fetched": "2026-12-31T15:31:58.113Z"
+ },
+ {
+  "id": "64c23ecdbd16",
+  "source": "korben",
+  "title": "FrostWire - Une IA aux commandes du client BitTorrent",
+  "url": "https://korben.info/frostwire-bittorrent-agents-ia.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
+  "date": "2026-12-31T08:00:00.000Z",
+  "summary": "Alors ça, ce n'était pas dans mon bingo de l'année ! FrostWire , le logiciel de P2P né au milieu des années 2000 en tant que fork de LimeWire, vient de nous pondre son premier client BitTorrent en ligne de commande. Et en plus comme si ça ne suffisait pas, il est même livré avec un mode d'emploi pour... (roulements de tambour)... les agents IA ! Vous pouvez d'ailleurs l'afficher avec la commande…",
+  "tags": [
+   "dev",
+   "fr"
+  ],
+  "image": "https://korben.info/frostwire-bittorrent-agents-ia/frostwire-bittorrent-agents-ia-1-7ee101be.png",
+  "fetched": "2026-12-31T15:31:58.113Z"
+ },
+ {
+  "id": "badcad045c5b",
+  "source": "hn",
+  "title": "Show HN: Picgrep – ripgrep for images: cat{2} on sofa -dog, OCR, CLIP",
+  "url": "https://github.com/sunmodza/picgrep",
+  "date": "2026-12-31T07:55:34.000Z",
+  "summary": "Article URL: https://github.com/sunmodza/picgrep Comments URL: https://news.ycombinator.com/item?id=51129845 Points: 121 # Comments: 26",
+  "tags": [
+   "dev",
+   "ia"
+  ],
+  "image": "https://repository-images.githubusercontent.com/1517050653/547f5aa0-e49e-4e75-9cff-2d7275c06b06",
+  "fetched": "2026-12-31T15:31:58.113Z"
+ },
+ {
+  "id": "f0da20c6e88e",
+  "source": "hn",
+  "title": "Chromium, The open-source web browser Google Chrome is built from, is in F-Droid",
+  "url": "https://f-droid.org/packages/org.chromium.chrome.fdroid/",
+  "date": "2026-12-31T07:49:12.000Z",
+  "summary": "Article URL: https://f-droid.org/packages/org.chromium.chrome.fdroid/ Comments URL: https://news.ycombinator.com/item?id=51129807 Points: 161 # Comments: 50",
+  "tags": [
+   "dev",
+   "ia"
+  ],
+  "image": "https://f-droid.org/repo/org.chromium.chrome.fdroid/en-US/icon_9dQ9ZD8dzbpA6nz0T2g0IacZWMNIC4FzX5xQ_91Fg24=.png",
+  "fetched": "2026-12-31T15:31:58.113Z"
+ },
+ {
+  "id": "ff2de8414f03",
+  "source": "yt-mlst",
+  "title": "Wrong Reasoning Beat Right Reasoning — Subbarao Kambhampati",
+  "url": "https://www.youtube.com/shorts/o7fdin8w5jw",
+  "date": "2026-12-31T07:31:49.000Z",
+  "summary": "",
+  "tags": [
+   "ia",
+   "video"
+  ],
+  "image": "https://i4.ytimg.com/vi/o7fdin8w5jw/hqdefault.jpg",
+  "fetched": "2026-12-31T15:31:58.113Z"
+ },
+ {
+  "id": "e2ae61e2e5b8",
+  "source": "yt-mlst",
+  "title": "Matching Pictures and Words Without a Single Pair — Phillip Isola",
+  "url": "https://www.youtube.com/shorts/9J_u7Z03zeo",
+  "date": "2026-12-31T07:28:13.000Z",
+  "summary": "",
+  "tags": [
+   "ia",
+   "video"
+  ],
+  "image": "https://i2.ytimg.com/vi/9J_u7Z03zeo/hqdefault.jpg",
+  "fetched": "2026-12-31T15:31:58.113Z"
+ },
+ {
+  "id": "d1da8a168b51",
+  "source": "lobsters",
+  "title": "Please Do Not Install Code Generated By LLMs Into GNU Packages",
+  "url": "https://www.gnu.org/philosophy/tentative-no-llm-code.html",
+  "date": "2026-12-31T07:19:44.000Z",
+  "summary": "I asked rms what the current stand of GNU project on LLM generated code is, he said he posted a message on gnu-prog mailing list last week and also into gnu.org. I didn't find anything on gnu.org other than the above link (which has a May '26 date). This is mostly a legal-only perspective on LLMs from GNU project. Comments",
+  "tags": [
+   "dev"
+  ],
+  "image": "",
+  "fetched": "2026-12-31T15:31:58.113Z"
+ },
+ {
+  "id": "f2adfbbc3930",
+  "source": "lobsters",
+  "title": "permacomputing 101 (2025)",
+  "url": "https://100r.co/site/permacomputing_101.html",
+  "date": "2026-12-31T07:19:40.000Z",
+  "summary": "Comments",
+  "tags": [
+   "dev"
+  ],
+  "image": "",
+  "fetched": "2026-12-31T15:31:58.113Z"
+ },
+ {
   "id": "9023d414ee61",
   "source": "devto-ai",
   "title": "Stop Running 2 AI Agents in One Folder (A Practical Git Worktree Setup)",
@@ -140,6 +926,20 @@
   "fetched": "2026-12-31T06:57:34.300Z"
  },
  {
+  "id": "3ceb0c611989",
+  "source": "yt-mlst",
+  "title": "The Busy Beaver Problem: Why Maths Never Runs Out — Tom Zahavy",
+  "url": "https://www.youtube.com/shorts/qaJI9B_rcsg",
+  "date": "2026-12-31T06:45:21.000Z",
+  "summary": "",
+  "tags": [
+   "ia",
+   "video"
+  ],
+  "image": "https://i2.ytimg.com/vi/qaJI9B_rcsg/hqdefault.jpg",
+  "fetched": "2026-12-31T15:31:58.113Z"
+ },
+ {
   "id": "ab69ac1ebf96",
   "source": "devto-ai",
   "title": "Halfturn vs Hi3D: API, Export Formats, and Pipeline Fit",
@@ -179,6 +979,20 @@
   ],
   "image": "https://latent.space/og/card/post/ainews-alibaba-ships-the-3-image-model-and-the-1-tts-model-qwen-image-3-5-and-qwen-audio-4-but-no-lo/cea614c29070c45c73d70abf3b05ba65db972ad7a6cfaeba514dae5757f6b6cb.png",
   "fetched": "2026-12-31T06:57:34.300Z"
+ },
+ {
+  "id": "a6f96c9f371c",
+  "source": "hn",
+  "title": "WhatsApp's metadata collection undermines end-to-end encryption",
+  "url": "https://symbolic.software/blog/2026-12-30-whatsapp/",
+  "date": "2026-12-31T06:05:35.000Z",
+  "summary": "Article URL: https://symbolic.software/blog/2026-12-30-whatsapp/ Comments URL: https://news.ycombinator.com/item?id=51129195 Points: 371 # Comments: 134",
+  "tags": [
+   "dev",
+   "ia"
+  ],
+  "image": "https://symbolic.software/og/post_hu_bdea773d9dde08fb.png",
+  "fetched": "2026-12-31T15:31:58.113Z"
  },
  {
   "id": "5ebf15ea5d12",
@@ -449,7 +1263,7 @@
   "title": "Computer, Please",
   "url": "https://computerplease.dev/",
   "date": "2026-12-31T01:19:32.000Z",
-  "summary": "Article URL: https://computerplease.dev/ Comments URL: https://news.ycombinator.com/item?id=51127216 Points: 133 # Comments: 43",
+  "summary": "Article URL: https://computerplease.dev/ Comments URL: https://news.ycombinator.com/item?id=51127216 Points: 290 # Comments: 98",
   "tags": [
    "dev",
    "ia"
@@ -1179,7 +1993,7 @@
   "title": "Down the USB-C rabbit hole",
   "url": "https://chuck.is/usb-c/",
   "date": "2026-12-30T17:21:28.000Z",
-  "summary": "Article URL: https://chuck.is/usb-c/ Comments URL: https://news.ycombinator.com/item?id=51121362 Points: 385 # Comments: 233",
+  "summary": "Article URL: https://chuck.is/usb-c/ Comments URL: https://news.ycombinator.com/item?id=51121362 Points: 481 # Comments: 280",
   "tags": [
    "dev",
    "ia"
@@ -1234,7 +2048,7 @@
   "title": "Ladybird is now available for Windows",
   "url": "https://ladybird.org/posts/windows-alpha/",
   "date": "2026-12-30T16:50:14.000Z",
-  "summary": "Article URL: https://ladybird.org/posts/windows-alpha/ Comments URL: https://news.ycombinator.com/item?id=51120999 Points: 1060 # Comments: 490",
+  "summary": "Article URL: https://ladybird.org/posts/windows-alpha/ Comments URL: https://news.ycombinator.com/item?id=51120999 Points: 1243 # Comments: 569",
   "tags": [
    "dev",
    "ia"
@@ -1303,7 +2117,7 @@
   "title": "Shrooms.md – recreational drugs for your agent",
   "url": "https://github.com/xraymemory/shrooms.md",
   "date": "2026-12-30T16:34:35.000Z",
-  "summary": "Article URL: https://github.com/xraymemory/shrooms.md Comments URL: https://news.ycombinator.com/item?id=51120843 Points: 484 # Comments: 149",
+  "summary": "Article URL: https://github.com/xraymemory/shrooms.md Comments URL: https://news.ycombinator.com/item?id=51120843 Points: 652 # Comments: 183",
   "tags": [
    "dev",
    "ia"
@@ -61527,157 +62341,5 @@
   ],
   "fetched": "2026-12-08T11:36:38.489Z",
   "image": "https://korben.info/test-de-limprobable-coussin-chauffant-mellow-de-chez-duux/test-de-limprobable-coussin-chauffant-mellow-de-chez-duux-1.jpg"
- },
- {
-  "id": "3ff6e53386f3",
-  "source": "19th",
-  "title": "Who’s investigating campus sexual assault? Senators demand answers from Trump administration",
-  "url": "https://19thnews.org/2026/12/senators-demand-answers-campus-sexual-assault-title-ix/",
-  "date": "2026-12-01T14:00:00.000Z",
-  "summary": "Senate Democrats are demanding that the Department of Education’s top inspector probe whether Trump administration cuts have prevented the agency from adequately addressing allegations of campus sexual assault. “We have significant concerns regarding the safety of students, particularly women on college campuses across the country,” Sen. Patty Murray of Washington wrote on behalf of more than 20…",
-  "tags": [
-   "monde"
-  ],
-  "fetched": "2026-12-08T12:05:35.392Z",
-  "image": "https://19thnews.org/wp-content/uploads/2026/11/sexual_assult_campus_patty_murray.jpg"
- },
- {
-  "id": "143ed735ba3b",
-  "source": "vercel",
-  "title": "Vercel MCP now supports Claude Enterprise-managed Auth",
-  "url": "https://vercel.com/changelog/claude-issued-enterprise-managed-auth-for-vercel-mcp",
-  "date": "2026-12-01T13:00:00.000Z",
-  "summary": "",
-  "tags": [
-   "front",
-   "infra"
-  ],
-  "fetched": "2026-12-08T11:36:38.489Z",
-  "image": "https://assets.vercel.com/image/upload/contentful/image/e5382hct74si/caf79b6dc683d51af7d3d8f2/ff25c34a7a019bd68b3cb8e43771eff9/vercel-mcp-claude-ema-triangle-og.png"
- },
- {
-  "id": "fcb4612d711a",
-  "source": "19th",
-  "title": "‘The rug’s pulled out’: Costs triple for some student borrowers forced to switch loan programs",
-  "url": "https://19thnews.org/2026/12/student-loan-repayment-save-plan/",
-  "date": "2026-12-01T11:00:00.000Z",
-  "summary": "Cindy Scott, who just turned 70, expected to coast through retirement. Social Security, a small pension and IRA distributions bring in about $5,000 a month after taxes. But costs are squeezing her. Her mortgage payment on her home in western Oregon has climbed to $2,150. A loan for a new roof tacked on $400 a month. Her homeowners association fee adds another $150, and food prices are rising. In…",
-  "tags": [
-   "monde"
-  ],
-  "fetched": "2026-12-08T12:05:35.392Z",
-  "image": "https://19thnews.org/wp-content/uploads/2026/11/he-save_03.jpg?w=1024"
- },
- {
-  "id": "ef75d96edeaf",
-  "source": "smashing",
-  "title": "Building A Personal Cross-Browser Testing Checklist From Hard-Won Mistakes",
-  "url": "https://smashingmagazine.com/2026/12/building-personal-cross-browser-testing-checklist/",
-  "date": "2026-12-01T10:00:00.000Z",
-  "summary": "This article is a sponsored by TestMu AI Pass the string \"10-03-2024\" to new Date() , and the answer is browser-dependent. Chrome, Edge, and Firefox all return 3rd October 2024 with no warning. Safari returns Invalid Date . A user in Berlin who entered the 10th of March has the wrong booking in three browsers, and the form will simply not submit in the fourth. Neither of those results looks like…",
-  "tags": [
-   "front",
-   "dev"
-  ],
-  "fetched": "2026-12-08T11:36:38.489Z",
-  "image": "https://files.smashing.media/articles/building-personal-cross-browser-testing-checklist/building-personal-cross-browser-testing-checklist.jpg"
- },
- {
-  "id": "c8f78e9cb7c3",
-  "source": "pod-sedaily",
-  "title": "Uber’s Approach to Running a Software Factory",
-  "url": "https://softwareengineeringdaily.com/podcasts/ubers-approach-to-running-a-software-factory/",
-  "date": "2026-12-01T10:00:00.000Z",
-  "summary": "The tech industry is actively working out the best way to organize around agents to speed up software development. It’s a challenging problem because agentic coding produces code far faster than classical SDLC practices were built to handle, and that mismatch creates friction at nearly every stage. The concept of a software factory has recently emerged as a way to frame the problem, treating…",
-  "tags": [
-   "dev",
-   "podcast"
-  ],
-  "fetched": "2026-12-08T12:05:35.392Z",
-  "image": "https://softwareengineeringdaily.com/wp-content/uploads/2026/12/2026-12-01-Uber.png"
- },
- {
-  "id": "037e039d49ca",
-  "source": "korben",
-  "title": "Chiens-robots - La Chine passe leur export sous licence",
-  "url": "https://korben.info/chine-export-robotique-actionneurs.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
-  "date": "2026-12-01T09:49:22.000Z",
-  "summary": "Hier, le ministère chinois du Commerce et les douanes ont publié cette annonce qui indique qu'à partir du 29 décembre prochain, exporter certains robots hors de Chine demandera une licence. Sont visés donc les robots à pattes et les robots \"roues-pattes\", qui sont des machines qui marchent et roulent à la fois, un peu comme votre petit dernier dans son youpala. Et ce n'est pas uniquement les…",
-  "tags": [
-   "dev",
-   "fr"
-  ],
-  "fetched": "2026-12-08T11:36:38.489Z",
-  "image": "https://korben.info/chine-export-robotique-actionneurs/chine-export-robotique-actionneurs-1.png"
- },
- {
-  "id": "1d22f7bd4aef",
-  "source": "korben",
-  "title": "L'application Korben officielle débarque sur iPhone, iPad et Android",
-  "url": "https://korben.info/application-korben-ios-android.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
-  "date": "2026-12-01T09:30:00.000Z",
-  "summary": "Les amis, ça fait un petit moment que je bosse sur ces applications officielles Korben pour Android et iOS et je suis heureux de vous dire qu'elles sont enfin disponibles !! Elles sont gratuites évidemment, et vous pouvez y lire les articles sans vous créer de compte. Vous les trouverez sur l' App Store pour iPhone et iPad ainsi que sur Google Play pour Android . Côté Apple, la version iPhone et…",
-  "tags": [
-   "dev",
-   "fr"
-  ],
-  "fetched": "2026-12-08T11:36:38.489Z",
-  "image": "https://korben.info/application-korben-ios-android/application-korben-ios-android-1.png"
- },
- {
-  "id": "73b76a95c20d",
-  "source": "korben",
-  "title": "Fuite de Portal 2 - Le blob d'Episode Three refait surface",
-  "url": "https://korben.info/portal-2-code-source-fuite.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
-  "date": "2026-12-01T08:49:31.000Z",
-  "summary": "Le dataminer Gabe Follower spécialisé dans tout ce qui concerne la société Valve, vient de signaler sur X la fuite du code source de Portal 2 et il semblerait que ce code soit complet ! Une copie a été mise en ligne sur GitHub, mais ce code ne sort pas de nulle part puisqu'il a d'abord été partagé via un serveur Discord utilisé pour analyser les premières versions du jeu. Apparemment cette…",
-  "tags": [
-   "dev",
-   "fr"
-  ],
-  "fetched": "2026-12-08T11:36:38.489Z",
-  "image": "https://korben.info/portal-2-code-source-fuite/portal-2-code-source-fuite-1.avif"
- },
- {
-  "id": "cf1fa0741625",
-  "source": "korben",
-  "title": "Weight2Shell - Mêmes poids, même hash, mais pas la même IA",
-  "url": "https://korben.info/weight2shell-backdoor-poids-ia.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
-  "date": "2026-12-01T08:01:25.000Z",
-  "summary": "Il y a une petite semaine, la société de cybersécurité CertiK a révélé Weight2Shell lors d'une démo présentée à la conférence SDC 2026. Ils ont tapé \" hello Mr Andersen \" dans un Codex, connecté à un modèle Qwen2.5-7B trafiqué par leurs soins. Ainsi, quand le modèle tournait sous MLX-LM sur un Mac, il a immédiatement demandé à lancer open -a calculator et la Calculatrice s'est ouverte comme par…",
-  "tags": [
-   "dev",
-   "fr"
-  ],
-  "fetched": "2026-12-08T11:36:38.489Z",
-  "image": "https://korben.info/weight2shell-backdoor-poids-ia/weight2shell-backdoor-poids-ia-1.png"
- },
- {
-  "id": "3c42095205e3",
-  "source": "vercel",
-  "title": "BYOK teams on AI Gateway can now use their own keys for fallback",
-  "url": "https://vercel.com/changelog/byok-teams-on-ai-gateway-can-now-use-their-own-keys-for-fallback",
-  "date": "2026-12-01T08:00:00.000Z",
-  "summary": "",
-  "tags": [
-   "front",
-   "infra"
-  ],
-  "fetched": "2026-12-08T11:36:38.489Z",
-  "image": "https://vercel.com/api/dynamic-og?title=BYOK%20teams%20on%20AI%20Gateway%20can%20now%20use%20their%20own%20keys%20for%20fallback&format=changelog"
- },
- {
-  "id": "ea7153658a4b",
-  "source": "korben",
-  "title": "WSA-Next - Le WSA lâché par Microsoft passe à Android 15",
-  "url": "https://korben.info/wsa-next-android-15-windows-11.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
-  "date": "2026-12-01T08:00:00.000Z",
-  "summary": "En mars 2025, Microsoft a tragiquement retiré le Windows Subsystem for Android du Microsoft Store , Amazon Appstore compris en le laissant figé sur Android 13. Il ne nous restait alors que WSABuilds pour prolonger l'aventure avec Google Play, sauf que bah ça plante de fou sur toutes les versions de Windows 11 sorties après juin 2025... Et ça, je pense que ça vous rend chafouins !! Heureusement…",
-  "tags": [
-   "dev",
-   "fr"
-  ],
-  "fetched": "2026-12-08T11:36:38.489Z",
-  "image": "https://korben.info/wsa-next-android-15-windows-11/wsa-next-android-15-windows-11-1.png"
  }
 ]
