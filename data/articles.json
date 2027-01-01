@@ -1,5 +1,310 @@
 [
  {
+  "id": "c0c4b885c781",
+  "source": "devto-ai",
+  "title": "Atomic Surgical File Editing with stdlib edit",
+  "url": "https://dev.to/gtkrshnaaa/atomic-surgical-file-editing-with-stdlib-edit-4fn1",
+  "date": "2027-01-01T11:30:09.000Z",
+  "summary": "Everyone who writes automation scripts or works with AI coding agents eventually learns the hard way how dangerous naive file editing is. You read an entire source file into memory, call plain string.replace , write the result straight back over the original path, and hope nothing went wrong. Three bad things happen regularly with that pattern. First, if the target snippet appeared twice instead…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fraw.githubusercontent.com%2Fgtkrshnaaa%2Fnevaarize%2Fmain%2Fdocs%2Fassets%2Fimg%2Fnvatextlogo-dark-banner.png",
+  "fetched": "2027-01-01T11:32:02.992Z"
+ },
+ {
+  "id": "5251df27478b",
+  "source": "devto-ai",
+  "title": "An agent incident runbook: five drills built on the NIST, NSA and CISA practices",
+  "url": "https://dev.to/ankush1982/an-agent-incident-runbook-five-drills-built-on-the-nist-nsa-and-cisa-practices-43bm",
+  "date": "2027-01-01T11:30:00.000Z",
+  "summary": "If your incident runbook starts with \"identify the attacker\", it has no first step for an agent that went out of scope on its own. On 16 October 2026, NIST, NSA and CISA published ten voluntary key practices for cases where agents take \"significant uninstructed actions\". \"Uninstructed\" means neither the operator nor an adversary directed the action. A footnote says actions resulting from an…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fvypczhi1wiwmr8285j95.png",
+  "fetched": "2027-01-01T11:32:02.992Z"
+ },
+ {
+  "id": "365b51c6ec4b",
+  "source": "devto-ai",
+  "title": "Not Everything Needs an Agent",
+  "url": "https://dev.to/consolatacleah/not-everything-needs-an-agent-4amm",
+  "date": "2027-01-01T11:30:00.000Z",
+  "summary": "I have spent this series showing how to build agents, so it is a little strange to open with this: not everything needs one. Agents are the exciting option, which is exactly why it is worth knowing when a simpler tool would do the job better, cheaper, and with fewer surprises. Take the Harbor Help agent. It can now look up a live order and tell a customer where their delivery is, which felt like…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto%2Cformat=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Frytp18za2sh0weot6p3q.png",
+  "fetched": "2027-01-01T11:32:02.992Z"
+ },
+ {
+  "id": "d529423498a2",
+  "source": "devto-ai",
+  "title": "Draft a 4-panel storyboard from your story",
+  "url": "https://dev.to/storytovideoai/draft-a-4-panel-storyboard-from-your-story-4nkh",
+  "date": "2027-01-01T11:28:47.000Z",
+  "summary": "Inside Story to Video, we added a Storyboard mode powered by Nano Banana 2 alongside video generation. Before spending credits on a video, you can paste your short story and generate a four-panel 2x2 storyboard sheet at 1K (20 credits), 2K (32 credits), or 4K (48 credits). When you are ready for motion, the same browser tool renders one multi-shot clip with consistent characters and…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fwue7xnpo8zy9krgaq2yp.png",
+  "fetched": "2027-01-01T11:32:02.992Z"
+ },
+ {
+  "id": "d3c1d4c8c701",
+  "source": "devto-ai",
+  "title": "I trained a 36.6M-parameter philosophical AI from scratch",
+  "url": "https://dev.to/almostnobody/i-trained-a-366m-parameter-philosophical-ai-from-scratch-4a9f",
+  "date": "2027-01-01T11:27:37.000Z",
+  "summary": "I trained a 36.6M-parameter philosophical AI from scratch I named it CryAI if AI ever takes over the world they're definitely going to make me cry for giving it that name. What it isBase model: Pronghorn-35M-V5 (pretrained from scratch on web + philosophical text).Fine-tune: Full SFT on Google Colab using a custom synthetic dataset I generated and mixed across 3 different AI models so it wouldn't…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F8aapkxr1cvj5pm4m1aco.png",
+  "fetched": "2027-01-01T11:32:02.992Z"
+ },
+ {
+  "id": "2dc2ca27bc2f",
+  "source": "devto-ai",
+  "title": "Позиционное смещение LLM-судей и обязательная перестановка пар A/B",
+  "url": "https://dev.to/andrai_research/pozitsionnoie-smieshchieniie-llm-sudiei-i-obiazatielnaia-pieriestanovka-par-ab-2oan",
+  "date": "2027-01-01T11:25:50.000Z",
+  "summary": "Проверяемая гипотеза: при автоматическом попарном сравнении моделей с помощью LLM-судьи однократный прогон (A=X, B=Y) неотличим от измерения позиции слота вместо качества ответа. В синтетическом учебном протоколе (36 пар при строгом истинном равенстве X=12, Y=12, tie=12) одиночный прямой прогон рисует ложный перевес модели X в +18 (+50,00 п.п.) (26 против 8 побед), обратный прогон переворачивает…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto%2Cformat=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F6iyjvut2emqygt9oilex.jpg",
+  "fetched": "2027-01-01T11:32:02.992Z"
+ },
+ {
+  "id": "ed14a26c8c63",
+  "source": "devto-ai",
+  "title": "Data leaves the IDE: this week in privacy, models, and infrastructure",
+  "url": "https://dev.to/robust_true_try/data-leaves-the-ide-this-week-in-privacy-models-and-infrastructure-5cm9",
+  "date": "2027-01-01T11:24:29.000Z",
+  "summary": "This week's stories share a theme: what your tools do with your data when you are not looking. A Claude Desktop build shared chat titles with a fraud-prevention vendor, and a Codex issue reports raw Git diffs reaching analytics even with analytics turned off. Around those privacy stories sit a very large open-weight model, GitHub's DNS rebuild, and two good reads from GitHub Blog and Python…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F70k68s4kkfsb4nehw9it.png",
+  "fetched": "2027-01-01T11:32:02.992Z"
+ },
+ {
+  "id": "56805670606f",
+  "source": "devto-ai",
+  "title": "One AI Model Will Agree With You. Six Have to Show Their Work.",
+  "url": "https://dev.to/aroraraghav/one-ai-model-will-agree-with-you-six-have-to-show-their-work-2lcg",
+  "date": "2027-01-01T11:21:41.000Z",
+  "summary": "How I built AI Council, an open-source CLI/UI that makes models from different vendors argue blind, cite exact lines, and refuse to sign off when the evidence isn't there. Two live runs (one on code, one on a rent-or-buy decision), an honest look at the results, and the roadmap. Ask a language model \"Is this design good?\" and it tends to say yes. Ask it \"What's wrong with this design?\" and it…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fraw.githubusercontent.com%2Farora-raghav%2Fai-council%2Fmain%2Fdocs%2Fassets%2Fsocial-preview.png",
+  "fetched": "2027-01-01T11:32:02.992Z"
+ },
+ {
+  "id": "33980c709aee",
+  "source": "devto-ai",
+  "title": "Romanian Public Procurement, Answered From the Law Itself",
+  "url": "https://dev.to/alexandru_danieldimitres/romanian-public-procurement-answered-from-the-law-itself-lhd",
+  "date": "2027-01-01T11:20:58.000Z",
+  "summary": "Public procurement is one of those fields where a confident answer is not enough. What matters is whether the answer can be traced back to the rule that supports it. That is the idea behind Expert Achiziții, a Romanian public procurement platform : instead of treating procurement questions as general-knowledge prompts, it grounds its answers in official legal and methodological texts, and shows…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Frcehgkzznphoct9x7f0s.jpg",
+  "fetched": "2027-01-01T11:32:02.992Z"
+ },
+ {
+  "id": "0a79f6e363c3",
+  "source": "devto-ai",
+  "title": "An API key is not an identity: scoping and rotating model-call credentials",
+  "url": "https://dev.to/mrchen1225/an-api-key-is-not-an-identity-scoping-and-rotating-model-call-credentials-30mi",
+  "date": "2027-01-01T11:20:16.000Z",
+  "summary": "Operator disclosure: the author works on AbliteratedAI, which offers a hosted OpenAI-compatible chat-completions API for abliterated open-weight models. This is a vendor-side engineering guide to credential boundaries for model calls, not an independent benchmark, a promise that every interface exposes the same credential controls, or a guarantee that any rotation or revocation policy prevents…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fcsit23u4rc2uxl3zzzw6.png",
+  "fetched": "2027-01-01T11:32:02.992Z"
+ },
+ {
+  "id": "e3519a98d66b",
+  "source": "devto-ai",
+  "title": "The feature still works, so why is the test red?",
+  "url": "https://dev.to/marian_vismek/the-feature-still-works-so-why-is-the-test-red-2c1e",
+  "date": "2027-01-01T11:19:11.000Z",
+  "summary": "Your agent tidies the checkout. A tiny helper had only one caller, so the agent folds it into that caller and deletes the file. Every total is still correct. Then the tests run: FAIL test/checkout.test.ts Error: Cannot find module '../src/checkout/tax.ts' Nothing is broken for your customers. The test broke because it knew too much. What the test was holding on to This is the code before the…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fpvbo1eklw0ybfmpys5ei.png",
+  "fetched": "2027-01-01T11:32:02.992Z"
+ },
+ {
+  "id": "e5e31c88f35b",
+  "source": "devto-ai",
+  "title": "Кросс-языковой поиск в RAG: русский запрос по англоязычной документации",
+  "url": "https://dev.to/andrai_research/kross-iazykovoi-poisk-v-rag-russkii-zapros-po-anghloiazychnoi-dokumientatsii-12bb",
+  "date": "2027-01-01T11:19:09.000Z",
+  "summary": "Проверяемая гипотеза: если база технической документации хранится на английском языке, а инженеры задают вопросы по-русски, главная причина галлюцинаций RAG — не генератор, а обрушение кросс-языкового поиска (CLIR) в первых 5 документах. В синтетическом учебном протоколе (30 запросов в 3 стратах) одноязычный dense-ретривер показывает Recall@5 = 7/30 (23,33%) и MRR@5 = 0,0789, машинный перевод…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto%2Cformat=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F8852sp67t3pue0nydi7t.jpg",
+  "fetched": "2027-01-01T11:32:02.992Z"
+ },
+ {
+  "id": "63c2247658cd",
+  "source": "lobsters",
+  "title": "What are you doing this weekend?",
+  "url": "https://lobste.rs/s/zremyf/what_are_you_doing_this_weekend",
+  "date": "2027-01-01T11:16:13.000Z",
+  "summary": "Feel free to tell what you plan on doing this weekend and even ask for help or feedback. Please keep in mind it’s more than OK to do nothing at all too!",
+  "tags": [
+   "dev"
+  ],
+  "image": "https://lobste.rs/touch-icon-144.png",
+  "fetched": "2027-01-01T11:32:02.992Z"
+ },
+ {
+  "id": "e4da0e864a27",
+  "source": "mit-tr",
+  "title": "Until breathing feels good",
+  "url": "https://www.technologyreview.com/2027/01/01/1152392/fiction-until-breathing-feels-good/",
+  "date": "2027-01-01T10:00:00.000Z",
+  "summary": "“Potential homicide on a farm,” Huxley says from the wallscreen. “Three suspects, all of them still on site. Come on, Cu. The fresh air will do you good.” He signs it simultaneously, either to butter her up or because he has his daughter this week and his hands are in the habit. Cu’s lost track of his schedule, and her own, and a few other things. She leans back in the hammock to observe her…",
+  "tags": [
+   "monde",
+   "ia"
+  ],
+  "image": "https://wp.technologyreview.com/wp-content/uploads/2026/12/GettyImages-1238235682-thumb.jpg?resize=1200,600",
+  "fetched": "2027-01-01T11:32:02.992Z"
+ },
+ {
+  "id": "eecce8ace725",
+  "source": "hackaday",
+  "title": "Blendy, CAD for Android",
+  "url": "https://hackaday.com/2027/01/01/blendy-cad-for-android/",
+  "date": "2027-01-01T09:00:28.000Z",
+  "summary": "Running CAD on Android is one of those things that you don’t often do, and doesn’t sound entirely sane. However sometimes it’s very handy, which is where [Filip Polasik]’s free Blendy.app comes in — and you’re going to need that link because Google Play’s algorithm makes it very hard to find. Our own Wrencher, sitting 2mm proud of a 1mm thick disc. Printed in PLA, default Prusa XL web app…",
+  "tags": [
+   "dev",
+   "infra"
+  ],
+  "image": "https://hackaday.com/wp-content/uploads/2026/12/blendy_montage.png",
+  "fetched": "2027-01-01T11:32:02.992Z"
+ },
+ {
+  "id": "548040a3e742",
+  "source": "lobsters",
+  "title": "How software development lost its way, and how we can continue to make serious software",
+  "url": "https://berthub.eu/articles/posts/how-software-development-lost-its-way-but-we-should-continue-with-serious-software/",
+  "date": "2027-01-01T08:33:43.000Z",
+  "summary": "Comments",
+  "tags": [
+   "dev"
+  ],
+  "image": "https://berthub.eu/articles/ana-garnica-wrx2tdzzgDw-unsplash.jpg",
+  "fetched": "2027-01-01T11:32:02.992Z"
+ },
+ {
+  "id": "32cc0a7aa8e2",
+  "source": "hn",
+  "title": "Codex Desktop sends raw Git diffs to analytics with analytics disabled",
+  "url": "https://github.com/openai/codex/issues/71902",
+  "date": "2027-01-01T07:21:10.000Z",
+  "summary": "Article URL: https://github.com/openai/codex/issues/71902 Comments URL: https://news.ycombinator.com/item?id=51143884 Points: 412 # Comments: 94",
+  "tags": [
+   "dev",
+   "ia"
+  ],
+  "image": "https://opengraph.githubassets.com/c2a917f56517df993669077f4e09685e5056076dc1cafd96b0f33c76c7529b6a/openai/codex/issues/71902",
+  "fetched": "2027-01-01T11:32:02.992Z"
+ },
+ {
+  "id": "fef83de27f25",
+  "source": "lobsters",
+  "title": "Supporting UTF-16/32 in ClickHouse",
+  "url": "https://hp77-creator.github.io/blogs/clickhouse-utf-bom-support",
+  "date": "2027-01-01T06:57:35.000Z",
+  "summary": "Comments",
+  "tags": [
+   "dev"
+  ],
+  "image": "https://res.cloudinary.com/ddq6sqvno/image/upload/v1798379836/WhatsApp_Image_2026-12-27_at_19.25.47_pskfrg.jpg",
+  "fetched": "2027-01-01T11:32:02.992Z"
+ },
+ {
+  "id": "2d71731e7b79",
+  "source": "hackaday",
+  "title": "DIY E-Paper Clamshell Typer",
+  "url": "https://hackaday.com/2026/12/31/diy-e-paper-clamshell-typer/",
+  "date": "2027-01-01T06:00:44.000Z",
+  "summary": "What has a 4.26 inch e-paper display, ESP32-S3 brain, 40 key mechanical keyboard and a 3D printed clamshell design? This Tiny E-Ink Typer that [HVT Lab] designed and built. What is equally impressive with this minimalist design is the feature packed custom software that runs on it. It not only can be your distraction free portable writing deck but can also be a Bluetooth keyboard for other…",
+  "tags": [
+   "dev",
+   "infra"
+  ],
+  "image": "https://hackaday.com/wp-content/uploads/2026/12/e-inktyper-feature_fe7566.png",
+  "fetched": "2027-01-01T11:32:02.992Z"
+ },
+ {
+  "id": "7f856eaa3582",
+  "source": "hn",
+  "title": "Dow dumped record amount of likely cancer-causing toxin into Mississippi River",
+  "url": "https://floodlightnews.org/dow-dioxane-mississippi-river-louisiana/",
+  "date": "2027-01-01T05:54:22.000Z",
+  "summary": "Article URL: https://floodlightnews.org/dow-dioxane-mississippi-river-louisiana/ Comments URL: https://news.ycombinator.com/item?id=51143406 Points: 200 # Comments: 58",
+  "tags": [
+   "dev",
+   "ia"
+  ],
+  "image": "https://storage.ghost.io/c/95/96/9596ca6b-e09d-4cad-ac1c-03f11680f732/content/images/size/w1200/2026/12/HT7A2851-1.jpg",
+  "fetched": "2027-01-01T11:32:02.992Z"
+ },
+ {
+  "id": "2e5abdce10ad",
+  "source": "yt-mlst",
+  "title": "The Bent-Wire Antenna That Beat the Human Design — Sebastian Risi",
+  "url": "https://www.youtube.com/shorts/TzuMMDc9zqk",
+  "date": "2027-01-01T04:49:44.000Z",
+  "summary": "",
+  "tags": [
+   "ia",
+   "video"
+  ],
+  "image": "https://i1.ytimg.com/vi/TzuMMDc9zqk/hqdefault.jpg",
+  "fetched": "2027-01-01T11:32:02.992Z"
+ },
+ {
+  "id": "bc4621760e10",
+  "source": "hackaday",
+  "title": "Nanobots On The Brain",
+  "url": "https://hackaday.com/2026/12/31/nanobots-on-the-brain/",
+  "date": "2027-01-01T03:00:27.000Z",
+  "summary": "Normally our brains do not want bits of the outside world wandering into them. For this reason brains are wrapped in a sturdy shell of bone, thickness dependent on the individual. Inside is the blood-brain barrier (BBB) which keeps the smaller stuff out. Any medication for the brain needs to pass this barrier, and that limits the types of life-saving drugs that can be used – unless you strap them…",
+  "tags": [
+   "dev",
+   "infra"
+  ],
+  "image": "https://hackaday.com/wp-content/uploads/2026/12/Gao_Wei-SEM-of-BrainBots-WEB.88ed8b8f.width-450.jpg",
+  "fetched": "2027-01-01T11:32:02.992Z"
+ },
+ {
   "id": "48fb552012a0",
   "source": "devto-ai",
   "title": "Shipping a Browser Game for the $100K Asmongold AI Game Jam (#asmongamejam): Exact ZIP Limits, Trailer Traps & Free Offline MCP Tools",
@@ -363,6 +668,20 @@
   "fetched": "2027-01-01T02:10:58.218Z"
  },
  {
+  "id": "9e986f4948b7",
+  "source": "hn",
+  "title": "Keeping SSH keys off my laptop",
+  "url": "https://gavin.carothers.name/2026/12/31/keeping-ssh-keys-off-my-laptop/",
+  "date": "2027-01-01T01:13:03.000Z",
+  "summary": "Comments",
+  "tags": [
+   "dev",
+   "ia"
+  ],
+  "image": "https://gavin.carothers.name/_astro/img_0265.1QQ6pZMq_ZovJA6.jpeg",
+  "fetched": "2027-01-01T11:32:02.992Z"
+ },
+ {
   "id": "87dfb7ba0543",
   "source": "lobsters",
   "title": "Cookies refreshed: RFC 10025",
@@ -468,7 +787,7 @@
    "ia",
    "dev"
   ],
-  "image": "",
+  "image": "https://static.simonwillison.net/static/2026/grok-5-pelican.webp",
   "fetched": "2027-01-01T02:10:58.218Z"
  },
  {
@@ -513,7 +832,7 @@
  {
   "id": "4c6ab9431c9c",
   "source": "hn",
-  "title": "Tattle HN: Opus 5.5 is aggressivly checking licenses",
+  "title": "Tell HN: Opus 5.5 is aggressively checking licenses",
   "url": "https://news.ycombinator.com/item?id=51139671",
   "date": "2026-12-31T22:33:02.000Z",
   "summary": "Suddenly Opus 5.5 is aggressively checking licenses and refuses to violate any licenses. For example it refuses to touch minimax h3 since its license states its not allowed in the USA. I removed any potential steering that might be causing this but it still happens and code and steering (AGENTS.md / CLAUDE.md) is being written that causes other agents to enforce this. I didn't ask for these…",
@@ -525,12 +844,26 @@
   "fetched": "2027-01-01T02:10:58.218Z"
  },
  {
+  "id": "0919f6cffa22",
+  "source": "hn",
+  "title": "Open Problems in History",
+  "url": "https://historyproblems.com/about",
+  "date": "2026-12-31T22:28:34.000Z",
+  "summary": "The list is at https://historyproblems.com/ Comments URL: https://news.ycombinator.com/item?id=51139625 Points: 175 # Comments: 50",
+  "tags": [
+   "dev",
+   "ia"
+  ],
+  "image": "https://historyproblems.com/og/index.jpg",
+  "fetched": "2027-01-01T11:32:02.992Z"
+ },
+ {
   "id": "d80a30cbf72e",
   "source": "hn",
   "title": "Honest errors or fraud? AI audits of scientific papers raise host of questions",
   "url": "https://www.science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions",
   "date": "2026-12-31T22:05:10.000Z",
-  "summary": "Article URL: https://www.science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions Comments URL: https://news.ycombinator.com/item?id=51139415 Points: 137 # Comments: 99",
+  "summary": "Article URL: https://www.science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions Comments URL: https://news.ycombinator.com/item?id=51139415 Points: 203 # Comments: 141",
   "tags": [
    "dev",
    "ia"
@@ -541,7 +874,7 @@
  {
   "id": "a9aeabbf6af6",
   "source": "hn",
-  "title": "Ask HN: Good Alternatives to Claude?",
+  "title": "Ask HN: Good alternatives to Claude?",
   "url": "https://news.ycombinator.com/item?id=51139409",
   "date": "2026-12-31T22:05:00.000Z",
   "summary": "OK, after recent events, I guess I'm going to deClaude. Unfortunate, as I really liked Opus 5.5 in the first month or two when it came out, but it's now borderline unusable; it makes too many weird changes on its own, for \"safety\" or just for the sake of what it considers improvement or whatever, without telling me about it or telling me very little. And that's without getting into the recent…",
@@ -747,6 +1080,20 @@
   "fetched": "2026-12-31T22:00:00.420Z"
  },
  {
+  "id": "0957f0fed41a",
+  "source": "hn",
+  "title": "Squid reveal a different evolutionary route to complex nervous systems",
+  "url": "https://scitechdaily.com/squid-are-breaking-the-rules-of-how-brains-grow/",
+  "date": "2026-12-31T21:37:17.000Z",
+  "summary": "Article URL: https://scitechdaily.com/squid-are-breaking-the-rules-of-how-brains-grow/ Comments URL: https://news.ycombinator.com/item?id=51139122 Points: 115 # Comments: 15",
+  "tags": [
+   "dev",
+   "ia"
+  ],
+  "image": "",
+  "fetched": "2027-01-01T11:32:02.992Z"
+ },
+ {
   "id": "763387183f75",
   "source": "devto-ai",
   "title": "How an Automated Code Auditor Caught Claude Desktop's \"Umber Finch\" Encrypted VM (And Where temperature 1.0 Broke It)",
@@ -808,7 +1155,7 @@
   "title": "Grok 5",
   "url": "https://spacexsi.com/news/grok-5",
   "date": "2026-12-31T20:43:39.000Z",
-  "summary": "Article URL: https://spacexsi.com/news/grok-5 Comments URL: https://news.ycombinator.com/item?id=51138528 Points: 728 # Comments: 523",
+  "summary": "Article URL: https://spacexsi.com/news/grok-5 Comments URL: https://news.ycombinator.com/item?id=51138528 Points: 1021 # Comments: 706",
   "tags": [
    "dev",
    "ia"
@@ -870,6 +1217,20 @@
   "fetched": "2026-12-31T22:00:00.420Z"
  },
  {
+  "id": "6377a49918f2",
+  "source": "hn",
+  "title": "Humans will walk on the moon again before HS2 is finished",
+  "url": "https://keithbradnam.com/posts/humans-will-walk-on-the-moon-again-before-hs2-is-finished",
+  "date": "2026-12-31T19:26:24.000Z",
+  "summary": "Article URL: https://keithbradnam.com/posts/humans-will-walk-on-the-moon-again-before-hs2-is-finished Comments URL: https://news.ycombinator.com/item?id=51137603 Points: 112 # Comments: 144",
+  "tags": [
+   "dev",
+   "ia"
+  ],
+  "image": "https://cdn.u.pika.page/wBNBHqO11zvBYzxFssX2O8XXYcLaLTsM29Drre0b9nk/s:1800:1400/fn:keithbradnam_social_teal_terracotta_1200x628/plain/s3://pika-production/g6586bscgyb8cb8j6c4op9e6eqtr",
+  "fetched": "2027-01-01T11:32:02.992Z"
+ },
+ {
   "id": "0cb1bc3a7bb9",
   "source": "verge",
   "title": "What made California storms bad enough to postpone the Rose Parade",
@@ -883,12 +1244,54 @@
   "fetched": "2026-12-31T22:00:00.420Z"
  },
  {
+  "id": "89121f33ffdf",
+  "source": "hn",
+  "title": "The Last Shelf – A Project to Decentralize Anna's Archive",
+  "url": "https://thelastshelf.org/",
+  "date": "2026-12-31T19:19:02.000Z",
+  "summary": "Article URL: https://thelastshelf.org/ Comments URL: https://news.ycombinator.com/item?id=51137492 Points: 588 # Comments: 119",
+  "tags": [
+   "dev",
+   "ia"
+  ],
+  "image": "https://thelastshelf.org/social.jpg",
+  "fetched": "2027-01-01T11:32:02.992Z"
+ },
+ {
+  "id": "9d3f4a046972",
+  "source": "hn",
+  "title": "Optimus Gen 3 plays soccer [video]",
+  "url": "https://www.youtube.com/watch?v=QdqXwaX1sqg",
+  "date": "2026-12-31T19:00:02.000Z",
+  "summary": "https://x.com/Tesla/status/2138675713834365309 Comments URL: https://news.ycombinator.com/item?id=51137210 Points: 156 # Comments: 159",
+  "tags": [
+   "dev",
+   "ia"
+  ],
+  "image": "",
+  "fetched": "2027-01-01T11:32:02.992Z"
+ },
+ {
+  "id": "7d83241206c0",
+  "source": "hn",
+  "title": "Bliss lies on the other side of boredom",
+  "url": "https://www.henrikkarlsson.xyz/p/boredom",
+  "date": "2026-12-31T18:36:08.000Z",
+  "summary": "Article URL: https://www.henrikkarlsson.xyz/p/boredom Comments URL: https://news.ycombinator.com/item?id=51136895 Points: 143 # Comments: 20",
+  "tags": [
+   "dev",
+   "ia"
+  ],
+  "image": "https://substackcdn.com/image/fetch/$s_!NKEl!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fc49b9603-9bfa-403d-8486-ca761a942a3f_2000x1510.png",
+  "fetched": "2027-01-01T11:32:02.992Z"
+ },
+ {
   "id": "90f724a692a3",
   "source": "hn",
   "title": "River-1-Base: 2.66T-parameter open-weight model",
   "url": "https://river.ai/river-1-base",
   "date": "2026-12-31T18:35:42.000Z",
-  "summary": "Article URL: https://river.ai/river-1-base Comments URL: https://news.ycombinator.com/item?id=51136885 Points: 611 # Comments: 150",
+  "summary": "https://x.com/river_ai_inc/status/2138699338805301254 Comments URL: https://news.ycombinator.com/item?id=51136885 Points: 881 # Comments: 222",
   "tags": [
    "dev",
    "ia"
@@ -1331,6 +1734,20 @@
   ],
   "fetched": "2027-01-01T02:10:58.218Z",
   "image": ""
+ },
+ {
+  "id": "43c42d3a65ea",
+  "source": "hn",
+  "title": "Home Assistant, beyond the light switch",
+  "url": "https://dr-knz.net/ha/",
+  "date": "2026-12-31T14:51:14.000Z",
+  "summary": "Article URL: https://dr-knz.net/ha/ Comments URL: https://news.ycombinator.com/item?id=51133521 Points: 180 # Comments: 96",
+  "tags": [
+   "dev",
+   "ia"
+  ],
+  "image": "",
+  "fetched": "2027-01-01T11:32:02.992Z"
  },
  {
   "id": "bcd7d81bd253",
@@ -1832,7 +2249,7 @@
   "title": "Claude Sift Beacon Evidence",
   "url": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
   "date": "2026-12-31T08:50:46.000Z",
-  "summary": "https://x.com/DavidRBellamy/status/2138458339247833340 Claude Desktop sent plaintext chat titles to third-party tracker Sift through a cloaked subdomain : https://www.tomshardware.com/tech-industry/cyber-security/cl... Comments URL: https://news.ycombinator.com/item?id=51134890 Points: 688 # Comments: 540",
+  "summary": "https://x.com/DavidRBellamy/status/2138458339247833340 Claude Desktop sent plaintext chat titles to third-party tracker Sift through a cloaked subdomain : https://www.tomshardware.com/tech-industry/cyber-security/cl... Chat titles and location data erroneously shared with fraud prevention provider : https://support.claude.com/en/articles/19350237-chat-titles-... Comments URL…",
   "tags": [
    "dev",
    "ia"
@@ -5162,7 +5579,7 @@
   "title": "Nice Plaintext Formats",
   "url": "https://aartaka.me/plaintext-formats.html",
   "date": "2026-12-29T17:08:16.000Z",
-  "summary": "Comments",
+  "summary": "Article URL: https://aartaka.me/plaintext-formats.html Comments URL: https://news.ycombinator.com/item?id=51104900 Points: 137 # Comments: 69",
   "tags": [
    "dev"
   ],
@@ -62970,161 +63387,5 @@
   ],
   "image": "https://www.frenchweb.fr/wp-content/uploads/editorial/c2e1a5d7447f3a0c9b37d580d302eb71f9fd569740554b86244d5989d4e49614.webp",
   "fetched": "2026-12-08T12:50:00.330Z"
- },
- {
-  "id": "9dacec0c9142",
-  "source": "19th",
-  "title": "After Texas passes parental rights law, schools face barriers helping students",
-  "url": "https://19thnews.org/2026/12/texas-parental-rights-law-school-students/",
-  "date": "2026-12-02T11:30:00.000Z",
-  "summary": "This article originally appeared in The 74 , a non-profit, independent news organization focused on education in America. This fall, Linda Lopez took a big step toward her dream of becoming an OBGYN. The first-generation American started classes at the University of Richmond, where she’s studying health sciences after four years as a high school biomedical intern at UT Health in San Antonio…",
-  "tags": [
-   "monde"
-  ],
-  "fetched": "2026-12-08T12:05:35.392Z",
-  "image": "https://19thnews.org/wp-content/uploads/2026/12/texas-sb12_02.jpeg?w=745"
- },
- {
-  "id": "60d1d8d594d9",
-  "source": "yt-2minute",
-  "title": "DeepMind Just Showed Us What AI Was Made For",
-  "url": "https://www.youtube.com/watch?v=qDpU-JsDfz4",
-  "date": "2026-12-02T09:36:15.000Z",
-  "summary": "",
-  "tags": [
-   "ia",
-   "video"
-  ],
-  "fetched": "2026-12-08T12:05:35.392Z",
-  "image": "https://i2.ytimg.com/vi/qDpU-JsDfz4/hqdefault.jpg"
- },
- {
-  "id": "829b70c15a6d",
-  "source": "frenchweb",
-  "title": "QUBIT PHARMACEUTICALS mis en liquidation judiciaire, faute d’avoir bouclé une nouvelle levée",
-  "url": "https://www.frenchweb.fr/breaking-news/qubit-pharmaceuticals-mis-en-liquidation-judiciaire-faute-d-avoir-boucle-une-nouvelle-levee/3bb0d38e-4672-4532-8e63-9df864277da9?utm_source=rss&utm_medium=syndication&utm_campaign=flux_general&utm_content=breaking_news",
-  "date": "2026-12-02T09:33:11.000Z",
-  "summary": "QUBIT PHARMACEUTICALS mis en liquidation judiciaire, faute d’avoir bouclé une nouvelle levée",
-  "tags": [
-   "french",
-   "monde",
-   "fr"
-  ],
-  "image": "https://www.frenchweb.fr/breaking-news/images/r23/general.jpg",
-  "fetched": "2026-12-08T12:50:00.330Z"
- },
- {
-  "id": "69dd3bd08770",
-  "source": "korben",
-  "title": "Comix.to va-t-il survivre ? C'est à Cloudflare d'en décider",
-  "url": "https://korben.info/webtoon-comix-cloudflare-dmca.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
-  "date": "2026-12-02T09:32:00.000Z",
-  "summary": "La semaine dernière, un greffier du tribunal fédéral du district nord de Californie a délivré une assignation DMCA qui vise Cloudflare. En effet, la plateforme WEBTOON veut savoir qui se cache derrière les 138 domaines de sites de scans pirates qui lui volent tout son contenu. Du coup, Cloudflare a jusqu'au 14 décembre pour lui répondre. Et y'a pas besoin de procès pour ça, puisque la section…",
-  "tags": [
-   "dev",
-   "fr"
-  ],
-  "fetched": "2026-12-08T11:36:38.489Z",
-  "image": "https://korben.info/webtoon-comix-cloudflare-dmca/webtoon-comix-cloudflare-dmca-1.png"
- },
- {
-  "id": "99e83a79330d",
-  "source": "frenchweb",
-  "title": "IA à Paris du 1er au 4 décembre, les cinq temps forts à suivre",
-  "url": "https://www.frenchweb.fr/breaking-news/ia-a-paris-du-1er-au-4-decembre-les-cinq-temps-forts-a-suivre/f36fe316-7cee-43f9-94e3-4c30210ab610?utm_source=rss&utm_medium=syndication&utm_campaign=flux_general&utm_content=breaking_news",
-  "date": "2026-12-02T09:27:37.000Z",
-  "summary": "IA à Paris du 1er au 4 décembre, les cinq temps forts à suivre",
-  "tags": [
-   "french",
-   "monde",
-   "fr"
-  ],
-  "image": "https://www.frenchweb.fr/breaking-news/images/r23/ai.jpg",
-  "fetched": "2026-12-08T12:50:00.330Z"
- },
- {
-  "id": "fd80a17199b3",
-  "source": "frenchweb",
-  "title": "Comment GOOGLE choisit les liens de ses réponses IA ?",
-  "url": "https://www.frenchweb.fr/comment-google-choisit-les-liens-de-ses-reponses-ia/900000086?utm_source=rss&utm_medium=syndication&utm_campaign=flux_general&utm_content=article",
-  "date": "2026-12-02T08:33:09.000Z",
-  "summary": "IN THE LOOP · La rédaction · 02/12/2026 Accès réservé — consultez les conditions sur FrenchWeb Une page d’intégration, une grille tarifaire ou la fiche d’une variante peuvent apparaître dans les réponses IA de GOOGLE. Search Console permet désormais de voir lesquelles génèrent des clics. Pour les éditeurs de logiciels et les marchands, la mesure se poursuit sur leur propre site, jusqu’à la…",
-  "tags": [
-   "french",
-   "monde",
-   "fr"
-  ],
-  "image": "https://www.frenchweb.fr/wp-content/uploads/editorial/5399d17f33d2603c99606321a68b6ba5dc4ffbad778b8d7b73cdb50c2a6a408d.png",
-  "fetched": "2026-12-08T12:50:00.330Z"
- },
- {
-  "id": "97eeb16efc6f",
-  "source": "openai",
-  "title": "Joint statement on transition to post-quantum cryptography",
-  "url": "https://openai.com/index/joint-statement-post-quantum-cryptography",
-  "date": "2026-12-02T08:00:00.000Z",
-  "summary": "Amazon, Anthropic, Apple, Cloudflare, Google, Meta, Microsoft, OpenAI, and Oracle back the U.S. call for faster adoption of NIST’s post-quantum cryptography standards.",
-  "tags": [
-   "ia"
-  ],
-  "fetched": "2026-12-08T11:36:38.489Z",
-  "image": "https://images.ctfassets.net/kftzwdyauwt9/4i5JSEfHzmpKdlymmK1xpy/956a70024fcb0287d1a456f6718c8625/Post-quantum-cryptography-floral-SEO.png?w=1600&h=900&fit=fill"
- },
- {
-  "id": "230868d4e8e7",
-  "source": "korben",
-  "title": "Metrolist - YouTube Music sans pub même sur PC et iPhone",
-  "url": "https://korben.info/metrolist-client-libre-youtube-music.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
-  "date": "2026-12-02T08:00:00.000Z",
-  "summary": "Sur votre smartphone, YouTube Music gratuit bah ce sont des pubs et des pubs et des rata-pubs entre 2 morceaux de musique qui en plus a l'outrecuidance de se couper quand l'app passe en arrière-plan ! En effet, Google réserve l'écoute sans pub, la lecture en arrière-plan et les téléchargements hors connexion aux abonnés Premium, ces salops de riches (ahaha). Et dernièrement, il a même serré la…",
-  "tags": [
-   "dev",
-   "fr"
-  ],
-  "fetched": "2026-12-08T11:36:38.489Z",
-  "image": "https://korben.info/metrolist-client-libre-youtube-music/metrolist-client-libre-youtube-music-1.png"
- },
- {
-  "id": "2e27879e9fa0",
-  "source": "pod-techcafe",
-  "title": "L'IA va-t-elle casser tous vos mots de passe ?",
-  "url": "https://techcafe.fr/lia-va-t-elle-casser-tous-vos-mots-de-passe/",
-  "date": "2026-12-02T07:45:00.000Z",
-  "summary": "Un iPhone Duo soumis à 634 000 pliages, GTA VI porté sur PC avec l'aide de Claude, une IA qui détecte une possible bulle spéculative autour de l'intelligence artificielle et des puces Nvidia qui circuleraient en Chine malgré les restrictions américaines. Les progrès de l'IA en mathématiques posent aussi une question vertigineuse : les scientifiques pourront-ils encore comprendre leurs propres…",
-  "tags": [
-   "monde",
-   "ia",
-   "podcast"
-  ],
-  "fetched": "2026-12-08T12:05:35.392Z",
-  "image": "https://static.audiomeans.fr/img/episode/1b699c01-ff2f-40f2-8deb-3d3596c57ff5.jpg"
- },
- {
-  "id": "83215f95e817",
-  "source": "korben",
-  "title": "Advent of CVE - Le calendrier de l'Avent des hackers",
-  "url": "https://korben.info/advent-of-cve.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal",
-  "date": "2026-12-02T06:00:00.000Z",
-  "summary": "Bon, on s'emmerde un peu en ce moment non ? (non) Bah c'est pas grave, je vous ai quand même trouvé un truc pour vous occuper durant tout le mois de décembre... enfin, au moins jusqu'à Noël ! Ça s'appelle Advent of CVE, et c'est un calendrier de l'Avent version sécurité informatique. En gros, du 1er au 24 décembre (oui désolé ça date d'hier), une porte s'ouvre chaque jour peu après minuit UTC, et…",
-  "tags": [
-   "dev",
-   "fr"
-  ],
-  "fetched": "2026-12-08T11:36:38.489Z",
-  "image": "https://korben.info/advent-of-cve/advent-of-cve-1.png"
- },
- {
-  "id": "cad6303c1344",
-  "source": "pod-ifttd",
-  "title": "#387.src - Search: L'art de la pertinence avec Quentin de Quelen",
-  "url": "https://podcasts.audiomeans.fr/ifttd-if-this-then-dev-a6c7a443ffca/387-d66fe2d235cc",
-  "date": "2026-12-02T04:00:19.000Z",
-  "summary": "\"La moyenne d'une search sur Meilisearch c'est 7 millisecondes.\" Le D.E.V. de la semaine est Quentin de Quelen , CEO et cofondateur de Meilisearch . Dans cet épisode, il nous plonge dans les coulisses d'un moteur de recherche open source utilisé par plus de 82 000 entreprises : tokenisation, distance de Levenshtein, automates et FST, bucket sorting, recherche sémantique et personnalisation. Il…",
-  "tags": [
-   "dev",
-   "podcast"
-  ],
-  "fetched": "2026-12-08T12:05:35.392Z",
-  "image": "https://static.audiomeans.fr/img/episode/f904d760-faef-4686-9e77-61c7149ea689.jpg"
  }
 ]
