@@ -1,0 +1,72 @@
+{
+  "date": "2027-01-01",
+  "intro": "Deux modèles arrivent le dernier jour de 2026, Google double le prix de deux modèles Flash et les applications de bureau d'Anthropic et d'OpenAI sont mises en cause sur la confidentialité.",
+  "themes": ["Modèles", "Prix des API", "Confidentialité", "Agents et outils", "Bases de données"],
+  "sections": [
+    {
+      "title": "Grok 5 : un nouveau modèle de SpaceXSI, en bêta fermée",
+      "theme": "Modèles",
+      "text": "SpaceXSI a annoncé Grok 5 le 31 décembre. Selon Simon Willison, c'est un transformer à boucles de 1,8 billion de paramètres, entraîné sur 100 000 milliards de tokens avec environ 220 000 GPU NVIDIA pendant 11 jours. L'entreprise affirme qu'il dépasse tous les modèles publics sur ses benchmarks d'ingénierie internes SpaceX et Tesla.\n\nUn article de dev.to relève que Grok 5 mène ou égale sur 9 des 18 tests du tableau de l'éditeur, et reste derrière sur les 9 autres. Sur l'indice d'Artificial Analysis il obtient 60, contre 65 pour Claude Opus 5.6 et 61 pour GPT-6.3 Astra. Le coût cité est de 4,27 $ par tâche CodeBench 4.1, contre 15,62 $ pour Opus 5.6.\n\nLa bêta est fermée : Simon Willison n'a pas pu l'essayer, et aucun prix ni licence ne figure dans ce qu'il rapporte.",
+      "url": "https://simonwillison.net/2026/Dec/31/grok-5-river-1/",
+      "points": ["1,8T de paramètres, bêta fermée", "Score 60 chez Artificial Analysis", "Benchmarks surtout internes"],
+      "say": "SpaceXSI annonce Grok 5, en bêta fermée. Son score chez Artificial Analysis est de 60, derrière Opus 5.6 à 65, mais à un coût par tâche annoncé plus bas."
+    },
+    {
+      "title": "River-1-Base : 2,66 billions de paramètres en poids ouverts",
+      "theme": "Modèles",
+      "text": "River a publié River-1-Base le 31 décembre. Son PDG et cofondateur est Igor Babuschkin, cofondateur de xAI. Le modèle compte 2,66 billions de paramètres dont 52,8 milliards actifs, avec un contexte d'un million de tokens, et pèse environ 5,32 To sur Hugging Face.\n\nLa licence est ouverte mais impose que tout modèle dérivé porte clairement le nom River. L'entraînement aurait demandé environ 1,38 million d'heures de GPU GB300, pour une équipe de quatre personnes sur environ 60 jours.\n\nAucun benchmark n'est publié. Simon Willison ne l'a pas testé et attend une variante instruct sur OpenRouter.",
+      "url": "https://simonwillison.net/2026/Dec/31/grok-5-river-1/",
+      "points": ["52,8 Md de paramètres actifs", "Licence : nom River obligatoire", "Aucun benchmark publié"],
+      "say": "River publie River-1-Base, un modèle de 2,66 billions de paramètres en poids ouverts. Aucun benchmark n'est donné, et il n'existe pas encore de version instruct.",
+      "schema": {
+        "title": "River-1-Base en chiffres",
+        "mermaid": "flowchart TD\n  A[River-1-Base] --> B[2,66T paramètres]\n  B --> C[52,8Md actifs]\n  A --> D[Contexte 1M tokens]\n  A --> E[Licence : nom River]\n  A --> F[Pas de benchmark]"
+      }
+    },
+    {
+      "title": "Google double les prix de Gemini 3.8 Flash et 3.6 Flash",
+      "theme": "Prix des API",
+      "text": "D'après The New Stack, Google va doubler les prix d'API de Gemini 3.8 Flash et 3.6 Flash à partir de vendredi. Le titre de l'article chiffre le surcoût à 67 500 $ de plus par mois pour certains développeurs. Je n'ai pas pu ouvrir la page complète : ce texte s'en tient au titre et au résumé du flux.\n\nUn article de dev.to consacré au sujet compare le cache de prompts, les lots et les coûts chez cinq fournisseurs. Si un produit dépend d'un de ces deux modèles, c'est le moment de recalculer son coût par requête.",
+      "url": "https://thenewstack.io/gemini-flash-price-doubles/",
+      "points": ["Prix doublés dès vendredi", "Gemini 3.8 Flash et 3.6 Flash", "Surcoût cité : 67 500 $ par mois"],
+      "say": "Google double les prix de Gemini 3.8 Flash et 3.6 Flash à partir de vendredi. Il vaut mieux recalculer le coût par requête."
+    },
+    {
+      "title": "Applications de bureau d'IA : la confidentialité mise en cause",
+      "theme": "Confidentialité",
+      "text": "Plusieurs publications de la veille visent les applications de bureau. Sur Hacker News, un dépôt affirme que Claude Desktop a envoyé des titres de conversation en clair à un traceur tiers, Sift, via un sous-domaine déguisé. Le post cite Tom's Hardware et recueille 666 points. Une plainte collective contre Anthropic au sujet de Claude Desktop est aussi partagée, ainsi qu'un site pour demander ses données Claude.\n\nCôté OpenAI, un billet de blog intitulé « ChatGPT Desktop uploads local code with training and analytics off » soutient que les réglages de confidentialité n'empêchent pas l'envoi de code local. Je n'ai pu lire ni ce billet ni le dépôt : ces points reposent sur les titres et résumés, et aucune de ces affirmations n'est confirmée ici.",
+      "url": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
+      "points": ["Accusation visant Claude Desktop", "Billet similaire sur ChatGPT Desktop", "Affirmations non vérifiées ici"],
+      "say": "Des accusations visent les applications de bureau de Claude et de ChatGPT sur l'envoi de données. Je n'ai pas pu lire les sources complètes, donc rien n'est confirmé."
+    },
+    {
+      "title": "Brendan Gregg publie ses prompts pour analyser des profils CPU",
+      "theme": "Agents et outils",
+      "text": "Brendan Gregg, ingénieur performance chez OpenAI, a partagé les prompts qu'il donne à des agents pour évaluer des profils CPU et classer les optimisations possibles. The New Stack le cite disant que l'IA l'aide à corriger des dizaines de bugs par semaine, et qu'il travaille plus que jamais.\n\nJe n'ai pas pu ouvrir le billet d'origine : le détail des prompts n'est pas repris ici.",
+      "url": "https://thenewstack.io/brendan-gregg-performance-prompts/",
+      "points": ["Prompts pour profils CPU", "Classement des optimisations", "Dizaines de bugs par semaine"],
+      "say": "Brendan Gregg partage ses prompts pour faire analyser des profils CPU par des agents, et dit corriger des dizaines de bugs par semaine."
+    },
+    {
+      "title": "Qwen Image 3.5 et Qwen Audio 4 : de bons scores, mais plus de poids ouverts",
+      "theme": "Modèles",
+      "text": "Alibaba a sorti le 30 décembre Qwen-Image-3.5 et Qwen-Audio-4. Latent Space classe le premier troisième des modèles d'image et le second premier en synthèse vocale, en notant qu'ils ne sont plus ouverts.\n\nSelon un article de dev.to, l'image coûte 0,012 $ pour 1K en sortie et le mode Live full-duplex de l'audio démarre à 0,18 yuan la minute. La synthèse vocale couvre 138 langues et la reconnaissance 153. L'auteur conseille de tester d'abord la dérive sur des éditions successives, la latence et la rétention des données.",
+      "url": "https://latent.space/p/ainews-alibaba-ships-the-3-image-model-and-the-1-tts-model-qwen-image-3-5-and-qwen-audio-4-but-no-lo/",
+      "points": ["Image 3.5 et Audio 4 sortis le 30/12", "Accès hébergé uniquement", "TTS en 138 langues"],
+      "say": "Alibaba sort Qwen Image 3.5 et Qwen Audio 4, bien classés, mais accessibles seulement en hébergé."
+    }
+  ],
+  "items": [
+    { "title": "Grok 5 and River-1-Base", "url": "https://simonwillison.net/2026/Dec/31/grok-5-river-1/", "why": "Donne les chiffres des deux modèles du jour et ce qui n'est pas encore testable." },
+    { "title": "Grok 5 wins Tesla's test, not the leaderboard", "url": "https://dev.to/frankchu/grok-5-wins-teslas-test-not-the-leaderboard-2j4g", "why": "Compare Grok 5 à Opus 5.6 et GPT-6.3 Astra en score et en coût par tâche." },
+    { "title": "Google is doubling Gemini Flash prices", "url": "https://thenewstack.io/gemini-flash-price-doubles/", "why": "À vérifier si tu utilises Gemini 3.8 Flash ou 3.6 Flash dans un projet." },
+    { "title": "Claude Sift Beacon Evidence", "url": "https://github.com/DavidBellamy/claude-sift-beacon-evidence", "why": "Accusation sur Claude Desktop que tu utilises, à suivre avant de la tenir pour établie." },
+    { "title": "ChatGPT Desktop uploads local code with training and analytics off", "url": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass", "why": "Rappelle de vérifier ce que les applications de bureau d'IA envoient de ton code." },
+    { "title": "OpenAI engineer says AI helps fix dozens of bugs a week", "url": "https://thenewstack.io/brendan-gregg-performance-prompts/", "why": "Idée de prompts réutilisables pour le profilage de tes propres services." },
+    { "title": "Alibaba ships the #3 Image model: Qwen Image 3.5 and Qwen Audio 4", "url": "https://latent.space/p/ainews-alibaba-ships-the-3-image-model-and-the-1-tts-model-qwen-image-3-5-and-qwen-audio-4-but-no-lo/", "why": "Deux API d'image et de voix à tester, sans possibilité de les héberger soi-même." },
+    { "title": "Part 25: Designing an MCP server from an API you already have", "url": "https://dev.to/thasha/part-25-designing-an-mcp-server-from-an-api-you-already-have-1bo6", "why": "Méthode pour exposer des tâches plutôt que des endpoints dans un serveur MCP." },
+    { "title": "\"Claude ignored my hook\": a test bench for PreToolUse hooks", "url": "https://dev.to/jalnanco/claude-ignored-my-hook-a-test-bench-for-pretooluse-hooks-ffm", "why": "Aide à déboguer les hooks de Claude Code quand un garde-fou laisse passer une action." },
+    { "title": "PostgreSQL 19: Two Concurrent INSERTs, One Row - ON CONFLICT DO SELECT", "url": "https://postgr.es/p/9Kk", "why": "Montre comment récupérer l'ID d'une ligne existante lors d'un conflit d'insertion." },
+    { "title": "Pour raconter 2026, on a commencé par relire 2010", "url": "https://www.frenchweb.fr/pour-raconter-2026-on-a-commence-par-relire-2010/900000129?utm_source=rss&utm_medium=syndication&utm_campaign=flux_general&utm_content=article", "why": "Le seul article French Tech du jour : il évoque la signature du rachat de SFR par Free, Orange et Bouygues Telecom." }
+  ]
+}

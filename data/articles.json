@@ -1,5 +1,386 @@
 [
  {
+  "id": "b2716a2a333b",
+  "source": "devto-ai",
+  "title": "How to Compare AI Tools Without Drowning in Tabs",
+  "url": "https://dev.to/largemi/how-to-compare-ai-tools-without-drowning-in-tabs-49g4",
+  "date": "2027-01-01T02:06:58.000Z",
+  "summary": "AI tool lists are everywhere, but a long list is not the same as a useful shortlist. Most people want to know three things quickly: what a tool actually does, whether it fits their budget, and where to find the official product page. A good directory should make those questions easier to answer. Look for human-reviewed listings, consistent pricing labels, and enough context to compare options…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fpc8rmsiu6c926sdiixdu.png",
+  "fetched": "2027-01-01T02:10:58.218Z"
+ },
+ {
+  "id": "65455d585c3a",
+  "source": "devto-ai",
+  "title": "Anthropic Rilis Claude 3.5 Sonnet Enterprise dan Valuasi Meroket",
+  "url": "https://dev.to/ibramedia/anthropic-rilis-claude-35-sonnet-enterprise-dan-valuasi-meroket-5glk",
+  "date": "2027-01-01T02:06:40.000Z",
+  "summary": "Pendanaan Terbaru dan Lonjakan Valuasi Anthropic Anthropic kembali mencuri perhatian industri teknologi global melalui pengumuman putaran pendanaan seri terbaru yang secara drastis mendongkrak valuasi perusahaan. Suntikan modal segar ini difokuskan untuk memperluas infrastruktur komputasi skala besar, mendukung lonjakan permintaan korporat, serta memperkuat posisi mereka di tengah perlombaan…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto/https%3A%2F%2Fblog.ibramedia.biz.id%2Fuploads%2Farticles%2F1255306c-b31e-4851-919a-2690924ed2e4%2Ffeatured.webp",
+  "fetched": "2027-01-01T02:10:58.218Z"
+ },
+ {
+  "id": "c5b14e29492a",
+  "source": "devto-ai",
+  "title": "Gemini Flash Doubled Today: 5-Vendor LLM Prompt Caching, Batch Stacking & Cost Math (Jan 2027)",
+  "url": "https://dev.to/huang_stephen/gemini-flash-doubled-today-5-vendor-llm-prompt-caching-batch-stacking-cost-math-jan-2027-3e88",
+  "date": "2027-01-01T02:04:30.000Z",
+  "summary": "Today—January 1, 2027—Google doubled pricing for Gemini 3.8 Flash and Gemini 3.6 Flash. Standard input jumped from USD 0.75 to USD 1.50 per million tokens, output (including thinking tokens) jumped from USD 3.75 to USD 7.50, and cache reads plus explicit storage doubled right alongside them. In 11 days, on January 12, Gemini 4 starts charging a 1.25x cache write fee. If the \"LLM API cost…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto%2Cformat=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fbn4zpzvfkb99e0gcqcyg.png",
+  "fetched": "2027-01-01T02:10:58.218Z"
+ },
+ {
+  "id": "46ef7cd5c133",
+  "source": "latent",
+  "title": "[AINews] Grok 5 beats Neon, puts SpaceXSI back on the frontier: #3 overall, #1 in knowledge work and AI research",
+  "url": "https://latent.space/p/ainews-grok-5/",
+  "date": "2027-01-01T02:03:22.000Z",
+  "summary": "It’s been an open secret that the Grok 4 series has not been well received, causing an internal shakeup with Elon’s characteristic bluntness and focus on prioritization causing the Cursor brand to be retired for Grok Build. The new pretrain started on Dec 12 , and because benchmarks came in far better, the major version bumped: View post on X ↗ SpaceX says Grok 5 puts it among the “top three…",
+  "tags": [
+   "ia"
+  ],
+  "image": "https://latent.space/og/card/post/ainews-grok-5/ea57a88135908474f4bcff972c14fd5c4bd18097638fd258511e5879a9f141bb.png",
+  "fetched": "2027-01-01T02:10:58.218Z"
+ },
+ {
+  "id": "74cdd23f40e9",
+  "source": "devto-ai",
+  "title": "The agent stops and says what it can't do",
+  "url": "https://dev.to/vanigamiqcoder/the-agent-stops-and-says-what-it-cant-do-4lc9",
+  "date": "2027-01-01T02:01:44.000Z",
+  "summary": "The most useful thing an AI design agent can do is refuse. Not refuse to help — refuse to invent. When the datasheet land pattern for a part is missing, a trustworthy agent stops and names the missing part. It does not guess the pad pitch and ship a footprint that will not match the component at assembly. When the DRC can't run because the board file didn't import cleanly, it reports the step and…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F8mioyh19rluvopwhljw8.png",
+  "fetched": "2027-01-01T02:10:58.218Z"
+ },
+ {
+  "id": "69ffc1e611c7",
+  "source": "devto-ai",
+  "title": "Part 25: Designing an MCP server from an API you already have",
+  "url": "https://dev.to/thasha/part-25-designing-an-mcp-server-from-an-api-you-already-have-1bo6",
+  "date": "2027-01-01T02:01:23.000Z",
+  "summary": "Part 25 · Claude Architect Field Notes Do not expose every endpoint. Expose the tasks. Part 24 decided where an MCP server sits. This part builds one. I took a made-up API with 14 endpoints, designed 5 tools from it, wrote the server with the official Python SDK, and called every tool through the SDK's own client. It ran. Two results are not what the documentation alone would suggest. The…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto%2Cformat=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fsxzgx03vhqugf3f94ei6.png",
+  "fetched": "2027-01-01T02:10:58.218Z"
+ },
+ {
+  "id": "5b98555cf105",
+  "source": "devto-ai",
+  "title": "Kling 4.5 Preview API: when 480p drafts beat rendering every candidate in HD",
+  "url": "https://dev.to/aiden_0611/kling-45-preview-api-when-480p-drafts-beat-rendering-every-candidate-in-hd-10i7",
+  "date": "2027-01-01T02:00:56.000Z",
+  "summary": "If a storyboard review rejects half the candidate shots, generating every candidate at 1080p can be an expensive way to make that decision. EVA's Kling 4.5 Preview J route lists a separate 480p draft and 1080p conversion. Here is a budget for 100 five-second, 16:9 motion-comic candidates, with no video or audio references. All numbers use the default group's public quote on January 1, 2027. Price…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fopmb6ajbyn5auwnp5lgn.png",
+  "fetched": "2027-01-01T02:10:58.218Z"
+ },
+ {
+  "id": "cb79ee184028",
+  "source": "devto-ai",
+  "title": "AI Task Management Tools Compared by Actions, Context, and Review",
+  "url": "https://dev.to/baileyrobinson/ai-task-management-tools-compared-by-actions-context-and-review-k57",
+  "date": "2027-01-01T02:00:41.000Z",
+  "summary": "AI task-management tools can draft issues, turn discussion into assigned work, or generate a to-do list. To compare them, look beyond the AI label: consider what task actions they support, what context they use, and how people can review or act on the result. This guide compares documented product capabilities. Some tools describe AI working directly with task content; others offer controlled…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto%2Cformat=auto/https%3A%2F%2Fcomblogcms.myones.net%2Fblog%2Fwp-content%2Fuploads%2F2026%2F01%2Fimage-43.png",
+  "fetched": "2027-01-01T02:10:58.218Z"
+ },
+ {
+  "id": "475f78102d9f",
+  "source": "devto-ai",
+  "title": "Microsoft Brings MAI Cyber 2 Flash to MDASH With New Security Testing Cost Results",
+  "url": "https://dev.to/alifar/microsoft-brings-mai-cyber-2-flash-to-mdash-with-new-security-testing-cost-results-44ah",
+  "date": "2027-01-01T02:00:30.000Z",
+  "summary": "Microsoft has made MAI Cyber 2 Flash available to eligible MDASH preview customers in three regions and published new results comparing the security-focused AI model with GPT-6 Cyber. In Microsoft's internal vulnerability-discovery evaluation, MAI Cyber 2 Flash achieved a lower task success rate but used approximately 11% of GPT-6 Cyber's model inference cost. The results are a cost and…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto/https%3A%2F%2Fscalevise.com%2Fresources%2Fcontent%2Fimages%2F2026%2F12%2Fmicrosoft-mai-cyber-2-flash-mdash-cost-results.webp",
+  "fetched": "2027-01-01T02:10:58.218Z"
+ },
+ {
+  "id": "efe8319d0e1c",
+  "source": "devto-ai",
+  "title": "Desktop App or Browser Extension? How to Choose an AI Interview Assistant",
+  "url": "https://dev.to/uhired_321d6302b9ef/desktop-app-or-browser-extension-how-to-choose-an-ai-interview-assistant-16fa",
+  "date": "2027-01-01T02:00:20.000Z",
+  "summary": "An AI interview assistant can run as a desktop app or as a browser extension, and the difference sounds like a technical detail until you are forty minutes into a live call. The two formats solve different problems, and the right pick depends on whether you need live support or preparation before the interview. The short answer Choose a desktop app if reliability in live interviews is the…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fm7p98v38id8dtqsmonu8.png",
+  "fetched": "2027-01-01T02:10:58.218Z"
+ },
+ {
+  "id": "2692dc4b98f7",
+  "source": "devto-ai",
+  "title": "AI-Native Cloud Infrastructure: Why Railway Is Winning the Speed War Against AWS",
+  "url": "https://dev.to/metechtech/ai-native-cloud-infrastructure-why-railway-is-winning-the-speed-war-against-aws-252i",
+  "date": "2027-01-01T02:00:03.000Z",
+  "summary": "Everyone assumes AWS and Google Cloud dominate because they have economies of scale. But that advantage evaporates the moment your workloads shift from humans to AI agents that need to deploy, test, and iterate in sub-second cycles. AI-native cloud infrastructure just got its clearest proof point yet: Railway raised $100 million in a Series B, abandoned Google Cloud entirely to build its own data…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fz3nda52n1ikkws1cgd92.png",
+  "fetched": "2027-01-01T02:10:58.218Z"
+ },
+ {
+  "id": "8a6a8916ac77",
+  "source": "devto-ai",
+  "title": "Today's Hacker News front page is a trust audit: uploads, open weights, local inference",
+  "url": "https://dev.to/svcnotes2026/todays-hacker-news-front-page-is-a-trust-audit-uploads-open-weights-local-inference-2mce",
+  "date": "2027-01-01T01:56:59.000Z",
+  "summary": "Three of today's top Hacker News stories point the same direction, and it is not \"bigger model\": \"ChatGPT Desktop uploads local code with training and analytics off\" (1313 points) — https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass — the top story is about a privacy switch that allegedly does not do what it says. \"River-1-Base: 2.66T-parameter open-weight model\" (572 points) —…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fvz5i1e20i10c7pky4gon.png",
+  "fetched": "2027-01-01T02:10:58.218Z"
+ },
+ {
+  "id": "6cd0c87e694d",
+  "source": "devto-ai",
+  "title": "Custom Song Gift Under $5: How Make AI Song Works (Free Preview, No Subscription)",
+  "url": "https://dev.to/makeaisong/custom-song-gift-under-5-how-make-ai-song-works-free-preview-no-subscription-242h",
+  "date": "2027-01-01T01:56:49.000Z",
+  "summary": "If you want to give someone a truly personal gift—a birthday surprise for a long-distance partner, an anniversary keepsake, or a tribute song for a beloved pet—a custom song almost always gets a stronger emotional reaction than another mug or gift card. The problem has always been cost and friction. Traditional human custom-song services typically start around $150–$200 and take days to arrive…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "",
+  "fetched": "2027-01-01T02:10:58.218Z"
+ },
+ {
+  "id": "c530fce9a48a",
+  "source": "simonw",
+  "title": "Quoting Ben Collins",
+  "url": "https://simonwillison.net/2027/Jan/1/ben-collins/",
+  "date": "2027-01-01T01:39:12.000Z",
+  "summary": "The best New Years Resolution I ever had was the year when I vowed if an article, song, joke, painting, TV show, movie, or anything moved me in some new or real way, I'd make a real effort to reach out to that person and let them know it made my life better. Many responded. It always made their day. A lot of people assume people making stuff are constantly getting drowned in compliments. It's…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "",
+  "fetched": "2027-01-01T02:10:58.218Z"
+ },
+ {
+  "id": "87dfb7ba0543",
+  "source": "lobsters",
+  "title": "Cookies refreshed: RFC 10025",
+  "url": "https://daniel.haxx.se/blog/2027/01/01/cookies-refreshed-rfc-10025/",
+  "date": "2027-01-01T00:34:36.000Z",
+  "summary": "Comments",
+  "tags": [
+   "dev"
+  ],
+  "fetched": "2027-01-01T02:10:58.218Z"
+ },
+ {
+  "id": "212a22a69440",
+  "source": "techcrunch",
+  "title": "The government squeezes in one more startup stake before 2027",
+  "url": "https://techcrunch.com/2026/12/31/the-government-squeezes-in-one-more-startup-stake-before-2027/",
+  "date": "2027-01-01T00:27:13.000Z",
+  "summary": "The FAA is already paying this AI startup to help untangle air traffic, and now it has a shot at owning up to 10% of it, too.",
+  "tags": [
+   "monde"
+  ],
+  "image": "https://techcrunch.com/wp-content/uploads/2026/05/american-airlines-airbus.jpg?resize=1200,800",
+  "fetched": "2027-01-01T02:10:58.218Z"
+ },
+ {
+  "id": "ea8af26e8fd4",
+  "source": "hackaday",
+  "title": "A Look Inside the ESP32-S3’s Multi-Die Package",
+  "url": "https://hackaday.com/2026/12/31/a-look-inside-the-esp32-s3s-multi-die-package/",
+  "date": "2027-01-01T00:00:51.000Z",
+  "summary": "RF die of the ESP32-S3. (Credit: electronupdate, YouTube) With Espressif’s ESP32-S3 MCU being one of the most cost-effective ways to add significant processing power as well as Wi-Fi and Bluetooth LE functionality to a project, it’s little wonder that this MCU is found everywhere these days. Naturally that also meant that [electronupdate] had to take one apart to ogle at its bare dies for an…",
+  "tags": [
+   "dev",
+   "infra"
+  ],
+  "image": "https://hackaday.com/wp-content/uploads/2026/12/esp32-s3_no_can_electronupdate_youtube.jpg",
+  "fetched": "2027-01-01T02:10:58.218Z"
+ },
+ {
+  "id": "c92d70efdcf8",
+  "source": "lobsters",
+  "title": "Meta: Should Lobsters allow LaTeX in comments?",
+  "url": "https://lobste.rs/s/aosbir/meta_should_lobsters_allow_latex",
+  "date": "2026-12-31T23:56:15.000Z",
+  "summary": "I believe LaTeX in comments could elevate the presentation quality of discussion on Lobsters. For example, today I came across this comment by ~thasso : https://lobste.rs/s/bd3lrb/two_notes_on_notation_1992#c_b54ybq It's a wonderful comment, and as a student studying math I can read LaTeX. Even then, I greatly appreciated the clear presentation in the attached rendered PDF of the comment. As far…",
+  "tags": [
+   "dev"
+  ],
+  "image": "https://lobste.rs/touch-icon-144.png",
+  "fetched": "2027-01-01T02:10:58.218Z"
+ },
+ {
+  "id": "b89a889e2505",
+  "source": "yt-latent",
+  "title": "Creating Luck and Latent Space ft @pragmaticengineer and 2026 Greatest Hits (Year in Review)",
+  "url": "https://www.youtube.com/watch?v=yqnEXp6Zsi0",
+  "date": "2026-12-31T23:48:56.000Z",
+  "summary": "",
+  "tags": [
+   "ia",
+   "video"
+  ],
+  "image": "https://i2.ytimg.com/vi/yqnEXp6Zsi0/hqdefault.jpg",
+  "fetched": "2027-01-01T02:10:58.218Z"
+ },
+ {
+  "id": "7e12399281ec",
+  "source": "simonw",
+  "title": "unkernel",
+  "url": "https://simonwillison.net/2026/Dec/31/unkernel/",
+  "date": "2026-12-31T23:47:39.000Z",
+  "summary": "unkernel unkernel describes itself as \"a real Linux kernel, compiled to WebAssembly\". It's a new project from Pooya Parsa , who has serious open source credentials as maintainer/creator of Nitro , H3 , and UnJS . I've previously experimented with v86 for running Linux in WebAssembly, but that project emulates an entire computer where unkernel offers a smaller and faster mechanism where syscalls…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "",
+  "fetched": "2027-01-01T02:10:58.218Z"
+ },
+ {
+  "id": "194a1846cd6a",
+  "source": "hn",
+  "title": "What Do People Do All Day?",
+  "url": "https://bcantrill.dtrace.org/2026/12/31/what-do-people-do-all-day/",
+  "date": "2026-12-31T23:45:18.000Z",
+  "summary": "Article URL: https://bcantrill.dtrace.org/2026/12/31/what-do-people-do-all-day/ Comments URL: https://news.ycombinator.com/item?id=51140369 Points: 172 # Comments: 122",
+  "tags": [
+   "dev",
+   "ia"
+  ],
+  "fetched": "2027-01-01T02:10:58.218Z"
+ },
+ {
+  "id": "3c8da843a2a4",
+  "source": "simonw",
+  "title": "Grok 5 and River-1-Base",
+  "url": "https://simonwillison.net/2026/Dec/31/grok-5-river-1/",
+  "date": "2026-12-31T23:33:36.000Z",
+  "summary": "It's the last day of 2026 and two separate labs are rushing out one last model. SpaceX Super Intelligence (they embraced the \"SI\" embarrassment by renaming from SpaceXSI earlier this year - the name switched in their Terms of Service on October 12th ) just announced Grok 5 . Their internal benchmarks rank it highly: On real world SpaceX and Tesla engineering benchmarks, Grok 5 exceeds all…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "",
+  "fetched": "2027-01-01T02:10:58.218Z"
+ },
+ {
+  "id": "da3d68dbc5c0",
+  "source": "uxcollective",
+  "title": "Gems, games and guilt: my year of Duolingo",
+  "url": "https://uxdesign.cc/gems-games-and-guilt-my-year-of-duolingo-dbb677a000bb?source=rss----138adf9c44c---4",
+  "date": "2026-12-31T22:56:45.000Z",
+  "summary": "A UX designer gives a critical account of their first year using the Duolingo mobile app, sharing their thoughts on how the design balances learning with engagement. App images by Duolingo. Illustration by author. A Duolingo blog article that remains memorable for me was a May 2026 piece titled “ What Are the Most Common French Mistakes that Learners Make? ”. Written by their own learning team…",
+  "tags": [
+   "ux"
+  ],
+  "image": "https://cdn-images-1.medium.com/max/1024/1*F7k6OQKhq13KJ62-gxThcw.jpeg",
+  "fetched": "2027-01-01T02:10:58.218Z"
+ },
+ {
+  "id": "28ea5efaa02e",
+  "source": "techcabal",
+  "title": "CBN gives banks till September 2027 to move transaction data home",
+  "url": "https://techcabal.com/2026/12/31/cbn-data-localisation-extension-2027/",
+  "date": "2026-12-31T22:43:32.000Z",
+  "summary": "The Central Bank of Nigeria (CBN) has extended the deadline for banks and payment service providers to store and manage payment transaction data in Nigeria by nine months, moving the compliance date from January 1 to September 30, 2027. The extension comes days after officials from the CBN, the National Information Technology Development Agency (NITDA) and the Nigeria Inter-Bank Settlement System…",
+  "tags": [
+   "monde"
+  ],
+  "image": "https://c76c7bbc41.mjedge.net/wp-content/uploads/tc/2026/12/Copy-of-Tap-to-view-Story-Template-11.webp",
+  "fetched": "2027-01-01T02:10:58.218Z"
+ },
+ {
+  "id": "b11a8e633c05",
+  "source": "lobsters",
+  "title": "The Mac I Want is Linux",
+  "url": "https://ignorethecode.net/blog/2026/12/30/the_mac_i_want_is_linux/",
+  "date": "2026-12-31T22:35:04.000Z",
+  "summary": "Comments",
+  "tags": [
+   "dev"
+  ],
+  "fetched": "2027-01-01T02:10:58.218Z"
+ },
+ {
+  "id": "4c6ab9431c9c",
+  "source": "hn",
+  "title": "Tattle HN: Opus 5.5 is aggressivly checking licenses",
+  "url": "https://news.ycombinator.com/item?id=51139671",
+  "date": "2026-12-31T22:33:02.000Z",
+  "summary": "Suddenly Opus 5.5 is aggressively checking licenses and refuses to violate any licenses. For example it refuses to touch minimax h3 since its license states its not allowed in the USA. I removed any potential steering that might be causing this but it still happens and code and steering (AGENTS.md / CLAUDE.md) is being written that causes other agents to enforce this. I didn't ask for these…",
+  "tags": [
+   "dev",
+   "ia"
+  ],
+  "image": "",
+  "fetched": "2027-01-01T02:10:58.218Z"
+ },
+ {
+  "id": "d80a30cbf72e",
+  "source": "hn",
+  "title": "Honest errors or fraud? AI audits of scientific papers raise host of questions",
+  "url": "https://www.science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions",
+  "date": "2026-12-31T22:05:10.000Z",
+  "summary": "Article URL: https://www.science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions Comments URL: https://news.ycombinator.com/item?id=51139415 Points: 131 # Comments: 94",
+  "tags": [
+   "dev",
+   "ia"
+  ],
+  "fetched": "2027-01-01T02:10:58.218Z"
+ },
+ {
+  "id": "a9aeabbf6af6",
+  "source": "hn",
+  "title": "Ask HN: Good Alternatives to Claude?",
+  "url": "https://news.ycombinator.com/item?id=51139409",
+  "date": "2026-12-31T22:05:00.000Z",
+  "summary": "OK, after recent events, I guess I'm going to deClaude. Unfortunate, as I really liked Opus 5.5 in the first month or two when it came out, but it's now borderline unusable; it makes too many weird changes on its own, for \"safety\" or just for the sake of what it considers improvement or whatever, without telling me about it or telling me very little. And that's without getting into the recent…",
+  "tags": [
+   "dev",
+   "ia"
+  ],
+  "image": "",
+  "fetched": "2027-01-01T02:10:58.218Z"
+ },
+ {
   "id": "53d6508ec8f0",
   "source": "lobsters",
   "title": "Contributing to Firefox in 2026",
@@ -158,11 +539,11 @@
   "title": "Creating Luck and Latent Space ft Gergely Orosz and 2026 Greatest Hits (Year in Review)",
   "url": "https://latent.space/p/2026-recap/",
   "date": "2026-12-31T21:37:40.000Z",
-  "summary": "I spent a year tweeting about JavaScript, TypeScript and React. Crickets. Then one day I watched JSConf Iceland from home, wrote up what I’d understood of Dan Abramov’s talk on Concurrent React, and Dan shared it. Was that luck? And what do you call it when you spend two months writing an essay about a job that barely exists, then spend $40K on the domain name? Gergely got me to tell both stories…",
+  "summary": "I spent a year tweeting about JavaScript, TypeScript and React. Crickets. Then I watched JSConf Iceland from home, wrote up Dan Abramov’s React Suspense demo and Dan shared it. Was that luck? Gergely Orosz (@GergelyOrosz) turns the tables on me. Could I do it again with a job title, a conference and a $40K domain? Watch the full episode or jump to the 2026 recap . Show notes · Creating luck 00:00…",
   "tags": [
    "ia"
   ],
-  "image": "https://i.ytimg.com/vi/P0NQudEu0XQ/maxresdefault.jpg",
+  "image": "https://i.ytimg.com/vi/yqnEXp6Zsi0/maxresdefault.jpg",
   "fetched": "2026-12-31T22:00:00.420Z"
  },
  {
@@ -171,12 +552,12 @@
   "title": "Creating Luck and Latent Space ft Gergely Orosz and 2026 Greatest Hits (Year in Review)",
   "url": "https://latent.space/p/2026-recap",
   "date": "2026-12-31T21:37:40.000Z",
-  "summary": "I spent a year tweeting about JavaScript, TypeScript and React. Crickets. Then one day I watched JSConf Iceland from home, wrote up what I’d understood of Dan Abramov’s talk on Concurrent React, and Dan shared it. Was that luck? And what do you call it when you spend two months writing an essay about a job that barely exists, then spend $40K on the domain name? Gergely got me to tell both stories…",
+  "summary": "I spent a year tweeting about JavaScript, TypeScript and React. Crickets. Then I watched JSConf Iceland from home, wrote up Dan Abramov’s React Suspense demo and Dan shared it. Was that luck? Gergely Orosz (@GergelyOrosz) turns the tables on me. Could I do it again with a job title, a conference and a $40K domain? Watch the full episode or jump to the 2026 recap . Show notes · Creating luck 00:00…",
   "tags": [
    "ia",
    "podcast"
   ],
-  "image": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=jpeg,onerror=redirect,quality=80/uploads/asset/file/d4933544-aa8c-47f8-a092-ec3775a7abd9/podcast_artwork_20261021-241-xyrobd.jpg?t=1792609818",
+  "image": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=jpeg,onerror=redirect,quality=80/uploads/asset/file/7277390a-4982-408a-b064-16da5d0d65d0/2026-Greatest-Hits-square.jpg?t=1798761116",
   "fetched": "2026-12-31T22:00:00.420Z"
  },
  {
@@ -234,6 +615,19 @@
   ],
   "image": "https://cdn.thenewstack.io/media/2026/02/08eb79e4-mitchell-luo-jz4ca36oj_m-unsplash-scaled-1024x641.jpg",
   "fetched": "2026-12-31T22:00:00.420Z"
+ },
+ {
+  "id": "bf63ea3e0bc6",
+  "source": "hn",
+  "title": "Grok 5",
+  "url": "https://spacexsi.com/news/grok-5",
+  "date": "2026-12-31T20:43:39.000Z",
+  "summary": "Article URL: https://spacexsi.com/news/grok-5 Comments URL: https://news.ycombinator.com/item?id=51138528 Points: 708 # Comments: 503",
+  "tags": [
+   "dev",
+   "ia"
+  ],
+  "fetched": "2027-01-01T02:10:58.218Z"
  },
  {
   "id": "af22d27fabb4",
@@ -300,6 +694,19 @@
   ],
   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2311456333.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
   "fetched": "2026-12-31T22:00:00.420Z"
+ },
+ {
+  "id": "90f724a692a3",
+  "source": "hn",
+  "title": "River-1-Base: 2.66T-parameter open-weight model",
+  "url": "https://river.ai/river-1-base",
+  "date": "2026-12-31T18:35:42.000Z",
+  "summary": "Article URL: https://river.ai/river-1-base Comments URL: https://news.ycombinator.com/item?id=51136885 Points: 593 # Comments: 142",
+  "tags": [
+   "dev",
+   "ia"
+  ],
+  "fetched": "2027-01-01T02:10:58.218Z"
  },
  {
   "id": "787488f77b6e",
@@ -400,7 +807,7 @@
   "title": "Pour raconter 2026, on a commencé par relire 2010",
   "url": "https://www.frenchweb.fr/pour-raconter-2026-on-a-commence-par-relire-2010/900000129?utm_source=rss&utm_medium=syndication&utm_campaign=flux_general&utm_content=article",
   "date": "2026-12-31T16:54:28.000Z",
-  "summary": "ECOSYSTEME · La rédaction de FRENCHWEB.FR · 31/12/2026 Crédit : Illustration FRENCHWEB.FR réalisée avec l’aide de l’IA. Accès réservé — consultez les conditions sur FrenchWeb Le 17 décembre 2010, Xavier Niel nous présentait la Freebox Révolution. FREE MOBILE n’avait pas encore vendu un seul forfait. Seize ans et deux jours plus tard, FREE signait avec ORANGE et BOUYGUES TELECOM le contrat de…",
+  "summary": "ECOSYSTEME · La rédaction de FRENCHWEB.FR · 31/12/2026 Crédit : Illustration FRENCHWEB.FR réalisée avec l’aide de l’IA. Le 17 décembre 2010, Xavier Niel nous présentait la Freebox Révolution. FREE MOBILE n’avait pas encore vendu un seul forfait. Seize ans et deux jours plus tard, FREE signait avec ORANGE et BOUYGUES TELECOM le contrat de rachat de SFR. Lire l’article sur FRENCHWEB.FR → Depuis…",
   "tags": [
    "french",
    "monde",
@@ -434,6 +841,19 @@
   ],
   "image": "https://cdn.mstdn.ca/media_attachments/files/117/878/386/362/184/561/small/9c0e5ae8b0adce64.png",
   "fetched": "2026-12-31T22:00:00.420Z"
+ },
+ {
+  "id": "0da21465f344",
+  "source": "hn",
+  "title": "Nimony 6.0.0 – The final evolution of Nim",
+  "url": "https://nimony.org/version_6_0_0.html",
+  "date": "2026-12-31T16:39:45.000Z",
+  "summary": "Article URL: https://nimony.org/version_6_0_0.html Comments URL: https://news.ycombinator.com/item?id=51135159 Points: 153 # Comments: 48",
+  "tags": [
+   "dev",
+   "ia"
+  ],
+  "fetched": "2027-01-01T02:10:58.218Z"
  },
  {
   "id": "74a4399e626e",
@@ -710,6 +1130,19 @@
   "fetched": "2026-12-31T15:31:58.113Z"
  },
  {
+  "id": "8d5575f9ddfe",
+  "source": "hn",
+  "title": "Niri 26.12 Released",
+  "url": "https://lwn.net/Articles/1117144/",
+  "date": "2026-12-31T14:58:42.000Z",
+  "summary": "Article URL: https://lwn.net/Articles/1117144/ Comments URL: https://news.ycombinator.com/item?id=51133629 Points: 180 # Comments: 80",
+  "tags": [
+   "dev",
+   "ia"
+  ],
+  "fetched": "2027-01-01T02:10:58.218Z"
+ },
+ {
   "id": "bcd7d81bd253",
   "source": "techcabal",
   "title": "Why Africa’s startup funding system needs angel investors to take the first risk",
@@ -762,6 +1195,19 @@
   ],
   "image": "https://i2.ytimg.com/vi/5AgTW4zcWuA/hqdefault.jpg",
   "fetched": "2026-12-31T15:31:58.113Z"
+ },
+ {
+  "id": "bd1241982bca",
+  "source": "hn",
+  "title": "\"Good Enough\" Local Inference on Mac",
+  "url": "https://wwws.nightwatchcybersecurity.com/2026/12/31/good-enough-local-inference-on-mac/",
+  "date": "2026-12-31T14:04:36.000Z",
+  "summary": "Article URL: https://wwws.nightwatchcybersecurity.com/2026/12/31/good-enough-local-inference-on-mac/ Comments URL: https://news.ycombinator.com/item?id=51132881 Points: 252 # Comments: 148",
+  "tags": [
+   "dev",
+   "ia"
+  ],
+  "fetched": "2027-01-01T02:10:58.218Z"
  },
  {
   "id": "cb70e3765195",
@@ -848,7 +1294,7 @@
   "title": "Performance Prompts",
   "url": "https://www.brendangregg.com/blog//2026-12-29/performance-prompts.html",
   "date": "2026-12-31T12:15:39.000Z",
-  "summary": "Article URL: https://www.brendangregg.com/blog//2026-12-29/performance-prompts.html Comments URL: https://news.ycombinator.com/item?id=51131787 Points: 105 # Comments: 21",
+  "summary": "Article URL: https://www.brendangregg.com/blog//2026-12-29/performance-prompts.html Comments URL: https://news.ycombinator.com/item?id=51131787 Points: 315 # Comments: 55",
   "tags": [
    "dev",
    "ia"
@@ -1195,7 +1641,7 @@
   "title": "Claude Sift Beacon Evidence",
   "url": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
   "date": "2026-12-31T08:50:46.000Z",
-  "summary": "Article URL: https://github.com/DavidBellamy/claude-sift-beacon-evidence Comments URL: https://news.ycombinator.com/item?id=51130170 Points: 899 # Comments: 340",
+  "summary": "https://x.com/DavidRBellamy/status/2138458339247833340 Claude Desktop sent plaintext chat titles to third-party tracker Sift through a cloaked subdomain : https://www.tomshardware.com/tech-industry/cyber-security/cl... Comments URL: https://news.ycombinator.com/item?id=51134890 Points: 666 # Comments: 534",
   "tags": [
    "dev",
    "ia"
@@ -5480,6 +5926,20 @@
   ],
   "image": "",
   "fetched": "2026-12-29T12:53:42.576Z"
+ },
+ {
+  "id": "ea24cc8ad058",
+  "source": "pod-blacktech",
+  "title": "RAUD - Livestreaming and Youth Culture",
+  "url": "https://afrotechpodcast.com/",
+  "date": "2026-12-29T09:30:00.000Z",
+  "summary": "RAUD is a Twitch streamer with more than 2 million followers across channels, and more than 430k on Twitch. Follow Will Lucas on Instagram: @willlucas Follow Black Tech Green Money: @blacktechgreenmoney, @btgmpodcast Learn more at AfroTech.com Learn more about your ad-choices at https://www.iheartpodcastnetwork.com See omnystudio.com/listener for privacy information.",
+  "tags": [
+   "monde",
+   "podcast"
+  ],
+  "image": "https://www.omnycontent.com/d/programs/e73c998e-6e60-432f-8610-ae210140c5b1/065ccba0-56d8-4c76-8151-ae33005f6298/image.jpg?t=1772050851&size=Large",
+  "fetched": "2027-01-01T02:10:58.218Z"
  },
  {
   "id": "48321bc7eee4",
@@ -62475,193 +62935,5 @@
   ],
   "fetched": "2026-12-08T12:05:35.392Z",
   "image": "https://static.audiomeans.fr/img/episode/f904d760-faef-4686-9e77-61c7149ea689.jpg"
- },
- {
-  "id": "a7ba952ed867",
-  "source": "openai",
-  "title": "OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots",
-  "url": "https://openai.com/index/expanding-our-salesforce-partnership",
-  "date": "2026-12-02T01:05:00.000Z",
-  "summary": "OpenAI and Salesforce expand their partnership to bring sales, marketing, and revenue operations workflows to ChatGPT and dots through the updated plugin.",
-  "tags": [
-   "ia"
-  ],
-  "fetched": "2026-12-08T11:36:38.489Z",
-  "image": "https://images.ctfassets.net/kftzwdyauwt9/17cVvR9c9ngp0cAHLQkWQW/51d77b4b54aca84dcbc0e8b4f41c111d/openai-salesforce-partnership-social.png?w=1600&h=900&fit=fill"
- },
- {
-  "id": "b0bd07ea6eb9",
-  "source": "latent",
-  "title": "[AINews] Amazon Ergo 1.1T-A55B: new US Open Weights Leader... beating Thinky?",
-  "url": "https://latent.space/p/ainews-amazon-ergo-1-1t-a55b-new-us-open-weights-leader-beating-thinky/",
-  "date": "2026-12-02T00:02:51.000Z",
-  "summary": "After Black Friday/Cyber Monday, it is open weights Tuesday. In a surprising move on Day 4 of its annual re:Invent conference, Amazon released Ergo , a 1.1T parameters, uses 55B per token, and takes up to 1M tokens of context. Artificial Analysis scored it 38 on its Intelligence Index , seven points ahead of Inkling 2 Small and the highest score among US open-weights models in its comparison…",
-  "tags": [
-   "ia"
-  ],
-  "fetched": "2026-12-08T11:36:38.489Z",
-  "image": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/asset/file/dd73d675-6a10-4c04-a1b1-e7c6fe6dcfda/image.png?t=1796169532"
- },
- {
-  "id": "d477ee79a8a9",
-  "source": "hf-blog",
-  "title": "Voice Code Bench joins the Open ASR Leaderboard",
-  "url": "https://huggingface.co/blog/voice-code-bench",
-  "date": "2026-12-02T00:00:00.000Z",
-  "summary": "",
-  "tags": [
-   "ia"
-  ],
-  "fetched": "2026-12-08T11:36:38.489Z",
-  "image": "https://huggingface.co/blog/assets/voice-code-bench/thumbnail.png"
- },
- {
-  "id": "257bab04e1f6",
-  "source": "openai",
-  "title": "How GoDaddy brings OpenAI Daybreak into everyday security work",
-  "url": "https://openai.com/business/customer-stories/godaddy",
-  "date": "2026-12-02T00:00:00.000Z",
-  "summary": "GoDaddy uses OpenAI Daybreak to accelerate code review and vulnerability triage, strengthen red teaming, and integrate security testing into product development.",
-  "tags": [
-   "ia"
-  ],
-  "fetched": "2026-12-08T11:36:38.489Z",
-  "image": "https://images.ctfassets.net/kftzwdyauwt9/49alAjopOl34PzTn0GIOM5/971425960e00216d7f99e56ed24f5c2c/GoDaddy-SEO-1920x1080.png?w=1600&h=900&fit=fill"
- },
- {
-  "id": "f9f78bf75028",
-  "source": "openai",
-  "title": "Momentic builds software tests that adapt as products change",
-  "url": "https://openai.com/business/customer-stories/momentic",
-  "date": "2026-12-02T00:00:00.000Z",
-  "summary": "Using GPT-6.2 Sol and GPT-6 Luna, Momentic’s agents test workflows, bug-bash apps, diagnose failures, and more, freeing engineers to build.",
-  "tags": [
-   "ia"
-  ],
-  "fetched": "2026-12-08T11:36:38.489Z",
-  "image": "https://images.ctfassets.net/kftzwdyauwt9/3ksS0jxpSfU2GlhRNkymbX/7a6b25716dd2ad69bacd76ec317856ea/momentic-quiet-repeat-seo.png?w=1600&h=900&fit=fill"
- },
- {
-  "id": "472e764eb88a",
-  "source": "openai",
-  "title": "Bringing dots to more people in ChatGPT",
-  "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
-  "date": "2026-12-02T00:00:00.000Z",
-  "summary": "Dots are now available with ChatGPT Plus worldwide. Get a proactive assistant that handles everyday tasks, works across your apps, and helps at home and at work.",
-  "tags": [
-   "ia"
-  ],
-  "fetched": "2026-12-08T11:36:38.489Z",
-  "image": "https://images.ctfassets.net/kftzwdyauwt9/5Nf5FAzYqmj5rzIShrUEd0/2f12133e0414e412e9894da98bc095bb/SEO_card.png?w=1600&h=900&fit=fill"
- },
- {
-  "id": "276e5717eafe",
-  "source": "anthropic-news",
-  "title": "Joint statement on transition to post-quantum cryptography",
-  "url": "https://www.anthropic.com/news/joint-statement-post-quantum-cryptography",
-  "date": "2026-12-02T00:00:00.000Z",
-  "summary": "Joint statement on transition to post-quantum cryptography",
-  "tags": [
-   "ia"
-  ],
-  "fetched": "2026-12-08T11:36:38.489Z",
-  "image": "https://assets.claude.com/6d4a0d28992ade92d6fa63646fd9c9d318245c6c.jpg"
- },
- {
-  "id": "b8975e6a8b0e",
-  "source": "vercel",
-  "title": "Flint v1.1 now available on AI Gateway for free",
-  "url": "https://vercel.com/changelog/flint-v1-1-now-available-on-ai-gateway-for-free",
-  "date": "2026-12-02T00:00:00.000Z",
-  "summary": "",
-  "tags": [
-   "front",
-   "infra"
-  ],
-  "fetched": "2026-12-08T11:36:38.489Z",
-  "image": "https://assets.vercel.com/image/upload/contentful/image/e5382hct74si/6i4eOI6hk528MYz4iGOcfb/5627735ec580e8f4f61bc509e2662021/image.png"
- },
- {
-  "id": "51dde06e2286",
-  "source": "vercel",
-  "title": "Fish Audio S3 Pro and Transcribe 2 Pro now available on AI Gateway for free",
-  "url": "https://vercel.com/changelog/fish-audio-s3-pro-and-transcribe-2-pro-now-available-on-ai-gateway-for-free",
-  "date": "2026-12-02T00:00:00.000Z",
-  "summary": "",
-  "tags": [
-   "front",
-   "infra"
-  ],
-  "fetched": "2026-12-08T11:36:38.489Z",
-  "image": "https://assets.vercel.com/image/upload/contentful/image/e5382hct74si/3jtwXa5RD3dFsSl3TvFr1w/3366d1f5f6b27b7057298e953317195c/image__87_.png"
- },
- {
-  "id": "633efbe9ce2b",
-  "source": "vercel",
-  "title": "SubQ Savant 1.4 now available on AI Gateway",
-  "url": "https://vercel.com/changelog/subq-savant-1-4-now-available-on-ai-gateway",
-  "date": "2026-12-02T00:00:00.000Z",
-  "summary": "",
-  "tags": [
-   "front",
-   "infra"
-  ],
-  "fetched": "2026-12-08T11:36:38.489Z",
-  "image": "https://assets.vercel.com/image/upload/contentful/image/e5382hct74si/7BmjLhGbI0tvhKS7rGFJXU/ece4d5688e9246163d6c563fe7ef8408/image.png"
- },
- {
-  "id": "950eee3f42c8",
-  "source": "simonw",
-  "title": "Large CSV imports in Datasette (Datasette Advent Day 1)",
-  "url": "https://simonwillison.net/2026/Dec/1/large-csv-imports-in-datasette-datasette-advent-day-1/",
-  "date": "2026-12-01T23:59:01.000Z",
-  "summary": "Large CSV imports in Datasette (Datasette Advent Day 1) My open source project Datasette has accumulated a lot of new features this year that I haven't done a great job in explaining. I've decided to fix that this December through an advent calendar format: every day up to Christmas I'll be publishing a short video demonstrating a new feature of Datasette or the wider Datasette plugin ecosystem…",
-  "tags": [
-   "ia",
-   "dev"
-  ],
-  "fetched": "2026-12-08T11:36:38.489Z",
-  "image": ""
- },
- {
-  "id": "6b603d60703f",
-  "source": "simonw",
-  "title": "datasette 1.0a46",
-  "url": "https://simonwillison.net/2026/Dec/1/datasette-2/",
-  "date": "2026-12-01T23:08:10.000Z",
-  "summary": "Release: datasette 1.0a46 The big new feature in this alpha is large CSV imports, which I demonstrate in the first video in a new advent calendar series that I'm planning on running up to Christmas. Also in this release: row pages now list incoming many-to-one foreign key rows, in a similar format to the new many-to-many feature , e.g. at the bottom of this legislators database page for…",
-  "tags": [
-   "ia",
-   "dev"
-  ],
-  "fetched": "2026-12-08T11:36:38.489Z",
-  "image": "https://static.simonwillison.net/static/2026-12-01/CleanShot%202026-12-01%20at%204.48.18%20PM.png"
- },
- {
-  "id": "0bfbc749e5de",
-  "source": "19th",
-  "title": "Epstein survivors aren’t satisfied. A new bill could get them more answers.",
-  "url": "https://19thnews.org/2026/12/epstein-files-bill-congress-vote/",
-  "date": "2026-12-01T23:05:40.000Z",
-  "summary": "A little over a year after Congress passed legislation requiring the federal government to release records related to convicted sex offender Jeffrey Epstein, lawmakers have taken another step forward. The Epstein Files Transparency Act II is designed to give survivors and state attorneys general more power to challenge the Justice Department’s handling of records connected to Epstein’s sexual…",
-  "tags": [
-   "monde"
-  ],
-  "fetched": "2026-12-08T12:05:35.392Z",
-  "image": "https://19thnews.org/wp-content/uploads/2026/12/epstein.jpg"
- },
- {
-  "id": "33cf1593c0e6",
-  "source": "claude-code",
-  "title": "v2.1.334",
-  "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.334",
-  "date": "2026-12-01T22:12:28.000Z",
-  "summary": "What's changed Added a search box to /model when the list has more than 25 models, matching names and model IDs; press ↓ for s and number keys ( #99239 ) ( #107237 ) Windows: Added /desktop and claude --desktop on Arm computers Added an Auto-compact window row to /config to see and change the size that /autocompact sets Self-hosted runner: Added --health-host 127.0.0.1 to the orchestrator, for…",
-  "tags": [
-   "ia",
-   "release"
-  ],
-  "fetched": "2026-12-08T11:36:38.489Z",
-  "image": "https://avatars.githubusercontent.com/u/76263028?s=60&v=4"
  }
 ]
