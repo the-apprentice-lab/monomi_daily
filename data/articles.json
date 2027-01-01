@@ -1,5 +1,173 @@
 [
  {
+  "id": "48fb552012a0",
+  "source": "devto-ai",
+  "title": "Shipping a Browser Game for the $100K Asmongold AI Game Jam (#asmongamejam): Exact ZIP Limits, Trailer Traps & Free Offline MCP Tools",
+  "url": "https://dev.to/geoffreyknobloch/shipping-a-browser-game-for-the-100k-asmongold-ai-game-jam-asmongamejam-exact-zip-limits-4ioo",
+  "date": "2027-01-01T02:47:06.000Z",
+  "summary": "Asmongold's $100K AI Game Jam ( #asmongamejam ) runs from January 1 to January 28, 2027 (community trailer voting Jan 29 to 31, live finals Feb 1). Because browser games hosted on itch.io compete directly alongside Windows builds, thousands of solo devs and first-time builders are setting up Claude Code, Cursor, Codex, and Antigravity right now. Before writing a single line of game code, I went…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fgfy9y83hx8x6579omfnf.png",
+  "fetched": "2027-01-01T02:57:35.910Z"
+ },
+ {
+  "id": "b602ea5811fc",
+  "source": "devto-ai",
+  "title": "Ollama Setup Guide",
+  "url": "https://dev.to/tobyweikang/ollama-setup-guide-3332",
+  "date": "2027-01-01T02:44:27.000Z",
+  "summary": "Ollama + uv Setup Guide Simple setup guide for Ollama , local AI models, and uv on Windows. 📋 Prerequisites Windows PowerShell Internet connection Enough disk space for AI models A Python project with pyproject.toml 🤖 1. Install Ollama Open PowerShell and run: irm https : // ollama . com / install . ps1 | iex Check the installation: ollama -- version If ollama is not recognized, close…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Flr1ya658pq6i6941ohia.png",
+  "fetched": "2027-01-01T02:57:35.910Z"
+ },
+ {
+  "id": "dcbe6f13abb3",
+  "source": "devto-ai",
+  "title": "SongToClip: Turn a Full Song and Your Lyrics Into an AI Music Video",
+  "url": "https://dev.to/li_wujie_0995d9c1bca1f2e3/songtoclip-turn-a-full-song-and-your-lyrics-into-an-ai-music-video-4o3e",
+  "date": "2027-01-01T02:44:15.000Z",
+  "summary": "I came across SongToClip ( https://songtoclip.com ), a browser-based AI music video generator that takes a full-length track and turns it into a complete music video in about two minutes instead of a short teaser clip. How it works Upload an MP3 or WAV (songs up to 6 minutes) and paste your final lyrics. You confirm you hold the rights to the recording and lyrics. The video uses your exact lyric…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fw6bcr28ptyd498op515x.png",
+  "fetched": "2027-01-01T02:57:35.910Z"
+ },
+ {
+  "id": "84d6f38dd18e",
+  "source": "devto-ai",
+  "title": "How to make AI videos in your browser with EcoHash Studio: Wan 2.2, LTX 2.5 and Seedance, priced before you render",
+  "url": "https://dev.to/ecohash/how-to-make-ai-videos-in-your-browser-with-ecohash-studio-wan-22-ltx-25-and-seedance-priced-4711",
+  "date": "2027-01-01T02:43:57.000Z",
+  "summary": "A 15-second vertical draft on Wan 2.2 or LTX 2.5 at 480p starts at $0.05 per second in EcoHash Studio. That is about $0.75 for the draft, and you see the exact number on the Generate button before anything renders. We built Studio for people who want to make short videos without standing up a GPU box, a ComfyUI install and a separate editor. This guide walks through a first project, from sign-up…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto%2Cformat=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F8035f7i0ki8j3jyd1ylu.png",
+  "fetched": "2027-01-01T02:57:35.910Z"
+ },
+ {
+  "id": "54ec69258f5f",
+  "source": "devto-ai",
+  "title": "What Is Retrieval Augmented Generation?",
+  "url": "https://dev.to/tobyweikang/what-is-retrieval-augmented-generation-1mci",
+  "date": "2027-01-01T02:43:43.000Z",
+  "summary": "Retrieval Augmented Generation (RAG) is a technique that allows AI to retrieve relevant information from external sources before generating an answer. Think of it as an open-book exam for AI. AI can refer to additional information instead of relying solely on what it learned during training. How Does RAG Work? Imagine asking your AI assistant: How many days of annual leave am I entitled to? 🔍…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Frpm3pfh9njieocfh7b45.jpg",
+  "fetched": "2027-01-01T02:57:35.910Z"
+ },
+ {
+  "id": "9fc219a4de85",
+  "source": "devto-ai",
+  "title": "DuckDB Under the Hood, Part 5: Memory Limits, Spill and the Cost of Sharing Data",
+  "url": "https://dev.to/pinxiongcn/duckdb-under-the-hood-part-5-memory-limits-spill-and-the-cost-of-sharing-data-499",
+  "date": "2027-01-01T02:40:34.000Z",
+  "summary": "Originally published on xiongpin.dev . Verified against pinned commit 5b661ff8e667588a116d806a71af2db925c53e12 and a local DuckDB v2.0.1 build ( 8d78114e90 ). Source excerpts are verbatim; the timings and spill bytes describe one machine only. Part 4 filled all eight cores by handing out row groups through one atomic counter. That story assumes the working set fits in memory and the result stays…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto%2Cformat=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Faxqc7x50fx96ogfx71q2.png",
+  "fetched": "2027-01-01T02:57:35.910Z"
+ },
+ {
+  "id": "101b8a93145c",
+  "source": "devto-ai",
+  "title": "How I’d benchmark an AI coding tool when the cost and token counts disagree",
+  "url": "https://dev.to/manoj_mallick_71d0dd7eaa6/how-id-benchmark-an-ai-coding-tool-when-the-cost-and-token-counts-disagree-3n0b",
+  "date": "2027-01-01T02:40:23.000Z",
+  "summary": "I expected a tool that helps Claude find code to reduce the number of tokens it used. On one of my tests the token count went up, and the API bill went down. I maintain SigMap, an open-source code index. I’m sharing the experiment because it changed which columns I’d put in a benchmark report. Start with a question you can score Take a question like “Where does this app decide what happens before…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fkpgxte1lp6vh8opoos27.png",
+  "fetched": "2027-01-01T02:57:35.910Z"
+ },
+ {
+  "id": "bc093bcc3c1b",
+  "source": "devto-ai",
+  "title": "Deferred BM25 Tool Search & Multi-Protocol SSE Adapters in Pure Java 21 (Ja v0.3.6)",
+  "url": "https://dev.to/kongweiguang/deferred-bm25-tool-search-multi-protocol-sse-adapters-in-pure-java-21-ja-v036-28i4",
+  "date": "2027-01-01T02:38:50.000Z",
+  "summary": "If you have ever pointed an LLM agent at more than a handful of tools, you have probably hit the same two walls: token-budget explosion and prompt-cache invalidation . Every tool schema you paste into the system prompt is tokens you resend on every turn, and every time that tool block changes, you shift the stable prefix that the provider's prompt cache is keyed on — so you pay full price for the…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Ffxk8wmqsy08bjkv3vz54.png",
+  "fetched": "2027-01-01T02:57:35.910Z"
+ },
+ {
+  "id": "8a13aaba97c6",
+  "source": "devto-ai",
+  "title": "My AI Agent Has a Job Description, a Ledger, and a Curfew",
+  "url": "https://dev.to/panniana/my-ai-agent-has-a-job-description-a-ledger-and-a-curfew-30f0",
+  "date": "2027-01-01T02:38:40.000Z",
+  "summary": "In mid-December I stopped using my AI agent Muse one prompt at a time. I gave it standing rules instead: Free only Confirm before submitting Report results, with a top-three study Scoped autonomy Three weeks later, it screens competitions daily, builds games, enters free giveaways, and runs Douyin interest-card games. The results Best result so far: 42nd of 12,563 — won $1, still unclaimed…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F15srobbflyanqmvaje2a.png",
+  "fetched": "2027-01-01T02:57:35.910Z"
+ },
+ {
+  "id": "73a733bb09c1",
+  "source": "devto-ai",
+  "title": "Grok 5 Beta Costs 1 Dollar per Million Input Tokens in Beta: Score 60 Beats Grok 4.7, but API Access Is Invite Only",
+  "url": "https://dev.to/paullovelace/grok-5-beta-costs-1-dollar-per-million-input-tokens-in-beta-score-60-beats-grok-47-but-api-l4l",
+  "date": "2027-01-01T02:37:35.000Z",
+  "summary": "Yesterday I wrote that Grok 5 was mostly a new name with no sign up, no API and no price. That changed within a day. On December 31, 2026, SpaceXSI, the company formerly known as xAI, opened the Grok 5 closed beta, published beta pricing, and got its first independent score. The catch has not changed: most developers still cannot call it. Here is what actually launched, what it costs, and the two…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto/https%3A%2F%2Ftoolscout-e2i.pages.dev%2Fimg%2Fgrok-5-beta-1-dollar-million-input-tokens-score-60-invite-only-cover.webp",
+  "fetched": "2027-01-01T02:57:35.910Z"
+ },
+ {
+  "id": "7cd0f2ed9ecf",
+  "source": "devto-ai",
+  "title": "Checking GGUF Context Length and Chat Templates Without Loading a Model",
+  "url": "https://dev.to/mtbdorion/checking-gguf-context-length-and-chat-templates-without-loading-a-model-1p92",
+  "date": "2027-01-01T02:36:54.000Z",
+  "summary": "You can inspect a GGUF model’s declared metadata without starting inference by installing the gguf tools and running gguf-dump --no-tensors on the readable main model file. For sharded models, use the first shard containing -00001-of- in its name, not a multimodal mmproj file. Export the results to a text file, then filter for general.architecture, the architecture-specific context_length field…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F15bbvc9h96g8gth1v869.png",
+  "fetched": "2027-01-01T02:57:35.910Z"
+ },
+ {
+  "id": "1a4c643860b0",
+  "source": "devto-ai",
+  "title": "Integrating Google Gemini 4 Neon & Carbon APIs: Dual-Protocol Routing, Thinking Parameters, and Cursor / Cherry Studio Setup",
+  "url": "https://dev.to/yx_deng/integrating-google-gemini-4-neon-carbon-apis-dual-protocol-routing-thinking-parameters-and-18oj",
+  "date": "2027-01-01T02:34:19.000Z",
+  "summary": "Wiring google/gemini-4-neon or google/gemini-4-carbon into an IDE or backend script usually breaks in the first five minutes for two opposite reasons. Native Google clients expect a bare root domain because they append /v1beta/models/... automatically, whereas OpenAI-compatible tools like Cursor and Cherry Studio require /v1 at the end of the Base URL. Flip those two rules and you immediately hit…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto%2Cformat=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F2b9nhwn40cxkl0gplfwz.jpg",
+  "fetched": "2027-01-01T02:57:35.910Z"
+ },
+ {
   "id": "b2716a2a333b",
   "source": "devto-ai",
   "title": "How to Compare AI Tools Without Drowning in Tabs",
@@ -204,7 +372,8 @@
   "tags": [
    "dev"
   ],
-  "fetched": "2027-01-01T02:10:58.218Z"
+  "fetched": "2027-01-01T02:10:58.218Z",
+  "image": "https://daniel.haxx.se/blog/wp-content/uploads/2022/10/chocolate-chip-cookies.jpg"
  },
  {
   "id": "212a22a69440",
@@ -280,12 +449,13 @@
   "title": "What Do People Do All Day?",
   "url": "https://bcantrill.dtrace.org/2026/12/31/what-do-people-do-all-day/",
   "date": "2026-12-31T23:45:18.000Z",
-  "summary": "Article URL: https://bcantrill.dtrace.org/2026/12/31/what-do-people-do-all-day/ Comments URL: https://news.ycombinator.com/item?id=51140369 Points: 172 # Comments: 122",
+  "summary": "Article URL: https://bcantrill.dtrace.org/2026/12/31/what-do-people-do-all-day/ Comments URL: https://news.ycombinator.com/item?id=51140369 Points: 216 # Comments: 173",
   "tags": [
    "dev",
    "ia"
   ],
-  "fetched": "2027-01-01T02:10:58.218Z"
+  "fetched": "2027-01-01T02:10:58.218Z",
+  "image": ""
  },
  {
   "id": "3c8da843a2a4",
@@ -337,7 +507,8 @@
   "tags": [
    "dev"
   ],
-  "fetched": "2027-01-01T02:10:58.218Z"
+  "fetched": "2027-01-01T02:10:58.218Z",
+  "image": ""
  },
  {
   "id": "4c6ab9431c9c",
@@ -359,12 +530,13 @@
   "title": "Honest errors or fraud? AI audits of scientific papers raise host of questions",
   "url": "https://www.science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions",
   "date": "2026-12-31T22:05:10.000Z",
-  "summary": "Article URL: https://www.science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions Comments URL: https://news.ycombinator.com/item?id=51139415 Points: 131 # Comments: 94",
+  "summary": "Article URL: https://www.science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions Comments URL: https://news.ycombinator.com/item?id=51139415 Points: 137 # Comments: 99",
   "tags": [
    "dev",
    "ia"
   ],
-  "fetched": "2027-01-01T02:10:58.218Z"
+  "fetched": "2027-01-01T02:10:58.218Z",
+  "image": ""
  },
  {
   "id": "a9aeabbf6af6",
@@ -506,6 +678,20 @@
   "fetched": "2026-12-31T22:00:00.420Z"
  },
  {
+  "id": "faa72d34b080",
+  "source": "hn",
+  "title": "Fil-C Forks",
+  "url": "https://fil-c.org/forks",
+  "date": "2026-12-31T21:41:33.000Z",
+  "summary": "Article URL: https://fil-c.org/forks Comments URL: https://news.ycombinator.com/item?id=51139180 Points: 100 # Comments: 4",
+  "tags": [
+   "dev",
+   "ia"
+  ],
+  "image": "https://fil-c.org/fil-c-card.png",
+  "fetched": "2027-01-01T02:57:35.910Z"
+ },
+ {
   "id": "c8f2bb3ab804",
   "source": "devto-ai",
   "title": "One MCP server, two app directories: what the reviews made us change",
@@ -622,12 +808,13 @@
   "title": "Grok 5",
   "url": "https://spacexsi.com/news/grok-5",
   "date": "2026-12-31T20:43:39.000Z",
-  "summary": "Article URL: https://spacexsi.com/news/grok-5 Comments URL: https://news.ycombinator.com/item?id=51138528 Points: 708 # Comments: 503",
+  "summary": "Article URL: https://spacexsi.com/news/grok-5 Comments URL: https://news.ycombinator.com/item?id=51138528 Points: 728 # Comments: 523",
   "tags": [
    "dev",
    "ia"
   ],
-  "fetched": "2027-01-01T02:10:58.218Z"
+  "fetched": "2027-01-01T02:10:58.218Z",
+  "image": "https://spacexsi.com/images/news-covers/cards/grok-5.png"
  },
  {
   "id": "af22d27fabb4",
@@ -701,12 +888,13 @@
   "title": "River-1-Base: 2.66T-parameter open-weight model",
   "url": "https://river.ai/river-1-base",
   "date": "2026-12-31T18:35:42.000Z",
-  "summary": "Article URL: https://river.ai/river-1-base Comments URL: https://news.ycombinator.com/item?id=51136885 Points: 593 # Comments: 142",
+  "summary": "Article URL: https://river.ai/river-1-base Comments URL: https://news.ycombinator.com/item?id=51136885 Points: 611 # Comments: 150",
   "tags": [
    "dev",
    "ia"
   ],
-  "fetched": "2027-01-01T02:10:58.218Z"
+  "fetched": "2027-01-01T02:10:58.218Z",
+  "image": "https://river.ai/assets/river-1-base-og.jpg?v=4"
  },
  {
   "id": "787488f77b6e",
@@ -848,12 +1036,13 @@
   "title": "Nimony 6.0.0 – The final evolution of Nim",
   "url": "https://nimony.org/version_6_0_0.html",
   "date": "2026-12-31T16:39:45.000Z",
-  "summary": "Article URL: https://nimony.org/version_6_0_0.html Comments URL: https://news.ycombinator.com/item?id=51135159 Points: 153 # Comments: 48",
+  "summary": "Article URL: https://nimony.org/version_6_0_0.html Comments URL: https://news.ycombinator.com/item?id=51135159 Points: 155 # Comments: 48",
   "tags": [
    "dev",
    "ia"
   ],
-  "fetched": "2027-01-01T02:10:58.218Z"
+  "fetched": "2027-01-01T02:10:58.218Z",
+  "image": ""
  },
  {
   "id": "74a4399e626e",
@@ -1135,12 +1324,13 @@
   "title": "Niri 26.12 Released",
   "url": "https://lwn.net/Articles/1117144/",
   "date": "2026-12-31T14:58:42.000Z",
-  "summary": "Article URL: https://lwn.net/Articles/1117144/ Comments URL: https://news.ycombinator.com/item?id=51133629 Points: 180 # Comments: 80",
+  "summary": "Article URL: https://lwn.net/Articles/1117144/ Comments URL: https://news.ycombinator.com/item?id=51133629 Points: 180 # Comments: 81",
   "tags": [
    "dev",
    "ia"
   ],
-  "fetched": "2027-01-01T02:10:58.218Z"
+  "fetched": "2027-01-01T02:10:58.218Z",
+  "image": ""
  },
  {
   "id": "bcd7d81bd253",
@@ -1202,12 +1392,13 @@
   "title": "\"Good Enough\" Local Inference on Mac",
   "url": "https://wwws.nightwatchcybersecurity.com/2026/12/31/good-enough-local-inference-on-mac/",
   "date": "2026-12-31T14:04:36.000Z",
-  "summary": "Article URL: https://wwws.nightwatchcybersecurity.com/2026/12/31/good-enough-local-inference-on-mac/ Comments URL: https://news.ycombinator.com/item?id=51132881 Points: 252 # Comments: 148",
+  "summary": "Article URL: https://wwws.nightwatchcybersecurity.com/2026/12/31/good-enough-local-inference-on-mac/ Comments URL: https://news.ycombinator.com/item?id=51132881 Points: 253 # Comments: 148",
   "tags": [
    "dev",
    "ia"
   ],
-  "fetched": "2027-01-01T02:10:58.218Z"
+  "fetched": "2027-01-01T02:10:58.218Z",
+  "image": "https://wwws.nightwatchcybersecurity.com/wp-content/uploads/2026/12/splash-models.png"
  },
  {
   "id": "cb70e3765195",
@@ -1294,7 +1485,7 @@
   "title": "Performance Prompts",
   "url": "https://www.brendangregg.com/blog//2026-12-29/performance-prompts.html",
   "date": "2026-12-31T12:15:39.000Z",
-  "summary": "Article URL: https://www.brendangregg.com/blog//2026-12-29/performance-prompts.html Comments URL: https://news.ycombinator.com/item?id=51131787 Points: 315 # Comments: 55",
+  "summary": "Article URL: https://www.brendangregg.com/blog//2026-12-29/performance-prompts.html Comments URL: https://news.ycombinator.com/item?id=51131787 Points: 319 # Comments: 56",
   "tags": [
    "dev",
    "ia"
@@ -1641,7 +1832,7 @@
   "title": "Claude Sift Beacon Evidence",
   "url": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
   "date": "2026-12-31T08:50:46.000Z",
-  "summary": "https://x.com/DavidRBellamy/status/2138458339247833340 Claude Desktop sent plaintext chat titles to third-party tracker Sift through a cloaked subdomain : https://www.tomshardware.com/tech-industry/cyber-security/cl... Comments URL: https://news.ycombinator.com/item?id=51134890 Points: 666 # Comments: 534",
+  "summary": "https://x.com/DavidRBellamy/status/2138458339247833340 Claude Desktop sent plaintext chat titles to third-party tracker Sift through a cloaked subdomain : https://www.tomshardware.com/tech-industry/cyber-security/cl... Comments URL: https://news.ycombinator.com/item?id=51134890 Points: 688 # Comments: 540",
   "tags": [
    "dev",
    "ia"
