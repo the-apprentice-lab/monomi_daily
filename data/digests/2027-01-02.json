@@ -1,0 +1,67 @@
+{
+  "date": "2027-01-02",
+  "intro": "Bilan de l'année sur les agents selon Simon Willison, deux affaires de confidentialité autour des outils d'IA, une semaine chargée en failles et l'arrêt annoncé de Travis CI.",
+  "themes": ["Bilan 2026", "Confidentialité", "Sécurité", "Outils et infra", "Bases de données"],
+  "sections": [
+    {
+      "title": "2026 dans les LLM : l'année des outils en boucle",
+      "theme": "Bilan 2026",
+      "text": "Simon Willison publie son bilan de l'année. Son fil conducteur : un agent est un modèle qui utilise des outils en boucle pour atteindre un objectif. Il range les modèles en trois classes, d'agent à imagination, et place Claude Opus 5.6, sorti le 21 décembre, dans la dernière. Grok 5, annoncé le 31 décembre, n'est pas encore disponible pour tous.\n\nSur l'économie, il cite un chiffre d'affaires annualisé d'Anthropic passé d'environ 9 milliards de dollars en janvier 2026 à 81 milliards en octobre. Il note aussi qu'Uber a plafonné l'usage à 1 500 dollars par employé et par outil, et qu'OpenAI a arrêté Sora en mars pour réallouer ses ressources à Codex.\n\nPour les modèles ouverts, il les estime à trois à six mois des modèles fermés de pointe. Côté sécurité, il relève que les correctifs du noyau Linux ont fortement augmenté et que curl a publié plus de CVE en 2026 que sur les sept années précédentes. Ce sont ses constats, pas des mesures indépendantes.",
+      "url": "https://simonwillison.net/2027/Jan/1/2026-in-llms/",
+      "points": ["Agent : outils en boucle, un objectif", "Opus 5.6 sorti le 21 décembre", "Modèles ouverts à 3 à 6 mois"],
+      "say": "Simon Willison définit un agent comme un modèle qui utilise des outils en boucle. Il estime que les modèles ouverts sont à trois à six mois des modèles fermés."
+    },
+    {
+      "title": "Codex et Claude : des données envoyées sans que l'utilisateur le sache",
+      "theme": "Confidentialité",
+      "text": "Deux affaires touchent les applications de bureau d'IA. Une discussion sur GitHub signale que Codex Desktop envoie des diffs Git bruts à des outils d'analyse alors que l'analytique est désactivée. The New Stack rapporte qu'un chercheur a tapé « hi » dans Codex et que sept identifiants privés ont quitté son ordinateur. Selon le média, OpenAI a commencé à supprimer plus de six mois de modifications de code locales collectées par erreur. Je n'ai pas pu ouvrir ces deux pages, ce qui précède vient de leurs titres et résumés.\n\nDe son côté, Anthropic dit avoir envoyé « involontairement » des titres de conversations Claude et des données de localisation à Sift, une plateforme de prévention de la fraude, pendant plus de deux ans. Selon The Verge, l'entreprise écrit que Sift n'a pas besoin de toutes ces données et qu'elle n'aurait pas dû les envoyer.\n\nPour un développeur, le point pratique est le même dans les deux cas : ce qui se trouve dans un dépôt local ou dans un titre de conversation peut sortir de la machine.",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift",
+      "points": ["Codex : diffs Git envoyés, analytique coupée", "Anthropic : titres et lieu chez Sift", "Plus de deux ans côté Anthropic"],
+      "say": "Deux affaires de confidentialité visent les applications de bureau d'IA. Anthropic reconnaît avoir envoyé des titres de conversations et des données de localisation à Sift pendant plus de deux ans.",
+      "schema": {
+        "title": "Ce qu'Anthropic dit avoir envoyé à Sift",
+        "mermaid": "flowchart TD\n  A[Claude] --> B[Titres de conversations]\n  A --> C[Données de localisation]\n  B --> D[Sift : prévention de la fraude]\n  C --> D\n  D --> E[Plus de deux ans]"
+      }
+    },
+    {
+      "title": "Une semaine de failles : anacron, Ansible Galaxy, glibc et faux skills d'agents",
+      "theme": "Sécurité",
+      "text": "Hackaday résume la semaine en sécurité. Des chercheurs de Google ont trouvé une porte dérobée dans anacron, le planificateur de tâches exécuté en root, dans les versions Debian 2.3-46 à 2.3-53. Debian stable n'est pas touchée, mais testing, unstable, Kali et Ubuntu 26.10 l'ont livrée. Le code est retiré dans la version 2.3-53.1 et Ubuntu a publié un correctif.\n\nDu côté d'Ansible Galaxy, un outil de documentation exécutait du code Python envoyé par les utilisateurs sur les serveurs de production. Un attaquant a pu exposer le mot de passe de la base, des clés AWS, les jetons de douze administrateurs et ceux de 62 utilisateurs GitHub. Les jetons ont été révoqués et les envois restent désactivés. Il est conseillé de comparer les collections téléchargées depuis le 7 décembre avec leurs dépôts source.\n\nAutre point : JFrog a repéré environ 10 000 skills malveillants sur skills.sh qui imitaient des skills populaires pour installer un voleur d'identifiants Windows. Des faux correctifs ont aussi été postés dans des issues GitHub de projets comme Codex et Claude Code, avec des commandes PowerShell d'une ligne. Par ailleurs, un article de la communauté DEV titre que Mistral confirme qu'un intrus a atteint des bacs à sable de l'agent Vibe et conseille de changer les secrets qui s'y trouvaient. Je n'ai lu que ce titre.",
+      "url": "https://hackaday.com/2027/01/01/this-week-in-security-anacron-backdoor-ansible-galaxy-breach-german-root-shells-mrbeast-spies/",
+      "points": ["Anacron : porte dérobée dans Debian testing", "Galaxy : jetons exposés, envois coupés", "10 000 skills malveillants sur skills.sh"],
+      "say": "Une porte dérobée a été trouvée dans anacron, et Ansible Galaxy a exposé des jetons. JFrog a aussi repéré environ 10 000 skills malveillants pour agents de code.",
+      "schema": {
+        "title": "Comment Ansible Galaxy a fuité",
+        "mermaid": "flowchart TD\n  A[Code Python envoyé] --> B[Outil de doc sur la production]\n  B --> C[Exécution du code]\n  C --> D[Mots de passe et clés exposés]\n  D --> E[Journaux d'import publics]\n  E --> F[Jetons révoqués]"
+      }
+    },
+    {
+      "title": "Travis CI annonce sa fermeture d'ici juillet 2027",
+      "theme": "Outils et infra",
+      "text": "Un utilisateur publie sur Hacker News un message reçu de l'équipe de Travis CI. Le titre du fil indique que le service fermera d'ici juillet 2027. Le message remercie les clients pour leur soutien au fil des années et dit que l'équipe a apprécié de servir la communauté des développeurs.\n\nLe résumé du flux ne donne ni calendrier détaillé ni alternative recommandée. Il faut donc lire le courrier complet avant de planifier une migration. Si un projet dépend encore de Travis, une marge de six mois reste courte pour déplacer les pipelines.",
+      "url": "https://news.ycombinator.com/item?id=51150413",
+      "points": ["Fermeture annoncée d'ici juillet 2027", "Courrier reçu par un utilisateur", "Pas d'alternative donnée dans le résumé"],
+      "say": "Travis CI fermerait d'ici juillet 2027, d'après un utilisateur qui a reçu le courrier. Les projets qui en dépendent ont environ six mois pour migrer."
+    },
+    {
+      "title": "DuckDB et PostgreSQL : une démo de keynote qui fait réfléchir",
+      "theme": "Bases de données",
+      "text": "Andrei Lepikhov, côté PostgreSQL, revient sur la keynote Data et IA d'AWS re:Invent. Il s'arrête sur la démonstration de DuckDB, qu'il juge riche en questions pour les utilisateurs de Postgres.\n\nIl dit avoir été accroché par une phrase de Hannes Mühleisen. Le résumé du flux ne reprend pas cette phrase ni la conclusion de l'article, je ne peux donc pas en dire plus sans l'avoir lu.",
+      "url": "https://postgr.es/p/9Kl",
+      "points": ["Keynote Data et IA de re:Invent", "Démo DuckDB commentée", "Point de vue d'un contributeur Postgres"],
+      "say": "Andrei Lepikhov commente la démonstration de DuckDB présentée dans la keynote Data et IA d'AWS re:Invent."
+    }
+  ],
+  "items": [
+    {"title": "2026 in LLMs: The year of tools in a loop", "url": "https://simonwillison.net/2027/Jan/1/2026-in-llms/", "why": "Donne un cadre et des chiffres pour situer les agents de code que tu utilises."},
+    {"title": "Codex Desktop sends raw Git diffs to analytics with analytics disabled", "url": "https://github.com/openai/codex/issues/71902", "why": "Le signalement d'origine, utile pour vérifier si tes dépôts locaux sont concernés."},
+    {"title": "A researcher typed \"hi\" into OpenAI's Codex, and seven private credentials left his computer", "url": "https://thenewstack.io/openai-codex-analytics-bug/", "why": "Rappelle de ne pas laisser de secrets en clair dans un dépôt ouvert avec un agent."},
+    {"title": "Anthropic says it 'unintentionally' sent chat and location data to a third party", "url": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift", "why": "Précise quelles données de Claude sont parties chez Sift et pendant combien de temps."},
+    {"title": "This Week In Security: Anacron Backdoor, Ansible Galaxy Breach, German Root Shells, MrBeast Spies", "url": "https://hackaday.com/2027/01/01/this-week-in-security-anacron-backdoor-ansible-galaxy-breach-german-root-shells-mrbeast-spies/", "why": "Liste les versions à vérifier si tu utilises Debian testing, Ubuntu 26.10 ou Ansible Galaxy."},
+    {"title": "Mistral confirms an intruder reached Vibe agent sandboxes", "url": "https://dev.to/hafidzdev/mistral-confirms-an-intruder-reached-vibe-agent-sandboxes-rotate-any-secret-that-sat-in-one-3cmk", "why": "À lire en entier si tu as laissé des secrets dans un bac à sable d'agent."},
+    {"title": "PaperCut Under Attack, Malicious AI Agent Skills, an anacron Backdoor and the ZeroTier Breach", "url": "https://rss.com/podcasts/ship-it-weekly/3492186", "why": "Version audio de la même actualité sécurité, à écouter en déplacement."},
+    {"title": "Tell HN: Travis CI shutting down by July 2027", "url": "https://news.ycombinator.com/item?id=51150413", "why": "Concerne tout projet dont l'intégration continue tourne encore sur Travis."},
+    {"title": "Andrei Lepikhov: DuckDB, PostgreSQL and one keynote demo", "url": "https://postgr.es/p/9Kl", "why": "Un regard côté Postgres sur DuckDB, utile si tu hésites entre les deux pour l'analytique."},
+    {"title": "Meet the new tech laws of 2027", "url": "https://www.theverge.com/policy/1062472/state-tech-ai-laws-2027", "why": "Des règles sur les flux algorithmiques et les deepfakes entrent en vigueur dans plusieurs États américains."}
+  ]
+}
