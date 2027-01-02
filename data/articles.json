@@ -1,5 +1,322 @@
 [
  {
+  "id": "50eff9643a54",
+  "source": "devto-ai",
+  "title": "What Is an AI DAW? 4 Kinds Compared for 2027",
+  "url": "https://dev.to/codeideal/what-is-an-ai-daw-4-kinds-compared-for-2027-1id4",
+  "date": "2027-01-02T01:18:22.000Z",
+  "summary": "An AI-powered DAW is a music studio where software can do part of the work inside your project: play a part, make a sound, turn a knob or write notes. The useful question is not whether a DAW \"has AI\". It is what the AI leaves behind when it is done . Notes you can move, or a recording you can only cut? Going into 2027 there are four kinds. They solve different problems, and you may want two of…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto%2Cformat=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fv521mq7vkle7s5y2kadm.jpg",
+  "fetched": "2027-01-02T01:23:13.322Z"
+ },
+ {
+  "id": "d18dc2196344",
+  "source": "devto-ai",
+  "title": "Show DEV: Signed pagination cursors for MCP servers (now on Launch MCP)",
+  "url": "https://dev.to/kickolegazalab/show-dev-signed-pagination-cursors-for-mcp-servers-now-on-launch-mcp-3bfg",
+  "date": "2027-01-02T01:18:22.000Z",
+  "summary": "Most MCP pagination tutorials stop at registerTool . The dangerous part is what happens when an agent replays a cursor against different filters : the server happily returns a valid-looking page from the wrong result set, with no error. The model then summarizes it as fact. I built a small runnable demo that shows the bug and the fix. 120 in-memory records and two read-only tools: list_records…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F6ucgu8pt5ev2xtau1adb.png",
+  "fetched": "2027-01-02T01:23:13.322Z"
+ },
+ {
+  "id": "f36fc362a133",
+  "source": "devto-ai",
+  "title": "What Should You Ask Claude to Make Music? 15 Prompts That Work",
+  "url": "https://dev.to/codeideal/what-should-you-ask-claude-to-make-music-15-prompts-that-work-3nia",
+  "date": "2027-01-02T01:18:18.000Z",
+  "summary": "Ask Claude for a chord progression and you get a line of text: Am, F, C, G . Then you type it into your music app by hand. Connect Claude to a studio and the chords appear as notes, on a track, with a sound. You press play. You say \"warmer\". It changes them. I make MeloBand, the studio in this article. How do you connect Claude or ChatGPT? (two minutes, once) Open app.meloband.com . It is free…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto%2Cformat=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F5gycrsj2dfdt6r82pgz7.jpg",
+  "fetched": "2027-01-02T01:23:13.322Z"
+ },
+ {
+  "id": "4da530601f63",
+  "source": "devto-ai",
+  "title": "How Do You Connect Claude or ChatGPT to a Music Studio? With One Link",
+  "url": "https://dev.to/meloband/how-do-you-connect-claude-or-chatgpt-to-a-music-studio-with-one-link-4l82",
+  "date": "2027-01-02T01:18:14.000Z",
+  "summary": "MCP lets an AI use other programs. Setting it up often means installing Node, editing a JSON file, restarting an app, and finding out that a comma was missing. For a music studio that is hopeless. The people who would enjoy it most are musicians. So in MeloBand it is now one link. How do you connect Claude or ChatGPT? Open app.meloband.com , then Agents , Connect , and pick your AI. Your AI What…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto%2Cformat=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F5gycrsj2dfdt6r82pgz7.jpg",
+  "fetched": "2027-01-02T01:23:13.322Z"
+ },
+ {
+  "id": "0cc4efb44ffd",
+  "source": "devto-ai",
+  "title": "🔑 Someone Searched Hugging Face for Leaked Keys, Then Read the .env Files of 52 Public Spaces",
+  "url": "https://dev.to/wildbots/someone-searched-hugging-face-for-leaked-keys-then-read-the-env-files-of-52-public-spaces-434g",
+  "date": "2027-01-02T01:18:05.000Z",
+  "summary": "If you have ever pushed a Hugging Face Space with a .env file in it, this one is for you. Between 25 and 31 December 2026, someone used a free public website scanner to read configuration files from public Hugging Face Spaces. WildBots found the public scan records: 187 reads of .env and similar files, and every one of them returned the file. In 11 Spaces, the files held what look like working…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fubcv1bqas8cm3pdzuvny.png",
+  "fetched": "2027-01-02T01:23:13.322Z"
+ },
+ {
+  "id": "60fb5f51f712",
+  "source": "devto-ai",
+  "title": "Casting a group photo into a fixed camera move: roles, validation and failure states",
+  "url": "https://dev.to/feng_tom_544/casting-a-group-photo-into-a-fixed-camera-move-roles-validation-and-failure-states-1elg",
+  "date": "2027-01-02T01:17:29.000Z",
+  "summary": "Turning a group photo into a short video seems like a pure model problem. In practice most of the work is casting rules, input checks and clear failure states. Casting is a schema A team shot has nine possible slots but only one required: the visor leader in slot one. The other roles, such as purple lightning and round shield, are optional. Exposing that as a simple role picker in…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fq21rzgv0j6io1188g3me.png",
+  "fetched": "2027-01-02T01:23:13.322Z"
+ },
+ {
+  "id": "766de3df369a",
+  "source": "devto-ai",
+  "title": "Miles de agentes de IA hacen casi todo el…",
+  "url": "https://dev.to/rriostrujillo/miles-de-agentes-de-ia-hacen-casi-todo-el-3inj",
+  "date": "2027-01-02T01:16:51.000Z",
+  "summary": "Miles de agentes de inteligencia artificial ya hacen casi todo el trabajo en Anthropic, la empresa creadora de Claude, y los humanos apenas alcanzan a seguirles el paso, según una investigación independiente de METR publicada el 22 de diciembre de 2026. METR, un laboratorio de seguridad de IA sin ánimo de lucro, recibió acceso sin precedentes a los empleados y sistemas internos de Anthropic…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Ftechinnovation.cloud%2Fmedia%2Fportadas%2Ffb-2026-08-07-agentes-openai-descontrolados-seguri-4f2e4442.jpg",
+  "fetched": "2027-01-02T01:23:13.322Z"
+ },
+ {
+  "id": "b60f258478aa",
+  "source": "devto-ai",
+  "title": "ReelMCP: recording, diffing, and chaos-testing MCP servers offline",
+  "url": "https://dev.to/ductinhkzz/reelmcp-recording-diffing-and-chaos-testing-mcp-servers-offline-3b88",
+  "date": "2027-01-02T01:16:41.000Z",
+  "summary": "When you wire a Model Context Protocol (MCP) server into an AI agent, normal unit tests stay green right up until something subtle changes upstream. A tool adds a new required parameter or drops readOnlyHint: true . A third-party server upgrade dumps 10 verbose tools into tools/list and quietly burns an extra 6,000+ context tokens before the user even sends a message. Or a 429 Retry-After or…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto%2Cformat=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fil041vd4vgsghppwiwum.png",
+  "fetched": "2027-01-02T01:23:13.322Z"
+ },
+ {
+  "id": "1b34ba116c7f",
+  "source": "devto-ai",
+  "title": "Masking API Keys, JWTs, and .env Secrets in Browser RAM Before Pasting into ChatGPT/Claude",
+  "url": "https://dev.to/alzzabox/masking-api-keys-jwts-and-env-secrets-in-browser-ram-before-pasting-into-chatgptclaude-14a",
+  "date": "2027-01-02T01:15:55.000Z",
+  "summary": "Every developer has pasted a stack trace, curl command, or .env snippet into ChatGPT, Claude, or Gemini under deadline pressure — and only noticed after hitting Enter that a live API key, JWT, or customer phone number was still in there. Why \"Opt Out of Training\" Isn't Enough Disabling model training stops future fine-tuning, not raw data transmission. Your prompt still leaves your machine, gets…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F2r8pyz71siuqfjf29exy.webp",
+  "fetched": "2027-01-02T01:23:13.322Z"
+ },
+ {
+  "id": "57daa7830d2e",
+  "source": "devto-ai",
+  "title": "5 AI Tools to Keep the Same Character Across Images, Video and Voice — Tested With eroq's 40 Free Credits (2027)",
+  "url": "https://dev.to/boss_asdav1_cd4b3e02b0276/5-ai-tools-to-keep-the-same-character-across-images-video-and-voice-tested-with-eroqs-40-free-45mk",
+  "date": "2027-01-02T01:15:30.000Z",
+  "summary": "Sponsored: eroq paid for this mention. The opinions are mine. Links to eroq in this article are my creator links, so I may also earn a commission if you buy through them, at no extra cost to you. This article was drafted with the help of an AI assistant; the test below was run on my own eroq account on 1 January 2027, and every price was checked on that date. Short answer: if you want one saved…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F9oqe772ixqxjv3xikln0.png",
+  "fetched": "2027-01-02T01:23:13.322Z"
+ },
+ {
+  "id": "5dcec6081818",
+  "source": "devto-ai",
+  "title": "How to set up AI customer service on a LINE Official Account: NT$100 a month, seven checks before you switch it on",
+  "url": "https://dev.to/mkn939ai/how-to-set-up-ai-customer-service-on-a-line-official-account-nt100-a-month-seven-checks-before-a71",
+  "date": "2027-01-02T01:15:00.000Z",
+  "summary": "The AI chatbot (beta) built into a LINE Official Account needs no code and costs NT$100 a month before tax on the Chat Advanced plan. What breaks is rarely the setup. It is launch day: permissions nobody sorted, no human exit, one wrong digit in a price. Full setup path, the real cost math, and a launch checklist to finish before you turn it on. TL;DR: A small shop does not need an external…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F6h2bclz8q4qqh9dfvek1.png",
+  "fetched": "2027-01-02T01:23:13.322Z"
+ },
+ {
+  "id": "076eb8a5066e",
+  "source": "devto-ai",
+  "title": "How to Build a RAG App in JavaScript",
+  "url": "https://dev.to/codingbootcampguides/how-to-build-a-rag-app-in-javascript-9lc",
+  "date": "2027-01-02T01:14:40.000Z",
+  "summary": "By Michael Stromberg, Hack Reactor graduate (2016) · Last verified December 3, 2026 In this tutorial you’ll build a “chat with your documents” app in JavaScript: you drop your own notes or docs into a folder, ask a question in a web page, and an AI answers from those documents, citing which ones it used. The technique is called retrieval-augmented generation, or RAG, and it’s how most company…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto%2Cformat=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F2ziojnags6r853e8nfe9.png",
+  "fetched": "2027-01-02T01:23:13.322Z"
+ },
+ {
+  "id": "28aa577481ab",
+  "source": "lobsters",
+  "title": "The synthesis of algorithmic systems (1966)",
+  "url": "https://dl.acm.org/doi/10.1145/1283920.1283921",
+  "date": "2027-01-02T00:23:53.000Z",
+  "summary": "The very first Turing Award lecture. (ACM open access) Comments",
+  "tags": [
+   "dev"
+  ],
+  "image": "",
+  "fetched": "2027-01-02T01:23:13.322Z"
+ },
+ {
+  "id": "ace45460dd04",
+  "source": "hackaday",
+  "title": "Old School No Code Animated LED Sign",
+  "url": "https://hackaday.com/2027/01/01/old-school-no-code-animated-led-sign/",
+  "date": "2027-01-02T00:00:21.000Z",
+  "summary": "Do you like soldering piles of through hole components? Do you scoff at using modern microcontrollers for every project? Do you like LEDs? If you answered yes to any of those questions then this project by [Sergio Ghirardelli] just might be for you. While most of us might be tempted to use an addressable RGB LED matrix and a ESP32, [Sergio Ghirardelli] opted for an old school approach using…",
+  "tags": [
+   "dev",
+   "infra"
+  ],
+  "image": "https://hackaday.com/wp-content/uploads/2026/12/NoCodeLEDSign-feature.png",
+  "fetched": "2027-01-02T01:23:13.322Z"
+ },
+ {
+  "id": "e95e6495008e",
+  "source": "simonw",
+  "title": "2026 in LLMs: The year of tools in a loop",
+  "url": "https://simonwillison.net/2027/Jan/1/2026-in-llms/",
+  "date": "2027-01-01T23:58:18.000Z",
+  "summary": "2026 was an extraordinary year for LLMs. The AI labs found a business model which scored Anthropic a trillion dollar IPO. Agents are a useful category of software now. The practice of software development has been transformed almost beyond recognition - saying that 95% of your code was written by AI is no longer surprising. Deep Blue came for mathematics, cryptography, and game development. We're…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://static.simonwillison.net/static/2027/imagination-class-models.webp",
+  "fetched": "2027-01-02T01:23:13.322Z"
+ },
+ {
+  "id": "8c94ba2a9e79",
+  "source": "uxcollective",
+  "title": "Authenticity is nice until it becomes inconvenient",
+  "url": "https://uxdesign.cc/authenticity-is-nice-until-it-becomes-inconvenient-e970b829b8d3?source=rss----138adf9c44c---4",
+  "date": "2027-01-01T23:27:59.000Z",
+  "summary": "The practical appeal of artificiality and the growing acceptance of AI-generated design. Image source: Adobe Stock As the new year rolls in, many of us who celebrate Christmas will begin the familiar ritual of taking down our Christmas trees. Like many, I will be packing away an artificial tree. The funny thing is, I only made the switch a few years ago—something I had long been reluctant to do…",
+  "tags": [
+   "ux"
+  ],
+  "image": "https://cdn-images-1.medium.com/max/1024/1*XabyRJ7qxs_c4FjRySvRIw.jpeg",
+  "fetched": "2027-01-02T01:23:13.322Z"
+ },
+ {
+  "id": "793dc37abf35",
+  "source": "yt-primetime",
+  "title": "Anthropic Situation got worse",
+  "url": "https://www.youtube.com/watch?v=FSuAT7qgHxI",
+  "date": "2027-01-01T22:42:54.000Z",
+  "summary": "",
+  "tags": [
+   "dev",
+   "video"
+  ],
+  "image": "https://i3.ytimg.com/vi/FSuAT7qgHxI/hqdefault.jpg",
+  "fetched": "2027-01-02T01:23:13.322Z"
+ },
+ {
+  "id": "c79e655d17b0",
+  "source": "lobsters",
+  "title": "A Lean introduction to dependent types",
+  "url": "https://eli.thegreenplace.net/2026/a-lean-introduction-to-dependent-types/",
+  "date": "2027-01-01T21:08:58.000Z",
+  "summary": "Comments",
+  "tags": [
+   "dev"
+  ],
+  "image": "",
+  "fetched": "2027-01-02T01:23:13.322Z"
+ },
+ {
+  "id": "51d23a277cd2",
+  "source": "verge",
+  "title": "Plaud says a hacker may have accessed your private recordings and conversations",
+  "url": "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder",
+  "date": "2027-01-01T21:08:31.000Z",
+  "summary": "Has someone ever recorded you with a Plaud AI voice recorder? It's possible that a hacker now has a complete recording, transcription, and / or AI summary of things you said. Plaud just announced a data breach, one where a hacker actually accessed the data. Plaud is one of the most popular brands of standalone […]",
+  "tags": [
+   "monde"
+  ],
+  "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/08/plaud-note-pro.png?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+  "fetched": "2027-01-02T01:23:13.322Z"
+ },
+ {
+  "id": "f723aa762d3d",
+  "source": "hackaday",
+  "title": "HENON – A CubeSat In Harm’s Way",
+  "url": "https://hackaday.com/2027/01/01/henon-a-cubesat-in-harms-way/",
+  "date": "2027-01-01T21:00:20.000Z",
+  "summary": "We usually see CubeSats as minimalist satellites that get taken along for a ride, but the European Space Agency’s HENON is one that will strike out on its own. A long way out [via IEEE Spectrum ]. HENON’s 12 million – 24 million km retrograde orbit The only CubeSats we can think of offhand with grand propulsive intent were OMOTENASHI and ArgoMoon deployed from Artemis 1, but sadly neither of them…",
+  "tags": [
+   "dev",
+   "infra"
+  ],
+  "image": "https://hackaday.com/wp-content/uploads/2026/12/henon_engine_test.webp",
+  "fetched": "2027-01-02T01:23:13.322Z"
+ },
+ {
+  "id": "16424d3f7c68",
+  "source": "hn",
+  "title": "Detecting speech without AI in just 18 KiB of C",
+  "url": "https://arxiv.org/abs/2612.49265",
+  "date": "2027-01-01T20:54:03.000Z",
+  "summary": "Article URL: https://arxiv.org/abs/2612.49265 Comments URL: https://news.ycombinator.com/item?id=51152038 Points: 126 # Comments: 25",
+  "tags": [
+   "dev",
+   "ia"
+  ],
+  "image": "",
+  "fetched": "2027-01-02T01:23:13.322Z"
+ },
+ {
+  "id": "867d6a59c83b",
+  "source": "lobsters",
+  "title": "pg_statement_rollback v1.7 has been released",
+  "url": "https://www.postgresql.org/about/news/pg_statement_rollback-v17-has-been-released-3509/",
+  "date": "2027-01-01T20:22:54.000Z",
+  "summary": "Comments",
+  "tags": [
+   "dev"
+  ],
+  "image": "",
+  "fetched": "2027-01-02T01:23:13.322Z"
+ },
+ {
+  "id": "fc8b7ec607a9",
+  "source": "hn",
+  "title": "The 1931 Joy of Cooking’s ePub is ready for your phone or e-reader",
+  "url": "https://blog.archive.org/2027/01/01/the-1931-joy-of-cookings-epub-is-ready-for-your-phone-or-e-reader/",
+  "date": "2027-01-01T20:14:16.000Z",
+  "summary": "Article URL: https://blog.archive.org/2027/01/01/the-1931-joy-of-cookings-epub-is-ready-for-your-phone-or-e-reader/ Comments URL: https://news.ycombinator.com/item?id=51151577 Points: 142 # Comments: 44",
+  "tags": [
+   "dev",
+   "ia"
+  ],
+  "image": "https://blog.archive.org/wp-content/uploads/2026/12/Screenshot-2026-12-31-at-10.59.35-AM.png",
+  "fetched": "2027-01-02T01:23:13.322Z"
+ },
+ {
   "id": "7b8da3908967",
   "source": "devto-ai",
   "title": "Coverage Cat's Personal Insurance Agent: How a Licensed AI Broker Handles Compliance, State Filings, and Policy Binding Without a Human in the Loop",
@@ -181,6 +498,20 @@
   "fetched": "2027-01-01T20:11:31.620Z"
  },
  {
+  "id": "cf0de158900a",
+  "source": "hn",
+  "title": "Tell HN: Travis CI shutting down by July 2027",
+  "url": "https://news.ycombinator.com/item?id=51150413",
+  "date": "2027-01-01T18:48:35.000Z",
+  "summary": "I've been using Travis CI for a while now. Yesterday I got this notification: Dear Customer, First, thank you for your continued support over the years. The Travis CI team has cherished the opportunity to work with our developer community and deliver innovative CI/CD solutions. The competitive landscape has changed significantly, and we have made the difficult decision to discontinue the Travis…",
+  "tags": [
+   "dev",
+   "ia"
+  ],
+  "image": "",
+  "fetched": "2027-01-02T01:23:13.322Z"
+ },
+ {
   "id": "61822e966968",
   "source": "hn",
   "title": "OoOpsie: A new project from Matt Godbolt",
@@ -276,6 +607,19 @@
   "fetched": "2027-01-01T20:11:31.620Z"
  },
  {
+  "id": "5b7dd9612167",
+  "source": "nngroup",
+  "title": "UX Quiz: 2026 Year in Review",
+  "url": "https://www.nngroup.com/articles/ux-quiz/?utm_source=rss&utm_medium=feed&utm_campaign=rss-syndication",
+  "date": "2027-01-01T18:00:00.000Z",
+  "summary": "Summary: Test your usability knowledge by taking our quiz. All questions and answers are based on articles that we published last year. Reveal answer Read Full Article",
+  "tags": [
+   "ux"
+  ],
+  "image": "https://media.nngroup.com/media/articles/opengraph_images/UX_Quiz_2026_Opengraph.png",
+  "fetched": "2027-01-02T01:23:13.322Z"
+ },
+ {
   "id": "0c61902ec482",
   "source": "techcabal",
   "title": "Foreign banks inject $33 million into Kenyan units as capital deadline expires",
@@ -308,7 +652,7 @@
   "title": "TRELLIS.3",
   "url": "https://microsoft.github.io/TRELLIS.3/",
   "date": "2027-01-01T17:06:58.000Z",
-  "summary": "Article URL: https://microsoft.github.io/TRELLIS.3/ Comments URL: https://news.ycombinator.com/item?id=51148915 Points: 312 # Comments: 113",
+  "summary": "Article URL: https://microsoft.github.io/TRELLIS.3/ Comments URL: https://news.ycombinator.com/item?id=51148915 Points: 665 # Comments: 225",
   "tags": [
    "dev",
    "ia"
@@ -348,7 +692,7 @@
   "title": "Newer Claude seems more willing to implement user tracking",
   "url": "https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking",
   "date": "2027-01-01T16:38:30.000Z",
-  "summary": "Article URL: https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking Comments URL: https://news.ycombinator.com/item?id=51148557 Points: 140 # Comments: 41",
+  "summary": "Article URL: https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking Comments URL: https://news.ycombinator.com/item?id=51148557 Points: 253 # Comments: 91",
   "tags": [
    "dev",
    "ia"
@@ -362,7 +706,7 @@
   "title": "Chongqing on Cyberpunk 35mm",
   "url": "https://shellzine.net/chongqing-on-cyberpunk-35mm/",
   "date": "2027-01-01T16:32:13.000Z",
-  "summary": "Article URL: https://shellzine.net/chongqing-on-cyberpunk-35mm/ Comments URL: https://news.ycombinator.com/item?id=51148479 Points: 132 # Comments: 23",
+  "summary": "Article URL: https://shellzine.net/chongqing-on-cyberpunk-35mm/ Comments URL: https://news.ycombinator.com/item?id=51148479 Points: 202 # Comments: 53",
   "tags": [
    "dev",
    "ia"
@@ -417,7 +761,7 @@
   "title": "What if the bottleneck is software demand, not supply?",
   "url": "https://codemanship.wordpress.com/2027/01/01/what-if-the-bottleneck-is-software-demand-not-supply/",
   "date": "2027-01-01T15:43:02.000Z",
-  "summary": "Article URL: https://codemanship.wordpress.com/2027/01/01/what-if-the-bottleneck-is-software-demand-not-supply/ Comments URL: https://news.ycombinator.com/item?id=51147917 Points: 224 # Comments: 243",
+  "summary": "Article URL: https://codemanship.wordpress.com/2027/01/01/what-if-the-bottleneck-is-software-demand-not-supply/ Comments URL: https://news.ycombinator.com/item?id=51147917 Points: 465 # Comments: 437",
   "tags": [
    "dev",
    "ia"
@@ -431,12 +775,26 @@
   "title": "The frustrations of Show HN in the AI age",
   "url": "https://timjansen.id/p/feed/post/21",
   "date": "2027-01-01T15:42:20.000Z",
-  "summary": "Article URL: https://timjansen.id/p/feed/post/21 Comments URL: https://news.ycombinator.com/item?id=51147905 Points: 187 # Comments: 127",
+  "summary": "Article URL: https://timjansen.id/p/feed/post/21 Comments URL: https://news.ycombinator.com/item?id=51147905 Points: 283 # Comments: 177",
   "tags": [
    "dev",
    "ia"
   ],
-  "fetched": "2027-01-01T20:11:31.620Z"
+  "fetched": "2027-01-01T20:11:31.620Z",
+  "image": ""
+ },
+ {
+  "id": "29e92300e8b1",
+  "source": "lobsters",
+  "title": "Agents Don’t Hallucinate",
+  "url": "https://lucumr.pocoo.org/2027/1/1/agents-dont-hallucinate/",
+  "date": "2027-01-01T15:22:21.000Z",
+  "summary": "I figured maybe lobsters would be interested in this. I had more than one discussion here and on hackernews over the last year where I hard some statements about how hallucinations are causing problems and I figured this post might be helpful. Comments",
+  "tags": [
+   "dev"
+  ],
+  "image": "https://lucumr.pocoo.org/social/2027-01-01-agents-dont-hallucinate-social.png",
+  "fetched": "2027-01-02T01:23:13.322Z"
  },
  {
   "id": "5ffcdbc4e948",
@@ -550,6 +908,20 @@
   "fetched": "2027-01-01T20:11:31.620Z"
  },
  {
+  "id": "0cd76b46ab14",
+  "source": "hn",
+  "title": "Ask HN: What tools are you using to avoid AI lock in?",
+  "url": "https://news.ycombinator.com/item?id=51147014",
+  "date": "2027-01-01T14:12:19.000Z",
+  "summary": "If 2026 has taught us anything, it's that AI coding agents have become an irreplaceable critical piece of business infrastructure and that they will only become more important moving forward. With Anthropic's recent fall from grace people are also re-learning that relying on a single vendor for critical business functions is a recipe for disaster. Furthermore, there is also a tremendous amount of…",
+  "tags": [
+   "dev",
+   "ia"
+  ],
+  "image": "",
+  "fetched": "2027-01-02T01:23:13.322Z"
+ },
+ {
   "id": "8ae0750b5fdb",
   "source": "verge",
   "title": "Bela Lugosi’s Dracula and Boris Karloff’s Frankenstein are now in the public domain",
@@ -561,6 +933,20 @@
   ],
   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-517727286.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
   "fetched": "2027-01-01T20:11:31.620Z"
+ },
+ {
+  "id": "fd7000602dea",
+  "source": "hn",
+  "title": "Show HN: OoOpsie – Out-of-order pipeline simulator and interactive explorer",
+  "url": "https://ooopsie.dev/",
+  "date": "2027-01-01T13:29:19.000Z",
+  "summary": "A visualiser for all the cool things that CPUs do, and a large selection of different types of CPUs to experiment with. The culmination of my \"retirement plan\" except I was able to do it before I retired... AI Disclaimer: site was written with heavy AI assistance ( https://xania.org/202701/introducing-ooopsie has more details) Comments URL: https://news.ycombinator.com/item?id=51146566 Points…",
+  "tags": [
+   "dev",
+   "ia"
+  ],
+  "image": "https://ooopsie.dev/preview.png",
+  "fetched": "2027-01-02T01:23:13.322Z"
  },
  {
   "id": "8536342a94db",
@@ -582,7 +968,7 @@
   "title": "Ask HN: What career will you switch to when AI replaces developers?",
   "url": "https://news.ycombinator.com/item?id=51146328",
   "date": "2027-01-01T13:04:49.000Z",
-  "summary": "Last time I posted this, 11 months ago: https://news.ycombinator.com/item?id=46796779 Comments URL: https://news.ycombinator.com/item?id=51146328 Points: 188 # Comments: 425",
+  "summary": "Last time I posted this, 11 months ago: https://news.ycombinator.com/item?id=46796779 Comments URL: https://news.ycombinator.com/item?id=51146328 Points: 398 # Comments: 837",
   "tags": [
    "dev",
    "ia"
@@ -622,7 +1008,7 @@
   "title": "localhost has automatic subdomains",
   "url": "https://charemza.name/blog/posts/development/tips/subdomains-of-localhost/",
   "date": "2027-01-01T12:46:10.000Z",
-  "summary": "Article URL: https://charemza.name/blog/posts/development/tips/subdomains-of-localhost/ Comments URL: https://news.ycombinator.com/item?id=51146184 Points: 704 # Comments: 147",
+  "summary": "Article URL: https://charemza.name/blog/posts/development/tips/subdomains-of-localhost/ Comments URL: https://news.ycombinator.com/item?id=51146184 Points: 871 # Comments: 198",
   "tags": [
    "dev",
    "ia"
@@ -1463,6 +1849,20 @@
   "fetched": "2027-01-01T20:11:31.620Z"
  },
  {
+  "id": "be52d4d70c14",
+  "source": "vercel",
+  "title": "River-1-Base now available on AI Gateway",
+  "url": "https://vercel.com/changelog/river-1-base-now-available-on-ai-gateway",
+  "date": "2027-01-01T00:00:00.000Z",
+  "summary": "",
+  "tags": [
+   "front",
+   "infra"
+  ],
+  "image": "https://assets.vercel.com/image/upload/contentful/image/e5382hct74si/4VdvjOOI1azyaXeWnbUUrh/5487eac95db7f7e09894457985ea01ea/image.png",
+  "fetched": "2027-01-02T01:23:13.322Z"
+ },
+ {
   "id": "c92d70efdcf8",
   "source": "lobsters",
   "title": "Meta: Should Lobsters allow LaTeX in comments?",
@@ -2032,7 +2432,7 @@
   "title": "River-1-Base: 2.66T-parameter open-weight model",
   "url": "https://river.ai/river-1-base",
   "date": "2026-12-31T18:35:42.000Z",
-  "summary": "https://x.com/river_ai_inc/status/2138699338805301254 Comments URL: https://news.ycombinator.com/item?id=51136885 Points: 1040 # Comments: 261",
+  "summary": "https://x.com/river_ai_inc/status/2138699338805301254 Comments URL: https://news.ycombinator.com/item?id=51136885 Points: 1079 # Comments: 263",
   "tags": [
    "dev",
    "ia"
@@ -63728,129 +64128,5 @@
   ],
   "fetched": "2026-12-08T12:05:35.392Z",
   "image": "https://i1.ytimg.com/vi/lOqm7UGEbwo/hqdefault.jpg"
- },
- {
-  "id": "708d098abfcc",
-  "source": "claude-code",
-  "title": "v2.1.335",
-  "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.335",
-  "date": "2026-12-03T00:17:36.000Z",
-  "summary": "What's changed Added claude mcp add --web to add a remote MCP server as a claude.ai connector from your terminal, on paid plans Added Tab completion for /model , /effort , /mcp , /advisor , /tui and /color arguments; in these and the /plugin and /config menus, Enter runs what you typed unless you arrow to a row Added click to view: in fullscreen outside VS Code, in a git repository and a window…",
-  "tags": [
-   "ia",
-   "release"
-  ],
-  "fetched": "2026-12-08T11:36:38.489Z",
-  "image": "https://avatars.githubusercontent.com/u/76263028?s=60&v=4"
- },
- {
-  "id": "87f55716a176",
-  "source": "vercel",
-  "title": "AI SDK 7.1",
-  "url": "https://vercel.com/blog/ai-sdk-7-1",
-  "date": "2026-12-03T00:00:00.000Z",
-  "summary": "",
-  "tags": [
-   "front",
-   "infra"
-  ],
-  "fetched": "2026-12-08T11:36:38.489Z",
-  "image": "https://assets.vercel.com/image/upload/contentful/image/e5382hct74si/42V6UgULK6LEuEAaNNeJ48/35175635fe3644bc50b09cac2bcc52b9/image.png"
- },
- {
-  "id": "d2b0b027850d",
-  "source": "vercel",
-  "title": "Qwen4-35B-A3B now available on AI Gateway",
-  "url": "https://vercel.com/changelog/qwen4-35b-a3b-now-available-on-ai-gateway",
-  "date": "2026-12-03T00:00:00.000Z",
-  "summary": "",
-  "tags": [
-   "front",
-   "infra"
-  ],
-  "fetched": "2026-12-08T11:36:38.489Z",
-  "image": "https://assets.vercel.com/image/upload/contentful/image/e5382hct74si/2aBIEKewKIpdYSPv9E76Wn/5a0957249bafced81d33df0534df0187/Vercel_x_Qwen.png"
- },
- {
-  "id": "0d78270a326e",
-  "source": "vercel",
-  "title": "MAI-Transcribe-2.5 now available on AI Gateway",
-  "url": "https://vercel.com/changelog/mai-transcribe-2-5-now-available-on-ai-gateway",
-  "date": "2026-12-03T00:00:00.000Z",
-  "summary": "",
-  "tags": [
-   "front",
-   "infra"
-  ],
-  "fetched": "2026-12-08T11:36:38.489Z",
-  "image": "https://assets.vercel.com/image/upload/contentful/image/e5382hct74si/4VUQPah80J1WYBwplwXQjh/341d68a8100d89550907348d511d49db/image__111_.png"
- },
- {
-  "id": "d33e8e160f15",
-  "source": "vercel",
-  "title": "MiniMax M4 now available on AI Gateway",
-  "url": "https://vercel.com/changelog/minimax-m4-now-available-on-ai-gateway",
-  "date": "2026-12-03T00:00:00.000Z",
-  "summary": "",
-  "tags": [
-   "front",
-   "infra"
-  ],
-  "fetched": "2026-12-08T11:36:38.489Z",
-  "image": "https://assets.vercel.com/image/upload/contentful/image/e5382hct74si/20yZQiIRVIrL4Y5mvQlsTe/3c8935388762292ca142432e205b9b9f/Vercel_x_MiniMax.png"
- },
- {
-  "id": "e8a2dcab469a",
-  "source": "simonw",
-  "title": "Datasette Charts: Datasette Advent Day 2",
-  "url": "https://simonwillison.net/2026/Dec/2/datasette-charts/",
-  "date": "2026-12-02T23:59:03.000Z",
-  "summary": "Datasette Charts: Datasette Advent Day 2 Datasette Charts is a brand new plugin for Datasette, which suggests charts automatically based on the shape of your data. I recorded a new video demo where I take iNaturalist sightings of brown pelicans and explore them using maps, line charts, bar charts, calendar heatmaps and box charts. Tags: visualization , youtube , datasette , datasette-charts",
-  "tags": [
-   "ia",
-   "dev"
-  ],
-  "fetched": "2026-12-08T11:36:38.489Z",
-  "image": ""
- },
- {
-  "id": "ed7228dc1ad9",
-  "source": "uxcollective",
-  "title": "The designer you can’t afford to cut",
-  "url": "https://uxdesign.cc/the-designer-you-cant-afford-to-cut-fee56bbb4beb?source=rss----138adf9c44c---4",
-  "date": "2026-12-02T22:16:37.000Z",
-  "summary": "What happens to the designer’s job when the same person has to figure out why customers are leaving and ship a fix by Friday? Credit: Cutting Jobs Through Redundancy Illustration by CIPHR Connect, via Wikimedia Commons For a Stanford course, I gave an AI design-system auditor a link nobody could see. The text and background each used an approved color. Both were white. Then I gave it a…",
-  "tags": [
-   "ux"
-  ],
-  "fetched": "2026-12-08T12:05:35.392Z",
-  "image": ""
- },
- {
-  "id": "3004db145c3d",
-  "source": "uxcollective",
-  "title": "Missing trash cans, shifting norms",
-  "url": "https://uxdesign.cc/why-japan-has-started-asking-you-not-to-eat-while-walking-1820fd19f1fe?source=rss----138adf9c44c---4",
-  "date": "2026-12-02T22:15:36.000Z",
-  "summary": "On the expiration date of design, and why we&#x2019;re asked not to eat while walking Continue reading on UX Collective »",
-  "tags": [
-   "ux"
-  ],
-  "fetched": "2026-12-08T12:05:35.392Z",
-  "image": ""
- },
- {
-  "id": "fba84d01a3af",
-  "source": "yt-primetime",
-  "title": "They didn't Nerf the model",
-  "url": "https://www.youtube.com/shorts/XcwT_MiSE8w",
-  "date": "2026-12-02T21:11:25.000Z",
-  "summary": "",
-  "tags": [
-   "dev",
-   "video"
-  ],
-  "fetched": "2026-12-08T12:05:35.392Z",
-  "image": "https://i1.ytimg.com/vi/XcwT_MiSE8w/hqdefault.jpg"
  }
 ]
