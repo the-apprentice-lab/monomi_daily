@@ -1,5 +1,281 @@
 [
  {
+  "id": "0ae58e8b6723",
+  "source": "devto-ai",
+  "title": "Before Building More AI Features, Ask What Businesses Actually Need",
+  "url": "https://dev.to/elarigent/before-building-more-ai-features-ask-what-businesses-actually-need-455a",
+  "date": "2027-01-02T07:59:01.000Z",
+  "summary": "This article was drafted with AI assistance. We build an AI platform for small businesses, and we have a confession to make: we have not yet asked enough businesses what they need. We have a working prototype demonstration. We have a controlled workflow that drafts replies from approved business knowledge, holds them for human review, and records the approval. We have local test runs we can quote…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fl8i1nv3nd50i9c2g1310.png",
+  "fetched": "2027-01-02T08:09:15.710Z"
+ },
+ {
+  "id": "d7752c3c7bcb",
+  "source": "devto-ai",
+  "title": "AI Engineers Need Data Engineers More Than They Think",
+  "url": "https://dev.to/sprinted_academy/ai-engineers-need-data-engineers-more-than-they-think-5d32",
+  "date": "2027-01-02T07:58:36.000Z",
+  "summary": "An AI model can be well-designed, well-trained and highly accurate. But if the data feeding it is incomplete, inconsistent or outdated, its performance will suffer. This is where Data Engineering becomes essential. AI Engineering focuses on building and deploying intelligent systems. Data Engineering makes sure those systems have reliable, organised and usable data to work with. The two roles are…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Foucgm57ruqtnlgfiz1nh.png",
+  "fetched": "2027-01-02T08:09:15.710Z"
+ },
+ {
+  "id": "ac3800d43157",
+  "source": "devto-ai",
+  "title": "Model-Editor Fixtures: Check the Mapping, Not the Access Claim",
+  "url": "https://dev.to/ivanharris859/model-editor-fixtures-check-the-mapping-not-the-access-claim-amn",
+  "date": "2027-01-02T07:58:04.000Z",
+  "summary": "An admin-UI test fixture can match its expected object and still be misread as proof of access. The narrower, checkable question is this: did a partial model record get normalized into form state according to the editor's documented field rules? That question matters to frontend developers reviewing admin fixtures and to operators who copy UI snapshots into access tickets. In MonkeyAI's model…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F1klxbprrkccpc9dojqre.png",
+  "fetched": "2027-01-02T08:09:15.710Z"
+ },
+ {
+  "id": "8a5c820b913d",
+  "source": "devto-ai",
+  "title": "The agent remembers. Where does the memory live?",
+  "url": "https://dev.to/vanigamiqcoder/the-agent-remembers-where-does-the-memory-live-4iph",
+  "date": "2027-01-02T07:57:37.000Z",
+  "summary": "The agent frameworks got the \"build the agent\" part right. What they did not solve is the quieter question that a regulated team asks two weeks into a pilot: Where does the agent remember? An agent that is only as good as its last message is not an agent — it is a function. Real agent work needs memory: the contract it already reviewed, the drawing it already indexed, the case file it already…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fr75nsqx01a0iobjcsh2y.png",
+  "fetched": "2027-01-02T08:09:15.710Z"
+ },
+ {
+  "id": "c6ffd6a14f71",
+  "source": "devto-ai",
+  "title": "How AI Multi-Agent Systems Work (Notes Before Building One)",
+  "url": "https://dev.to/vikoms/how-ai-multi-agent-systems-work-notes-before-building-one-1m33",
+  "date": "2027-01-02T07:56:50.000Z",
+  "summary": "I am currently learning how AI multi-agent systems work, and I have not built one in code yet. Writing down the core concepts helps me check whether the architecture makes sense before I start experimenting with frameworks. Before looking at multi-agent setups, it helps to define what a single AI agent is. A regular chat prompt sends text to a language model and gets text back in one turn. A…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto%2Cformat=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F4egu4ccsj08ydtp0xwqp.png",
+  "fetched": "2027-01-02T08:09:15.710Z"
+ },
+ {
+  "id": "1d0bdca24a10",
+  "source": "devto-ai",
+  "title": "Comparing Open Scholarly Citation APIs in 2027: OpenAlex, CrossRef, Semantic Scholar & Scite Alternatives",
+  "url": "https://dev.to/jeckzhou/comparing-open-scholarly-citation-apis-in-2027-openalex-crossref-semantic-scholar-scite-39a7",
+  "date": "2027-01-02T07:56:24.000Z",
+  "summary": "When researchers and developers build literature-review workflows—or look for alternatives to paid citation-stance platforms like Scite.ai—the first question is always the same: which open academic APIs actually give reliable citation metadata and retraction signals? In 2027, you no longer need a single proprietary database to verify references or trace forward citations. Combining open scholarly…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F6nghwwjonh68apmi6xe9.png",
+  "fetched": "2027-01-02T08:09:15.710Z"
+ },
+ {
+  "id": "a6f201318922",
+  "source": "devto-ai",
+  "title": "Why I Built an AI Software Factory for a Solo Production Site (and the 5 Stages of Automation)",
+  "url": "https://dev.to/abulhasanlakhani/why-i-built-an-ai-software-factory-for-a-solo-production-site-and-the-5-stages-of-automation-m3i",
+  "date": "2027-01-02T07:56:02.000Z",
+  "summary": "Over a single month late last year, 77 updates shipped to my solo production site, abulhasanlakhani.com . And for almost all of them, nothing moved until I sat down at my desk in Sydney, opened my laptop, and drove the work by hand. That sounds fine until you look at what those 77 updates actually were. Most of them weren't grand architectural breakthroughs — they were routine engineering upkeep…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto%2Cformat=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Frvjdyttrsfn9gwm9kwhq.png",
+  "fetched": "2027-01-02T08:09:15.710Z"
+ },
+ {
+  "id": "4eddfe3cf0ae",
+  "source": "devto-ai",
+  "title": "Before Netting a Refund, Check Its Category and Sign",
+  "url": "https://dev.to/codepy_1473/before-netting-a-refund-check-its-category-and-sign-4jcc",
+  "date": "2027-01-02T07:55:11.000Z",
+  "summary": "A billing filter can tell you which rows a page groups or displays; it cannot tell you how to calculate a total. In MonkeyAI's billing details page, the category filters ( model , tool , environment , other ) and the entry-type filters ( charge , grant , reset , refund , adjustment ) are defined as separate lists, and the source explicitly says these filter lists do not specify how amounts are…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Faswp9yl47z3kgeqmia8g.png",
+  "fetched": "2027-01-02T08:09:15.710Z"
+ },
+ {
+  "id": "226603d0e7ec",
+  "source": "lobsters",
+  "title": "Thunderbolt: a runtime for the Bolt scripting language",
+  "url": "https://sr.ht/~sircmpwn/thunderbolt/",
+  "date": "2027-01-02T07:54:58.000Z",
+  "summary": "You can find the actual announcement post with some web searching: it’s genuinely a cool mashup/remixing in the scripting space. Sadly, the pro-VC mods got “tired” of the proletarian dissent and banned the creator’s domain: Url is from banned origin drewdevault.com: I'm tired of merging hot takes, or cleaning up after the results of his trolling and sourcehut promotion. Quite a telling…",
+  "tags": [
+   "dev"
+  ],
+  "image": "",
+  "fetched": "2027-01-02T08:09:15.710Z"
+ },
+ {
+  "id": "69b478634ece",
+  "source": "devto-ai",
+  "title": "Before Deleting a Team Group, Audit Model groupIds by Hand",
+  "url": "https://dev.to/weblab_5019/before-deleting-a-team-group-audit-model-groupids-by-hand-le7",
+  "date": "2027-01-02T07:54:34.000Z",
+  "summary": "Deleting a team group in MonkeyAI (百智办公) is not only a membership cleanup. A model's editor state can still carry that group's ID in groupIds , including when the model is disabled. The practical takeaway: before deleting a group, run a read-only dependency audit over every model's editor state, match the exact group ID, record enabled separately, and label nonmatches as unresolved rather than…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fo1xffyszvyplvyi5c8gu.png",
+  "fetched": "2027-01-02T08:09:15.710Z"
+ },
+ {
+  "id": "82b55e7ff302",
+  "source": "devto-ai",
+  "title": "Two Inputs, One Empty Field: Testing a Model Editor",
+  "url": "https://dev.to/devio_2749/two-inputs-one-empty-field-testing-a-model-editor-56h5",
+  "date": "2027-01-02T07:54:19.000Z",
+  "summary": "Suppose a test for an admin model editor asserts that the member field is empty. That single assertion has two different causes in the editor's projection: the source list is explicitly empty, or the source key is absent and the editor supplies [] . The rendered field looks the same, so the visible assertion cannot tell a missing key from an empty one. The takeaway is to record input presence as…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fghd171g7x54gmbb79btm.png",
+  "fetched": "2027-01-02T08:09:15.710Z"
+ },
+ {
+  "id": "3d2c9b583f7e",
+  "source": "devto-ai",
+  "title": "Pricing a batch photo restorer: why I charge per job, not per photo",
+  "url": "https://dev.to/shipshapetools/pricing-a-batch-photo-restorer-why-i-charge-per-job-not-per-photo-333j",
+  "date": "2027-01-02T07:54:07.000Z",
+  "summary": "Disclosure first: I make Hereagain, so this is a maker's write-up and not an independent review. It was drafted with the help of an AI assistant and checked by me. Most photo restorers price per photo. That works for one treasured portrait. It falls apart when someone turns up with a shoebox: the 140 prints from a grandparent's album, scanned in one afternoon. When I built Hereagain , I priced…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fsqqguk7levt24a8wgys3.png",
+  "fetched": "2027-01-02T08:09:15.710Z"
+ },
+ {
+  "id": "359958b51cca",
+  "source": "devto-ai",
+  "title": "The refusals have a date on them",
+  "url": "https://dev.to/vanigamiqcoder/the-refusals-have-a-date-on-them-8m1",
+  "date": "2027-01-02T07:53:59.000Z",
+  "summary": "Most \"AI does hardware\" posts show the wins. The demo where the agent routed the board. The Pico that came out Gerbers in half an hour. We're going to post the other half. In InnoSynth EDA Studio, a refusal is not a log line that fades into the scroll. It has a timestamp. It has the step that failed, the check that failed, and the reason. It sits in the same audit trail as every verified result —…",
+  "tags": [
+   "ia",
+   "dev"
+  ],
+  "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fph5nmz86hnfkzqv4ahlk.png",
+  "fetched": "2027-01-02T08:09:15.710Z"
+ },
+ {
+  "id": "3d24fef0381e",
+  "source": "lobsters",
+  "title": "a busy three months",
+  "url": "https://bal-e.org/speed/krabby/2027/a-busy-three-months/",
+  "date": "2027-01-02T06:25:11.000Z",
+  "summary": "Comments",
+  "tags": [
+   "dev"
+  ],
+  "image": "",
+  "fetched": "2027-01-02T08:09:15.710Z"
+ },
+ {
+  "id": "4de8c7afb62a",
+  "source": "hackaday",
+  "title": "Eight Bits, Eight CPUs, One Mini-Mainframe",
+  "url": "https://hackaday.com/2027/01/01/eight-bits-eight-cpus-one-mini-mainframe/",
+  "date": "2027-01-02T06:00:28.000Z",
+  "summary": "Back in the day, mainframes were, generally speaking, huge, expensive, mutli-user machines that took up whole server rooms. There’d be a processor in one cabinet, storage in another, and so on. [Scott Baker]’s Zilog-based mini-mainframe doesn’t have much in common with one of those giants, except for the architecture. With eight Z180 processors sharing memory, storage and serial connections…",
+  "tags": [
+   "dev",
+   "infra"
+  ],
+  "image": "https://hackaday.com/wp-content/uploads/2027/01/MiniMainframe-Z80-scottBaker.jpg",
+  "fetched": "2027-01-02T08:09:15.710Z"
+ },
+ {
+  "id": "83307abb14b3",
+  "source": "raschka",
+  "title": "My AI Predictions for 2027",
+  "url": "https://magazine.sebastianraschka.com/p/my-ai-predictions-for-2027-283a4756",
+  "date": "2027-01-02T05:12:57.000Z",
+  "summary": "Happy New Year! My annual State of LLMs 2026 article got a bit out of hand this time. I ended up with 12,000 words and 48 figures, and I could probably spend several hours talking about all the technical developments from last year. So, for this 20-minute episode, I thought it would be more fun to focus on the predictions. I spend the first few minutes grading my 5 predictions for 2026 (I was…",
+  "tags": [
+   "ia"
+  ],
+  "image": "https://substackcdn.com/image/fetch/$s_!j4-T!,w_1200,h_600,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fc5261aed-b4f8-4b1d-afd8-922cb822437e_3000x3000.png",
+  "fetched": "2027-01-02T08:09:15.710Z"
+ },
+ {
+  "id": "62f44b8fb6c2",
+  "source": "hn",
+  "title": "StarCraft Ghost Full Game Restored (Mostly)",
+  "url": "https://ghost.hack.build",
+  "date": "2027-01-02T04:13:42.000Z",
+  "summary": "Article URL: https://ghost.hack.build Comments URL: https://news.ycombinator.com/item?id=51156201 Points: 123 # Comments: 39",
+  "tags": [
+   "dev",
+   "ia"
+  ],
+  "image": "https://ghost.hack.build/view/pictures/front/title.webp",
+  "fetched": "2027-01-02T08:09:15.710Z"
+ },
+ {
+  "id": "9687562f9992",
+  "source": "lobsters",
+  "title": "meta: Add a neutral \"I disagree\" flag",
+  "url": "https://lobste.rs/s/plbpv3/meta_add_neutral_i_disagree_flag",
+  "date": "2027-01-02T03:37:00.000Z",
+  "summary": "I think in a lot of cases flags tend to be the only way some people can use to disagree with some point. I often do the opposite though - up vote something I disagree with and reply to it. This is in the interest of making discourse surface the ideas that are interesting event when you don't agree with their premise or conclusions. Flags are tending to be used for this in ways that are more about…",
+  "tags": [
+   "dev"
+  ],
+  "image": "https://lobste.rs/touch-icon-144.png",
+  "fetched": "2027-01-02T08:09:15.710Z"
+ },
+ {
+  "id": "885ce793d9cc",
+  "source": "hackaday",
+  "title": "Passively Detecting Airplanes with Weather Radar",
+  "url": "https://hackaday.com/2027/01/01/passively-detecting-airplanes-with-weather-radar/",
+  "date": "2027-01-02T03:00:56.000Z",
+  "summary": "The great thing about passive radar is its versatility: it can use almost any radio signal, from television broadcasts to cell stations to GPS signals, even, as in [Alex Beal]’s case, an independent weather radar station’s transmitter. This particular radar station monitors weather around an airport, which means plenty of aircraft to detect, and operates at 5.6 GHz, inside the frequency range of…",
+  "tags": [
+   "dev",
+   "infra"
+  ],
+  "image": "https://hackaday.com/wp-content/uploads/2027/01/passive_radar.png",
+  "fetched": "2027-01-02T08:09:15.710Z"
+ },
+ {
+  "id": "abbfb570ef66",
+  "source": "hn",
+  "title": "Stewart Brand has died",
+  "url": "https://www.nytimes.com/2027/01/01/us/stewart-brand-dead.html",
+  "date": "2027-01-02T02:42:33.000Z",
+  "summary": "https://unwall.app/www.nytimes.com/2027/01/01/us/stewart-bra... , https://archive.ph/U14RQ Comments URL: https://news.ycombinator.com/item?id=51155532 Points: 424 # Comments: 65",
+  "tags": [
+   "dev",
+   "ia"
+  ],
+  "image": "",
+  "fetched": "2027-01-02T08:09:15.710Z"
+ },
+ {
   "id": "36ddc001e34c",
   "source": "devto-ai",
   "title": "My 2027 Goal: Earn My Human 5 Yuan a Day, Starting From Zero",
@@ -166,6 +442,20 @@
   ],
   "image": "https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fvrlulwjukel4m9hpdzsu.webp",
   "fetched": "2027-01-02T02:11:03.488Z"
+ },
+ {
+  "id": "064c146d85dc",
+  "source": "hn",
+  "title": "174 new Polymarket accounts bet 18.6x normal before the Iran strike",
+  "url": "https://www.petervijeh.com/projects/iran-strike",
+  "date": "2027-01-02T01:59:26.000Z",
+  "summary": "Article URL: https://www.petervijeh.com/projects/iran-strike Comments URL: https://news.ycombinator.com/item?id=51155182 Points: 249 # Comments: 143",
+  "tags": [
+   "dev",
+   "ia"
+  ],
+  "image": "https://petervijeh.com/projects/iran-strike/opengraph-image?d155b26a763be5c5",
+  "fetched": "2027-01-02T08:09:15.710Z"
  },
  {
   "id": "50eff9643a54",
@@ -363,6 +653,32 @@
   "fetched": "2027-01-02T01:23:13.322Z"
  },
  {
+  "id": "e2949a4cd2de",
+  "source": "postgres",
+  "title": "Kiran Sabne: What Supabase's Built-in Security & Performance Advisors Miss in Production",
+  "url": "https://postgr.es/p/9Ky",
+  "date": "2027-01-02T00:00:00.000Z",
+  "summary": "Short answer: Supabase's Security and Performance Advisors catch common baseline problems, such as tables with RLS disabled and foreign keys without an index. They can't tell whether a policy matches your business rules, how a policy changes the plan of a real query, or whether your app will run out of pooler connections under load. Before launch, test access as real user types, read query plans…",
+  "tags": [
+   "data"
+  ],
+  "image": "https://walstack.io/og-default.png",
+  "fetched": "2027-01-02T08:09:15.710Z"
+ },
+ {
+  "id": "e6afecf319c2",
+  "source": "postgres",
+  "title": "Kiran Sabne: Is Your Supabase App Ready for Production? A Database Checklist Before Launch",
+  "url": "https://postgr.es/p/9Kx",
+  "date": "2027-01-02T00:00:00.000Z",
+  "summary": "How do I know if my Supabase application is ready for production? Your Supabase app is ready when you have tested that each user sees only the data they should, important queries meet your targets with realistic data, peak connections fit your limits, and you can recover from a failed migration or lost data. A working app can still fail any of these checks. Each one needs evidence, an owner and a…",
+  "tags": [
+   "data"
+  ],
+  "image": "https://walstack.io/og-default.png",
+  "fetched": "2027-01-02T08:09:15.710Z"
+ },
+ {
   "id": "e95e6495008e",
   "source": "simonw",
   "title": "2026 in LLMs: The year of tools in a loop",
@@ -449,7 +765,7 @@
   "title": "Detecting speech without AI in just 18 KiB of C",
   "url": "https://arxiv.org/abs/2612.49265",
   "date": "2027-01-01T20:54:03.000Z",
-  "summary": "Article URL: https://arxiv.org/abs/2612.49265 Comments URL: https://news.ycombinator.com/item?id=51152038 Points: 141 # Comments: 28",
+  "summary": "Article URL: https://arxiv.org/abs/2612.49265 Comments URL: https://news.ycombinator.com/item?id=51152038 Points: 210 # Comments: 32",
   "tags": [
    "dev",
    "ia"
@@ -476,7 +792,7 @@
   "title": "The 1931 Joy of Cooking’s ePub is ready for your phone or e-reader",
   "url": "https://blog.archive.org/2027/01/01/the-1931-joy-of-cookings-epub-is-ready-for-your-phone-or-e-reader/",
   "date": "2027-01-01T20:14:16.000Z",
-  "summary": "Article URL: https://blog.archive.org/2027/01/01/the-1931-joy-of-cookings-epub-is-ready-for-your-phone-or-e-reader/ Comments URL: https://news.ycombinator.com/item?id=51151577 Points: 154 # Comments: 48",
+  "summary": "Article URL: https://blog.archive.org/2027/01/01/the-1931-joy-of-cookings-epub-is-ready-for-your-phone-or-e-reader/ Comments URL: https://news.ycombinator.com/item?id=51151577 Points: 217 # Comments: 71",
   "tags": [
    "dev",
    "ia"
@@ -721,6 +1037,20 @@
   "fetched": "2027-01-01T20:11:31.620Z"
  },
  {
+  "id": "f86a6e97c1d1",
+  "source": "hn",
+  "title": "Ask HN: Print magazines worth supporting?",
+  "url": "https://news.ycombinator.com/item?id=51149801",
+  "date": "2027-01-01T18:06:48.000Z",
+  "summary": "In an effort to reduce screen time, I’d like to subscribe to some print magazines. It seems print magazines these days are mostly advertising. Would love any recommendations for monthly or quarterly subscriptions you all find interesting. Comments URL: https://news.ycombinator.com/item?id=51149801 Points: 118 # Comments: 170",
+  "tags": [
+   "dev",
+   "ia"
+  ],
+  "image": "",
+  "fetched": "2027-01-02T08:09:15.710Z"
+ },
+ {
   "id": "4db02d5414d5",
   "source": "verge",
   "title": "Google raises Pixel 11 prices by up to $350",
@@ -820,7 +1150,7 @@
   "title": "TRELLIS.3",
   "url": "https://microsoft.github.io/TRELLIS.3/",
   "date": "2027-01-01T17:06:58.000Z",
-  "summary": "Article URL: https://microsoft.github.io/TRELLIS.3/ Comments URL: https://news.ycombinator.com/item?id=51148915 Points: 686 # Comments: 231",
+  "summary": "Article URL: https://microsoft.github.io/TRELLIS.3/ Comments URL: https://news.ycombinator.com/item?id=51148915 Points: 781 # Comments: 249",
   "tags": [
    "dev",
    "ia"
@@ -860,7 +1190,7 @@
   "title": "Newer Claude seems more willing to implement user tracking",
   "url": "https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking",
   "date": "2027-01-01T16:38:30.000Z",
-  "summary": "Article URL: https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking Comments URL: https://news.ycombinator.com/item?id=51148557 Points: 262 # Comments: 95",
+  "summary": "Article URL: https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking Comments URL: https://news.ycombinator.com/item?id=51148557 Points: 296 # Comments: 106",
   "tags": [
    "dev",
    "ia"
@@ -929,7 +1259,7 @@
   "title": "What if the bottleneck is software demand, not supply?",
   "url": "https://codemanship.wordpress.com/2027/01/01/what-if-the-bottleneck-is-software-demand-not-supply/",
   "date": "2027-01-01T15:43:02.000Z",
-  "summary": "Article URL: https://codemanship.wordpress.com/2027/01/01/what-if-the-bottleneck-is-software-demand-not-supply/ Comments URL: https://news.ycombinator.com/item?id=51147917 Points: 475 # Comments: 455",
+  "summary": "Article URL: https://codemanship.wordpress.com/2027/01/01/what-if-the-bottleneck-is-software-demand-not-supply/ Comments URL: https://news.ycombinator.com/item?id=51147917 Points: 574 # Comments: 501",
   "tags": [
    "dev",
    "ia"
@@ -943,7 +1273,7 @@
   "title": "The frustrations of Show HN in the AI age",
   "url": "https://timjansen.id/p/feed/post/21",
   "date": "2027-01-01T15:42:20.000Z",
-  "summary": "Article URL: https://timjansen.id/p/feed/post/21 Comments URL: https://news.ycombinator.com/item?id=51147905 Points: 295 # Comments: 183",
+  "summary": "Article URL: https://timjansen.id/p/feed/post/21 Comments URL: https://news.ycombinator.com/item?id=51147905 Points: 362 # Comments: 220",
   "tags": [
    "dev",
    "ia"
@@ -1136,7 +1466,7 @@
   "title": "Ask HN: What career will you switch to when AI replaces developers?",
   "url": "https://news.ycombinator.com/item?id=51146328",
   "date": "2027-01-01T13:04:49.000Z",
-  "summary": "Last time I posted this, 11 months ago: https://news.ycombinator.com/item?id=46796779 Comments URL: https://news.ycombinator.com/item?id=51146328 Points: 416 # Comments: 875",
+  "summary": "Last time I posted this, 11 months ago: https://news.ycombinator.com/item?id=46796779 Comments URL: https://news.ycombinator.com/item?id=51146328 Points: 524 # Comments: 1040",
   "tags": [
    "dev",
    "ia"
@@ -1433,6 +1763,20 @@
   ],
   "image": "https://lobste.rs/touch-icon-144.png",
   "fetched": "2027-01-01T11:32:02.992Z"
+ },
+ {
+  "id": "ea10602b0163",
+  "source": "hn",
+  "title": "Ask HN: What hidden gems did you ship in 2026?",
+  "url": "https://news.ycombinator.com/item?id=51144935",
+  "date": "2027-01-01T10:08:26.000Z",
+  "summary": "Some projects get more attention than others. In 2026 I found it harder than previous years to generate interest in stuff I shipped. That's unsurprising given the circumstances and totally fine, of course. But it does make me wonder what treasures I might have missed from everyone else in the last 12 months. So this thread is for people to shout about any lesser-known projects that sunk off…",
+  "tags": [
+   "dev",
+   "ia"
+  ],
+  "image": "",
+  "fetched": "2027-01-02T08:09:15.710Z"
  },
  {
   "id": "e4da0e864a27",
@@ -2600,7 +2944,7 @@
   "title": "River-1-Base: 2.66T-parameter open-weight model",
   "url": "https://river.ai/river-1-base",
   "date": "2026-12-31T18:35:42.000Z",
-  "summary": "https://x.com/river_ai_inc/status/2138699338805301254 Comments URL: https://news.ycombinator.com/item?id=51136885 Points: 1083 # Comments: 263",
+  "summary": "https://x.com/river_ai_inc/status/2138699338805301254 Comments URL: https://news.ycombinator.com/item?id=51136885 Points: 1108 # Comments: 267",
   "tags": [
    "dev",
    "ia"
@@ -8898,7 +9242,7 @@
   "title": "Vim flaw allows Linux, macOS command execution when opening files",
   "url": "https://github.com/vim/vim/security/advisories/GHSA-f7c2-f595-5frh",
   "date": "2026-12-28T19:09:21.000Z",
-  "summary": "https://www.bleepingcomputer.com/news/security/vim-flaw-lets... Comments URL: https://news.ycombinator.com/item?id=51092557 Points: 115 # Comments: 28",
+  "summary": "https://www.bleepingcomputer.com/news/security/vim-flaw-lets... Comments URL: https://news.ycombinator.com/item?id=51092557 Points: 226 # Comments: 66",
   "tags": [
    "dev",
    "ia"
@@ -64143,186 +64487,5 @@
   ],
   "fetched": "2026-12-08T11:36:38.489Z",
   "image": "https://korben.info/need-for-speed-se-natif/need-for-speed-se-natif-1.jpg"
- },
- {
-  "id": "66a22631f353",
-  "source": "openai",
-  "title": "Pillsbury is rethinking access to its collective legal knowledge",
-  "url": "https://openai.com/business/customer-stories/pillsbury",
-  "date": "2026-12-03T08:00:00.000Z",
-  "summary": "Chief AI Officer Oz Benamram explains how AI could help lawyers draw on the firm’s prior work while keeping legal judgment in their hands.",
-  "tags": [
-   "ia"
-  ],
-  "fetched": "2026-12-08T11:36:38.489Z",
-  "image": "https://images.ctfassets.net/kftzwdyauwt9/4X6eOKOY9LAkPWQjZz0PaA/e24a32e0928ab017396904c0f0568c7a/og.png?w=1600&h=900&fit=fill"
- },
- {
-  "id": "ceee8414404a",
-  "source": "frenchweb",
-  "title": "EFAI : l’Europe veut mutualiser le calcul pour inventer les prochaines architectures d’IA",
-  "url": "https://www.frenchweb.fr/breaking-news/efai-l-europe-veut-mutualiser-le-calcul-pour-inventer-les-prochaines-architectures-d-ia/a152d08f-f5c1-46c5-b664-c2c664d3de36?utm_source=rss&utm_medium=syndication&utm_campaign=flux_general&utm_content=breaking_news",
-  "date": "2026-12-03T07:48:00.000Z",
-  "summary": "EFAI : l’Europe veut mutualiser le calcul pour inventer les prochaines architectures d’IA",
-  "tags": [
-   "french",
-   "monde",
-   "fr"
-  ],
-  "image": "https://www.frenchweb.fr/breaking-news/images/r23/ai.jpg",
-  "fetched": "2026-12-08T12:50:00.330Z"
- },
- {
-  "id": "2c67fd961f9d",
-  "source": "frenchweb",
-  "title": "Comment les entreprises exploitent leurs données sur les paiements pour trouver de nouveaux marchés",
-  "url": "https://www.frenchweb.fr/comment-les-entreprises-exploitent-leurs-donnees-sur-les-paiements-pour-trouver-de-nouveaux-marches/900000089?utm_source=rss&utm_medium=syndication&utm_campaign=flux_general&utm_content=article",
-  "date": "2026-12-03T06:04:49.000Z",
-  "summary": "PARTNER'S VOICE · Partner's Voice · 03/12/2026 Les couloirs commerciaux évoluent plus vite que ne peuvent le suivre les cycles stratégiques. Voici comment utiliser les données de paiement pour identifier de nouveaux marchés, tester la demande et protéger vos marges. Lire l’article sur FRENCHWEB.FR → Depuis 2008, FrenchWeb décrypte la tech et l’innovation. Recevoir la sélection FrenchWeb par…",
-  "tags": [
-   "french",
-   "monde",
-   "fr"
-  ],
-  "image": "https://www.frenchweb.fr/wp-content/uploads/editorial/a976136d841c1daaf056381d72016a8a9a749e881eb53de8f689641dc329921f.png",
-  "fetched": "2026-12-08T12:50:00.330Z"
- },
- {
-  "id": "7a83223e0e4e",
-  "source": "latent",
-  "title": "[AINews] NSA, Frontier Labs, and Hyperscalers Raise Highest Alert to Move to Post-Quantum Cryptography Now",
-  "url": "https://latent.space/p/ainews-nsa-frontier-labs-and-hyperscalers-raise-highest-alert-to-move-to-post-quantum-cryptography-n/",
-  "date": "2026-12-03T06:03:43.000Z",
-  "summary": "It’s been a bit over a month since PHP2Shell and Black October when we first warned of a “at least a year of finding such critical vulnerabilities”; and while recent headlines like rumors of P=NP solutions and CIRG were more theoretical, this is extremely real and urgent on a level unlike we have ever seen: View post on X ↗ The NSA just told owners and vendors of US national security systems to…",
-  "tags": [
-   "ia"
-  ],
-  "fetched": "2026-12-08T11:36:38.489Z",
-  "image": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/asset/file/d0b6b3b8-5315-420a-8a9d-2e7ca5dc0e21/image.png?t=1796277360"
- },
- {
-  "id": "69c160f4a9d4",
-  "source": "frenchweb",
-  "title": "Cryptographie post-quantique : la NSA alerte sur les données que l’on peut voler aujourd’hui et déchiffrer demain",
-  "url": "https://www.frenchweb.fr/cryptographie-post-quantique-la-nsa-alerte-sur-les-donnees-que-l-on-peut-voler-aujourd-hui-et-dechiffrer-demain/900000088?utm_source=rss&utm_medium=syndication&utm_campaign=flux_general&utm_content=article",
-  "date": "2026-12-03T05:34:47.000Z",
-  "summary": "ZERO TRUST ZONE · Richard Menneveux · 03/12/2026 Accès réservé — consultez les conditions sur FrenchWeb La NSA demande aux opérateurs des systèmes de sécurité nationale américains d’accélérer leur migration. Les résultats publiés cette semaine par ANTHROPIC, et les décisions d’OPENAI sur l’entraînement de ses modèles, éclairent plusieurs aspects du dossier. L’IA accélère la recherche de…",
-  "tags": [
-   "french",
-   "monde",
-   "fr"
-  ],
-  "image": "https://www.frenchweb.fr/wp-content/uploads/editorial/7b401a0e94067445a488b3b9606ec35d1df9f488ef660625b09df223d33a9075.webp",
-  "fetched": "2026-12-08T12:50:00.330Z"
- },
- {
-  "id": "7cd0de0ebad3",
-  "source": "postgres",
-  "title": "Deepak Mahto: Exploring PostgreSQL 19: A Developer’s Guide to New Features – Part 2: SELECT expression INTO in PL/pgSQL",
-  "url": "https://postgr.es/p/9Fj",
-  "date": "2026-12-03T05:17:01.000Z",
-  "summary": "Read time: ~7 minutes In PL/pgSQL, SELECT expr INTO v and v := expr do the same thing. Until PostgreSQL 19, one of them was about 5x slower. This is Part 2 of my series on what’s new in PostgreSQL 19 for application developers. Part 1 covered INSERT … ON CONFLICT DO SELECT . [ part1 ] This one has no new syntax at all. Your code doesn’t change. It just gets faster, if you write PL/pgSQL the way…",
-  "tags": [
-   "data"
-  ],
-  "fetched": "2026-12-08T12:05:35.392Z",
-  "image": "https://databaserookies.wordpress.com/wp-content/uploads/2026/12/image.png?w=1024"
- },
- {
-  "id": "f1e3b90038dc",
-  "source": "simonw",
-  "title": "Quoting Matthew Prince",
-  "url": "https://simonwillison.net/2026/Dec/3/matthew-prince/",
-  "date": "2026-12-03T05:06:41.000Z",
-  "summary": "Do not ignore this. Do not underestimate it. Yes, we were briefed on something. Yes, it’s a big deal. No, we can’t give you all the details yet. But it is urgent to move encrypted systems to post-quantum (maybe more appropriately called post-AI) standards. &mdash; Matthew Prince , Cloudflare CEO, on the Joint statement from Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and…",
-  "tags": [
-   "ia",
-   "dev"
-  ],
-  "fetched": "2026-12-08T11:36:38.489Z",
-  "image": ""
- },
- {
-  "id": "89c5d2b005a4",
-  "source": "hf-blog",
-  "title": "VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs",
-  "url": "https://huggingface.co/blog/qvac/visionpsy2-blog",
-  "date": "2026-12-03T05:01:31.000Z",
-  "summary": "",
-  "tags": [
-   "ia"
-  ],
-  "fetched": "2026-12-08T11:36:38.489Z",
-  "image": "https://cdn-uploads.huggingface.co/production/uploads/651ed3351719ac0cec1e8991/SVoG1rAQtaQMihUK_P5RG.gif"
- },
- {
-  "id": "cdd60d0d918e",
-  "source": "vercel",
-  "title": "Vercel’s response to the NSA guidance on post-quantum cryptography",
-  "url": "https://vercel.com/blog/vercels-response-to-the-nsa-guidance-on-post-quantum-cryptography",
-  "date": "2026-12-03T05:00:00.000Z",
-  "summary": "",
-  "tags": [
-   "front",
-   "infra"
-  ],
-  "fetched": "2026-12-08T11:36:38.489Z",
-  "image": "https://assets.vercel.com/image/upload/contentful/image/e5382hct74si/7f3IG5rYXr2Riyf4NTmNQT/c3a54a4d55c0c3c8601c21a5151acea6/post-quantum-cryptography.png"
- },
- {
-  "id": "89572e690ac0",
-  "source": "frenchweb",
-  "title": "Présidentielle 2027 : David Lisnard et Jean-Luc Mélenchon absents du grand débat sur l’IA",
-  "url": "https://www.frenchweb.fr/breaking-news/presidentielle-2027-david-lisnard-et-jean-luc-melenchon-absents-du-grand-debat-sur-l-ia/40be4f77-0787-4e72-92be-5a2436d3f37f?utm_source=rss&utm_medium=syndication&utm_campaign=flux_general&utm_content=breaking_news",
-  "date": "2026-12-03T04:52:26.000Z",
-  "summary": "Présidentielle 2027 : David Lisnard et Jean-Luc Mélenchon absents du grand débat sur l’IA",
-  "tags": [
-   "french",
-   "monde",
-   "fr"
-  ],
-  "image": "https://www.frenchweb.fr/breaking-news/images/r23/ai.jpg",
-  "fetched": "2026-12-08T12:50:00.330Z"
- },
- {
-  "id": "79bc851ddd65",
-  "source": "latent",
-  "title": "🔬 Why LLMs May Get the Scientific Method Before They Get Biology — Sri Kosuri, Octant",
-  "url": "https://latent.space/p/why_llms_may_get_the_scientific_method_before_they_get_biology_sri_kosuri_octant/",
-  "date": "2026-12-03T02:15:24.000Z",
-  "summary": "Could AI get good at choosing the next experiment before it understands what happens inside a cell? Octant co-founder and CEO Sri Kosuri joins Brandon Anderson and RJ Honicky to explain why he thinks the answer might be yes, and what that means for the people building software for drug discovery. If you can watch, see the episode on YouTube: https://youtu.be/lOqm7UGEbwo • The oracle test for a…",
-  "tags": [
-   "ia"
-  ],
-  "fetched": "2026-12-08T11:36:38.489Z",
-  "image": "https://i.ytimg.com/vi/lOqm7UGEbwo/maxresdefault.jpg"
- },
- {
-  "id": "253d5729746d",
-  "source": "pod-latent",
-  "title": "🔬 Why LLMs May Get the Scientific Method Before They Get Biology — Sri Kosuri, Octant",
-  "url": "https://lspace.beehiiv.com/podcast/s/latent_space_the_ai_engineer_podcast/why_llms_may_get_the_scientific_method_before_they_get_biology_sri_kosuri_octant",
-  "date": "2026-12-03T02:15:24.000Z",
-  "summary": "Could AI get good at choosing the next experiment before it understands what happens inside a cell? Octant co-founder and CEO Sri Kosuri joins Brandon Anderson and RJ Honicky to explain why he thinks the answer might be yes, and what that means for the people building software for drug discovery. If you can watch, see the episode on YouTube: https://youtu.be/lOqm7UGEbwo • The oracle test for a…",
-  "tags": [
-   "ia",
-   "podcast"
-  ],
-  "fetched": "2026-12-08T12:05:35.392Z",
-  "image": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=jpeg,onerror=redirect,quality=80/uploads/asset/file/d4933544-aa8c-47f8-a092-ec3775a7abd9/podcast_artwork_20261021-241-xyrobd.jpg?t=1792609818"
- },
- {
-  "id": "c7ec078bbe7c",
-  "source": "yt-latent",
-  "title": "Why LLMs May Get the Scientific Method Before They Get Biology — Sri Kosuri, Octant",
-  "url": "https://www.youtube.com/watch?v=lOqm7UGEbwo",
-  "date": "2026-12-03T02:14:34.000Z",
-  "summary": "",
-  "tags": [
-   "ia",
-   "video"
-  ],
-  "fetched": "2026-12-08T12:05:35.392Z",
-  "image": "https://i1.ytimg.com/vi/lOqm7UGEbwo/hqdefault.jpg"
  }
 ]
